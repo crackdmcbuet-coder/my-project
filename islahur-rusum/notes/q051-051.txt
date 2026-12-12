@@ -1,0 +1,5 @@
+- Urdu: page text only; ends "اسی طرح مردوں" (continues on PDF 52: "کا اجتماع ضروری ہونا، اس میں بھی یہی القیاس مذکور ہے۔").
+- Bengali: only from چھٹی فصل; the preceding paragraphs (end of منگنی section) not translated, per instruction. Sentence completed from PDF 52.
+- "حجام صاحب کے بالکل رخصت ہونے کا بھی احتمال" — rendered literally "একেবারে বিদায় হয়ে যাওয়ার আশঙ্কা" (meaning ambiguous: ruin/death of the barber, or his not returning). Please check.
+- "قیامت کبریٰ" kept as কিয়ামতে কুবরা; "بربادی" -> বরবাদি; "برادری" -> গোত্র-সমাজ; "القیاس مذکور" -> "একই যুক্তি প্রযোজ্য" (loose).
+- Printed page number read as ۵۴.
