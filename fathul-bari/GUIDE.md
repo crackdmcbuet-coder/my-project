@@ -1,0 +1,18 @@
+# Fathul Bari (Kitab al-Nikah, bab 1–3) → Bengali: batch instructions
+
+Source: src/Fathul_Bari_Nikah_bab1-3_Arabic.txt (Salafiyya ed., vol 9 pp. 104–112). Read your whole assigned line range with the Read tool first, plus ~3 lines before and after for context. Translate ONLY your range; do not translate the neighbouring lines.
+
+Output file: bn/<name>.txt in this markup (plain UTF-8):
+- `# ` chapter heading, `## ` section heading, `@sub: ` bold sub-heading, `@ar: ` Arabic line (Qur'an in ﴿ ﴾, or the hadith matn), `@center: ` centred Bengali line, `| ` verse line. Blank line between paragraphs. Footnotes: `text[^n]` and a separate line `[^n]: footnote text`. Numbers in footnotes unique within your file; use the prefix given to you (e.g. a1, a2…).
+- Bab heading: `## প্রথম বাব: <title translated>` (দ্বিতীয় বাব, তৃতীয় বাব). The Qur'an verses quoted in the bab title: `@ar:` Arabic then `@center:` "Bengali" [সূরা নিসা: ৩].
+- Bukhari's hadith with isnad (lines starting ٥٠٦٣ etc.): first `@sub: হাদীস নং ৫০৬৩`, then the full isnad + matn translated into Bengali as one paragraph (narrator chain kept: "সাঈদ ইবনে আবী মারইয়াম আমাদের কাছে বর্ণনা করেছেন..."). Put the Prophet's key words also as `@ar:` only for the "يا معشر الشباب" hadith matn.
+- Ibn Hajar's commentary: each `قَوْلُهُ (...)` lemma becomes a paragraph starting with the lemma in bold-ish form: write it as «বুখারীর বাক্য: “…”» — no, use this exact pattern: start the paragraph with the quoted phrase in Bengali in double quotes followed by an em dash: “তিনজন লোক এলেন”— then the explanation. If a lemma is a technical Arabic phrase whose wording is discussed (e.g. الباءة), give the Arabic in parentheses once.
+- Register: standard Bengali Islamic book prose (as in published Bengali Fathul Bari/Ihya translations), faithful and complete — translate every sentence, including isnad discussions, variant-wording discussions, grammar/lexical discussions and differing fiqh opinions. Do NOT summarize, skip or soften (including the istimna' discussion, translate faithfully in decent language).
+- Honorifics in full: রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম (ﷺ → সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম after নবী/রাসূলুল্লাহ), রাযিয়াল্লাহু আনহু/আনহা/আনহুমা for Companions, রাহিমাহুল্লাহ for later scholars on first mention in a paragraph (not every time), আল্লাহ তাআলা.
+- Names: ইবনে মাসউদ, আনাস ইবনে মালিক, উসমান ইবনে মাযঊন, আলকামা, আসওয়াদ, আব্দুর রহমান ইবনে ইয়াযীদ, আ'মাশ, ইবরাহীম নাখঈ, নববী, কুরতুবী, মাযিরী, খাত্তাবী, ইয়ায (কাযী ইয়ায), ইবনে দাকীকুল ঈদ, গাযালী, কারাফী, ইসমাঈলী, তিরমিযী, নাসাঈ, দারেমী, বাইহাকী, তাবারানী, ইবনে মাজাহ, আবূ দাউদ. Books: সহীহ বুখারী, সহীহ মুসলিম, ইহইয়াউ উলূমিদ দীন, মুসান্নাফ আব্দুর রাযযাক. Terms in Bengali script: বাআহ (الباءة), উইজা (وجاء), তাবাত্তুল, ইসনাদ, মুরসাল, মাওসূল, তা'লীক, মাকরূহ, মুস্তাহাব, ওয়াজিব, সুন্নাত. Give a one-word gloss in brackets at first use of a rare term.
+- Ibn Hajar's internal references ("سيأتي في باب كذا", "تقدم في الصيام") → translate literally as references to Bukhari's chapters ("সামনে … বাবে আসবে", "রোযা অধ্যায়ে পূর্বে গত হয়েছে").
+- Hadith numbers Ibn Hajar doesn't give: don't add. Qur'an quotes: add [সূরা নাম: আয়াত] reference.
+- Page markers like (٩/١٠٥): drop from the Bengali.
+- No English, no translator remarks, no brackets of doubt in the Bengali file. Bengali digits throughout.
+- Every doubt, uncertain reading, suspected typo in the Shamela text, added surah reference, or choice you made → notes/<name>_notes.txt (Bengali or English, short list).
+- When done, reply with: the file names, first and last sentence of your translation, and the 3 most important doubts.
