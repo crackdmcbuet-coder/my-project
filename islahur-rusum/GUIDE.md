@@ -40,3 +40,8 @@ Conventions:
 Bengali/English short list: unreadable words, uncertain readings, doubtful choices of meaning, custom-name glosses you invented, any suspected misprint, fragments at range edges. These never go into the Bengali file.
 
 Final reply to the orchestrator: ≤6 lines — pages done, headings found (with PDF page), edge fragments, serious doubts.
+
+## Book structure (for headings)
+- باب = "# <ordinal> অধ্যায়" (দ্বিতীয় অধ্যায়, তৃতীয় অধ্যায়); فصل = "## <ordinal> পরিচ্ছেদ" (ordinal only, as the book prints; never invent topic titles). Bold topic titles inside a fasl = "@sub:".
+- The ضمیمہ (appendix) at the end = "# পরিশিষ্ট", its فصلیں = "## প্রথম পরিচ্ছেদ" etc.
+- Your range may begin mid-sentence: start from the first complete sentence. If it ends mid-sentence, finish the sentence from the next page image (src/hi/q-NNN.png) and stop.
