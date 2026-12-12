@@ -1,0 +1,8 @@
+- PDF 104 = printed p.107 (chapter opens cleanly; no previous-chapter tail). Range ends PDF 109 (p.112) mid-sentence (hadith of Ibn Mas'ud); sentence finished in Bengali from PDF 110 (p.113): "...ডান দিক থেকে ফেরাকে জরুরি মনে করতে শুরু করে... বুখারী ও মুসলিম". Urdu file does not transcribe p.113.
+- p.107: "بازیابی" in the scan read as "یا زبانی" (spacing artifact) -> translated "বা মুখে মুখে".
+- p.109: "بڑا اسفر دراز" read as "بڑا سفر دراز" (matches hadith "يطيل السفر"); "اس کے اوپر جور ہتا ہے" read as "جو رہتا ہے".
+- p.108: "بانی مجلس" -> আয়োজক; "قیود" translated consistently as "শর্ত".
+- p.112: "جائز ہونے میں تفصیل ہے" kept as printed. Footnote (۱) marker sits after "فہم" in print but glosses "معین"; placed after "সহায়ক".
+- "ان بعض الظن اثم" and "فان الظن اکذب الحدیث" (p.111) are inline Arabic in the Urdu; rendered by meaning in Bengali prose.
+- Added short bracket glosses for تقیید/تعیین/تخصیص/التزام/تحدید (my own glosses).
+- Sub-headings "পহেলি সূরত" etc. rendered "প্রথম/দ্বিতীয়/তৃতীয় রূপ" and "قاعدہ اول" as "প্রথম মূলনীতি" with @sub.
