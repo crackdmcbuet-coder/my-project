@@ -1,0 +1,14 @@
+b2a notes (lines 34-61, bab 2 start)
+
+1. Bab-lemma paragraph: Shamela text "وَقَعَ فِي رِوَايَةِ السَّرَخْسِيِّ لِأَنَّهُ وَالْأَوَّلُ أَوْلَى" looks elided (the Sarakhsi wording is missing). Translated literally: Sarakhsi has "لِأَنَّهُ" (instead of "فَإِنَّهُ"), and the first (فإنه) is preferred. The "فإنه" supplied in my reading is an inference from the sense, not in the Arabic text. Verify against another edition.
+2. Hadith number 5065 as in the Salafiyya text (the guide's example numbers are 5063 etc.); kept 5065.
+3. Hadith 5065: "أَمَا لَئِنْ قُلْتَ ذَلِكَ" rendered "শুনুন, আপনি যদি এ কথা বলেন, তবে (জেনে রাখুন)..." (apodosis implied). "فَخَلَيَا" translated as "নির্জনে গেলেন"; the variant فَخَلَوَا discussed in the commentary.
+4. Added surah reference: ﴿فَلَمَّا أَثْقَلَتْ دَعَوَا اللَّهَ﴾ = সূরা আ'রাফ: ১৮৯ (not given in the Arabic). Arabic kept inline because the grammar is the point.
+5. Variant forms of الباءة: the Arabic describes forms in words only. In Bengali I wrote only the base form and الْبَاءُ and الْبَاهَةُ (explicit in the text); the "no hamza, no madd" form is described but not spelled in Arabic.
+6. "وَأَنَا أُحَدِّثُ الْقَوْمَ" (Waki' narration) translated literally "আর আমি লোকদের হাদীস বর্ণনা করছিলাম"; the exact sense (context) is unclear in the Shamela text, possibly abbreviated.
+7. "زاد ابن قتيبة: إلى أن يبلغ الخمسين" translated literally ("পঞ্চাশ বছরে পৌঁছা পর্যন্ত"); the sense (shaykh until fifty?) is ambiguous.
+8. "وَأَمَّا تَعْلِيلُ الْمَازِرِيِّ فَيُعَكِّرُ عَلَيْهِ..." (continued after page break, line 61): the flow "this indicates that al-ba'ah = intercourse" as the text states; translated literally. The sentence logic is slightly unusual; verify wording ("فإنه يدل") in another edition.
+9. Sentence split across page markers joined: line 48 + 52 ("وفي رواية عبد الرحمن بن يزيد ...") and line 57 + 61 ("في الباب الذي يليه بلفظ ..."). Line 61 ends with a complete sentence; line 62 not used.
+10. Choices: "শিফাহী খিতাব" explained in footnote b1; কাহল b2; উন্নাহ b3. "উইজা" glossed inline "(কামনা-দমনকারী)" in hadith, and "(অণ্ডকোষ দলিত করা)" in the Nawawi quotation. "ذا طول" translated "সামর্থ্যবান (যার প্রাচুর্য আছে)".
+11. "بِإِسْنَادِهِ بِعَيْنِهِ إِلَى الْأَعْمَشِ" translated "আ'মাশ পর্যন্ত তাঁর সেই একই সনদ-সহ" (the isnad up to A'mash is the same as here).
+12. Spellings: যামাখশারী, রুয়ানী, ইবনে শাস, ইসফারাঈনী, ইবনুত তীন, ইবনুল মুনীর, আসীলী — not in guide's names list; chosen by me.
