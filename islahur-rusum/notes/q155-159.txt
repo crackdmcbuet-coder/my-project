@@ -1,0 +1,9 @@
+- Source PDF 155-159 = printed pp. 157-161; sentence at end of PDF 159 (fasl 5) completed from PDF 160 (printed 162) through "نہ لے جائے۔". Remainder of that paragraph ("حتی کہ مٹی کا تیل ...") plus fasls 6 and 7 are on PDF 160 and belong to the next batch.
+- p.157: large title "اصلاح الرسوم" transcribed as "# اصلاح الرسوم" (no word ضمیمہ printed); Bengali uses "# পরিশিষ্ট" per guide.
+- Fasl 1 p.157: "غریبوں کو محتاجوں، مدارس میں مساجد میں" as printed; "عقد و تبرع و ہبہ" translated as "চুক্তি, দান ও হেবার ক্ষেত্রে".
+- "مورث اعلیٰ" rendered "মূল মালিক" (the deceased who left the estate).
+- Fasl 4 p.159: printed "ماں باپ یا تو سب نے چھوڑا" (likely misprint for "ماں باپ یا اقارب نے چھوڑا", as in the following clause); Bengali uses "মা-বাবা ও আত্মীয়স্বজন".
+- p.160: "رشتماہی" read as "ششماہی" (ছয়মাসিক); "اگر اعلان سے" printed with extra stroke, read thus.
+- "بھات" glossed "প্রথাগত উপহার" (my gloss); "سقاوہ" rendered "পানির মটকা"; "چوپال" glossed "গ্রামের সাধারণ বৈঠকখানা"; "دستار بندی" -> "পাগড়ি বেঁধে দেওয়া"; "سجادہ نشین" -> "গদ্দিনশীন (স্থলাভিষিক্ত পীর)".
+- "ارباب جلسہ" -> "সেই সমাবেশের কর্তাব্যক্তিরা".
+- Fasl 1 "ورنہ ان کو اول تقسیم کرنا چاہئے" interpreted as: otherwise distribute them (among heirs) first.
