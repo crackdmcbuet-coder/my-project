@@ -1,0 +1,13 @@
+Notes (PDF 101-103, printed pp. 104-106)
+- Urdu verified line by line against images. Corrections to the earlier draft (q099-103): p.105 "اپنی کاروائی کا روزمرہ" -> "اپنی کار روائی روزمرہ" (no کا); "اس حالت میں اس ذریعہ" -> "اس حالت میں ذریعہ" (extra اس removed). Footnote marks ۱۲ kept as printed.
+- Range end: PDF 103 ends cleanly ("تسلی کر لو۔"); no fragment. تیسرا باب starts PDF 104, not translated.
+- Heading marker convention: markers use printed page (PDF+3).
+- Added reference [সূরা বাকারা: ১০২] for "وَيَتَعَلَّمُوْنَ مَا يَضُرُّهُمْ وَلَا يَنْفَعُهُمْ" (author gives none).
+- "مسلمان انگریزی" (print looks like "مصلان") translated "ইংরেজি-শিক্ষিত মুসলমানরা".
+- "طول اہل" printed; probably "طول امل" (দীর্ঘ আশা); translated দীর্ঘ আশা.
+- Footnote (۱) p.105 "برائی کا جذبہ" (probably بڑائی) translated "বড়ত্বের আবেগ".
+- "اس عارض کی وجہ سے کہ مثل لازم ہے" syntax odd; translated "আনুষঙ্গিক কারণে, যা প্রায় অবিচ্ছেদ্য সঙ্গীর মতো".
+- "اہل فقر" -> দরবেশ; "نمائش گاہ" -> প্রদর্শনী-মাঠ; "ثقہ لوگ" -> বিশ্বস্ত লোক; "اہل مطابع" -> ছাপাখানার মালিক.
+- Tenth فصل: the "چونکہ ..." sentence is dangling in the original (continues in the next paragraph's "اس لئے"); rendered as a complete sentence ("কারণ ... ঘটে থাকে") and "তাই" in the later paragraph.
+- Nineth فصل Quran quote ("لا تأكلوا أموالكم بينكم بالباطل") given in Urdu paraphrase only; no Arabic line.
+- "اللہ خیر الرازقین" rendered as "আল্লাহ সর্বোত্তম রিযিকদাতা" (no Arabic printed).
