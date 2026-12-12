@@ -1,0 +1,16 @@
+Notes (PDF 128-133 = printed pp. 131-136; next page p.137 read to finish sentence)
+- Range start: PDF 128 begins with a complete sentence ("اس سے آگے سب ایجاد ہے") continuing from p.130 (PDF 127). The heading "تیسری فصل" (তৃতীয় পরিচ্ছেদ) is at the BOTTOM of PDF 127 (p.130), i.e. just before my range - not in my files.
+- Range end: PDF 133 (p.136) ends mid-sentence "...چہلم کو دہرائی جاتی ہیں اور"; completed in Bengali from p.137 line 1 ("بعض امور فی نفسہ مباح تھے ... ممنوع ہو گئے ہیں۔"). Urdu file stops at "اور". The rest of p.137 (items 1, 2 ...) belongs to the next agent.
+- p.131 pt.4: printed "یہ ہیں کہ شب برات تک اٹکا رہتا ہے" - almost certainly misprint for "یہ نہیں کہ"; Urdu kept as printed, Bengali translated as "এমন নয় যে".
+- p.134 "ٹھیکرا بدلوائی": image reads "ٹھیر ابدلوائی" (unclear); read as ٹھیکرا (potsherd) per sense; Bengali gloss "ভাঙা মাটির টুকরা বিনিময়" is my own.
+- p.134 "بعض جہاد کا اعتقاد": printed "جہاد", likely misprint for "جہال"; Bengali "কিছু অজ্ঞ লোকের".
+- p.134 "سویوں کا طباق جہاں اس نے اس کی بہو کو اور اس نے اس کی بہو کو دیا لیا": syntax unclear, Bengali is a cautious paraphrase.
+- p.133 "شرم اتارنے کے لئے" rendered "লজ্জা মেটানোর জন্য" (meaning of idiom uncertain: discharging social obligation/embarrassment).
+- p.133 "اصل نقل ہو سکتی ہے" rendered "নকলী ভিত্তি ধরা যেতে পারে" (interpretive).
+- Glosses invented by me: ফাতিহা (মৃতের উদ্দেশে দোয়া ও খয়রাত); নিউতা (আদান-প্রদানের রসম) for نوتہ; মরোড়ি (মোচড়ানো আটার টুকরা); চেহলাম (চল্লিশতম দিনে); গদরের (বিদ্রোহের) for ایام غدر; নিয়ায (নৈবেদ্য); মারসিয়া (শোকগাথা); সোগ (শোক পালন).
+- Ayah اَتَعْبُدُوْنَ مَا تَنْحِتُوْنَ (সূরা সাফফাত 37:95): author gives no reference, so none added in the Bengali; the footnote is the author's Urdu gloss translated. Arabic phrase مَآ اُھِلَّ بِہٖ لِغَیْرِ اللہِ (বাকারা 2:173 etc.) given only in Bengali transliteration + meaning, no reference added.
+- "تیسری زیادتی" (p.132) is a plain run-in paragraph (could not tell if bold); earlier "پہلی/دوسری زیادتی" would be on p.130 or before. Items "عشرہ محرم..." and "عید کی سویاں" intro paragraphs treated as plain paragraphs (no bold seen).
+- Honorific symbol ؓ after "امام عالی مقام" (p.135) taken as for Husain; Bengali says "ইমামে আলী মাকাম রাযিয়াল্লাহু আনহু" without naming him.
+- "سو اب تیرہ سو سال" read as "সুতরাং এখন তেরোশো বছর পর". Persian tag "بر چنیں دعویٔ الفت آفریں" rendered sarcastically as "এমন ভালোবাসার দাবির প্রতি শাবাশ!".
+- Hadith item 4 (Abu Dawud): Urdu has masculine "نوحہ کرنے والے ... کان لگانے والے"; translated as printed.
+- Slight reading doubt p.136 "یہی تمام فضیحتیں" (a stray mark/word above the line, maybe "متر"); ignored.
