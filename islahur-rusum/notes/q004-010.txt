@@ -1,0 +1,10 @@
+Notes (PDF 4-10 = printed pp. 7-13)
+- Chapter/fasl headings: PDF 4 = "پہلا باب" + "پہلی فصل". No bold @sub: titles in this range (the sub-topics like شطرنج are in the second fasl, PDF 11+). Second fasl "دوسری فصل" begins at PDF 11 (not in my range).
+- Edge: range ends mid-sentence at PDF 10 end ("...خلاف شرع امور میں صاف جواب دے دینا"); completed in Bengali from PDF 11 top ("چاہئے کہ خواہ شادی کرو یا نہ کرو، ہم ہرگز ناچ نہ ہونے دیں گے"). The following sentence "غرض یہ کوئی عذر اور وجہ مجبوری کی نہیں ہیں۔" and the paragraph "اسی طرح برادری..." + Persian couplet belong to PDF 11 and are NOT in my files; next agent should begin there (the sentence-ending fragment "غرض یہ کوئی عذر..." is part of the paragraph).
+- Range starts at point ۱ of the first fasl (no preceding text); no cut fragment at start.
+- PDF 4 -> 5 sentence (hadith "فرمایا / رسول مقبول ﷺ نے لعنت کرے...") joined.
+- PDF 5 -> 6: "جو بھی اس قسم کا جلسہ کرے گا / اس میں بھی یہ شخص شریک گناہ ہوگا" joined.
+- Uncertain readings: PDF 9 (p.12) hadith in pt.4 "اور یہ بھی کھلم کھلا کرتا ہے کہ اللہ تعالیٰ نے ستاری فرمائی تھی" - transcribed as seen; sense taken as "this too is a form of openly doing it". PDF 7: "اپنا سر۔ مال" (printed punctuation odd). PDF 7: "تمام تر دبال" - likely "تردد و وبال"/"وبال"; translated as "বিপত্তি ও পরিণতি". PDF 10: "کہ جو شخص گناہ میں شریک نہ ہو" - the first word looked like "جو" (could be "وہ"); meaning same.
+- Choices: "مردار" in pt.8 ("کسی مردار کی محبت") rendered "মরদেহ" (a lifeless thing); "منت کشی" rendered "অনুনয়-বিনয়"; "رنگین رقعے" = রঙিন কার্ড; "حمام منجاب" kept as হাম্মামে মিনজাব (an Arabic verse's name, Arabic poem; place name). "نامحرم" rendered نامাহরাম with footnote "পর (অনাত্মীয়)" (printed footnote only says "غیر").
+- Arabic verses given as Bengali meaning only (| lines); the Arabic is in src/ur. Quranic phrase "خسر الدنیا والاخرة" (Hajj 22:11) given as @center meaning without surah reference (author gave none); the "بے ہودہ اڑانے والے شیطان کے بھائی ہیں" is Isra 17:27 paraphrase, left in prose as author.
+- Footnote glosses are Thanvi's own (trailing ۱۲ dropped where present).
