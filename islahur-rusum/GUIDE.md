@@ -1,7 +1,7 @@
 # Islah-ur-Rusum (Thanvi) → Bengali: instructions for each page-batch agent
 
 Source: scanned Urdu book "اصلاح الرسوم", Darul Isha'at Karachi edition. Page images:
-/home/user/my-project/islahur-rusum/src/hi/q-NNN.png (NNN = PDF page; printed book page = PDF page + 2, shown at the page top).
+/home/user/my-project/islahur-rusum/src/hi/q-NNN.png (NNN = PDF page; printed book page = PDF page + 3 from PDF 4 onward — always use the number printed at the page top).
 
 For EACH page in your range, do two things.
 
