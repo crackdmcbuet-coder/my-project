@@ -1,0 +1,18 @@
+Notes (PDF 110-115 = printed pp. 113-118; completion lines from PDF 116 = printed 119)
+- No باب/فصل headings occur in this range. Bold titles قاعدۂ دوم..پنجم rendered as "@sub: দ্বিতীয় নীতি" etc. (قاعدہ = নীতি; my choice; the "قاعدہ اول" is on PDF 109, another agent's range - keep consistent).
+- Range start mid-sentence: PDF 110 begins "...میں شیطان کا حصہ مقرر نہ کرے، وہ یہ کہ نماز کے بعد داہنی طرف سے پھرنے کو ضروری سمجھنے لگے" (Ibn Mas'ud quote from PDF 109 end). Bengali starts with first complete sentence "میں نے رسول اللہ ﷺ کو بسا اوقات..." (which is the continuation of the same Ibn Mas'ud narration; orchestrator may want to join).
+- Range end: PDF 115 ends mid-sentence "...بعض علماء نے"; finished from PDF 116 ("ان کے ساتھ اختلاف کیا تھا ... جیسا قاعدۂ چہارم میں لکھا گیا") and stopped there (Urdu file has that completion under a ص ۱۱۹ marker).
+- "قطبی شارح مشکوٰۃ" as printed; almost certainly الطیبی (Imam Tibi, sharh of Mishkat). Translated "ত্বীবী".
+- "حضرت ابو عبداللہ" (Ibn Majah quote) as printed; probably Jarir ibn Abdullah's narration; kept as printed.
+- "خلجان" read in PDF 111 (looked like غلجان/خلجان; chose خلجان).
+- "یا ان فائدوں سے مرتب دیکھ کر" (قاعدۂ پنجم) as printed; translated "এই উপকারসমূহ অর্জিত হতে দেখে". Possibly a missing word.
+- قاعدۂ پنجم: sentence "نہ ان کی وجہ سے محفل میں کوئی دقت ان امور اور اس محفل کو اس عارض کی وجہ سے ممنوع و ناجائز کہا جائے گا" is syntactically broken in print (a "ہے" probably missing); translated as two sentences with the sense "mahfil is not problematic by themselves; if called prohibited, only because of the extrinsic factor".
+- "تیسری صورت" = the third case of the gathering defined on PDF 109 (outside range); translated "তৃতীয় অবস্থা".
+- "امام صاحبؒ و صاحبینؒ": added gloss in brackets (ইমাম আবূ হানীফা; ইমাম আবূ ইউসুফ ও ইমাম মুহাম্মাদ) - my addition.
+- "خواص/عوام" glossed once at first use (খাওয়াস (বিশিষ্ট শ্রেণি), আওয়ামে (সাধারণ মানুষ)) - my gloss.
+- "سنت مقصودہ" glossed as "সুনির্দিষ্টভাবে কাম্য সুন্নত" - my gloss. "سجدۂ شکر" = শুকরের সিজদা.
+- "نوحہ" = বিলাপ; "عنقا صفت" = আনকা (mythical bird) like rare.
+- The optional/permissive plural verbs in the "مثلاً کبھی شیرینی تقسیم کر دیں..." passage rendered as polite imperatives (করে দিন, দাঁড়িয়ে যান) - uncertain choice; could be "করতে পারেন".
+- "ایک بار یا دو بار یا چار بار" - printed "چار" (not تین); kept "চারবার".
+- "کپڑا امساکین" printed with odd spacing; read as "کپڑا مساکین".
+- Footnote (۱) "نو مسلم" -> "নওমুসলিম।" (drop ۱۲).
