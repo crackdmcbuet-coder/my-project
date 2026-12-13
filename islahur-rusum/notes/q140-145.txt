@@ -1,0 +1,14 @@
+Notes (q140-145 = printed pp.143-148; PDF 146 / printed 149 used only to complete the open list)
+- Start fragment: PDF 140 first sentence "مدتوں میت کے گھر گاڑیوں کی چڑھائی رہتی ہے۔" completes a sentence begun at the end of PDF 139 ("...ایسا برا دستور ہے کہ"). Skipped in Bengali; Bengali begins at "گھر والا دانہ گھاس دیتے...". The start is inside the previous fasl (items ہفتم-دہم, bullet points 8-10 of the death-customs fasl), so no heading at the start.
+- Heading: "پانچویں فصل" at PDF 142 (printed 145) -> "## পঞ্চম পরিচ্ছেদ" (TOC title "رمضان المبارک کی رسمیں" not added, per guide).
+- End: PDF 145 ends with "...خرابیاں پیدا ہو گئی ہیں:" (list continues). Completed with items ۱-۵ from PDF 146 (printed 149); stopped before "ششم، مساجد میں روزانہ اور ختم کے روز کثرت سے روشنی کرنا" (new item, belongs to next range).
+- Urdu printed "فصیحت" (PDF 142) = likely misprint for "فضیحت"; kept as printed in Urdu, translated as "অপদস্থ করা".
+- Printed "بے نمازی یا برہنہ تن برہنہ لونڈے" (PDF 146): "برہنہ" appears twice; transcribed as printed, Bengali "উলঙ্গ-দেহ, উলঙ্গ ছোকরারা". Also "طہارت کا نجاست کا" (probably "و").
+- "نہ ان کو کھانا جائز نہ ان کے لئے پکانا جائز" (PDF 141): "ان کو کھانا" ambiguous; read as "তাদের খাওয়ানো" (feeding the extended kin).
+- "غضب در غضب ... اقتضائے عدت عدت کے وقت پھر وہی فوج کشی ہے": sentence a bit compressed; rendered "ইদ্দতের দাবিতে ইদ্দতের সময় আবার সেই একই হামলা".
+- Footnote (۱) "بلا اجازت" glosses "اذن"; Bengali: "বিনা ইযনে" with footnote "ইযন অর্থ অনুমতি".
+- "الم تر کیف" = সূরা ফীল; kept as "আলাম তারা কাইফা" without gloss.
+- "شبینہ" glossed? Not glossed in text (book itself explains "ایک شب میں ختم"); "شیرینی" -> "শিরনি (মিষ্টান্ন)" gloss mine.
+- "جنازہ کی نماز پڑھانے پر قبر کی زیارت کرنے پر اجرت" kept parallel as printed.
+- "فصل چہارم میں گزر چکا" -> "চতুর্থ পরিচ্ছেদে গত হয়েছে".
+- Item markers (ہشتم, نہم, دہم, اول..پنجم) rendered as "অষ্টম:, নবম:, দশম:" and "প্রথমত...পঞ্চমত".

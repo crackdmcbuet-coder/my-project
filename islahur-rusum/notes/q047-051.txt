@@ -1,0 +1,12 @@
+- PDF 47 begins mid-sentence ("جواب" is at the end of PDF 46: "جواب یہ ہے کہ صلہ رحمی ... خبر بھی نہیں لیتے۔"). Urdu transcription keeps the fragment as printed; the Bengali starts from the first complete sentence "اپنے نام و نمود کے لئے ..." (the cut fragment belongs to the previous batch).
+- PDF 51: Bengali covers only up to the "چھٹی فصل" heading; the rest is in q051-051.
+- ص ۵۰ line: "یا بخصوصیت سے" (read as printed; possibly "بالخصوصیت").
+- PDF 48: "لڑکی کے والے نے" read as printed (probably = لڑکی والے نے).
+- PDF 48: "باعتبار تقریر خیر کے" rendered as "একে কল্যাণকর বলে যে ব্যাখ্যা দেওয়া হয় তা ধরে নিলেও" (meaning inferred; slightly doubtful).
+- PDF 49: "ایک یا دو اور دکھلانا سو" read as printed; meaning: want to give 1-2 but show 100.
+- "غسل صحت" = আরোগ্য-স্নান (my gloss; not previously used in bn files).
+- "اللہ اللہ خیر صلاح" = idiom meaning "and that's the end of the matter"; rendered "ব্যস, আল্লাহ আল্লাহ—ব্যাপার চুকে গেল!".
+- "کمیشن" (PDF 50) rendered as "প্রতিনিধিদল" (author's ironic term for the party sent with the sweets).
+- "نشان" glossed "(চিহ্ন)"; "عالی دماغ" rendered ironically "উচ্চমেধাসম্পন্ন"; proverb "مرغی اپنی جان سے گئی ..." rendered literally.
+- "کفش کاری" translated by the author's own footnote meaning "ধমক-ঝাড়ি".
+- Hadith "من حسن إسلام المرء..." is given only in Urdu by the author; no Arabic printed.

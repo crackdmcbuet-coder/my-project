@@ -1,0 +1,11 @@
+- PDF 154 (q-154.png) is a byte-identical duplicate of PDF 153 (same md5; both printed p.156). Transcribed/translated once. The next page PDF 155 is the ضمیمہ (printed 157), so no continuation lost; p.156 ends with a complete sentence. PDF 151 = printed 154, PDF 152 = 155, PDF 153 = 156.
+- Fasl 9 text spills onto PDF 152 (p.155, 3 lines) then fasl 10 starts there; the Bengali fasl 9 is joined across the break.
+- p.155: "اتنا روپیہ بھرنا" printed as "اتار پیہ" (ligature crowded); read as اتنا روپیہ. Meaning: mutawalli must make good that much money from his own pocket.
+- p.156: Hafez verse printed "ناتمام باجمال یار" (Hafez's text is "ناتمام ما جمال یار"); transcribed as printed, translated by the standard meaning.
+- p.156: "فرمایا تھا نہ ان کی نیت میں تفاخر تھا نہ مشتبہ مال..." read as "...تھا، نہ ان کی نیت میں تفاخر تھا، نہ مشتبہ مال"; punctuation absent in print.
+- Fasl 9 pt 4: "فصل اول بحث عام قیام" — cross-reference to an earlier fasl on qiyam; rendered "প্রথম পরিচ্ছেদে ব্যাপক কিয়ামের প্রসঙ্গে"; check against the actual book (which bab?).
+- "اشعار ندائیہ" rendered "সম্বোধনমূলক কবিতা (নবীকে ডেকে পড়া কবিতা)"; "ہیئت" rendered "অবয়ব-ভঙ্গি"; "تداعی" rendered "লোক সমবেত করার আয়োজন".
+- "ساج" = teak/sagun wood; rendered "সাজ (সেগুন) কাঠ".
+- "قیاس مع الفارق" glossed in brackets; "قدم شریف" glossed as পবিত্র পদচিহ্ন (my gloss).
+- "حرز جاں" rendered "প্রাণের তাবিজ"; Umar's quote kept in Arabic script inline with footnote.
+- Fasl 9 title/heading "نویں فصل" -> "নবম পরিচ্ছেদ"; "دسویں فصل" -> "দশম পরিচ্ছেদ". Bab heading "# তৃতীয় অধ্যায়" not included (not in range).

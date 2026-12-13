@@ -1,0 +1,17 @@
+Notes (pages q-099..q-103)
+- Numbering: image files q-099..q-103 show printed pages 102..106 (offset +3, not +2). The ساتویں فصل heading is on q-100 (printed 103); آٹھویں فصل heading is on q-101 (printed 104), after the first paragraph (which ends the seventh فصل). Markers in the Urdu file use printed page + file number.
+- Bengali covers: مسائل ۲۴–۳۲ (end of sixth فصل) and the whole seventh فصل (ends mid-page of q-101, first paragraph). آٹھویں فصل onward (q-101 rest, q-102, q-103) transcribed only; نویں and دسویں فصل headings also seen (q-102, q-103).
+- Range start: q-099 begins with complete مسئلہ ۲۴ (no cut fragment). Range end: seventh فصل ends cleanly.
+- ۲۴: "بجا زیور" (as printed) uncertain; translated as "বেজে ওঠে এমন অলংকার" (ringing jewellery) -- could instead mean "بے جا/অনুচিত অলংকার".
+- ۲۵: "مریدنی" read as "মুরীদা" (female disciple).
+- ۲۷: "عنین" translated "নপুংসক"; "خواجہ سرا" as "খোজা".
+- ۲۹: printed "نہ بیل گاڑی میں بیٹھے بیٹھے نماز پڑھنا واجب ہے" -- possible misprint for "جائز ہے"; translated literally ("ওয়াজিবও নয়"). If misprint, should be "জায়েয নয়".
+- ۲۹: "بہن کر" = "پہن کر" (typo/print variant), translated as "পরে".
+- Seventh فصل: "بناء الفاسد" (printed so, probably abbreviated "بناء الفاسد علی الفاسد"); translated "ভ্রান্ত বিষয়ের উপর ভিত্তি".
+- "تو بے شک": printed shows a gap/dash before شک ("تو ـ شک"); read as "بے شک".
+- Last word "نہیں نکلی" printed so (likely "نکلتی"); translated sense.
+- Section title "দ্বিতীয় বিবাহকে দোষ মনে করা" taken from the TOC (the page itself just says ساتویں فصل).
+- Footnote on ۳۰ translated; Bengali: "হারাম[^1]".
+- q-102 (printed 105): "طول اہل" printed (probably "طول امل"); kept as printed. "کار مرہ" read as "کا روزمرہ". Item "اس عارض کی وجہ سے کہ مثل لازم ہے" syntax odd, kept as read.
+- q-101: "مسلمان انگریزی" read where print looks like "مصلان".
+- Urdu transcription of q-101..q-103 (not translated) may contain minor slips; not zoom-verified line by line.

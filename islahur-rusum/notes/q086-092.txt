@@ -1,0 +1,13 @@
+Notes q086-092
+- Printed page = PDF+3 (image-shown numbers used in markers). Headings: "نکاح حضرت فاطمہ" at PDF 087 (ص۹۰); "نکاح ازواج مطہرات" at PDF 091 (ص۹۴); "نکاح کے مسائل" at PDF 092 (ص۹۵).
+- Edge: PDF 086 starts mid-sentence ("ہے اکثر رنج و تکرار..."); Bengali begins from "پھر لطف کہاں". The cut fragment (first ~7 lines) is untranslated. Ends: masala 3 completed from first 3 lines of q-093 (appended in the ur file as the last line, not a separate page); next agent starts at masala 4.
+- "منگنی" bold run-in rendered as @sub; "تتمہ" also made @sub (my choice).
+- "اپنے اپنے کمینوں کے فریقین بذریعہ گنجائش دے دیں": grammar odd; interpreted as each party gives its kamins (service castes) dues per means. Gloss "কামিন" invented by me.
+- "منہ پر ہاتھ رکھنا" custom unknown; translated literally. "بکھیر" glossed "বিখির (মুদ্রা-মিষ্টি ছিটানোর রসম)" (my gloss). "بری", "چوتھی", "بہوڑ" glosses mine.
+- "اور حکومت اس میں یہ ہے" printed so (likely "حکمت"); translated "তাৎপর্য".
+- "باپ کا چھپے چھپے پھرنا" reading uncertain (چپکے چپکے?); translated "চুপিসারে ঘুরে বেড়ানো".
+- "نہ بکھیر نہ آپ ﷺ نے..." in ص۹۲: punctuation absent, reading as printed.
+- "چوبیں" = wooden (کاٹھ); "السی کی چھال" (clear in zoom); "تنگ و دو" = تگ و دو.
+- "حضرت ام سلمہ ... کا کوئی برتنے کی چیز تھی" : word "مہر" is omitted in print; supplied in Bengali.
+- Printed ؓ marks rendered in the Urdu file as ؓ; the closing "۱۲" in footnotes kept in Urdu, dropped in Bengali.
+- Added heading "উম্মাহাতুল মুমিনীনের বিবাহ" for ازواج مطہرات.

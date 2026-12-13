@@ -1,0 +1,14 @@
+Range: PDF 17-22 = printed pp. 20-25.
+Edge fragments: PDF 17 begins with the tail "ہونا۔" of point 6 (from previous page); dropped, Bengali starts at point 7. PDF 22 ends mid-sentence ("...سیاہ خضاب کے"); completed in Bengali from the first line of PDF 23 (printed p.26): "ممنوع ہونے کی جو علت ہے وہ تو وسمہ میں برابر ہے۔" (next sentence "علت کے اشتراک سے حکم کا اشتراک ضروری ہے۔" left to the next batch). The next batch must NOT repeat that first sentence.
+Uncertain readings:
+- p.22 (PDF 19) "بیل اور اڑن انار و ختنگا": last word unclear (ختنگا / خنتگا; maybe a firework name). Transcribed as printed; omitted in Bengali (বেল, উড়ন-আনার only). Bengali "বেল" kept as printed (بیل, a firework item).
+- p.20 point 8: "گڈی آٹے سے بنتی ہے" read as "ঘুড়ি আটার লেই দিয়ে তৈরি"; the next sentence "اس کی اہانت ہوتی ہے" taken as referring to the flour/paste (rizq). Meaning slightly elliptical.
+- p.23 "صاحب ترک بھی منڈاتے ہیں": rendered "তুর্কিরাও কামায়" (Turks); the phrase is slightly odd, possibly "ترک صاحبان".
+- p.23 footnote (۱) "دلوں پر" glossing بصیرت: rendered literally "অন্তরসমূহের ওপর".
+- p.24 "مہتممین" read as printed; "فبہا" rendered "ভালো কথা".
+- p.24 Persian couplet transliterated in Bengali script (| lines) and followed by Thanvi's own ترجمہ; footnote (۲) glosses "بروئے" i.e. "گدھوں پر کتابیں".
+- Footnote (۱) p.21 "غلط ملط" glossing تلبس: rendered "মেশামিশি, ঘনিষ্ঠ সংস্পর্শ".
+- p.25 the Arabic phrase "المغیرات لخلق اللہ" given as Bengali transliteration inline with the footnote gloss.
+Glosses invented: "ওয়াসমা (এক ধরনের কালো রং)". Ibn Abbas honorific as printed (رضی اللہ عنہ). "عائشہؓ" expanded to হযরত আয়েশা রাযিয়াল্লাহু আনহা.
+Heading choices: "مرغ بازی وغیرہ" given as @sub (bold topic title, in Urdu file as "# "); فصل titles: তৃতীয় (আতশবাজি), চতুর্থ (দাড়ি মুণ্ডানো ও ছাঁটা), পঞ্চম (কালো খিযাব) - topics supplied by me.
+Ayah paraphrase "مت ڈالو اپنی جانوں کو ہلاکت میں" given without sura citation as the book gives none (it is 2:195).

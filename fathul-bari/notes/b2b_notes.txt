@@ -1,0 +1,15 @@
+Notes (b2b: lines 62-92 of source; file has 92 lines, not 93)
+1. Line 61 skipped entirely (belongs to previous translator); began at «قَوْلُهُ (فَلْيَتَزَوَّجْ)» line 62. Page markers and the "تحميل الصفحة التالية" site-navigation lines dropped.
+2. Line 64 typo: «فَالْخِصَاءُ فِي قَوْلِهِ فَعَلَيْهِ» - clearly for «فَالْهَاءُ» (the pronoun 'hi'); translated as 'হা (সর্বনাম)'. Also «أنْ كَانَتْ» in line 63 = «وَإِنْ».
+3. «عَلَيْهِ رَجُلًا لَيَسْنِيَ» (line 63): the reading is uncertain (likely «عليه رجلاً ليسني», 'let him take a man other than me'); translated as a gloss, with Arabic kept.
+4. Line 63 distinction ইগরা বিল গায়িব vs ইগরাউল গায়িব: Arabic phrase wording kept as 'অনুপস্থিতের প্রতি/অনুপস্থিতকে'.
+5. «وِجَاء»: guide term উইজা; the in-hadith gloss '(দমনকারী)' chosen; the lexical discussion translated in full. «وَجَا» variant rendered 'ওয়াজা'.
+6. Surah references added: النساء ৩ (فَوَاحِدَةً أَوْ مَا مَلَكَتْ أَيْمَانُكُمْ), البقرة ১৭৮ (both quoted parts, كُتِبَ عَلَيْكُمُ الْقِصَاصُ ... and فَمَنْ عُفِيَ لَهُ ...).
+7. Line 81: «مِنْكُمْ... قَالَ الْقُرْطُبِيُّ... وَهُوَ الْمَازِرِيُّ» the dash-parenthesis is ambiguous; kept as Ibn Hajar's gloss. «وَقِيلَ الْكَرَاهَةُ ...» sentence is awkward in Arabic (likely 'when he is more focused in worship unmarried than married'); translated so.
+8. Line 82 narrator list: «ابْنِ الْأَعْسَرِ» rendered 'ইবনুল আ'সার', «الصُّنَابِحِيِّ» 'সুনাবিহী' (unsure of vocalisation). «لَا صَرُورَةَ» glossed in footnote c3.
+9. Line 83: «عَلَى أَنَّ لِمَا يَحْصُلُ بِهِ الْمَقْصُودُ مِنَ التَّرْغِيبِ ... أَصْلًا» - syntax rough; translated as 'উদ্দেশ্যের একটি ভিত্তি আছে'. «أَبِي الزَّوَائِدِ» (Abu al-Zawa'id) name spelled 'আবূয যাওয়াইদ'.
+10. Line 84: «الْجَبِّ وَالْخِصَاه» (typo for الْخِصَاء) - glossed as cutting off the organ/testicles.
+11. 'العنة' rendered 'উন্নাহ (পুরুষত্বহীনতা)'; 'الاستمناء' rendered 'ইসতিমনা (হস্তমৈথুন)' in decent language.
+12. Line 87 'عُثْمَانَ لِابْنِ مَسْعُودٍ' rendered 'উসমান রাযিয়াল্লাহু আনহুর...'. Hadith 5066: Arabic matn included as @ar per guide; 'উমারা' (Ibn Umair) not expanded.
+13. Hadith numbers not added anywhere except the bab's own ٥٠٦٦ (the guide's example said 5066 given in the source).
+14. Bab 3 heading: «بَاب مَنْ لَمْ يَسْتَطِعْ الْبَاءَةَ فَلْيَصُمْ» translated with 'বাআহ'. No translator remarks in main text.

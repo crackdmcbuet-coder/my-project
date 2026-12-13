@@ -1,0 +1,14 @@
+Notes (q122-127; printed pp.125-130)
+- Range starts with a complete sentence ("جواب اس کا یہ ہے...") but it answers an objection stated on the previous page (PDF 121). No cut fragment. Ends with a complete sentence ("...استغفار فرمایا") on PDF 127; the next page (PDF 128) continues with a new sentence.
+- PDF 127 (p.130): a word is missing/blank in the print: "...دوسرے کے نفس میں کوئی ⟨?⟩ نہ پیدا ہو جائے" (probably "خلل/خرابی" etc.). Bengali renders it as "কোনো দোষ সৃষ্টি না হয়" (my choice).
+- PDF 127: "جس کو نہ خود ضرر ہو نہ اس کے فعل سے کسی دوسرے کو ضرر ہو خفیہ طور پر اس کو گنجائش دی گئی ہے" — reading "ہونہ" as joined "ہو نہ"; the sense of "خفیہ طور پر" (secretly/privately) is slightly ambiguous.
+- Surah references in the Bengali @center lines were added by me (the author gives none): 39:38 and 39:3 (combined quote, also appears in 31:25 etc.) and 17:36 ("সূরা বনী ইসরাঈল: ৩৬"). Bengali ayah meanings are mine; footnotes 1 and 2 are the author's own Urdu glosses. The Surah Zumar reference for the first ayah is inferred; please verify.
+- Footnote 2 in print ends "عمل درآمد نہ کیا کرد" (typo for "کرو"); translated per sense.
+- Ayah 22:37 (قربانی کا گوشت اور خون ... تقویٰ) is quoted by the author in translation only; no reference given, none added.
+- Inline Arabic "لَآ اَمْلِکُ لِنَفْسِیْ نَفْعاً وَّلَاضَرًّا" kept inline in a Bengali sentence with meaning in brackets.
+- Glosses I invented: গিয়ারভী (এগারোই ফাতিহা), সেহমাহী (তিন মাস অন্তর ফাতিহা), তোশা (ফাতিহার খাবার); "কিয়াস মাআল ফারিক (পার্থক্যসহ তুলনা)".
+- "اللہ میاں" translated "আল্লাহ মিয়াঁ" (author's tone, ironic).
+- "ایصال اثر ذکر" (p.125) read as "নিছক যিকিরের প্রভাব পৌঁছানো" (the branches' tasbih in the grave hadith); meaning slightly uncertain.
+- "تحقیقات و تعینات" (item 2, p.127) rendered "বিশেষ বিশেষ নির্ধারণ ও নির্দিষ্টকরণ"; refers back to earlier discussion.
+- Heading: "تیسری فصل" (PDF 127, p.130) → "## তৃতীয় পরিচ্ছেদ". No bold sub-titles in range. The TOC title "شب برأت کا حلوہ" is not printed in the body.
+- Page 122-124 list items 1,2,3 and 125 items 4,5 belong to the preceding list of "প্রচলিত ফাতিহার" defects (started before PDF 122).
