@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>প্রিয় সন্তানহারা মা-বাবার প্রতি</title>
+<style>
+  @page { size: A5; margin: 16mm 14mm 18mm 14mm; }
+  @page :first { margin: 0; }
+  :root {
+    --ink: #2b2a33;
+    --soft: #5f5b6e;
+    --accent: #3f6f6a;
+    --accent-2: #a0805a;
+    --paper: #fbf8f2;
+    --tint: #eef3f1;
+    --gold-tint: #f6efe3;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Noto Serif Bengali", "Noto Sans Bengali", serif;
+    color: var(--ink);
+    font-size: 10.6pt;
+    line-height: 1.75;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .ar {
+    font-family: "Amiri", serif;
+    direction: rtl;
+    font-size: 15pt;
+    line-height: 2;
+    text-align: center;
+    color: #1f3f3c;
+  }
+
+  /* ---------- Cover ---------- */
+  .cover {
+    width: 148mm; height: 210mm;
+    background: linear-gradient(170deg, #f6f1e7 0%, #eef3f1 55%, #dfeae7 100%);
+    position: relative;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center;
+    padding: 20mm 16mm;
+    page-break-after: always;
+    overflow: hidden;
+  }
+  .cover .frame {
+    position: absolute; inset: 9mm;
+    border: 0.6pt solid rgba(63,111,106,.45);
+    border-radius: 4mm;
+  }
+  .cover .frame::after {
+    content: ""; position: absolute; inset: 2mm;
+    border: 0.4pt solid rgba(160,128,90,.4);
+    border-radius: 3mm;
+  }
+  .cover .bismillah { font-family: "Amiri", serif; font-size: 20pt; color: var(--accent); margin-bottom: 14mm; }
+  .cover .moon { width: 22mm; height: 22mm; margin-bottom: 8mm; }
+  .cover h1 {
+    font-size: 21pt; line-height: 1.45; margin: 0 0 4mm; color: #24433f; font-weight: 700;
+  }
+  .cover .sub { font-size: 11pt; color: var(--soft); margin: 0 0 14mm; line-height: 1.7; }
+  .cover .verse { font-family: "Amiri", serif; font-size: 15pt; color: #1f3f3c; direction: rtl; }
+  .cover .verse-bn { font-size: 9.5pt; color: var(--soft); margin-top: 1mm; }
+  .cover .by {
+    position: absolute; bottom: 20mm; left: 0; right: 0;
+    font-size: 9.5pt; color: var(--soft); line-height: 1.6;
+  }
+  .cover .by strong { display: block; font-size: 12pt; color: var(--accent); }
+  .cover .by .en { font-family: "Noto Serif", Georgia, serif; font-size: 9pt; letter-spacing: .04em; color: var(--accent-2); }
+
+  /* ---------- Content ---------- */
+  h2 {
+    font-size: 13.5pt; color: var(--accent); margin: 7mm 0 2.5mm;
+    padding-bottom: 1.5mm; border-bottom: 0.6pt solid rgba(63,111,106,.35);
+    break-after: avoid;
+  }
+  h2 .num {
+    display: inline-block; width: 7mm; height: 7mm; line-height: 7mm; text-align: center;
+    border-radius: 50%; background: var(--accent); color: #fff; font-size: 9.5pt; margin-right: 2mm;
+    vertical-align: 1px;
+  }
+  h3 { font-size: 11pt; color: #4b4560; margin: 4mm 0 1mm; break-after: avoid; }
+  p { margin: 0 0 2.6mm; text-align: justify; }
+  .page-break { page-break-before: always; }
+
+  .letter {
+    background: var(--paper);
+    border-left: 2.2pt solid var(--accent-2);
+    padding: 5mm 6mm;
+    border-radius: 2mm;
+    margin-top: 2mm;
+  }
+  .letter p { text-align: justify; }
+  .letter .sign { text-align: right; margin-top: 4mm; color: var(--soft); }
+  .letter .sign strong { color: var(--accent); }
+
+  .dua {
+    background: var(--tint);
+    border-radius: 3mm;
+    padding: 4mm 5mm 3mm;
+    margin: 3mm 0 3.5mm;
+    break-inside: avoid;
+  }
+  .dua .label { font-size: 8.8pt; color: var(--accent); font-weight: 700; letter-spacing: .02em; }
+  .dua .tr { font-size: 9.8pt; color: #3a3a48; margin: 1mm 0; }
+  .dua .tr b, .dua .mn b { color: var(--accent); font-weight: 600; }
+  .dua .mn { font-size: 9.8pt; color: #3a3a48; }
+
+  .quote {
+    background: var(--gold-tint);
+    border-radius: 3mm;
+    padding: 3.5mm 5mm;
+    margin: 2.5mm 0 3mm;
+    font-size: 10.2pt;
+    break-inside: avoid;
+  }
+  .ref {
+    display: block; font-size: 8.6pt; color: var(--accent-2); margin-top: 1.2mm; font-weight: 600;
+  }
+  ul { margin: 1mm 0 3mm; padding-left: 5mm; }
+  li { margin-bottom: 1.2mm; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 2mm 0 3mm; break-inside: avoid; }
+  .box { border-radius: 3mm; padding: 3mm 4mm; font-size: 9.6pt; line-height: 1.65; }
+  .box.ok { background: #eaf3ec; }
+  .box.no { background: #f7ecea; }
+  .box h4 { margin: 0 0 1mm; font-size: 10pt; }
+  .box.ok h4 { color: #2f6b45; }
+  .box.no h4 { color: #8c3b33; }
+  .box ul { padding-left: 4mm; margin: 0; }
+
+  .ornament { text-align: center; color: var(--accent-2); font-size: 12pt; margin: 3mm 0 2mm; letter-spacing: .5em; }
+
+  .closing {
+    text-align: center; margin-top: 3mm; padding: 5mm 6mm;
+    background: linear-gradient(160deg, #f6f1e7, #e7efec);
+    border-radius: 4mm;
+    break-inside: avoid;
+  }
+  .closing p { text-align: center; }
+  .closing .ameen { font-size: 12pt; color: var(--accent); font-weight: 700; margin-top: 2mm; }
+  .footer-name { text-align: center; margin-top: 4mm; font-size: 9pt; color: var(--soft); }
+  .footer-name strong { color: var(--accent); font-size: 10.5pt; }
+  .footer-name .en { font-family: "Noto Serif", Georgia, serif; color: var(--accent-2); letter-spacing: .04em; }
+  .note { font-size: 8.2pt; color: var(--soft); text-align: center; margin: 2mm 0 0; }
+</style>
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<section class="cover">
+  <div class="frame"></div>
+  <div class="bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+  <svg class="moon" viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M62 12a40 40 0 1 0 26 66A34 34 0 1 1 62 12z" fill="#3f6f6a" opacity=".85"/>
+    <path d="M78 26l2.6 6.4 6.9.5-5.3 4.4 1.7 6.7-5.9-3.7-5.9 3.7 1.7-6.7-5.3-4.4 6.9-.5z" fill="#a0805a"/>
+  </svg>
+  <h1>প্রিয় সন্তানহারা<br>মা-বাবার প্রতি</h1>
+  <p class="sub">কুরআন ও সহিহ হাদিসের আলোকে<br>সান্ত্বনা, দোয়া ও আমল</p>
+  <div class="verse">إِنَّا لِلّٰهِ وَإِنَّا إِلَيْهِ رَاجِعُوْنَ</div>
+  <div class="verse-bn">নিশ্চয়ই আমরা আল্লাহরই, এবং তাঁর কাছেই ফিরে যাব</div>
+  <div class="by">
+    গভীর ভালোবাসা ও সহমর্মিতায়
+    <strong>রাকি ফয়সাল আহমেদ সাবিত</strong>
+    <span class="en">Raqi Faisal Ahmed Sabit</span>
+  </div>
+</section>
+
+<!-- ================= LETTER ================= -->
+<h2 style="margin-top:0">প্রিয় মা, প্রিয় বাবা</h2>
+<div class="letter">
+  <p>আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহ।</p>
+  <p>আপনাদের এই কষ্ট কোনো শব্দে মাপা যায় না। যে ছোট্ট হাত আপনার আঙুল আঁকড়ে ধরত, যে মুখের হাসিতে ঘর আলো হয়ে যেত, তাকে বিদায় দেওয়ার ব্যথা কেবল আল্লাহই পুরোপুরি জানেন। এই কয়েকটি পাতা কোনো উপদেশ দেওয়ার জন্য নয়। এগুলো শুধু আপনাদের পাশে বসে একটু হাত ধরার চেষ্টা।</p>
+  <p>মনে রাখবেন, আপনার চোখের পানি দুর্বলতা নয়। আমাদের প্রিয় নবী মুহাম্মাদ ﷺ নিজেও তাঁর ছোট্ট ছেলে ইবরাহিমকে কোলে নিয়ে কেঁদেছিলেন। আর আল্লাহ তাআলা আপনার প্রতিটি ফোঁটা অশ্রু, প্রতিটি নির্ঘুম রাত, প্রতিটি দীর্ঘশ্বাসের হিসাব রাখছেন।</p>
+  <p>আপনার সন্তান হারিয়ে যায়নি। সে আপনার আগে চলে গেছে এমন এক বাগানে, যেখানে কোনো ব্যথা নেই, কোনো অসুখ নেই, কোনো ভয় নেই। সেখানে সে অপেক্ষা করছে, আপনার হাত ধরে জান্নাতে নিয়ে যাওয়ার জন্য। ইনশাআল্লাহ।</p>
+  <div class="sign">আপনাদের জন্য দোয়ায়,<br><strong>রাকি ফয়সাল আহমেদ সাবিত</strong></div>
+</div>
+
+<!-- ================= 1 ================= -->
+<h2><span class="num">১</span>প্রথমেই যে দোয়াটি পড়বেন</h2>
+<p>বিপদের খবর শোনার সাথে সাথে, এবং যখনই সন্তানের কথা মনে পড়ে বুক ভারী হয়ে আসে, তখন এই দোয়াটি পড়ুন:</p>
+<div class="dua">
+  <div class="ar">إِنَّا لِلّٰهِ وَإِنَّا إِلَيْهِ رَاجِعُوْنَ، اَللّٰهُمَّ أْجُرْنِيْ فِيْ مُصِيْبَتِيْ وَأَخْلِفْ لِيْ خَيْرًا مِّنْهَا</div>
+  <div class="tr"><b>উচ্চারণ:</b> ইন্না লিল্লাহি ওয়া ইন্না ইলাইহি রাজিউন। আল্লাহুম্মা'জুরনী ফী মুসীবাতী, ওয়া আখলিফ লী খাইরাম মিনহা।</div>
+  <div class="mn"><b>অর্থ:</b> নিশ্চয়ই আমরা আল্লাহর, এবং তাঁর কাছেই ফিরে যাব। হে আল্লাহ! আমার এই বিপদে আমাকে প্রতিদান দিন, এবং এর চেয়ে উত্তম কিছু দান করুন।</div>
+  <span class="ref">সহিহ মুসলিম, হাদিস ৯১৮</span>
+</div>
+<p>উম্মে সালামা (রা.) স্বামী হারানোর পর এই দোয়া পড়েছিলেন। তিনি ভেবেছিলেন, আবু সালামার চেয়ে ভালো আর কে হতে পারে! অথচ আল্লাহ তাঁকে রাসুলুল্লাহ ﷺ-কে স্বামী হিসেবে দান করেন। আল্লাহর প্রতিশ্রুতি সত্য।</p>
+<div class="quote">
+  “আর ধৈর্যশীলদের সুসংবাদ দিন। যারা বিপদে পড়লে বলে, ‘আমরা আল্লাহরই এবং তাঁর কাছেই ফিরে যাব।’ তাদের ওপর রয়েছে তাদের রবের পক্ষ থেকে অনুগ্রহ ও রহমত, এবং তারাই সঠিক পথপ্রাপ্ত।”
+  <span class="ref">সূরা আল-বাকারা ২:১৫৫–১৫৭</span>
+</div>
+
+<!-- ================= 2 ================= -->
+<h2><span class="num">২</span>জান্নাতে আপনার জন্য একটি ঘর</h2>
+<p>রাসুলুল্লাহ ﷺ বলেছেন:</p>
+<div class="quote">
+  “কোনো বান্দার সন্তান মারা গেলে আল্লাহ ফেরেশতাদের বলেন, ‘তোমরা কি আমার বান্দার সন্তানের রূহ কবজ করেছ?’ তাঁরা বলেন, ‘হ্যাঁ।’ আল্লাহ বলেন, ‘তোমরা কি তার কলিজার টুকরাকে নিয়ে এসেছ?’ তাঁরা বলেন, ‘হ্যাঁ।’ আল্লাহ বলেন, ‘তখন আমার বান্দা কী বলেছে?’ তাঁরা বলেন, ‘সে আপনার প্রশংসা করেছে এবং ইন্না লিল্লাহ পড়েছে।’ তখন আল্লাহ বলেন, <b>‘আমার বান্দার জন্য জান্নাতে একটি ঘর তৈরি করো, এবং তার নাম রাখো বাইতুল হামদ, অর্থাৎ প্রশংসার ঘর।’</b>”
+  <span class="ref">জামে তিরমিযি, হাদিস ১০২১ (হাসান)</span>
+</div>
+<p>লক্ষ করুন, আল্লাহ নিজেই আপনার সন্তানকে বলছেন <b>“কলিজার টুকরা”</b>। আপনার ভালোবাসা তিনি জানেন। কষ্টের মধ্যেও “আলহামদুলিল্লাহ” বলা কঠিন, কিন্তু এর প্রতিদান জান্নাতের একটি আস্ত ঘর।</p>
+
+<!-- ================= 3 ================= -->
+<h2><span class="num">৩</span>আপনার সন্তান এখন কোথায়?</h2>
+
+<h3>সে আছে ইবরাহিম (আ.)-এর কোলে</h3>
+<p>রাসুলুল্লাহ ﷺ একটি দীর্ঘ স্বপ্নে জান্নাতের একটি সবুজ বাগানে এক দীর্ঘদেহী বৃদ্ধকে দেখেন, যাঁর চারপাশে অনেক শিশু ছিল। ফেরেশতারা জানান, তিনি ইবরাহিম (আ.), আর শিশুরা হলো তারা, যারা ফিতরাতের (স্বভাবধর্মের) ওপর মারা গেছে।</p>
+<span class="ref" style="margin-top:-1.5mm;margin-bottom:3mm">সহিহ বুখারি, হাদিস ৭০৪৭</span>
+
+<h3>সে আপনার হাত ধরে জান্নাতে নিয়ে যাবে</h3>
+<div class="quote">
+  “ছোট শিশুরা জান্নাতের মুক্ত বিচরণকারী। তাদের কেউ তার বাবা বা মায়ের সাথে দেখা হলে তাঁর কাপড়ের প্রান্ত ধরবে, যেমন আমি তোমার কাপড়ের প্রান্ত ধরেছি। তারপর আর ছাড়বে না, যতক্ষণ না আল্লাহ তাকে ও তার বাবা-মাকে জান্নাতে প্রবেশ করান।”
+  <span class="ref">সহিহ মুসলিম, হাদিস ২৬৩৫</span>
+</div>
+
+<h3>সে আপনার জন্য জাহান্নামের সামনে ঢাল</h3>
+<div class="quote">
+  এক নারী রাসুলুল্লাহ ﷺ-এর কাছে এলে তিনি বললেন, “তোমাদের মধ্যে যে নারীর তিনটি সন্তান আগে মারা যায়, তারা তার জন্য জাহান্নামের আগুন থেকে আড়াল হয়ে যাবে।” এক নারী জিজ্ঞেস করলেন, “আর দুটি হলে?” তিনি বললেন, <b>“দুটি হলেও।”</b>
+  <span class="ref">সহিহ বুখারি ১০১, ১২৪৯; সহিহ মুসলিম ২৬৩৩</span>
+</div>
+<p>আলেমগণ উল্লেখ করেছেন, অন্যান্য বর্ণনায় একটি সন্তানের ক্ষেত্রেও ধৈর্যের বিনিময়ে জান্নাতের সুসংবাদ এসেছে। আল্লাহর রহমত আমাদের হিসাবের চেয়ে অনেক বড়।</p>
+
+<h3>আবার একসাথে হবেন, চিরদিনের জন্য</h3>
+<div class="quote">
+  “যারা ঈমান এনেছে এবং তাদের সন্তানরা ঈমানে তাদের অনুসরণ করেছে, আমি তাদের সাথে তাদের সন্তানদের মিলিত করব।”
+  <span class="ref">সূরা আত-তূর ৫২:২১</span>
+</div>
+
+<!-- ================= 4 ================= -->
+<h2><span class="num">৪</span>কাঁদুন, এতে কোনো দোষ নেই</h2>
+<p>নবীজি ﷺ-এর শিশুপুত্র ইবরাহিম যখন শেষ নিঃশ্বাস ফেলছিল, নবীজির চোখ দিয়ে পানি ঝরছিল। সাহাবি আবদুর রহমান ইবনে আওফ (রা.) অবাক হয়ে জিজ্ঞেস করলেন, “আপনিও, হে আল্লাহর রাসুল?” তিনি বললেন:</p>
+<div class="quote">
+  “এটি রহমত। চোখ অশ্রু ঝরায়, হৃদয় ব্যথিত হয়, কিন্তু আমরা মুখে শুধু তা-ই বলি যাতে আমাদের রব সন্তুষ্ট হন। হে ইবরাহিম! তোমার বিচ্ছেদে আমরা গভীরভাবে শোকাহত।”
+  <span class="ref">সহিহ বুখারি, হাদিস ১৩০৩</span>
+</div>
+<div class="two">
+  <div class="box ok">
+    <h4>✓ যা জায়েজ</h4>
+    <ul>
+      <li>নীরবে বা স্বাভাবিকভাবে কাঁদা</li>
+      <li>মনের কষ্ট আল্লাহর কাছে বলা</li>
+      <li>প্রিয়জনের সাথে স্মৃতিচারণ</li>
+      <li>দীর্ঘদিন মন খারাপ থাকা</li>
+    </ul>
+  </div>
+  <div class="box no">
+    <h4>✗ যা নিষেধ</h4>
+    <ul>
+      <li>উচ্চস্বরে বিলাপ (নিয়াহা)</li>
+      <li>গালে চড় মারা, কাপড় ছেঁড়া</li>
+      <li>আল্লাহর ফয়সালার বিরুদ্ধে অভিযোগ</li>
+    </ul>
+  </div>
+</div>
+<span class="ref" style="margin-top:-1.5mm;margin-bottom:3mm">সহিহ বুখারি ১২৯৪: “যে গালে আঘাত করে, জামা ছিঁড়ে এবং জাহেলি যুগের মতো চিৎকার করে, সে আমাদের দলভুক্ত নয়।”</span>
+<p>শোক পালন, অর্থাৎ সাজসজ্জা থেকে বিরত থাকা, স্বামী ছাড়া অন্য কারো জন্য সর্বোচ্চ তিন দিন <span class="ref" style="display:inline">(বুখারি ১২৮০, মুসলিম ১৪৮৬)</span>। কিন্তু মনের দুঃখের, কান্নার, মনে পড়ার কোনো সময়সীমা নেই।</p>
+
+<!-- ================= 5 ================= -->
+<h2><span class="num">৫</span>ধৈর্য: সবচেয়ে কঠিন, সবচেয়ে দামি</h2>
+<div class="quote">
+  “প্রকৃত ধৈর্য তো বিপদের প্রথম আঘাতের সময়।”
+  <span class="ref">সহিহ বুখারি ১২৮৩, সহিহ মুসলিম ৯২৬</span>
+</div>
+<div class="quote">
+  “নিশ্চয়ই ধৈর্যশীলদের প্রতিদান দেওয়া হবে হিসাব ছাড়াই।”
+  <span class="ref">সূরা আয-যুমার ৩৯:১০</span>
+</div>
+<p>ধৈর্য মানে কষ্ট না পাওয়া নয়। ধৈর্য মানে কষ্টের মধ্যেও আল্লাহর ওপর ভরসা না হারানো। ভেঙে পড়লেও আবার তাঁর দিকেই ফিরে আসা।</p>
+
+<h3>উম্মে সুলাইম (রা.)-এর অবিস্মরণীয় ধৈর্য</h3>
+<p>আবু তালহা (রা.) ও উম্মে সুলাইম (রা.)-এর ছোট ছেলে অসুস্থ হয়ে মারা যায়। স্বামী বাড়ি ফিরলে উম্মে সুলাইম শান্তভাবে তাঁকে খাবার দেন, তারপর কোমলভাবে খবরটি জানান। রাসুলুল্লাহ ﷺ তাঁদের জন্য বরকতের দোয়া করেন। আল্লাহ তাঁদের আরেকটি সন্তান দান করেন, যার বংশে পরে অনেক কুরআনের হাফেজ জন্ম নেন।</p>
+<span class="ref" style="margin-top:-1.5mm;margin-bottom:3mm">সহিহ বুখারি ৫৪৭০, সহিহ মুসলিম ২১৪৪</span>
+
+<!-- ================= 6 ================= -->
+<h2><span class="num">৬</span>শিশুর জানাজার দোয়া</h2>
+<p>শিশু নিষ্পাপ, তাই তার জন্য গুনাহ মাফের দোয়ার প্রয়োজন নেই। জানাজার তৃতীয় তাকবিরের পর এই দোয়া পড়া হয়:</p>
+<div class="dua">
+  <div class="ar">اَللّٰهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَّسَلَفًا وَّأَجْرًا</div>
+  <div class="tr"><b>উচ্চারণ:</b> আল্লাহুম্মাজ'আলহু লানা ফারাতাঁও ওয়া সালাফাঁও ওয়া আজরা।</div>
+  <div class="mn"><b>অর্থ:</b> হে আল্লাহ! তাকে আমাদের জন্য অগ্রগামী, আগে-পাঠানো সঞ্চয় এবং প্রতিদানের মাধ্যম বানিয়ে দিন।</div>
+  <span class="ref">সহিহ বুখারি, কিতাবুল জানায়েয (হাসান বসরি রহ. থেকে)</span>
+</div>
+<p>কন্যাশিশু হলে <b>“ইজ'আলহা”</b> (اجْعَلْهَا) বলবেন। শিশুর জানাজায় বাবা-মায়ের জন্য মাগফিরাত ও রহমতের দোয়া করা সুন্নাহ <span class="ref" style="display:inline">(সুনানে আবু দাউদ ৩১৮০)</span>।</p>
+
+<!-- ================= 7 ================= -->
+<h2><span class="num">৭</span>মা-বাবার প্রতিদিনের আমল</h2>
+<ul>
+  <li><b>বেশি বেশি “ইন্না লিল্লাহ” ও “আলহামদুলিল্লাহ” পড়া।</b> যখনই সন্তানের কথা মনে পড়ে, তখনই।</li>
+  <li><b>সবর ও নামাজের মাধ্যমে সাহায্য চাওয়া।</b> “হে মুমিনগণ! ধৈর্য ও নামাজের মাধ্যমে সাহায্য চাও। নিশ্চয়ই আল্লাহ ধৈর্যশীলদের সাথে আছেন।” <span class="ref" style="display:inline">(সূরা বাকারা ২:১৫৩)</span></li>
+  <li><b>সিজদায় মনের কথা বলা।</b> আপনার ভাষায়, আপনার মতো করে। আল্লাহ আপনার কান্নার ভাষা বোঝেন।</li>
+  <li><b>নিজের নেক আমল বাড়ানো।</b> সদকা, কুরআন তিলাওয়াত, ভালো কাজ। এগুলো জান্নাতে সন্তানের সাথে মিলিত হওয়ার পথকে সহজ করে।</li>
+  <li><b>একে অপরের পাশে থাকা।</b> মা ও বাবা দুজনেই কষ্টে আছেন। একে অপরকে সময় দিন, ধৈর্য ধরুন, ক্ষমা করুন।</li>
+</ul>
+
+<div class="dua">
+  <div class="label">মনের দোয়া (নিজের ভাষায়)</div>
+  <div class="mn" style="margin-top:1.5mm">
+    “হে আল্লাহ! আমার কলিজার টুকরাকে তুমি তোমার কাছে নিয়ে গেছ। তুমিই তাকে দিয়েছিলে, তুমিই নিয়েছ। তাকে তুমি জান্নাতের বাগানে রেখো, ইবরাহিম (আ.)-এর কোলে রেখো। তাকে আমার জন্য জান্নাতের অগ্রদূত বানিয়ে দাও। আমার ভাঙা হৃদয়কে তুমি জোড়া লাগিয়ে দাও, আমাকে ধৈর্য দাও। আর কিয়ামতের দিন তার ছোট্ট হাতটা আমার হাতে ফিরিয়ে দিও। আমিন।”
+  </div>
+</div>
+
+<!-- ================= 8 ================= -->
+<h2><span class="num">৮</span>পরিবার ও প্রতিবেশীদের প্রতি</h2>
+<p>শোকগ্রস্ত পরিবারের জন্য খাবার পাঠানো সুন্নাহ। জাফর (রা.) শহিদ হলে রাসুলুল্লাহ ﷺ বলেছিলেন, “জাফরের পরিবারের জন্য খাবার তৈরি করো, কারণ তাদের ওপর এমন বিপদ এসেছে যা তাদের ব্যস্ত করে রেখেছে।” <span class="ref" style="display:inline">(আবু দাউদ ৩১৩২, তিরমিযি ৯৯৮)</span></p>
+<p>অন্যদিকে, নির্দিষ্ট দিনে (৩য়, ৭ম বা ৪০তম দিন) আনুষ্ঠানিক খাওয়ার আয়োজন, টাকার বিনিময়ে খতম পড়ানো ইত্যাদি সুন্নাহ দ্বারা প্রমাণিত নয়। শোকার্ত মা-বাবার ওপর এমন কোনো বোঝা চাপিয়ে দেবেন না।</p>
+<p>সান্ত্বনা দেওয়ার সময় “আরেকটা হবে”, “ভাগ্যিস বড় ছিল না” জাতীয় কথা না বলাই ভালো। কখনো কখনো শুধু পাশে বসে থাকা, একটু হাত ধরা, আর দোয়া করাই সবচেয়ে বড় সান্ত্বনা।</p>
+
+<!-- ================= 9 ================= -->
+<h2><span class="num">৯</span>নিজের যত্ন নেওয়াও ইবাদত</h2>
+<p>যদি দীর্ঘদিন ঘুম না আসে, খেতে ইচ্ছা না করে, সবকিছু অর্থহীন মনে হয়, তবে লজ্জা পাবেন না। পরিবারকে বলুন, প্রয়োজনে একজন ডাক্তার বা কাউন্সেলরের সাহায্য নিন। রাসুলুল্লাহ ﷺ বলেছেন, “আল্লাহ এমন কোনো রোগ দেননি যার চিকিৎসা দেননি।” <span class="ref" style="display:inline">(সহিহ বুখারি ৫৬৭৮)</span> মনের ক্ষতও এর বাইরে নয়।</p>
+
+<div class="ornament">✦ ✦ ✦</div>
+
+<div class="closing">
+  <div class="ar" style="font-size:14pt">وَلَسَوْفَ يُعْطِيْكَ رَبُّكَ فَتَرْضٰى</div>
+  <p style="font-size:9.8pt;color:var(--soft);margin-bottom:3mm">“আর অচিরেই তোমার রব তোমাকে এত দেবেন যে তুমি সন্তুষ্ট হয়ে যাবে।” (সূরা আদ-দুহা ৯৩:৫)</p>
+  <p>হে আল্লাহ! এই শিশুটিকে তার মা-বাবার জন্য জান্নাতের অগ্রগামী বানিয়ে দাও। তাদের ভাঙা হৃদয়ে প্রশান্তি নাজিল করো। তাদের ধৈর্যকে কবুল করো, এবং জান্নাতুল ফিরদাউসে তাদের আবার একসাথে করে দাও। সেখানে যেন আর কোনো বিচ্ছেদ না থাকে।</p>
+  <div class="ameen">আমিন, ইয়া রাব্বাল আলামিন</div>
+</div>
+
+<div class="footer-name">
+  দোয়া ও ভালোবাসায়<br>
+  <strong>রাকি ফয়সাল আহমেদ সাবিত</strong><br>
+  <span class="en">Raqi Faisal Ahmed Sabit</span>
+</div>
+<p class="note">যেকোনো নির্দিষ্ট মাসআলায় (জানাজা, দাফন, আকিকা ইত্যাদি) একজন বিশ্বস্ত আলেমের পরামর্শ নিন।</p>
+
+</body>
+</html>
