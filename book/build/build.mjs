@@ -41,7 +41,8 @@ for (const w of [400, 600, 700]) {
   fonts += fontFace('Noto Sans Bengali', 'noto-sans-bengali', 'noto-sans-bengali', 'latin', w, LATIN);
 }
 
-const list = only ? chapters.filter((c) => c.n === only) : chapters;
+const skip = new Set((opt('--skip') || '').split(',').filter(Boolean).map(Number)); // --skip 8,9 leaves unfinished chapters out
+const list = only ? chapters.filter((c) => c.n === only) : chapters.filter((c) => !skip.has(c.n));
 const rendered = [];
 let totalErrors = 0;
 for (const ch of list) {
