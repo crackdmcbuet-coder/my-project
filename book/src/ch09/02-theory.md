@@ -4,11 +4,17 @@
 
 ### প্রথম অভেদ: $\sin^2\theta+\cos^2\theta=1$
 
+::: formula অভেদ (i)
+$\theta$ যেকোনো সূক্ষ্মকোণ হলে
+$$\sin^2\theta+\cos^2\theta=1$$
+প্রয়োজনে এভাবেও লেখা যায়: $\ \sin^2\theta=1-\cos^2\theta$ এবং $\cos^2\theta=1-\sin^2\theta$
+:::
+
 ::: concept অতিভুজ $1$ হলে পিথাগোরাসই অভেদ
 এমন একটি সমকোণী ত্রিভুজ ভাবো যার অতিভুজ $1$ একক। তখন $\sin\theta=\dfrac{\text{বিপরীত}}{1}$, অর্থাৎ বিপরীত বাহুটির দৈর্ঘ্যই $\sin\theta$; একইভাবে সন্নিহিত বাহুটির দৈর্ঘ্যই $\cos\theta$। পিথাগোরাসের উপপাদ্য বলে, ছোট দুই বাহুর উপর আঁকা বর্গের ক্ষেত্রফলের যোগফল অতিভুজের উপর আঁকা বর্গের সমান। তাই $\sin^2\theta+\cos^2\theta=1^2=1$।
 
 ::: fig চিত্র: অতিভুজ $1$ একক — নীল ও কমলা বর্গ মিলে সবুজ বর্গের সমান
-<svg viewBox="0 0 370 350" width="330" class="anim">
+<svg viewBox="0 0 370 350" width="300" class="anim">
 <polygon points="120.0,220.0 240.0,220.0 240.0,340.0 120.0,340.0" class="fillA sA s2"/>
 <polygon points="240.0,220.0 330.0,220.0 330.0,130.0 240.0,130.0" class="fillB sB s3"/>
 <polygon points="120.0,220.0 240.0,130.0 150.0,10.0 30.0,100.0" class="fillC sC s4"/>
@@ -24,12 +30,6 @@
 <text x="135.0" y="120.0" class="num big tC s4" text-anchor="middle">1² = 1</text>
 </svg>
 :::
-:::
-
-::: formula অভেদ (i)
-$\theta$ যেকোনো সূক্ষ্মকোণ হলে
-$$\sin^2\theta+\cos^2\theta=1$$
-প্রয়োজনে এভাবেও লেখা যায়: $\ \sin^2\theta=1-\cos^2\theta$ এবং $\cos^2\theta=1-\sin^2\theta$
 :::
 
 অতিভুজ $1$ না হলেও অভেদটি সত্য। নিচের ত্রিভুজ থেকে সাধারণ প্রমাণটি দেখো; পরের দুটি অভেদের প্রমাণেও এই চিত্রটিই লাগবে।
@@ -58,17 +58,17 @@ $$\sin^2\theta+\cos^2\theta=1$$
 **প্রমাণ:** $\triangle POM$-এ $\angle PMO=90^\circ$, তাই $OP$ অতিভুজ এবং পিথাগোরাসের উপপাদ্য অনুযায়ী $PM^2+OM^2=OP^2$।
 
 $$\begin{aligned}
-(\sin\theta)^2+(\cos\theta)^2 &= \left(\frac{PM}{OP}\right)^2+\left(\frac{OM}{OP}\right)^2 \\
-&= \frac{PM^2}{OP^2}+\frac{OM^2}{OP^2} \\
-&= \frac{PM^2+OM^2}{OP^2} \\
-&= \frac{OP^2}{OP^2} \qquad [\,PM^2+OM^2=OP^2\,] \\
+(\sin\theta)^2+(\cos\theta)^2 &= \left(\frac{PM}{OP}\right)^2+\left(\frac{OM}{OP}\right)^2 \\[4pt]
+&= \frac{PM^2}{OP^2}+\frac{OM^2}{OP^2} \\[4pt]
+&= \frac{PM^2+OM^2}{OP^2} \\[4pt]
+&= \frac{OP^2}{OP^2} \qquad [\,PM^2+OM^2=OP^2\,] \\[4pt]
 &= 1
 \end{aligned}$$
 
 $\therefore\ \sin^2\theta+\cos^2\theta=1$ **(প্রমাণিত)**
 
 ::: formula ঘাত লেখার নিয়ম (মন্তব্য)
-পূর্ণসংখ্যা সূচক $n$-এর জন্য $(\sin\theta)^n$-কে সংক্ষেপে $\sin^n\theta$, $(\cos\theta)^n$-কে $\cos^n\theta$ লেখা হয়। অন্য অনুপাতগুলোর বেলায়ও একই নিয়ম। যেমন $(\sin\theta)^2=\sin^2\theta$, $(\tan\theta)^3=\tan^3\theta$।
+পূর্ণসংখ্যা সূচক $n$-এর জন্য $(\sin\theta)^n$-কে সংক্ষেপে $\sin^n\theta$, $(\cos\theta)^n$-কে $\cos^n\theta$ লেখা হয়। অন্য অনুপাতগুলোর বেলায়ও একই নিয়ম। যেমন $(\sin\theta)^2=\sin^2\theta$, $(\tan\theta)^3=\tan^3\theta$। ব্যতিক্রম শুধু $n=-1$: $(\sin\theta)^{-1}$-কে $\sin^{-1}\theta$ লেখা হয় না (কারণ নিচের সতর্কতায়)।
 :::
 
 ::: warn চিহ্ন লেখার তিনটি ভুল
@@ -92,11 +92,11 @@ $$\sec^2\theta=1+\tan^2\theta$$
 **প্রমাণ:** উপরের $\triangle POM$ থেকে,
 
 $$\begin{aligned}
-\sec^2\theta &= (\sec\theta)^2=\left(\frac{OP}{OM}\right)^2 \\
-&= \frac{OP^2}{OM^2} \\
-&= \frac{OM^2+PM^2}{OM^2} \qquad [\,OP \text{ অতিভুজ}\,] \\
-&= \frac{OM^2}{OM^2}+\frac{PM^2}{OM^2} \\
-&= 1+\left(\frac{PM}{OM}\right)^2 \\
+\sec^2\theta &= (\sec\theta)^2=\left(\frac{OP}{OM}\right)^2 \\[4pt]
+&= \frac{OP^2}{OM^2} \\[4pt]
+&= \frac{OM^2+PM^2}{OM^2} \qquad [\,OP \text{ অতিভুজ}\,] \\[4pt]
+&= \frac{OM^2}{OM^2}+\frac{PM^2}{OM^2} \\[4pt]
+&= 1+\left(\frac{PM}{OM}\right)^2 \\[4pt]
 &= 1+\tan^2\theta
 \end{aligned}$$
 
@@ -115,11 +115,11 @@ $$\operatorname{cosec}^2\theta=1+\cot^2\theta$$
 **প্রমাণ:** একই $\triangle POM$ থেকে,
 
 $$\begin{aligned}
-\operatorname{cosec}^2\theta &= (\operatorname{cosec}\theta)^2=\left(\frac{OP}{PM}\right)^2 \\
-&= \frac{OP^2}{PM^2} \\
-&= \frac{PM^2+OM^2}{PM^2} \qquad [\,OP \text{ অতিভুজ}\,] \\
-&= \frac{PM^2}{PM^2}+\frac{OM^2}{PM^2} \\
-&= 1+\left(\frac{OM}{PM}\right)^2 \\
+\operatorname{cosec}^2\theta &= (\operatorname{cosec}\theta)^2=\left(\frac{OP}{PM}\right)^2 \\[4pt]
+&= \frac{OP^2}{PM^2} \\[4pt]
+&= \frac{PM^2+OM^2}{PM^2} \qquad [\,OP \text{ অতিভুজ}\,] \\[4pt]
+&= \frac{PM^2}{PM^2}+\frac{OM^2}{PM^2} \\[4pt]
+&= 1+\left(\frac{OM}{PM}\right)^2 \\[4pt]
 &= 1+\cot^2\theta
 \end{aligned}$$
 
@@ -128,7 +128,7 @@ $\therefore\ \operatorname{cosec}^2\theta-\cot^2\theta=1$ এবং $\cot^2\thet
 (পাঠ্যবইয়ের ১৭৯ পৃষ্ঠায় এই প্রমাণের প্রথম লাইনে $(\operatorname{cosec}^2\theta)^2$ ছাপা হয়েছে; সেটি মুদ্রণ-ত্রুটি, হবে $(\operatorname{cosec}\theta)^2$।)
 
 ::: fig চিত্র: একই আকৃতির ত্রিভুজের বাহুগুলোকে তিনভাবে ভাগ করে তিনটি অভেদ
-<svg viewBox="0 0 570 268" width="540" class="anim">
+<svg viewBox="0 0 570 268" width="440" class="anim">
 <polygon points="62.0,170.0 123.1,170.0 123.1,97.2" class="fillA sA s1"/>
 <path d="M114.1 170.0 v-9 h9" class="thin s1"/>
 <path d="M 79.0 170.0 A 17 17 0 0 0 72.9 157.0" class="arc s1"/>
@@ -168,7 +168,9 @@ $\therefore\ \operatorname{cosec}^2\theta-\cot^2\theta=1$ এবং $\cot^2\thet
 | যা দিয়ে ভাগ | অতিভুজ $OP$ | সন্নিহিত বাহু $OM$ | বিপরীত বাহু $PM$ |
 | মূল রূপ | $\sin^2\theta+\cos^2\theta=1$ | $\sec^2\theta=1+\tan^2\theta$ | $\operatorname{cosec}^2\theta=1+\cot^2\theta$ |
 | বিয়োগ রূপ | $1-\sin^2\theta=\cos^2\theta$ | $\sec^2\theta-\tan^2\theta=1$ | $\operatorname{cosec}^2\theta-\cot^2\theta=1$ |
-| $3,4,5$ ত্রিভুজে যাচাই $\left(\tan\theta=\dfrac43\right)$ | $\dfrac{16}{25}+\dfrac{9}{25}=1$ | $\dfrac{25}{9}-\dfrac{16}{9}=1$ | $\dfrac{25}{16}-\dfrac{9}{16}=1$ |
+| যাচাই | $\dfrac{16}{25}+\dfrac{9}{25}=1$ | $\dfrac{25}{9}-\dfrac{16}{9}=1$ | $\dfrac{25}{16}-\dfrac{9}{16}=1$ |
+
+যাচাইয়ের সারিতে $3,4,5$ বাহুর ত্রিভুজ নেওয়া হয়েছে: $\theta$-এর বিপরীত বাহু $4$, সন্নিহিত বাহু $3$।
 :::
 
 ::: warn চিহ্ন ও জোড়া গুলিয়ে ফেলো না
@@ -183,15 +185,15 @@ $\therefore\ \operatorname{cosec}^2\theta-\cot^2\theta=1$ এবং $\cot^2\thet
 ::: sol
 ::: cards সূত্রের তালিকা
 - **বিপরীত (উল্টানো) সম্পর্ক**
-  $\operatorname{cosec}\theta=\dfrac{1}{\sin\theta}$
+  $\operatorname{cosec}\theta=\tfrac{1}{\sin\theta}$
 
-  $\sec\theta=\dfrac{1}{\cos\theta}$
+  $\sec\theta=\tfrac{1}{\cos\theta}$
 
-  $\cot\theta=\dfrac{1}{\tan\theta}$
+  $\cot\theta=\tfrac{1}{\tan\theta}$
 - **ভাগের সম্পর্ক**
-  $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$
+  $\tan\theta=\tfrac{\sin\theta}{\cos\theta}$
 
-  $\cot\theta=\dfrac{\cos\theta}{\sin\theta}$
+  $\cot\theta=\tfrac{\cos\theta}{\sin\theta}$
 - **বর্গের সম্পর্ক**
   $\sin^2\theta+\cos^2\theta=1$
 
@@ -236,7 +238,7 @@ $\therefore\ \operatorname{cosec}^2\theta-\cot^2\theta=1$ এবং $\cot^2\thet
 ### একটি অনুপাত থেকে বাকিগুলো
 
 ::: concept অনুপাত দেওয়া মানে ত্রিভুজের আকৃতি দেওয়া
-$\tan A=\dfrac43$ বললে বাহু দুটি ঠিক $4$ ও $3$ — এমন নয়; তারা $8$ ও $6$ কিংবা $40$ ও $30$-ও হতে পারে। কিন্তু এসব ত্রিভুজ পরস্পর সদৃশ, তাই প্রতিটিতে অনুপাতের মান একই। এজন্য হিসাবের সুবিধায় সবচেয়ে সহজ ত্রিভুজটি নিলেই চলে।
+$\tan A$ এর মান $4/3$ বললে বাহু দুটি ঠিক $4$ ও $3$ — এমন নয়; তারা $8$ ও $6$ কিংবা $40$ ও $30$-ও হতে পারে। কিন্তু এসব ত্রিভুজ পরস্পর সদৃশ, তাই প্রতিটিতে অনুপাতের মান একই। এজন্য হিসাবের সুবিধায় সবচেয়ে সহজ ত্রিভুজটি নিলেই চলে।
 :::
 
 ::: steps একটি অনুপাত জানা থাকলে বাকি পাঁচটি বের করার ধাপ
@@ -272,7 +274,7 @@ $$AC=\sqrt{BC^2+AB^2}=\sqrt{4^2+3^2}=\sqrt{25}=5$$
 
 এখন সংজ্ঞা থেকে,
 $$\begin{aligned}
-\sin A&=\frac{BC}{AC}=\frac45, & \cos A&=\frac{AB}{AC}=\frac35, & \cot A&=\frac{AB}{BC}=\frac34, \\
+\sin A&=\frac{BC}{AC}=\frac45, & \cos A&=\frac{AB}{AC}=\frac35, & \cot A&=\frac{AB}{BC}=\frac34, \\[4pt]
 \operatorname{cosec}A&=\frac{AC}{BC}=\frac54, & \sec A&=\frac{AC}{AB}=\frac53
 \end{aligned}$$
 
@@ -290,18 +292,18 @@ $\theta$ সূক্ষ্মকোণ এবং $\cos\theta=\dfrac{7}{25}$ হ
 ::: sol
 অভেদ (i) থেকে,
 $$\begin{aligned}
-\sin^2\theta &= 1-\cos^2\theta \\
-&= 1-\left(\frac{7}{25}\right)^2 \\
-&= 1-\frac{49}{625} \\
-&= \frac{625-49}{625}=\frac{576}{625} \\
+\sin^2\theta &= 1-\cos^2\theta \\[4pt]
+&= 1-\left(\frac{7}{25}\right)^2 \\[4pt]
+&= 1-\frac{49}{625} \\[4pt]
+&= \frac{625-49}{625}=\frac{576}{625} \\[4pt]
 \therefore\ \sin\theta &= \sqrt{\frac{576}{625}}=\frac{24}{25}
 \end{aligned}$$
 
 সূক্ষ্মকোণের $\sin\theta$ দুটি ধনাত্মক দৈর্ঘ্যের অনুপাত, তাই শুধু ধনাত্মক বর্গমূল নেওয়া হয়েছে। এবার,
 $$\begin{aligned}
-\tan\theta &= \frac{\sin\theta}{\cos\theta}=\frac{24}{25}\times\frac{25}{7}=\frac{24}{7} \\
-\cot\theta &= \frac{1}{\tan\theta}=\frac{7}{24} \\
-\sec\theta &= \frac{1}{\cos\theta}=\frac{25}{7} \\
+\tan\theta &= \frac{\sin\theta}{\cos\theta}=\frac{24}{25}\times\frac{25}{7}=\frac{24}{7} \\[4pt]
+\cot\theta &= \frac{1}{\tan\theta}=\frac{7}{24} \\[4pt]
+\sec\theta &= \frac{1}{\cos\theta}=\frac{25}{7} \\[4pt]
 \operatorname{cosec}\theta &= \frac{1}{\sin\theta}=\frac{25}{24}
 \end{aligned}$$
 
@@ -320,7 +322,7 @@ $ABC$ সমকোণী ত্রিভুজে $\angle B=90^\circ$ এবং 
 $\tan A=\dfrac{BC}{AB}=1$, অতএব $BC=AB$। ধরি, $BC=AB=a$, যেখানে $a>0$।
 
 ::: fig চিত্র: $\tan A=1$ হলে দুই ছোট বাহু সমান
-<svg viewBox="0 0 250 215" width="220" class="anim">
+<svg viewBox="0 0 250 215" width="180" class="anim">
 <polygon points="55.0,175.0 180.0,175.0 180.0,50.0" pathLength="1" class="fillA draw s1"/>
 <path d="M169.0 175.0 v-11 h11" class="thin s1"/>
 <path d="M 83.0 175.0 A 28 28 0 0 0 74.8 155.2" class="arc s1"/>
@@ -338,9 +340,9 @@ $$AC=\sqrt{AB^2+BC^2}=\sqrt{a^2+a^2}=\sqrt{2a^2}=\sqrt2\,a$$
 $$\sin A=\frac{BC}{AC}=\frac{a}{\sqrt2\,a}=\frac{1}{\sqrt2}, \qquad \cos A=\frac{AB}{AC}=\frac{a}{\sqrt2\,a}=\frac{1}{\sqrt2}$$
 
 $$\begin{aligned}
-\text{বামপক্ষ} &= 2\sin A\cos A \\
-&= 2\cdot\frac{1}{\sqrt2}\cdot\frac{1}{\sqrt2} \\
-&= 2\cdot\frac12 \\
+\text{বামপক্ষ} &= 2\sin A\cos A \\[4pt]
+&= 2\cdot\frac{1}{\sqrt2}\cdot\frac{1}{\sqrt2} \\[4pt]
+&= 2\cdot\frac12 \\[4pt]
 &= 1=\text{ডানপক্ষ}
 \end{aligned}$$
 
@@ -383,9 +385,9 @@ AC &= \sqrt{AB^2-BC^2} \\
 $\therefore\ \cos\theta=\dfrac{BC}{AB}=\dfrac{21}{29}$ এবং $\sin\theta=\dfrac{AC}{AB}=\dfrac{20}{29}$
 
 $$\begin{aligned}
-\cos^2\theta-\sin^2\theta &= \left(\frac{21}{29}\right)^2-\left(\frac{20}{29}\right)^2 \\
-&= \frac{441}{841}-\frac{400}{841} \\
-&= \frac{441-400}{841} \\
+\cos^2\theta-\sin^2\theta &= \left(\frac{21}{29}\right)^2-\left(\frac{20}{29}\right)^2 \\[4pt]
+&= \frac{441}{841}-\frac{400}{841} \\[4pt]
+&= \frac{441-400}{841} \\[4pt]
 &= \frac{41}{841}
 \end{aligned}$$
 

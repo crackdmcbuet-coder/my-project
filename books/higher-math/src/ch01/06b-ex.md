@@ -11,9 +11,9 @@
 <circle cx="185" cy="108" r="80"/>
 <text x="36" y="46" class="lbl" text-anchor="middle">A</text>
 <text x="254" y="46" class="lbl" text-anchor="middle">B</text>
-<text x="65" y="113" class="lbl" text-anchor="middle"><tspan font-style="normal">3</tspan>x</text>
+<text x="65" y="113" class="lbl" text-anchor="middle"><tspan font-family="KaTeX_Main" font-style="normal">3</tspan>x</text>
 <text x="145" y="113" class="lbl" text-anchor="middle">x</text>
-<text x="226" y="113" class="lbl" text-anchor="middle"><tspan font-style="normal">2</tspan>x<tspan font-style="normal"> + 8</tspan></text>
+<text x="226" y="113" class="lbl" text-anchor="middle"><tspan font-family="KaTeX_Main" font-style="normal">2</tspan>x<tspan font-family="KaTeX_Main" font-style="normal"> + 8</tspan></text>
 </svg>
 :::
 :::

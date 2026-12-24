@@ -76,7 +76,7 @@ $A_2\cap A_3$ এর পরিবর্তে নিচের কোনটি �
 ::: sol
 ::: fig চিত্র: $1$ থেকে $12$ পর্যন্ত সংখ্যায় $A_2$, $A_3$ ও তাদের ছেদ
 <svg viewBox="0 0 526 134" width="470" class="anim">
-<text x="78" y="27" class="lbl tA s1" text-anchor="end">A<tspan dy="4" font-size="70%">2</tspan></text>
+<text x="78" y="27" class="lbl tA s1" text-anchor="end">A<tspan dy="4" font-size="70%" font-family="KaTeX_Main" font-style="normal">2</tspan></text>
 <rect x="92" y="8" width="30" height="28" rx="5" class="thin s1"/>
 <rect x="126" y="8" width="30" height="28" rx="5" class="fillA sA s1"/>
 <text x="141.0" y="27" class="num b s1" text-anchor="middle">2</text>
@@ -96,7 +96,7 @@ $A_2\cap A_3$ এর পরিবর্তে নিচের কোনটি �
 <rect x="466" y="8" width="30" height="28" rx="5" class="fillA sA s1"/>
 <text x="481.0" y="27" class="num b s1" text-anchor="middle">12</text>
 <text x="508" y="27" class="num s1" text-anchor="middle">…</text>
-<text x="78" y="69" class="lbl tB s2" text-anchor="end">A<tspan dy="4" font-size="70%">3</tspan></text>
+<text x="78" y="69" class="lbl tB s2" text-anchor="end">A<tspan dy="4" font-size="70%" font-family="KaTeX_Main" font-style="normal">3</tspan></text>
 <rect x="92" y="50" width="30" height="28" rx="5" class="thin s2"/>
 <rect x="126" y="50" width="30" height="28" rx="5" class="thin s2"/>
 <rect x="160" y="50" width="30" height="28" rx="5" class="fillB sB s2"/>
@@ -114,7 +114,7 @@ $A_2\cap A_3$ এর পরিবর্তে নিচের কোনটি �
 <rect x="466" y="50" width="30" height="28" rx="5" class="fillB sB s2"/>
 <text x="481.0" y="69" class="num b s2" text-anchor="middle">12</text>
 <text x="508" y="69" class="num s2" text-anchor="middle">…</text>
-<text x="78" y="111" class="lbl tC s3" text-anchor="end">A<tspan dy="4" font-size="70%">2</tspan><tspan dy="-4"> ∩ </tspan>A<tspan dy="4" font-size="70%">3</tspan></text>
+<text x="78" y="111" class="lbl tC s3" text-anchor="end">A<tspan dy="4" font-size="70%" font-family="KaTeX_Main" font-style="normal">2</tspan><tspan dy="-4"> ∩ </tspan>A<tspan dy="4" font-size="70%" font-family="KaTeX_Main" font-style="normal">3</tspan></text>
 <rect x="92" y="92" width="30" height="28" rx="5" class="thin s3"/>
 <rect x="126" y="92" width="30" height="28" rx="5" class="thin s3"/>
 <rect x="160" y="92" width="30" height="28" rx="5" class="thin s3"/>

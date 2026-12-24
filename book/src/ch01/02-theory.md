@@ -5,7 +5,7 @@
 ### দুটি সংখ্যার মাঝে অমূলদ সংখ্যা
 
 ::: concept অমূলদকে একটু সরালেও সে অমূলদই থাকে
-$\sqrt3=1.7320508\ldots$ — দশমিকের পরের অঙ্কগুলো শেষ হয় না, ঘুরেও আসে না। এর সাথে $1$ যোগ করলে হয় $2.7320508\ldots$। দশমিকের পরের অঙ্কগুলো একই রইল, তাই এটিও অমূলদ।
+$\sqrt3=1.7320508\ldots$ অমূলদ (প্রমাণ এই অংশের শেষ দিকে «কাজ»-এ আছে) — দশমিকের পরের অঙ্কগুলো শেষ হয় না, ঘুরেও আসে না। এর সাথে $1$ যোগ করলে হয় $2.7320508\ldots$। দশমিকের পরের অঙ্কগুলো একই রইল, তাই এটিও অমূলদ।
 
 **কেন সব সময় সত্য?** ধরো $r$ মূলদ, অথচ $\sqrt3+r$ মূলদ সংখ্যা $s$ এর সমান। তাহলে $\sqrt3=s-r$। দুটি মূলদ সংখ্যার বিয়োগফল মূলদ, তাই $\sqrt3$ মূলদ হয়ে যেত, যা অসম্ভব।
 :::
@@ -49,13 +49,13 @@ b &= \sqrt3+2 = 3.7320508\ldots
 <text x="263.2" y="42" class="num tA s2" text-anchor="middle">+1</text>
 <line x1="313.2" y1="94" x2="313.2" y2="122" class="dash thin s3"/>
 <circle cx="313.2" cy="90" r="4" class="dot s3"/>
-<text x="313.2" y="137" class="num s3" text-anchor="middle">a = √3+1</text>
+<text x="313.2" y="137" class="num s3" text-anchor="middle"><tspan class="lbl">a</tspan> = √3+1</text>
 <text x="313.2" y="155" class="num small s3" text-anchor="middle">2.732…</text>
 <path d="M313.2 84 Q363.2 20 413.2 84" pathLength="1" class="aux draw s4"/>
 <text x="363.2" y="42" class="num tA s4" text-anchor="middle">+1</text>
 <line x1="413.2" y1="94" x2="413.2" y2="122" class="dash thin s5"/>
 <circle cx="413.2" cy="90" r="4" class="dot s5"/>
-<text x="413.2" y="137" class="num s5" text-anchor="middle">b = √3+2</text>
+<text x="413.2" y="137" class="num s5" text-anchor="middle"><tspan class="lbl">b</tspan> = √3+2</text>
 <text x="413.2" y="155" class="num small s5" text-anchor="middle">3.732…</text>
 </svg>
 :::
@@ -95,13 +95,13 @@ $7+5$ আর $5+7$ যে সমান, তা আমরা না ভেবে�
 - **২. বিনিময়**
   $4+\sqrt5=\sqrt5+4$; ক্রম বদলালে ফল একই।
 - **৩. সংযোগ**
-  $(2\cdot3)\cdot5=2\cdot(3\cdot5)=30$; জোট বদলালে ফল একই।
+  ${(2\cdot3)\cdot5=30}$ এবং ${2\cdot(3\cdot5)=30}$; জোট বদলালে ফল একই।
 - **৪. অভেদক**
-  $0$ যোগ বা $1$ দিয়ে গুণ করলে সংখ্যা বদলায় না।
+  $0$ যোগ বা $1$ দিয়ে গুণ করলে সংখ্যা বদলায় না। এমন সংখ্যা কেবল এই দুটিই।
 - **৫. বিপরীতক**
   $5+(-5)=0$ এবং $5\cdot\dfrac15=1$।
 - **৬. বণ্টন**
-  $3(10+2)=3\cdot10+3\cdot2=36$।
+  ${3(10+2)=36}$ এবং ${3\cdot10+3\cdot2=36}$।
 :::
 
 ::: fig চিত্র: বণ্টন বিধি — পুরো আয়তের ক্ষেত্রফল $a(b+c)$ = দুই টুকরোর যোগফল $ab+ac$
@@ -118,7 +118,7 @@ $7+5$ আর $5+7$ যে সমান, তা আমরা না ভেবে�
 </svg>
 :::
 
-::: example নিজে তৈরি উদাহরণ: বিধি দিয়ে সহজ হিসাব
+::: example বাড়তি উদাহরণ: বিধি দিয়ে সহজ হিসাব
 প্রতি ধাপে কোন বিধি লাগল তা লিখে মান বের করো: (ক) $25\times(17\times4)$  (খ) $7\sqrt2+3\sqrt2$
 
 ::: sol
@@ -193,15 +193,15 @@ $$\begin{aligned}
 | $-3$ দিয়ে গুণ | $-6>-15$ | **উল্টে যায়** |
 :::
 
-::: example নিজে তৈরি উদাহরণ: অসমতার বিধির ব্যবহার
+::: example বাড়তি উদাহরণ: অসমতার বিধির ব্যবহার
 $x$ বাস্তব সংখ্যা এবং $-2x+3<9$ হলে, $x$ এর মান কেমন হবে?
 
 ::: sol
 $$\begin{aligned}
 -2x+3 &< 9 \\
--2x+3+(-3) &< 9+(-3) && \text{[বিধি ৮: } -3 \text{ যোগ]} \\
+-2x+3+(-3) &< 9+(-3) && \text{[বিধি ৮: }{-3}\text{ যোগ]} \\
 -2x &< 6 \\
-\left(-\tfrac12\right)(-2x) &> \left(-\tfrac12\right)\cdot6 && \text{[বিধি ৯ (ii): } -\tfrac12<0\text{]} \\
+\left(-\tfrac12\right)(-2x) &> \left(-\tfrac12\right)\cdot6 && \text{[বিধি ৯ (ii): }{-\tfrac12}<0\text{]} \\
 x &> -3
 \end{aligned}$$
 
@@ -218,29 +218,7 @@ x &> -3
 ### $\sqrt2$ যে অমূলদ, তার প্রমাণ
 
 ::: concept $\sqrt2$ সত্যিই আছে, তবু ভগ্নাংশে ধরা দেয় না
-$1$ একক বাহুর বর্গ আঁকো। পিথাগোরাসের উপপাদ্যে এর কর্ণ $\sqrt{1^2+1^2}=\sqrt2$। কম্পাস দিয়ে এই দৈর্ঘ্য সংখ্যারেখায় বসানোও যায়। তবে $\dfrac75$ এর বর্গ $1.96$, $\dfrac{17}{12}$ এর বর্গ $2.0069\ldots$; কাছাকাছি যায়, কিন্তু ঠিক $2$ হয় না। কোনো ভগ্নাংশেই যে হবে না, সেটাই প্রমাণ করব।
-:::
-
-::: fig চিত্র: একক বর্গের কর্ণ $OB=\sqrt2$; কম্পাসে $OP=OB$ নিলে $P$ বিন্দুই $\sqrt2$
-<svg viewBox="0 0 330 215" width="320" class="anim">
-<line x1="20" y1="170" x2="310" y2="170" class="arrow s1"/>
-<text x="50" y="190" class="num s1" text-anchor="middle">0</text>
-<line x1="160" y1="165" x2="160" y2="175" class="s1"/>
-<text x="160" y="190" class="num s1" text-anchor="middle">1</text>
-<line x1="270" y1="165" x2="270" y2="175" class="s1"/>
-<text x="270" y="190" class="num s1" text-anchor="middle">2</text>
-<polygon points="50,170 160,170 160,60 50,60" pathLength="1" class="draw s2"/>
-<text x="38" y="164" class="lbl s2" text-anchor="middle">O</text>
-<text x="105" y="50" class="num s2" text-anchor="middle">1</text>
-<text x="38" y="119" class="num s2" text-anchor="middle">1</text>
-<text x="168" y="52" class="lbl s2" text-anchor="middle">B</text>
-<line x1="50" y1="170" x2="160" y2="60" pathLength="1" class="aux draw s3"/>
-<text x="92" y="108" class="num tA s3" text-anchor="middle">√2</text>
-<path d="M160 60 A155.56 155.56 0 0 1 205.56 170" pathLength="1" class="arc draw s4"/>
-<circle cx="205.56" cy="170" r="4" class="dot s5"/>
-<text x="216" y="162" class="lbl s5" text-anchor="middle">P</text>
-<text x="205.56" y="190" class="num tB s5" text-anchor="middle">√2</text>
-</svg>
+১.১ অংশে দেখেছ, $1$ একক বাহুর বর্গের কর্ণ $\sqrt2$, আর সংখ্যারেখায় তার নির্দিষ্ট জায়গা আছে। ভগ্নাংশ দিয়ে তাকে ধরার চেষ্টা করো: $\dfrac75$ এর বর্গ $1.96$, $\dfrac{17}{12}$ এর বর্গ $2.0069\ldots$; কাছাকাছি যায়, কিন্তু ঠিক $2$ হয় না। কোনো ভগ্নাংশেই যে হবে না, সেটাই প্রমাণ করব।
 :::
 
 **প্রমাণের কৌশল।** "$\sqrt2$ কোনো ভগ্নাংশ নয়" — একটি একটি করে সব ভগ্নাংশ যাচাই করা অসম্ভব। তাই উল্টো পথে যাই: ধরে নিই $\sqrt2$ মূলদ, তারপর দেখাই এতে অসম্ভব কিছু ঘটে। এই পদ্ধতির নাম **বিরোধের সাহায্যে প্রমাণ**।
@@ -262,18 +240,16 @@ $p=9=3\cdot3$ ও $q=4=2\cdot2$ সহমৌলিক। $p^2=81=3\cdot3\cdot3\c
 $\sqrt2$ একটি অমূলদ সংখ্যা।
 :::
 
-**প্রমাণ:**
-
-| ধাপ | যথার্থতা |
-|:---|:---|
-| ১. ধরি, $\sqrt2$ মূলদ এবং $\sqrt2=\dfrac pq$; $p,q$ সহমৌলিক স্বাভাবিক সংখ্যা | বিরোধের জন্য ধরে নেওয়া; ধনাত্মক মূলদ সংখ্যাকে এভাবে লেখা যায় |
-| ২. $1<\sqrt2<2$, সুতরাং $q>1$ | $1<2<4$; আর $q=1$ হলে $\sqrt2=p$ পূর্ণসংখ্যা হতো, কিন্তু $1$ ও $2$ এর মাঝে পূর্ণসংখ্যা নেই |
-| ৩. $2=\dfrac{p^2}{q^2}$ | ধাপ ১ এর উভয়পক্ষ বর্গ করে |
-| ৪. $2q=\dfrac{p^2}{q}$ | উভয়পক্ষকে $q$ দিয়ে গুণ করে |
-| ৫. $2q$ পূর্ণসংখ্যা | $q$ স্বাভাবিক সংখ্যা |
-| ৬. $\dfrac{p^2}{q}$ পূর্ণসংখ্যা নয় | $p,q$ সহমৌলিক এবং $q>1$ |
-| ৭. $\therefore 2q\neq\dfrac{p^2}{q}$, যা ধাপ ৪ এর বিপরীত | পূর্ণসংখ্যা ও অপূর্ণসংখ্যা সমান হয় না |
-| ৮. $\therefore \sqrt2$ কে $\dfrac pq$ আকারে লেখা যায় না, অর্থাৎ $\sqrt2$ অমূলদ | ধাপ ১ এর ধারণা ভুল **(প্রমাণিত)** |
+::: steps প্রমাণ
+1. **ধরে নেওয়া:** ধরি, $\sqrt2$ মূলদ এবং $\sqrt2=\dfrac pq$, যেখানে $p$ ও $q$ পরস্পর সহমৌলিক স্বাভাবিক সংখ্যা। [ধনাত্মক মূলদ সংখ্যাকে এভাবে লেখা যায়]
+2. **$q>1$:** $1<2<4$ বলে $1<\sqrt2<2$। $q=1$ হলে $\sqrt2=p$ পূর্ণসংখ্যা হতো, কিন্তু $1$ ও $2$ এর মাঝে কোনো পূর্ণসংখ্যা নেই। সুতরাং $q>1$।
+3. **বর্গ করে:** $2=\dfrac{p^2}{q^2}$
+4. **উভয়পক্ষকে $q$ দিয়ে গুণ করে:** $2q=\dfrac{p^2}{q}$
+5. **বামপক্ষ:** $q$ স্বাভাবিক সংখ্যা, তাই $2q$ পূর্ণসংখ্যা।
+6. **ডানপক্ষ:** $p,q$ সহমৌলিক এবং $q>1$, তাই $\dfrac{p^2}{q}$ পূর্ণসংখ্যা নয়।
+7. **বিরোধ:** $\therefore 2q\neq\dfrac{p^2}{q}$, যা ধাপ ৪ এর বিপরীত। তাই ধাপ ১ এর ধারণা ভুল।
+8. **সিদ্ধান্ত:** $\therefore \sqrt2$ কে $\dfrac pq$ আকারে প্রকাশ করা যায় না, অর্থাৎ $\sqrt2$ একটি অমূলদ সংখ্যা। **(প্রমাণিত)**
+:::
 
 ::: warn $q>1$ না লিখলে প্রমাণ অসম্পূর্ণ
 একই প্রমাণ $\sqrt4$ এর জন্য চালাতে গেলে কোথায় আটকায়? $\sqrt4=\dfrac21$, এখানে $q=1$ এবং $\dfrac{p^2}{q}=\dfrac41=4$ দিব্যি পূর্ণসংখ্যা। তাই বিরোধ হয় না, হওয়ার কথাও নয়, কারণ $\sqrt4=2$ মূলদ। $q>1$ শর্তটিই পূর্ণবর্গ আর অপূর্ণবর্গকে আলাদা করে।
@@ -322,7 +298,7 @@ $\therefore \sqrt6$ একটি অমূলদ সংখ্যা। **(প্
 :::
 
 ::: tip একই ছাঁচে সব অপূর্ণবর্গ
-$n$ পূর্ণবর্গ না হলে $\sqrt n$ এর প্রমাণেও শুধু দুটি জায়গা বদলাবে: (১) $\sqrt n$ কোন দুটি ক্রমিক পূর্ণসংখ্যার মাঝে, (২) বাঁ পাশের $2q$ এর জায়গায় $nq$।
+স্বাভাবিক সংখ্যা $n$ পূর্ণবর্গ না হলে $\sqrt n$ অমূলদ। এর প্রমাণেও শুধু দুটি জায়গা বদলাবে: (১) $\sqrt n$ কোন দুটি ক্রমিক পূর্ণসংখ্যার মাঝে, (২) বাঁ পাশের $2q$ এর জায়গায় $nq$।
 :::
 
 ### চারটি ক্রমিক সংখ্যার গুণফল ও পূর্ণবর্গ
@@ -352,13 +328,13 @@ $n$ পূর্ণবর্গ না হলে $\sqrt n$ এর প্রম�
 <rect x="230" y="80" width="80" height="34" rx="6" class="fillB sB"/>
 <rect x="330" y="80" width="80" height="34" rx="6" class="fillA sA"/>
 <text x="70" y="102" class="lbl" text-anchor="middle">x</text>
-<text x="170" y="102" class="lbl" text-anchor="middle">x <tspan class="num">+</tspan> <tspan class="num">1</tspan></text>
-<text x="270" y="102" class="lbl" text-anchor="middle">x <tspan class="num">+</tspan> <tspan class="num">2</tspan></text>
-<text x="370" y="102" class="lbl" text-anchor="middle">x <tspan class="num">+</tspan> <tspan class="num">3</tspan></text>
+<text x="170" y="102" class="num" text-anchor="middle"><tspan class="lbl">x</tspan> + 1</text>
+<text x="270" y="102" class="num" text-anchor="middle"><tspan class="lbl">x</tspan> + 2</text>
+<text x="370" y="102" class="num" text-anchor="middle"><tspan class="lbl">x</tspan> + 3</text>
 <path d="M70 78 Q220 2 370 78" pathLength="1" class="sA draw s1"/>
-<text x="220" y="28" class="lbl tA s2" text-anchor="middle">x<tspan class="num">(</tspan>x <tspan class="num">+</tspan> <tspan class="num">3)</tspan> <tspan class="num">=</tspan> x<tspan class="num">²</tspan> <tspan class="num">+</tspan> <tspan class="num">3</tspan>x</text>
+<text x="220" y="28" class="num tA s2" text-anchor="middle"><tspan class="lbl">x</tspan>(<tspan class="lbl">x</tspan> + 3) = <tspan class="lbl">x</tspan>² + 3<tspan class="lbl">x</tspan></text>
 <path d="M170 116 Q220 164 270 116" pathLength="1" class="sB draw s3"/>
-<text x="220" y="162" class="lbl tB s4" text-anchor="middle"><tspan class="num">(</tspan>x <tspan class="num">+</tspan> <tspan class="num">1)(</tspan>x <tspan class="num">+</tspan> <tspan class="num">2)</tspan> <tspan class="num">=</tspan> x<tspan class="num">²</tspan> <tspan class="num">+</tspan> <tspan class="num">3</tspan>x <tspan class="num">+</tspan> <tspan class="num">2</tspan></text>
+<text x="220" y="162" class="num tB s4" text-anchor="middle">(<tspan class="lbl">x</tspan> + 1)(<tspan class="lbl">x</tspan> + 2) = <tspan class="lbl">x</tspan>² + 3<tspan class="lbl">x</tspan> + 2</text>
 </svg>
 :::
 

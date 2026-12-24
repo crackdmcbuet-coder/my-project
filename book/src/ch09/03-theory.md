@@ -5,11 +5,11 @@
 ### অভেদ প্রমাণ মানে কী
 
 ::: concept একই জিনিসের দুই চেহারা
-$\dfrac{6}{8}$ আর $0.75$ দেখতে আলাদা, কিন্তু মান এক। ত্রিকোণমিতিক অভেদও তাই: দুই পক্ষ দেখতে আলাদা, অথচ $\theta$ যা-ই হোক মান সমান।
+$6/8$ আর $0.75$ দেখতে আলাদা, কিন্তু মান এক। ত্রিকোণমিতিক অভেদও তাই: দুই পক্ষ দেখতে আলাদা, অথচ $\theta$ যা-ই হোক মান সমান।
 
 $3,4,5$ বাহুর সমকোণী ত্রিভুজে $\theta$ এর বিপরীত বাহু $3$, সন্নিহিত বাহু $4$ হলে
 $$\begin{aligned}
-\tan\theta+\cot\theta &= \frac34+\frac43=\frac{25}{12} \\
+\tan\theta+\cot\theta &= \frac34+\frac43=\frac{25}{12} \\[5pt]
 \sec\theta\cdot\operatorname{cosec}\theta &= \frac54\cdot\frac53=\frac{25}{12}
 \end{aligned}$$
 দুটি মিলে গেল। তবে একটি ত্রিভুজে মিললেই প্রমাণ হয় না; **সব** $\theta$ এর জন্য মিলবে তা দেখাতে হয় সূত্র দিয়ে।
@@ -43,12 +43,11 @@ $$\begin{aligned}
 
 ::: sol
 $$\begin{aligned}
-\text{বামপক্ষ} &= \tan\theta+\cot\theta \\
-&= \frac{\sin\theta}{\cos\theta}+\frac{\cos\theta}{\sin\theta} \\
-&= \frac{\sin^2\theta+\cos^2\theta}{\sin\theta\cos\theta} && [\text{লসাগু } \sin\theta\cos\theta] \\
-&= \frac{1}{\sin\theta\cos\theta} && [\because \sin^2\theta+\cos^2\theta=1] \\
-&= \frac{1}{\cos\theta}\cdot\frac{1}{\sin\theta} \\
-&= \sec\theta\cdot\operatorname{cosec}\theta=\text{ডানপক্ষ}
+\text{বামপক্ষ} &= \tan\theta+\cot\theta \\[6pt]
+&= \frac{\sin\theta}{\cos\theta}+\frac{\cos\theta}{\sin\theta} \\[6pt]
+&= \frac{\sin^2\theta+\cos^2\theta}{\sin\theta\cos\theta} && [\text{লসাগু } \sin\theta\cos\theta] \\[6pt]
+&= \frac{1}{\sin\theta\cos\theta} && [\because \sin^2\theta+\cos^2\theta=1] \\[6pt]
+&= \frac{1}{\cos\theta}\cdot\frac{1}{\sin\theta}=\sec\theta\cdot\operatorname{cosec}\theta=\text{ডানপক্ষ}
 \end{aligned}$$
 **(প্রমাণিত)**
 :::
@@ -59,12 +58,11 @@ $$\begin{aligned}
 
 ::: sol
 $$\begin{aligned}
-\text{বামপক্ষ} &= \sec^2\theta+\operatorname{cosec}^2\theta \\
-&= \frac{1}{\cos^2\theta}+\frac{1}{\sin^2\theta} \\
-&= \frac{\sin^2\theta+\cos^2\theta}{\cos^2\theta\,\sin^2\theta} \\
-&= \frac{1}{\cos^2\theta\,\sin^2\theta} && [\because \sin^2\theta+\cos^2\theta=1] \\
-&= \frac{1}{\cos^2\theta}\cdot\frac{1}{\sin^2\theta} \\
-&= \sec^2\theta\cdot\operatorname{cosec}^2\theta=\text{ডানপক্ষ}
+\text{বামপক্ষ} &= \sec^2\theta+\operatorname{cosec}^2\theta \\[6pt]
+&= \frac{1}{\cos^2\theta}+\frac{1}{\sin^2\theta} \\[6pt]
+&= \frac{\sin^2\theta+\cos^2\theta}{\cos^2\theta\,\sin^2\theta} \\[6pt]
+&= \frac{1}{\cos^2\theta\,\sin^2\theta} && [\because \sin^2\theta+\cos^2\theta=1] \\[6pt]
+&= \frac{1}{\cos^2\theta}\cdot\frac{1}{\sin^2\theta}=\sec^2\theta\cdot\operatorname{cosec}^2\theta=\text{ডানপক্ষ}
 \end{aligned}$$
 **(প্রমাণিত)**
 :::
@@ -94,7 +92,7 @@ $$\begin{aligned}
 </svg>
 :::
 
-$\triangle ACD$-এ $AD=\cot\theta$, $AC=\operatorname{cosec}\theta$। আবার $\angle BCD=90^\circ-\angle ACD=\theta$, তাই $\triangle BCD$-এ $BD=\tan\theta$, $BC=\sec\theta$। অতএব
+$\triangle ACD$-এ $AD=\cot\theta$, $AC=\operatorname{cosec}\theta$। আবার $\angle BCD=90^\circ-\angle ACD=\theta$, তাই $\triangle BCD$-এ $BD=\tan\theta$ এবং $BC=\sec\theta$। অতএব
 
 - **ক্ষেত্রফল দুভাবে:** $\dfrac12\cdot AB\cdot CD=\dfrac12\cdot BC\cdot AC$ থেকে $\tan\theta+\cot\theta=\sec\theta\cdot\operatorname{cosec}\theta$ (উদাহরণ ৫)।
 - **পিথাগোরাস:** $BC^2+AC^2=AB^2$ থেকে $\sec^2\theta+\operatorname{cosec}^2\theta=(\tan\theta+\cot\theta)^2=\sec^2\theta\cdot\operatorname{cosec}^2\theta$ (উদাহরণ ৬)।
@@ -102,7 +100,11 @@ $\triangle ACD$-এ $AD=\cot\theta$, $AC=\operatorname{cosec}\theta$। আব�
 ### ধরন ২: ভগ্নাংশের হরে ভগ্নাংশ
 
 ::: concept হর এক করে ফেলো
-$\dfrac{1}{1+\frac{1}{x}}$ এর লব ও হরকে $x$ দিয়ে গুণ করলে হয় $\dfrac{x}{x+1}$। তাই $\dfrac{1}{1+x}+\dfrac{1}{1+\frac1x}=\dfrac{1+x}{1+x}=1$। যেমন $x=2$ হলে $\dfrac13+\dfrac23=1$। পরের উদাহরণে $x$ এর জায়গায় আছে $\sin^2\theta$।
+হরের ভেতরে $\dfrac1x$ $(x>0)$ থাকলে লব ও হরকে $x$ দিয়ে গুণ করো:
+$$\frac{1}{1+\dfrac{1}{x}}=\frac{x}{x+1}
+\qquad\text{তাই}\qquad
+\frac{1}{1+x}+\frac{x}{x+1}=\frac{1+x}{1+x}=1$$
+যেমন $x=2$ হলে $\dfrac13+\dfrac23=1$। পরের উদাহরণে $x$ এর জায়গায় আছে $\sin^2\theta$।
 :::
 
 ::: example উদাহরণ ৭
@@ -110,10 +112,10 @@ $\dfrac{1}{1+\frac{1}{x}}$ এর লব ও হরকে $x$ দিয়ে �
 
 ::: sol
 $$\begin{aligned}
-\text{বামপক্ষ} &= \frac{1}{1+\sin^2\theta}+\frac{1}{1+\operatorname{cosec}^2\theta} \\
-&= \frac{1}{1+\sin^2\theta}+\frac{1}{1+\dfrac{1}{\sin^2\theta}} \\
-&= \frac{1}{1+\sin^2\theta}+\frac{\sin^2\theta}{\sin^2\theta+1} && [\text{২য় ভগ্নাংশের লব ও হর} \times \sin^2\theta] \\
-&= \frac{1+\sin^2\theta}{1+\sin^2\theta} \\
+\text{বামপক্ষ} &= \frac{1}{1+\sin^2\theta}+\frac{1}{1+\operatorname{cosec}^2\theta} \\[8pt]
+&= \frac{1}{1+\sin^2\theta}+\frac{1}{1+\dfrac{1}{\sin^2\theta}} \\[8pt]
+&= \frac{1}{1+\sin^2\theta}+\frac{\sin^2\theta}{\sin^2\theta+1} && [\text{২য় ভগ্নাংশের লব ও হর} \times \sin^2\theta] \\[8pt]
+&= \frac{1+\sin^2\theta}{1+\sin^2\theta} \\[8pt]
 &= 1=\text{ডানপক্ষ}
 \end{aligned}$$
 **(প্রমাণিত)**
@@ -126,15 +128,15 @@ $$\begin{aligned}
 ::: sol
 প্রথম ভগ্নাংশে শুধু $\sin^2\theta$ আছে, তাই দ্বিতীয়টিকেও $\sin^2\theta$ দিয়ে লেখার চেষ্টা করি।
 $$\begin{aligned}
-\frac{1}{2+\tan^2\theta} &= \frac{1}{2+\dfrac{\sin^2\theta}{\cos^2\theta}} \\
-&= \frac{\cos^2\theta}{2\cos^2\theta+\sin^2\theta} && [\text{লব ও হর} \times \cos^2\theta] \\
-&= \frac{1-\sin^2\theta}{2(1-\sin^2\theta)+\sin^2\theta} && [\because \cos^2\theta=1-\sin^2\theta] \\
+\frac{1}{2+\tan^2\theta} &= \frac{1}{2+\dfrac{\sin^2\theta}{\cos^2\theta}} \\[8pt]
+&= \frac{\cos^2\theta}{2\cos^2\theta+\sin^2\theta} && [\text{লব ও হর} \times \cos^2\theta] \\[8pt]
+&= \frac{1-\sin^2\theta}{2(1-\sin^2\theta)+\sin^2\theta} && [\because \cos^2\theta=1-\sin^2\theta] \\[8pt]
 &= \frac{1-\sin^2\theta}{2-\sin^2\theta}
 \end{aligned}$$
 এখন
 $$\begin{aligned}
-\text{বামপক্ষ} &= \frac{1}{2-\sin^2\theta}+\frac{1-\sin^2\theta}{2-\sin^2\theta} \\
-&= \frac{2-\sin^2\theta}{2-\sin^2\theta} \\
+\text{বামপক্ষ} &= \frac{1}{2-\sin^2\theta}+\frac{1-\sin^2\theta}{2-\sin^2\theta} \\[8pt]
+&= \frac{2-\sin^2\theta}{2-\sin^2\theta} \\[8pt]
 &= 1=\text{ডানপক্ষ}
 \end{aligned}$$
 **(প্রমাণিত)**
@@ -142,23 +144,24 @@ $$\begin{aligned}
 :::
 
 ::: warn
-$\dfrac{1}{1+\operatorname{cosec}^2\theta}$ কে $\dfrac11+\dfrac{1}{\operatorname{cosec}^2\theta}$ লেখা যায় না। হরের যোগফল ভেঙে আলাদা ভগ্নাংশ করা ভুল; ভাঙা যায় শুধু লবের যোগফল।
+ভুল কোরো না: $\dfrac{1}{1+\operatorname{cosec}^2\theta}$ কে $\dfrac11+\dfrac{1}{\operatorname{cosec}^2\theta}$ লেখা যায় না। হরের যোগফল ভেঙে আলাদা ভগ্নাংশ করা ভুল; ভাঙা যায় শুধু লবের যোগফল।
 :::
 
 ### ধরন ৩: বর্গের অভেদ সরাসরি বসানো
 
-$\sec$ ও $\tan$ একসঙ্গে থাকলে $\sin,\cos$ এ না গিয়েও কাজ হয়, কারণ $(\sec A-1)(\sec A+1)=\sec^2A-1=\tan^2A$।
+$\sec$ ও $\tan$ একসঙ্গে থাকলে $\sin,\cos$ এ না গিয়েও কাজ হয়, কারণ
+$$(\sec A-1)(\sec A+1)=\sec^2A-1=\tan^2A$$
 
 ::: example উদাহরণ ৯
 প্রমাণ করো যে, $\dfrac{\tan A}{\sec A+1}-\dfrac{\sec A-1}{\tan A}=0$
 
 ::: sol
 $$\begin{aligned}
-\text{বামপক্ষ} &= \frac{\tan A}{\sec A+1}-\frac{\sec A-1}{\tan A} \\
-&= \frac{\tan^2A-(\sec A-1)(\sec A+1)}{(\sec A+1)\tan A} \\
-&= \frac{\tan^2A-(\sec^2A-1)}{(\sec A+1)\tan A} \\
-&= \frac{\tan^2A-\tan^2A}{(\sec A+1)\tan A} && [\because \sec^2A-1=\tan^2A] \\
-&= \frac{0}{(\sec A+1)\tan A} \\
+\text{বামপক্ষ} &= \frac{\tan A}{\sec A+1}-\frac{\sec A-1}{\tan A} \\[5pt]
+&= \frac{\tan^2A-(\sec A-1)(\sec A+1)}{(\sec A+1)\tan A} \\[5pt]
+&= \frac{\tan^2A-(\sec^2A-1)}{(\sec A+1)\tan A} \\[5pt]
+&= \frac{\tan^2A-\tan^2A}{(\sec A+1)\tan A} && [\because \sec^2A-1=\tan^2A] \\[5pt]
+&= \frac{0}{(\sec A+1)\tan A} \\[5pt]
 &= 0=\text{ডানপক্ষ}
 \end{aligned}$$
 **(প্রমাণিত)**
@@ -182,12 +185,12 @@ $$(1+\sin A)(1-\sin A)=1-\sin^2A=\cos^2A$$
 
 ::: sol
 $$\begin{aligned}
-\text{বামপক্ষ} &= \sqrt{\frac{1-\sin A}{1+\sin A}} \\
-&= \sqrt{\frac{(1-\sin A)(1-\sin A)}{(1+\sin A)(1-\sin A)}} && [\text{ভেতরের লব ও হর} \times (1-\sin A)] \\
-&= \sqrt{\frac{(1-\sin A)^2}{1-\sin^2A}} \\
-&= \sqrt{\frac{(1-\sin A)^2}{\cos^2A}} && [\because 1-\sin^2A=\cos^2A] \\
-&= \frac{1-\sin A}{\cos A} \\
-&= \frac{1}{\cos A}-\frac{\sin A}{\cos A} \\
+\text{বামপক্ষ} &= \sqrt{\frac{1-\sin A}{1+\sin A}} \\[5pt]
+&= \sqrt{\frac{(1-\sin A)(1-\sin A)}{(1+\sin A)(1-\sin A)}} && [\text{ভেতরের লব ও হর} \times (1-\sin A)] \\[5pt]
+&= \sqrt{\frac{(1-\sin A)^2}{1-\sin^2A}} \\[5pt]
+&= \sqrt{\frac{(1-\sin A)^2}{\cos^2A}} && [\because 1-\sin^2A=\cos^2A] \\[5pt]
+&= \frac{1-\sin A}{\cos A} \\[5pt]
+&= \frac{1}{\cos A}-\frac{\sin A}{\cos A} \\[5pt]
 &= \sec A-\tan A=\text{ডানপক্ষ}
 \end{aligned}$$
 **(প্রমাণিত)**
@@ -269,8 +272,8 @@ $\therefore\ a^2-b^2=4\tan A\sin A=4\sqrt{ab}$ **(প্রমাণিত)**
 **(ক)** দেওয়া আছে, $\cot^4A-\cot^2A=1$
 $$\begin{aligned}
 \text{বা, } \cot^4A &= 1+\cot^2A \\
-\text{বা, } \cot^4A &= \operatorname{cosec}^2A && [\because 1+\cot^2A=\operatorname{cosec}^2A] \\
-\text{বা, } \frac{\cos^4A}{\sin^4A} &= \frac{1}{\sin^2A} \\
+\text{বা, } \cot^4A &= \operatorname{cosec}^2A && [\because 1+\cot^2A=\operatorname{cosec}^2A] \\[5pt]
+\text{বা, } \frac{\cos^4A}{\sin^4A} &= \frac{1}{\sin^2A} \\[5pt]
 \text{বা, } \cos^4A &= \sin^2A && [\text{উভয়পক্ষ} \times \sin^4A] \\
 \text{বা, } \cos^4A &= 1-\cos^2A && [\because \sin^2A=1-\cos^2A]
 \end{aligned}$$
@@ -279,9 +282,9 @@ $\therefore\ \cos^4A+\cos^2A=1$ **(প্রমাণিত)**
 **(খ)** দেওয়া আছে, $\sin^4A+\sin^2A=1$
 $$\begin{aligned}
 \text{বা, } \sin^4A &= 1-\sin^2A \\
-\text{বা, } \sin^4A &= \cos^2A && [\because 1-\sin^2A=\cos^2A] \\
-\text{বা, } \frac{\sin^4A}{\cos^4A} &= \frac{\cos^2A}{\cos^4A} && [\text{উভয়পক্ষ} \div \cos^4A] \\
-\text{বা, } \tan^4A &= \frac{1}{\cos^2A}=\sec^2A \\
+\text{বা, } \sin^4A &= \cos^2A && [\because 1-\sin^2A=\cos^2A] \\[5pt]
+\text{বা, } \frac{\sin^4A}{\cos^4A} &= \frac{\cos^2A}{\cos^4A} && [\text{উভয়পক্ষ} \div \cos^4A] \\[5pt]
+\text{বা, } \tan^4A &= \frac{1}{\cos^2A}=\sec^2A \\[5pt]
 \text{বা, } \tan^4A &= 1+\tan^2A && [\because \sec^2A=1+\tan^2A]
 \end{aligned}$$
 $\therefore\ \tan^4A-\tan^2A=1$ **(প্রমাণিত)**
@@ -313,7 +316,7 @@ $$(\operatorname{cosec}A+\cot A)(\operatorname{cosec}A-\cot A)=\operatorname{cos
 <text x="243" y="52" class="lbl s4" text-anchor="middle">E</text>
 <text x="206" y="108" class="num tC s4" text-anchor="start">tan A</text>
 <circle cx="87.6" cy="211" r="2.5" class="dot s4"/>
-<text x="76" y="205" class="lbl s4" text-anchor="middle">D</text>
+<text x="67" y="213" class="lbl s4" text-anchor="middle">D</text>
 <line x1="60" y1="240" x2="87.6" y2="211" class="hl thick s5"/>
 <text x="286" y="120" class="num tA s5" text-anchor="start">AC = sec A</text>
 <text x="286" y="146" class="num tC s5" text-anchor="start">CB = CD = CE</text>
@@ -332,8 +335,8 @@ $\sec A+\tan A=\dfrac52$ হলে, $\sec A-\tan A$ এর মান নির�
 আমরা জানি,
 $$\begin{aligned}
 \sec^2A-\tan^2A &= 1 \\
-\text{বা, } (\sec A+\tan A)(\sec A-\tan A) &= 1 \\
-\text{বা, } \frac52(\sec A-\tan A) &= 1 && [(1) \text{ থেকে}] \\
+\text{বা, } (\sec A+\tan A)(\sec A-\tan A) &= 1 \\[5pt]
+\text{বা, } \frac52(\sec A-\tan A) &= 1 && [(1) \text{ থেকে}] \\[5pt]
 \therefore\ \sec A-\tan A &= \frac25
 \end{aligned}$$
 **উত্তর:** $\dfrac25$
@@ -342,7 +345,7 @@ $$\begin{aligned}
 
 যোগফল আর বিয়োগফল দুটোই জানা হয়ে গেলে প্রতিটি অনুপাত আলাদা করেও পাওয়া যায়।
 
-::: example বাড়তি উদাহরণ: এক ধাপ এগিয়ে
+::: example অতিরিক্ত উদাহরণ: এক ধাপ এগিয়ে
 $\sec A+\tan A=\dfrac52$ হলে $\sec A$, $\tan A$ ও $\sin A$ নির্ণয় করো।
 
 ::: sol

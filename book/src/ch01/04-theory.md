@@ -157,14 +157,14 @@ $5.23\dot45\dot7$ কে সাধারণ ভগ্নাংশে প্র�
 <text x="150" y="205" class="num big s2" text-anchor="end">100000<tspan font-style="italic" font-family="KaTeX_Math">x</tspan></text>
 <text x="166" y="205" class="num big s2" text-anchor="middle">=</text>
 <text x="256" y="205" class="num big b tB s2" text-anchor="end">523457</text>
-<text x="257" y="205" class="num big s2" text-anchor="start">.457457457…</text>
-<text x="488" y="205" class="bn small s2" text-anchor="end">আবর্তনের ঠিক শেষে</text>
+<text x="257" y="205" class="num big s2" text-anchor="start">.457457…</text>
+<text x="488" y="205" class="bn small s2" text-anchor="end">প্রথম আবর্তনের ঠিক শেষে</text>
 <rect x="20" y="222" width="480" height="30" rx="5" class="fillA sA s4"/>
 <text x="150" y="243" class="num big s4" text-anchor="end">100<tspan font-style="italic" font-family="KaTeX_Math">x</tspan></text>
 <text x="166" y="243" class="num big s4" text-anchor="middle">=</text>
 <text x="256" y="243" class="num big b tA s4" text-anchor="end">523</text>
-<text x="257" y="243" class="num big s4" text-anchor="start">.457457457…</text>
-<text x="488" y="243" class="bn small s4" text-anchor="end">আবর্তনের ঠিক আগে</text>
+<text x="257" y="243" class="num big s4" text-anchor="start">.457457…</text>
+<text x="488" y="243" class="bn small s4" text-anchor="end">প্রথম আবর্তনের ঠিক আগে</text>
 </svg>
 :::
 
@@ -310,7 +310,7 @@ $$45.2\dot34\dot6 = 45+\frac{2346-2}{9990} = 45+\frac{2344}{9990} = 45\frac{1172
 :::
 
 ::: tip লঘিষ্ঠ করতে কোন মৌলিক সংখ্যা দেখবে
-$9=3^2$, $\;99=3^2\times 11$, $\;999=3^3\times 37$, আর $10=2\times5$। তাই একটি আবৃত্ত অঙ্ক থাকলে $3$; দুটি থাকলে $3$ ও $11$; তিনটি থাকলে $3$ ও $37$ দিয়ে লব বিভাজ্য কি না দেখো। হরে $0$ থাকলে $2$ ও $5$ দিয়েও দেখবে। এর কোনোটি দিয়ে ভাগ না গেলে ভগ্নাংশটি লঘিষ্ঠ।
+$9=3^2$, $\;99=3^2\times 11$, $\;999=3^3\times 37$, আর $10=2\times5$। তাই একটি আবৃত্ত অঙ্ক থাকলে $3$; দুটি থাকলে $3$ ও $11$; তিনটি থাকলে $3$ ও $37$ দিয়ে লব বিভাজ্য কি না দেখো। হরে $0$ থাকলে $2$ ও $5$ দিয়েও দেখবে। একই সংখ্যা দিয়ে একাধিকবারও ভাগ যেতে পারে, তাই প্রতিবার ভাগের পর আবার দেখো। লব ও হর দুটিই ভাগ যায় এমন মৌলিক সংখ্যা আর না থাকলে ভগ্নাংশটি লঘিষ্ঠ।
 :::
 
 ::: warn তিনটি প্রচলিত ভুল
@@ -324,7 +324,7 @@ $9=3^2$, $\;99=3^2\times 11$, $\;999=3^3\times 37$, আর $10=2\times5$। ত�
 :::
 
 ::: task কাজ (পাঠ্যবই পৃষ্ঠা ১০)
-$0.\dot4\dot1$, $3.04\dot62\dot3$, $0.0\dot1\dot2$ এবং $3.3\dot12\dot4$ কে সাধারণ ভগ্নাংশে রূপান্তর করো।
+$0.\dot4\dot1$, $3.04\dot62\dot3$, $0.0\dot1\dot2$ এবং $3.31\dot2\dot4$ কে সাধারণ ভগ্নাংশে রূপান্তর করো।
 
 ::: sol
 **প্রথম সংখ্যা:** আবৃত্ত অঙ্ক $2$টি, বিন্দুর পরে অনাবৃত্ত অঙ্ক নেই; হর $99$।
@@ -347,15 +347,16 @@ $$\begin{aligned}
 &= \frac{2}{165} && (\text{লব ও হরকে } 6 \text{ দিয়ে ভাগ করে})
 \end{aligned}$$
 
-**চতুর্থ সংখ্যা:** আবৃত্ত অঙ্ক $3$টি, বিন্দুর পরে অনাবৃত্ত অঙ্ক $1$টি $(3)$; হর $9990$।
+**চতুর্থ সংখ্যা:** আবৃত্ত অঙ্ক $2$টি $(2,4)$, বিন্দুর পরে অনাবৃত্ত অঙ্কও $2$টি $(3,1)$; হর $9900$।
 
 $$\begin{aligned}
-3.3\dot12\dot4 &= \frac{33124-33}{9990} \\[5pt]
-&= \frac{33091}{9990} \\[5pt]
-&= 3\frac{3121}{9990} && (33091=9990\times 3+3121)
+3.31\dot2\dot4 &= \frac{33124-331}{9900} \\[5pt]
+&= \frac{32793}{9900} \\[5pt]
+&= \frac{10931}{3300} && (\text{লব ও হরকে } 3 \text{ দিয়ে ভাগ করে}) \\[5pt]
+&= 3\frac{1031}{3300} && (10931=3300\times 3+1031)
 \end{aligned}$$
 
-**উত্তর:** যথাক্রমে $\dfrac{41}{99}$, $\;3\dfrac{4619}{99900}$, $\;\dfrac{2}{165}$, $\;3\dfrac{3121}{9990}$
+**উত্তর:** যথাক্রমে $\dfrac{41}{99}$, $\;3\dfrac{4619}{99900}$, $\;\dfrac{2}{165}$, $\;3\dfrac{1031}{3300}$
 :::
 :::
 

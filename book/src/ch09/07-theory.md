@@ -35,7 +35,7 @@
 
 ### $30^\circ$ ও $60^\circ$ কোণের অনুপাত নির্ণয়
 
-মূল কৌশল হলো, $30^\circ$ কোণের সমকোণী ত্রিভুজটির নিচে তার একটি "আয়নার প্রতিচ্ছবি" বসানো। দুটি মিলে তখন একটি **সমবাহু ত্রিভুজ** হয়, আর সমবাহু ত্রিভুজের অর্ধেক বাহু কত তা আমরা জানি।
+মূল কৌশল হলো, $30^\circ$ কোণের সমকোণী ত্রিভুজটির নিচে তার একটি “আয়নার প্রতিচ্ছবি” বসানো। দুটি মিলে তখন একটি **সমবাহু ত্রিভুজ** হয়, আর $PM$ হয় সেই ত্রিভুজের একটি বাহুর ঠিক অর্ধেক। এখান থেকেই $PM$ ও অতিভুজের সম্পর্ক পাওয়া যায়।
 
 ::: fig চিত্র: $\angle XOZ=30^\circ$ থেকে সমবাহু $\triangle OPQ$ গঠন
 <svg viewBox="0 0 320 290" width="340" class="anim">
@@ -64,11 +64,11 @@
 <text x="185" y="99" class="num s8" text-anchor="middle">60°</text>
 <path d="M205.9 214 A26 26 0 0 0 183.4 227" pathLength="1" class="arc draw s8"/>
 <text x="185" y="211" class="num s8" text-anchor="middle">60°</text>
-<text x="118" y="96" class="lbl s10" text-anchor="middle">2a</text>
-<text x="118" y="214" class="lbl s10" text-anchor="middle">2a</text>
+<text x="118" y="96" class="lbl s10" text-anchor="middle"><tspan style="font-family:KaTeX_Main;font-style:normal">2</tspan>a</text>
+<text x="118" y="214" class="lbl s10" text-anchor="middle"><tspan style="font-family:KaTeX_Main;font-style:normal">2</tspan>a</text>
 <text x="222" y="110" class="lbl s10" text-anchor="middle">a</text>
 <text x="222" y="200" class="lbl s10" text-anchor="middle">a</text>
-<text x="158" y="167" class="lbl s11" text-anchor="middle">√3a</text>
+<text x="158" y="172" class="lbl s11" text-anchor="middle"><tspan style="font-family:KaTeX_Main;font-style:normal">√</tspan><tspan style="font-family:KaTeX_Main;font-style:normal;text-decoration:overline">3</tspan>a</text>
 </svg>
 :::
 
@@ -78,10 +78,10 @@
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\triangle POM$ ও $\triangle QOM$ এ $PM=QM$, $OM$ সাধারণ বাহু এবং $\angle PMO=\angle QMO=90^\circ$ | অঙ্কন অনুসারে |
+| ১. $\triangle POM$ ও $\triangle QOM$ এ $PM=QM$, $OM$ সাধারণ বাহু এবং $\angle PMO=\angle QMO=90^\circ$ | অঙ্কন অনুসারে; $PMQ$ সরলরেখা ও $PM\perp OX$ |
 | ২. $\therefore \triangle POM\cong\triangle QOM$ | বাহু-কোণ-বাহু সর্বসমতা |
 | ৩. $\angle QOM=\angle POM=30^\circ$ | সর্বসম ত্রিভুজের অনুরূপ কোণ |
-| ৪. $\angle OQM=\angle OPM=90^\circ-30^\circ=60^\circ$ | সমকোণী ত্রিভুজের সূক্ষ্মকোণ দুটির সমষ্টি $90^\circ$ |
+| ৪. $\angle OQM=\angle OPM=90^\circ-30^\circ=60^\circ$ | সূক্ষ্মকোণ দুটির সমষ্টি $90^\circ$ |
 | ৫. $\angle POQ=30^\circ+30^\circ=60^\circ$ | ধাপ ৩ |
 | ৬. $\therefore \triangle OPQ$ সমবাহু | তিনটি কোণই $60^\circ$ |
 | ৭. $OP=2a$ ধরলে $PQ=2a$, তাই $PM=\dfrac12PQ=a$ | সমবাহু ত্রিভুজের বাহু সমান; $PM=MQ$ |
@@ -102,11 +102,11 @@
 <text x="170" y="80" class="lbl" text-anchor="middle">P</text>
 <text x="182" y="184" class="lbl" text-anchor="middle">M</text>
 <text x="88" y="104" class="bn tA" text-anchor="end">অতিভুজ</text>
-<text x="88" y="122" class="lbl tA" text-anchor="end">2a</text>
+<text x="88" y="122" class="lbl tA" text-anchor="end"><tspan style="font-family:KaTeX_Main;font-style:normal">2</tspan>a</text>
 <text x="180" y="126" class="bn tB s2">বিপরীত</text>
 <text x="180" y="144" class="lbl tB s2">a</text>
 <text x="100" y="190" class="bn tC s3" text-anchor="middle">সন্নিহিত</text>
-<text x="100" y="208" class="lbl tC s3" text-anchor="middle">√3a</text>
+<text x="100" y="213" class="lbl tC s3" text-anchor="middle"><tspan style="font-family:KaTeX_Main;font-style:normal">√</tspan><tspan style="font-family:KaTeX_Main;font-style:normal;text-decoration:overline">3</tspan>a</text>
 <text x="390" y="24" class="bn b" text-anchor="middle">60° কোণ থেকে</text>
 <line x1="310" y1="170" x2="450" y2="89.2" class="thick sA"/>
 <line x1="310" y1="170" x2="450" y2="170" class="thick sB s5"/>
@@ -118,11 +118,11 @@
 <text x="450" y="80" class="lbl" text-anchor="middle">P</text>
 <text x="462" y="184" class="lbl" text-anchor="middle">M</text>
 <text x="368" y="104" class="bn tA" text-anchor="end">অতিভুজ</text>
-<text x="368" y="122" class="lbl tA" text-anchor="end">2a</text>
+<text x="368" y="122" class="lbl tA" text-anchor="end"><tspan style="font-family:KaTeX_Main;font-style:normal">2</tspan>a</text>
 <text x="460" y="126" class="bn tC s6">সন্নিহিত</text>
 <text x="460" y="144" class="lbl tC s6">a</text>
 <text x="380" y="190" class="bn tB s5" text-anchor="middle">বিপরীত</text>
-<text x="380" y="208" class="lbl tB s5" text-anchor="middle">√3a</text>
+<text x="380" y="213" class="lbl tB s5" text-anchor="middle"><tspan style="font-family:KaTeX_Main;font-style:normal">√</tspan><tspan style="font-family:KaTeX_Main;font-style:normal;text-decoration:overline">3</tspan>a</text>
 </svg>
 :::
 
@@ -173,7 +173,7 @@ $$\begin{aligned}
 <line x1="184" y1="130" x2="196" y2="130" class="thin s5"/>
 <text x="120" y="222" class="lbl s5" text-anchor="middle">a</text>
 <text x="206" y="135" class="lbl s5" text-anchor="middle">a</text>
-<text x="104" y="122" class="lbl s6" text-anchor="middle">√2a</text>
+<text x="104" y="122" class="lbl s6" text-anchor="middle"><tspan style="font-family:KaTeX_Main;font-style:normal">√</tspan><tspan style="font-family:KaTeX_Main;font-style:normal;text-decoration:overline">2</tspan>a</text>
 </svg>
 :::
 
@@ -192,6 +192,13 @@ $$\begin{aligned}
 \end{aligned}$$
 :::
 
+::: steps মান ভুলে গেলে পরীক্ষার খাতার কোণে যা করবে
+1. **ত্রিভুজ আঁকো:** $30^\circ$ বা $60^\circ$ হলে $30^\circ$-$60^\circ$-$90^\circ$, আর $45^\circ$ হলে সমদ্বিবাহু সমকোণী ত্রিভুজ।
+2. **বাহু বসাও:** প্রথমটিতে $1,\ \sqrt3,\ 2$ (ছোট কোণ $30^\circ$ এর সামনে ছোট বাহু $1$, সমকোণের সামনে $2$); দ্বিতীয়টিতে $1,\ 1,\ \sqrt2$।
+3. **কোণে দাঁড়াও:** যে কোণের মান চাও সেখান থেকে বিপরীত ও সন্নিহিত বাহু চিনে নাও।
+4. **অনুপাত লেখো:** সংজ্ঞা অনুযায়ী ভাগ করো।
+:::
+
 ### তিনটি কোণ পাশাপাশি
 
 ::: compare $30^\circ$, $45^\circ$ ও $60^\circ$ এর অনুপাত
@@ -203,13 +210,6 @@ $$\begin{aligned}
 | $\cot$ | $\sqrt3$ | $1$ | $\dfrac1{\sqrt3}$ |
 | $\sec$ | $\dfrac2{\sqrt3}$ | $\sqrt2$ | $2$ |
 | $\operatorname{cosec}$ | $2$ | $\sqrt2$ | $\dfrac2{\sqrt3}$ |
-:::
-
-::: steps মান ভুলে গেলে পরীক্ষার খাতার কোণে যা করবে
-1. **ত্রিভুজ আঁকো:** $30^\circ$ বা $60^\circ$ হলে $30^\circ$-$60^\circ$-$90^\circ$, আর $45^\circ$ হলে সমদ্বিবাহু সমকোণী ত্রিভুজ।
-2. **বাহু বসাও:** প্রথমটিতে $1,\ \sqrt3,\ 2$ (ছোট কোণ $30^\circ$ এর সামনে ছোট বাহু $1$, সমকোণের সামনে $2$); দ্বিতীয়টিতে $1,\ 1,\ \sqrt2$।
-3. **কোণে দাঁড়াও:** যে কোণের মান চাও সেখান থেকে বিপরীত ও সন্নিহিত বাহু চিনে নাও।
-4. **অনুপাত লেখো:** সংজ্ঞা অনুযায়ী ভাগ করো।
 :::
 
 ::: tip মান ঠিক হলো কি না, এক নজরে যাচাই
@@ -300,7 +300,7 @@ $\tan^230^\circ$ মানে $(\tan30^\circ)^2$, অর্থাৎ আগে $
 <path d="M208 180 v-12 h12" class="thin s4"/>
 <text x="220" y="200" class="lbl s4" text-anchor="middle">M</text>
 <path d="M193.9 78.4 A32 32 0 0 0 220 92" pathLength="1" class="arc draw s5"/>
-<text x="191" y="115" class="lbl s5" text-anchor="middle">90°−θ</text>
+<text x="191" y="115" class="lbl s5" text-anchor="middle"><tspan style="font-family:KaTeX_Main;font-style:normal">90°−</tspan>θ</text>
 </svg>
 :::
 
@@ -315,7 +315,7 @@ $$\angle OPM+\angle POM=90^\circ \;\Rightarrow\; \angle OPM=90^\circ-\theta$$
 | $\angle POM=\theta$ | $PM$ | $OM$ | $OP$ |
 | $\angle OPM=90^\circ-\theta$ | $OM$ | $PM$ | $OP$ |
 
-বিপরীত ও সন্নিহিত বাহু জায়গা বদল করেছে, অতিভুজ একই আছে। তাই $P$ কোণের অনুপাতগুলো লিখলেই $O$ কোণের অন্য অনুপাত পাওয়া যায়:
+বিপরীত ও সন্নিহিত বাহু জায়গা বদল করেছে, অতিভুজ একই আছে। তাই $\angle OPM$ এর প্রতিটি অনুপাত আসলে $\angle POM$ এর কোনো একটি অনুপাতের সমান:
 
 $$\begin{aligned}
 \sin(90^\circ-\theta)&=\frac{OM}{OP}=\cos\theta & \cos(90^\circ-\theta)&=\frac{PM}{OP}=\sin\theta\\[6pt]
@@ -334,8 +334,8 @@ $$\begin{aligned}
 | $\operatorname{cosec}(90^\circ-\theta)=\sec\theta$ | পূরক কোণের cosecant = কোণের secant |
 :::
 
-::: tip "co" দেখলেই পূরক
-**co**sine, **co**tangent, **co**secant নামের "co" এসেছে **co**mplementary (পূরক) থেকে। তাই মনে রাখার নিয়ম একটাই: পূরক কোণে গেলে "co" থাকলে উঠে যায়, না থাকলে বসে।
+::: tip “co” দেখলেই পূরক
+**co**sine, **co**tangent, **co**secant নামের “co” এসেছে **co**mplementary (পূরক) থেকে। তাই মনে রাখার নিয়ম একটাই: পূরক কোণে গেলে “co” থাকলে উঠে যায়, না থাকলে বসে।
 $$\sin\leftrightarrow\cos \qquad \tan\leftrightarrow\cot \qquad \sec\leftrightarrow\operatorname{cosec}$$
 :::
 

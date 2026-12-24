@@ -60,7 +60,7 @@ $\therefore(A\times B)\cup(A\times C)\subseteq A\times(B\cup C)$ $\quad\cdots$ (
 <svg viewBox="0 0 400 255" width="380" class="anim">
 <line x1="70" y1="225" x2="395" y2="225" class="axis arrow"/>
 <line x1="70" y1="225" x2="70" y2="20" class="axis arrow"/>
-<line x1="140" y1="225" x2="290" y2="225" class="thick hl"/>
+<line x1="140" y1="225" x2="290" y2="225" class="thick sD"/>
 <text x="215" y="245" class="lbl" text-anchor="middle">A</text>
 <line x1="58" y1="195" x2="58" y2="110" class="thick sA s1"/>
 <text x="44" y="157" class="lbl s1" text-anchor="middle">B</text>
