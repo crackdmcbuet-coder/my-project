@@ -1,4 +1,4 @@
-// Behaviour for the web edition: language switch, contents rail, figure controls, dhikr counter.
+// Behaviour for the web edition of every book of the kit: language switch, contents rail, figure controls, tap counter.
 (function () {
   var root = document.documentElement;
   var BN = "০১২৩৪৫৬৭৮৯";
@@ -103,7 +103,7 @@
       b.parentNode.querySelectorAll("button").forEach(function (x) {
         x.setAttribute("aria-pressed", String(x === b));
       });
-      if (fig.classList.contains("fig-wird")) resetWird(fig);
+      if (fig.querySelector(".w-item")) resetWird(fig); // a counter starts again when its slot changes
     });
   });
 
@@ -120,7 +120,12 @@
     item.style.setProperty("--p", t ? Math.min(n / t, 1) : (n ? 1 : 0));
     item.classList.toggle("done", t > 0 && n >= t);
     var label = t ? num(n) + "/" + num(t) : num(n);
-    item.querySelector("text").textContent = label;
+    var text = item.querySelector("text");
+    text.textContent = label;
+    // A tally wider than its 46-unit box would be cut off (three-digit counts, wide Bangla digits): set it smaller, inside the ring.
+    if (text.style.fontSize) text.style.fontSize = "";
+    var wide = text.getComputedTextLength ? text.getComputedTextLength() : 0;
+    if (wide > 44) text.style.fontSize = (parseFloat(getComputedStyle(text).fontSize) * 30 / wide).toFixed(2) + "px";
     item.querySelector("svg").setAttribute("aria-label", label);
   }
   function resetWird(fig) {
@@ -143,6 +148,8 @@
   var saved = store("ruqyah-book-lang");
   var fromHash = /^#en-/.test(location.hash) ? "en" : /^#bn-/.test(location.hash) ? "bn" : null;
   setLang(fromHash || (saved === "en" ? "en" : "bn"), false);
+  // a tally is fitted to its ring by measuring it, so measure again once the web fonts are in
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { document.querySelectorAll(".w-item").forEach(paint); });
   // A link into the other language arrives while that language is still hidden, so go there by hand.
   function toHash() {
     var m = /^#(bn|en)-[a-z0-9-]+$/.exec(location.hash);

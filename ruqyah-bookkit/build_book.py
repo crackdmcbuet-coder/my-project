@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Build an A5 book (PDF + DOCX) from the plain-text markup in this folder.
+"""Build an A5 book (PDF + DOCX) from the plain-text manuscripts of a book folder.
 
 Usage: python3 build_book.py OUTPUT_BASENAME part1.txt [part2.txt ...]
+  for example: build_book.py BOOK/out/Name BOOK/bn.txt BOOK/en.txt
 
 Markup (one construct per line, paragraphs separated by blank lines):
   %lang: bn|en          language of the part (digits, line spacing)
@@ -10,7 +11,10 @@ Markup (one construct per line, paragraphs separated by blank lines):
   %toc: Heading         put the contents list of this part here
   # Chapter             ## Section            @sub: run-in bold heading
   @ar: Arabic line      @center: centred line @li: hanging list item
-  @fig: name            the images fig/<lang>-<name>*.png (made by shots.js)
+  @fig: name            the images fig/<lang>-<name>*.png beside the manuscript (made by
+                        shots.js); a figure in WEB_ONLY of the folder's book.py is left out.
+                        The build stops if book.py does not define the figure, if its image
+                        is missing, or if a figure of book.py is not placed in the manuscript.
   | verse line          text[^3] ... [^3]: footnote text
   **bold**  inline
 Needs LibreOffice (soffice), pdftotext, and the fonts Tiro Bangla,
@@ -23,6 +27,8 @@ import struct
 import subprocess
 import sys
 from xml.sax.saxutils import escape
+
+import webkit
 
 BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 BODY, HEAD, ARAB = "Tiro Bangla", "Hind Siliguri", "Amiri"
@@ -119,23 +125,53 @@ def digits(n, lang):
 
 
 FIG_CM = 11.2
-WEB_ONLY = {"wird"}  # the tap counter has no printed form; the chapter text carries the same list
+FIG_MAX_CM = 16.2  # the page's text height is 16.8 cm; a taller image would run into the page number
+_BOOKS = {}
 
 
-def figure_files(folder, lang, name):
-    """fig/<lang>-<name>.png, then -2, -3 ... for a figure drawn in several states."""
+def book_of(folder):
+    """What the book.py of this folder declares (no figures without a book.py)."""
+    if folder not in _BOOKS:
+        _BOOKS[folder] = webkit.Book(folder)
+    return _BOOKS[folder]
+
+
+def figure_files(part, name):
+    """fig/<lang>-<name>.png, then -2, -3 ... for a figure drawn in several states; none for a web-only figure.
+
+    A figure that book.py does not define, or one without an image, stops the build:
+    the book is never made without a figure that its manuscript places.
+    """
+    book = book_of(part.dir)
+    if name not in book.make:
+        raise SystemExit(f'{part.file}: "@fig: {name}" is not defined in book.py')
     out = []
-    while name not in WEB_ONLY:
+    while name not in book.web_only:
         suffix = "" if not out else f"-{len(out) + 1}"
-        path = os.path.join(folder, "fig", f"{lang}-{name}{suffix}.png")
+        path = os.path.join(part.dir, "fig", f"{part.lang}-{name}{suffix}.png")
         if not os.path.exists(path):
+            if not out:
+                raise SystemExit(f'{part.file}: "@fig: {name}" has no image {path}; '
+                                 f'run build_web.py and then shots.js for this book first')
             break
         out.append(path)
     return out
 
 
+def check_figures(part):
+    """Stop before any conversion if the manuscript and book.py do not name the same figures."""
+    placed = [s.strip()[5:].strip() for s in part.lines if s.strip().startswith("@fig:")]
+    for name in placed:
+        figure_files(part, name)
+    unplaced = [name for name in book_of(part.dir).order if name not in placed]
+    if unplaced:
+        raise SystemExit(f'{part.file}: no "@fig: {unplaced[0]}" line for a figure of book.py '
+                         f'(not placed: {", ".join(unplaced)}); place it or take it out of FIGURES')
+
+
 class Part:
     def __init__(self, path):
+        self.file = os.path.basename(path)
         self.dir = os.path.dirname(os.path.abspath(path))
         self.meta, self.lines, self.notes = {}, [], {}
         for raw in open(path, encoding="utf-8").read().split("\n"):
@@ -241,12 +277,18 @@ def render(parts, pages=None):
                 p("SubHead", inline(s[5:].strip(), part, state))
             elif s.startswith("@fig:"):
                 flush()
-                for path in figure_files(part.dir, L, s[5:].strip()):
+                for path in figure_files(part, s[5:].strip()):
                     state["img"] = state.get("img", 0) + 1
                     raw = open(path, "rb").read()
                     w, h = struct.unpack(">II", raw[16:24])  # PNG header
+                    wide, tall = f"{FIG_CM}", FIG_CM * h / w
+                    if tall > FIG_MAX_CM:  # taller than the page: keep the proportions and fit the height
+                        if pages is None:
+                            print(f"note: {os.path.basename(path)} is {tall:.1f} cm tall at full width; printed at "
+                                  f"{100 * FIG_MAX_CM / tall:.0f}% to fit the page. Split the figure if its text gets too small.", file=sys.stderr)
+                        wide, tall = f"{FIG_CM * FIG_MAX_CM / tall:.2f}", FIG_MAX_CM
                     body.append(f'<text:p text:style-name="Fig"><draw:frame draw:style-name="FigFrame" draw:name="fig{pi}-{state["img"]}" '
-                                f'text:anchor-type="as-char" svg:width="{FIG_CM}cm" svg:height="{FIG_CM * h / w:.2f}cm"><draw:image>'
+                                f'text:anchor-type="as-char" svg:width="{wide}cm" svg:height="{tall:.2f}cm"><draw:image>'
                                 f'<office:binary-data>{base64.b64encode(raw).decode()}</office:binary-data></draw:image></draw:frame></text:p>')
             elif s.startswith("@ar:"):
                 flush()
@@ -279,9 +321,14 @@ def convert(fodt, fmt, outdir):
 
 
 def main():
+    if len(sys.argv) < 3:
+        raise SystemExit(__doc__.strip())
     out, files = sys.argv[1], sys.argv[2:]
     parts = [Part(f) for f in files]
+    for part in parts:
+        check_figures(part)
     outdir = os.path.dirname(os.path.abspath(out))
+    os.makedirs(outdir, exist_ok=True)
     fodt = os.path.abspath(out) + ".fodt"
     open(fodt, "w", encoding="utf-8").write(render(parts))
     convert(fodt, "pdf", outdir)
