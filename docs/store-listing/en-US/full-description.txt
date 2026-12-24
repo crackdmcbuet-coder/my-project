@@ -1,0 +1,35 @@
+Poralekha is the Android app of the free study site poralekha.alquranicruqyahhealing.com. Everything the site offers for medical, university and class 8 admission revision in Bangladesh — one-line revision sheets, mind maps, flashcards, slides, MCQ explanations and timed model tests — opens inside the app. You never have to leave it to read or to practise.
+
+Everything is free. No account or login. No ads. The study content is in Bengali.
+
+Read
+• A catalog of more than 500 pages in 32 subjects: biology, chemistry, physics, general knowledge, class 8 admission and more
+• Search by name, subject or type; Bengali and English digits both work
+• Bookmark pages, return to what you read recently, mark pages as done
+• Download pages and read them later without internet
+• Adjust the text size, use the light or dark theme, keep the screen on while reading
+• The site's PDF opens inside the app
+
+Practise
+• Model tests, drills and flashcard pages in one place
+• Your test scores are kept so you can see how you are improving
+
+Tools
+• Notes: write your own notes, linked to any page
+• Flashcards: build your own decks; the app schedules when each card is due again
+• Focus timer: split your time into study and break periods
+• Planner: list the day's study tasks and, if you like, get a daily reminder at a time you choose
+
+Progress
+• Time studied today, your daily goal and your study streak
+• Set your exam date and see how many days are left
+• Back up all your data to a file and restore it on a new phone
+
+Privacy
+• Your notes, bookmarks, progress and settings stay on your phone
+• No analytics, no trackers
+• Internet is used only to load the site's pages
+
+Good to know: the site's "☁ login" (syncing progress across devices with Gmail) is not available in this version of the app. Use the app's backup file when you change phones.
+
+Content created and compiled by Faisal Ahmed Sabit (ফয়সাল আহমেদ সাবিত).
