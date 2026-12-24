@@ -157,7 +157,7 @@ $$\begin{aligned}
 
 **উত্তর:** $১৩$
 
-*যাচাই:* ক থেকে <span class="nb" style="white-space:nowrap">$P = (x-১)(৩x-২)$;</span> $P = ০$ হলে $x = ১$ হতে পারে। তখন $৯ \times ১ + \dfrac{৪}{১} = ১৩$ — মিলে গেছে।
+*যাচাই:* ক থেকে <span class="nb" style="white-space:nowrap">$P = (x-১)(৩x-২)$;</span> $P = ০$ হলে $x = ১$ অথবা <span class="nb" style="white-space:nowrap">$x = \dfrac{২}{৩}$।</span> $x = ১$ হলে <span class="nb" style="white-space:nowrap">$৯ \times ১ + \dfrac{৪}{১} = ১৩$;</span> $x = \dfrac{২}{৩}$ হলে $৯ \times \dfrac{৪}{৯} + ৪ \times \dfrac{৯}{৪} = ৪ + ৯ = ১৩$ — দুই ক্ষেত্রেই মিলে গেছে।
 :::
 ::: sol গ-এর সমাধান
 **<span class="nb" style="white-space:nowrap">$Q$-কে</span> উৎপাদকে ভাঙি:** <span class="nb" style="white-space:nowrap">$৩ \times (-১২) = -৩৬$;</span> যোগফল <span class="nb" style="white-space:nowrap">$-১৬$:</span> সংখ্যা $-১৮$ ও <span class="nb" style="white-space:nowrap">$২$।</span>

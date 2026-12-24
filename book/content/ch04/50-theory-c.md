@@ -258,11 +258,11 @@ $$\begin{aligned}
 | ২টি | বর্গ $-$ বর্গ → $a^{২}-b^{২}$ সূত্র | <span style="white-space:nowrap">$৪x^{২} - y^{২} = (২x+y)(২x-y)$</span> |
 | ২টি | ঘন $+$ ঘন → $a^{৩}+b^{৩}$ সূত্র | <span style="white-space:nowrap">$a^{৩}+৮ = (a+২)(a^{২}-২a+৪)$</span> |
 | ২টি | ঘন $-$ ঘন → $a^{৩}-b^{৩}$ সূত্র | <span style="white-space:nowrap">$২৭a^{৩}-৮ = (৩a-২)(৯a^{২}+৬a+৪)$</span> |
-| ৩টি | দুই পদ পূর্ণ বর্গ, মাঝের পদ দ্বিগুণ গুণফল → $(a \pm b)^{২}$ | <span style="white-space:nowrap">$x^{২}+৪xy+৪y^{২}=(x+২y)^{২}$</span> |
+| ৩টি | দুই পদ পূর্ণ বর্গ, মাঝের পদ দ্বিগুণ গুণফল → <span style="white-space:nowrap">$(a \pm b)^{২}$</span> | <span style="white-space:nowrap">$x^{২}+৪xy+৪y^{২}=(x+২y)^{২}$</span> |
 | ৩টি | $x^{২}+px+q$ → মধ্যপদ বিভাজন (যোগফল <span class="nb" style="white-space:nowrap">$p$,</span> গুণফল <span class="nb" style="white-space:nowrap">$q$)</span> | <span style="white-space:nowrap">$x^{২}+৭x+১০=(x+২)(x+৫)$</span> |
 | ৩টি | $ax^{২}+bx+c$ → মধ্যপদ বিভাজন (যোগফল <span class="nb" style="white-space:nowrap">$b$,</span> গুণফল <span class="nb" style="white-space:nowrap">$ac$)</span> | <span style="white-space:nowrap">$২x^{২}+৯x+১০=(x+২)(২x+৫)$</span> |
 | ৪টি | দুই জোড়ায় মিল পাওয়া যায় → জোড়া বেঁধে সাধারণ উৎপাদক | <span style="white-space:nowrap">$px+qx-py-qy=(p+q)(x-y)$</span> |
-| ৪টি | তিন পদ মিলে পূর্ণ বর্গ, একটি আলাদা বর্গ → বর্গ $-$ বর্গ | <span style="white-space:nowrap">$x^{২}+২x+১-y^{২}=(x+১)^{২}-y^{২}$</span> |
+| ৪টি | তিন পদ মিলে পূর্ণ বর্গ, একটি আলাদা বর্গ → বর্গ $-$ বর্গ | <span style="white-space:nowrap">$x^{২}+২x+১-y^{২}=(x+১+y)(x+১-y)$</span> |
 | ৪টি | প্রথম ও শেষ পদ পূর্ণ ঘন → $(a \pm b)^{৩}$ | <span style="white-space:nowrap">$x^{৩}+৩x^{২}+৩x+১=(x+১)^{৩}$</span> |
 
 ::: warn মাঝপথে থেমো না
@@ -324,6 +324,8 @@ x^{২} + ৭x + ১২ &= x^{২} + ৩x + ৪x + ১২ \\
 | <span style="white-space:nowrap">$x^{২} + px - q$</span> | গুণফল <span class="nb" style="white-space:nowrap">$-$,</span> যোগফল $+$ → বিপরীত চিহ্ন; বড়টি ধনাত্মক | <span style="white-space:nowrap"><span class="nb" style="white-space:nowrap">$x^{২}+২x-১৫$:</span> সংখ্যা $৫$ ও $-৩$</span> |
 | <span style="white-space:nowrap">$x^{২} - px - q$</span> | গুণফল <span class="nb" style="white-space:nowrap">$-$,</span> যোগফল $-$ → বিপরীত চিহ্ন; বড়টি ঋণাত্মক | <span style="white-space:nowrap"><span class="nb" style="white-space:nowrap">$x^{২}-৩x-২৮$:</span> সংখ্যা $-৭$ ও $৪$</span> |
 
+এখানে "বড়টি" মানে চিহ্ন বাদ দিলে যে সংখ্যাটি বড়, অর্থাৎ যার **পরম মান** বড়। যেমন $-৭$ ও <span class="nb" style="white-space:nowrap">$৪$-এর</span> মধ্যে চিহ্ন বাদ দিলে $৭$ বড়, তাই এখানে "বড়টি" হলো <span class="nb" style="white-space:nowrap">$-৭$।</span> এই বইয়ের সমাধানগুলোতে "বড়টি ধনাত্মক" বা "বড়টি ঋণাত্মক" বললে এই অর্থেই বুঝবে।
+
 ::: tip দুই লাইনে মনে রাখো
 - শেষ পদ **যোগ** হলে সংখ্যা দুটি **একই চিহ্নের** — মাঝের পদের চিহ্ন যা, দুটোরই তা। তখন দুই সংখ্যার **যোগ** করে মাঝের সহগ মেলাও।
 - শেষ পদ **বিয়োগ** হলে সংখ্যা দুটি **বিপরীত চিহ্নের** — বড় সংখ্যাটি পায় মাঝের পদের চিহ্ন। তখন দুই সংখ্যার **বিয়োগ** করে মাঝের সহগ মেলাও।
@@ -353,7 +355,7 @@ $x^{২} - ১৫x + ৫৪$ কে উৎপাদকে বিশ্লেষ�
 ::: sol
 যোগফল $-১৫$ ও গুণফল $৫৪$ চাই। গুণফল ধনাত্মক কিন্তু যোগফল ঋণাত্মক, তাই সংখ্যা দুটিই ঋণাত্মক।
 
-<span class="nb" style="white-space:nowrap">$৫৪$-এর</span> সম্ভাব্য জোড়া: <span class="nb" style="white-space:nowrap">$-১, -৫৪$;</span> <span class="nb" style="white-space:nowrap">$-২, -২৭$;</span> <span class="nb" style="white-space:nowrap">$-৩, -১৮$;</span> <span class="nb" style="white-space:nowrap">$-৬, -৯$।</span> এদের মধ্যে $(-৬) + (-৯) = -১৫$ এবং <span class="nb" style="white-space:nowrap">$(-৬) \times (-৯) = ৫৪$।</span>
+<span class="nb" style="white-space:nowrap">$৫৪$-এর</span> সম্ভাব্য জোড়া: <span class="nb" style="white-space:nowrap">$-১, -৫৪$;</span> <span class="nb" style="white-space:nowrap">$-২, -২৭$;</span> <span class="nb" style="white-space:nowrap">$-৩, -১৮$;</span> <span class="nb" style="white-space:nowrap">$-৬, -৯$।</span> এদের মধ্যে <span style="white-space:nowrap">$(-৬) + (-৯) = -১৫$</span> এবং <span class="nb" style="white-space:nowrap">$(-৬) \times (-৯) = ৫৪$।</span>
 
 $$\begin{aligned}
 x^{২} - ১৫x + ৫৪ &= x^{২} - ৬x - ৯x + ৫৪ \\
@@ -508,7 +510,7 @@ $$\begin{aligned}
 $৪x^{২} - ২৩x + ৩৩$ কে উৎপাদকে বিশ্লেষণ করো।
 
 ::: sol
-<span class="nb" style="white-space:nowrap">$৪ \times ৩৩ = ১৩২$।</span> গুণফল ধনাত্মক, যোগফল $-২৩$ ঋণাত্মক; তাই দুটিই ঋণাত্মক। $(-১১) \times (-১২) = ১৩২$ এবং <span class="nb" style="white-space:nowrap">$(-১১) + (-১২) = -২৩$।</span>
+<span class="nb" style="white-space:nowrap">$৪ \times ৩৩ = ১৩২$।</span> গুণফল ধনাত্মক, যোগফল $-২৩$ ঋণাত্মক; তাই দুটিই ঋণাত্মক। <span style="white-space:nowrap">$(-১১) \times (-১২) = ১৩২$</span> এবং <span class="nb" style="white-space:nowrap">$(-১১) + (-১২) = -২৩$।</span>
 
 $$\begin{aligned}
 ৪x^{২} - ২৩x + ৩৩ &= ৪x^{২} - ১১x - ১২x + ৩৩ \\
@@ -524,7 +526,7 @@ $$\begin{aligned}
 $৯x^{২} - ৯x - ৪$ কে উৎপাদকে বিশ্লেষণ করো।
 
 ::: sol
-<span class="nb" style="white-space:nowrap">$৯ \times (-৪) = -৩৬$।</span> গুণফল ঋণাত্মক, তাই বিপরীত চিহ্ন; যোগফল <span class="nb" style="white-space:nowrap">$-৯$,</span> তাই বড়টি ঋণাত্মক। $৩ \times (-১২) = -৩৬$ এবং <span class="nb" style="white-space:nowrap">$৩ + (-১২) = -৯$।</span>
+<span class="nb" style="white-space:nowrap">$৯ \times (-৪) = -৩৬$।</span> গুণফল ঋণাত্মক, তাই বিপরীত চিহ্ন; যোগফল <span class="nb" style="white-space:nowrap">$-৯$,</span> তাই বড়টি ঋণাত্মক। <span style="white-space:nowrap">$৩ \times (-১২) = -৩৬$</span> এবং <span class="nb" style="white-space:nowrap">$৩ + (-১২) = -৯$।</span>
 
 $$\begin{aligned}
 ৯x^{২} - ৯x - ৪ &= ৯x^{২} + ৩x - ১২x - ৪ \\
