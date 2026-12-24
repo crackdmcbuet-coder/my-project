@@ -23,7 +23,9 @@ const enCell = (s) => {
   const m = s.match(/^(.*?)\s*\(([\u0980-\u09FF\s\d/,-]+)\)$/);
   return m && m[1] ? `${esc(m[1])} <span class="who">${esc(m[2])}</span>` : esc(s);
 };
-const br = (s) => esc(s).replace(/\s*↵\s*/g, '<br>');
+// maths text: "↵" = line break; "৩/৫" is drawn as a stacked fraction
+const frac = (h) => h.replace(/([০-৯]+)\/([০-৯]+)/g, '<span class="frac"><span>$1</span><span>$2</span></span>');
+const br = (s) => frac(esc(s)).replace(/\s*↵\s*/g, '<br>');
 const bnDigits = (n) => String(n).replace(/\d/g, (d) => '০১২৩৪৫৬৭৮৯'[d]);
 
 // ---------- parse ----------
@@ -103,7 +105,7 @@ function renderBlocks(blocks) {
       html += `<div class="para">${triple(...b.f)}</div>`;
       i++;
     } else if (b.type === 'T') {
-      html += `<div class="head"><div class="en">${esc(b.f[0])}</div></div>`;
+      html += `<div class="head"><div class="en">${br(b.f[0])}</div></div>`;
       i++;
     } else if (b.type === 'Q') {
       // label | question | answer | explanation ("↵" = line break). Runs of short items share a two-column grid.
@@ -123,10 +125,10 @@ function renderBlocks(blocks) {
       html += `<div class="explain">${br(b.f[0])}</div>`;
       i++;
     } else if (b.type === 'N') {
-      html += `<div class="note">${esc(b.f[0])}</div>`;
+      html += `<div class="note">${MATH ? br(b.f[0]) : esc(b.f[0])}</div>`;
       i++;
     } else if (b.type === 'C') {
-      html += `<div class="cap">${esc(b.f[0])}</div>`;
+      html += `<div class="cap">${MATH ? br(b.f[0]) : esc(b.f[0])}</div>`;
       i++;
     }
   }
@@ -198,6 +200,9 @@ body { font-family: 'Hind Siliguri', sans-serif; color: #1d2540; -webkit-print-c
 .qa .qline { display: flex; flex-wrap: wrap; gap: 0 .8em; align-items: baseline; }
 .qa .bn { font-weight: 700; }
 .qa .pr { color: #7a3a8f; font-weight: 400; font-size: .92em; }
+.frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: .78em; line-height: 1.05; margin: 0 .12em; }
+.frac span:first-child { border-bottom: .7pt solid currentColor; padding: 0 .18em; }
+.frac span:last-child { padding: 0 .18em; }
 .explain { margin: .3em 0 .45em; padding: .35em .7em; background: #eef6ff; border-left: 3pt solid #0b79b8; border-radius: 0 6pt 6pt 0; color: #1d3a5c; }
 .cap { margin: .6em 0 .15em; font-size: .88em; font-weight: 700; color: #0b79b8; }
 `;
@@ -227,21 +232,76 @@ window.fit = async () => {
 </script></body></html>` };
 }
 
+// ---------- auto-split ----------
+// A one-part page whose text would have to shrink below AUTO_SPLIT pt is cut into 3 balanced parts
+// (always an odd number of companion pages, so the originals keep their side of the spread).
+const AUTO_SPLIT = Number(process.env.AUTO_SPLIT || 9);
+const weight = (b) => {
+  const len = (k) => Math.max(...b.f.slice(k).map((x) => x.length));
+  switch (b.type) {
+    case 'H': return 3.6;
+    case 'T': return 2;
+    case 'S': return 3 * Math.ceil(len(1) / 62) + 0.8;
+    case 'P': return 3 * Math.ceil(len(0) / 70) + 0.8;
+    case 'I': return Math.ceil(len(0) / 21) + 0.35;
+    case 'W': return 0.75;
+    case 'Q': return b.f.join('').length > 62 ? Math.ceil(b.f.join('').length / 70) + 1.1 : 1.1;
+    case 'C': return 1.5;
+    default: return Math.ceil(b.f[0].length / 78) + 0.7; // N, E
+  }
+};
+function splitThree(blocks) {
+  const n = blocks.length;
+  if (n < 6) return null;
+  const pre = [0];
+  blocks.forEach((b) => pre.push(pre[pre.length - 1] + weight(b)));
+  const total = pre[n];
+  // a cut before index j must not leave a heading-like line at the end of a part
+  const ok = (j) => !'HSCT'.includes(blocks[j - 1].type);
+  const pen = (j) => (blocks[j - 1].type === blocks[j].type && 'IWQ'.includes(blocks[j].type) ? 0.6 : 0)
+    + ('SCT'.includes(blocks[j].type) ? -0.8 : 0);
+  let best = null;
+  for (let i = 1; i < n - 1; i++) {
+    if (!ok(i)) continue;
+    for (let j = i + 1; j < n; j++) {
+      if (!ok(j)) continue;
+      const parts = [pre[i], pre[j] - pre[i], total - pre[j]];
+      const cost = Math.max(...parts) - Math.min(...parts) * 0.25 + pen(i) + pen(j);
+      if (!best || cost < best.cost) best = { cost, i, j };
+    }
+  }
+  return best && [blocks.slice(0, best.i), blocks.slice(best.i, best.j), blocks.slice(best.j)];
+}
+
 const pages = parse();
 fs.mkdirSync(OUT, { recursive: true });
-const { html, manifest } = renderHTML(pages);
 const htmlPath = path.join(OUT, 'annotations.html');
-fs.writeFileSync(htmlPath, html);
-
 const browser = await chromium.launch();
 const page = await browser.newPage();
-await page.goto(pathToFileURL(htmlPath).href, { waitUntil: 'networkidle' });
-const report = await page.evaluate(() => window.fit());
+let report, manifest;
+const autoSplit = [];
+for (let pass = 0; pass < 2; pass++) {
+  const r = renderHTML(pages);
+  manifest = r.manifest;
+  fs.writeFileSync(htmlPath, r.html);
+  await page.goto(pathToFileURL(htmlPath).href, { waitUntil: 'networkidle' });
+  report = await page.evaluate(() => window.fit());
+  if (pass) break;
+  for (const p of pages) {
+    if (p.parts.length !== 1) continue;
+    const size = report.find(([pdf]) => pdf === p.pdf)[1];
+    if (size >= AUTO_SPLIT) continue;
+    const parts = splitThree(p.parts[0]);
+    if (parts) { p.parts = parts; autoSplit.push(p.pdf); }
+  }
+  if (!autoSplit.length) break;
+}
 await page.pdf({ path: path.join(OUT, 'annotations.pdf'), preferCSSPageSize: true, printBackground: true });
 await browser.close();
 
 fs.writeFileSync(path.join(OUT, 'annotations.json'), JSON.stringify(manifest));
 const small = report.filter(([, fs]) => fs < 8.5);
 console.log(`pages with data: ${pages.length}, annotation pages: ${manifest.length}`);
+if (autoSplit.length) console.log(`auto-split into 3 parts (text was under ${AUTO_SPLIT}pt): ${autoSplit.join(' ')}`);
 console.log('font sizes:', report.map(([p, s]) => `${p}:${s}`).join(' '));
 if (small.length) console.log('WARNING small font on pages:', small.map(([p, s]) => `${p}(${s}pt)`).join(', '));
