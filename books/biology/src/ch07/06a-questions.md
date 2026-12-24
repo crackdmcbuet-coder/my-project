@@ -68,7 +68,7 @@
 
 ::: q ১
 ::: fig উদ্দীপক: চিত্র-P ও চিত্র-Q
-<svg viewBox="0 30 520 200" width="330">
+<svg viewBox="0 30 520 200" width="420">
 <path d="M100 50 Q150 40 158 75 L160 88 L172 104 L160 108 L162 116 L156 120 L160 127 Q158 142 138 140 L130 138 L132 165 L95 165 L98 120 Z" style="fill:#f6d3b8;stroke:#8a5a3c"/>
 <path d="M148 60 Q110 20 75 52 Q42 88 54 130 Q46 168 85 170 Q112 162 104 130 Q100 100 118 82 Q138 76 148 60 Z" style="fill:#8b8f97;stroke:#4c5058"/>
 <path d="M130 52 Q90 45 72 85 M118 66 Q86 80 76 130" style="fill:none;stroke:#d5d8de;stroke-width:3"/>

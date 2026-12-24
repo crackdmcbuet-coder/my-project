@@ -30,12 +30,12 @@
 <g class="s1"><circle cx="388" cy="130" r="34" class="fillY sN"/><text x="390.23" y="127.72" class="num" text-anchor="end" style="font-size:12.9px">235</text><text x="390.23" y="141.78" class="num" text-anchor="end" style="font-size:12.9px">92</text><text x="392.23" y="136.46" class="num b" text-anchor="start" style="font-size:19.0px">U</text><text x="388" y="210" class="bn" text-anchor="middle">U নিউক্লিয়াস</text></g>
 <g class="s2"><line x1="328" y1="130" x2="350" y2="130" class="arrow sC"/></g><g class="s2"><text x="338" y="118" class="num tC" text-anchor="middle">n</text></g>
 <g class="s3"><line x1="430" y1="118" x2="478" y2="92" class="arrow"/><line x1="430" y1="142" x2="478" y2="168" class="arrow"/></g>
-<g class="s3"><circle cx="516" cy="82" r="27" class="fillA sA"/><text x="512.45" y="80.2" class="num" text-anchor="end" style="font-size:10.2px">141</text><text x="512.45" y="91.3" class="num" text-anchor="end" style="font-size:10.2px">56</text><text x="514.45" y="87.1" class="num b" text-anchor="start" style="font-size:15.0px">Ba</text><circle cx="516" cy="176" r="24" class="fillR sR"/><text x="510.24" y="174.32" class="num" text-anchor="end" style="font-size:9.5px">92</text><text x="510.24" y="184.68" class="num" text-anchor="end" style="font-size:9.5px">36</text><text x="512.24" y="180.76" class="num b" text-anchor="start" style="font-size:14.0px">Kr</text><text x="549" y="87" class="bn small" text-anchor="start">বেরিয়াম</text><text x="546" y="181" class="bn small" text-anchor="start">ক্রিপ্টন</text></g>
+<g class="s3"><circle cx="516" cy="82" r="27" class="fillA sA"/><text x="512.45" y="80.2" class="num" text-anchor="end" style="font-size:10.2px">141</text><text x="512.45" y="91.3" class="num" text-anchor="end" style="font-size:10.2px">56</text><text x="514.45" y="87.1" class="num b" text-anchor="start" style="font-size:15.0px">Ba</text><circle cx="516" cy="176" r="24" class="fillR sR"/><text x="510.24" y="174.32" class="num" text-anchor="end" style="font-size:9.5px">92</text><text x="510.24" y="184.68" class="num" text-anchor="end" style="font-size:9.5px">36</text><text x="512.24" y="180.76" class="num b" text-anchor="start" style="font-size:14.0px">Kr</text><text x="516" y="134" class="num tC" text-anchor="middle">+ 3n</text><text x="549" y="87" class="bn small" text-anchor="start">বেরিয়াম</text><text x="546" y="181" class="bn small" text-anchor="start">ক্রিপ্টন</text></g>
 <g class="s4"><rect x="332" y="226" width="268" height="56" rx="8" class="fillB sB"/><text x="466" y="248" class="bn" text-anchor="middle">নিউক্লিয়াস ভেঙে গেছে</text><text x="466" y="270" class="bn b tB" text-anchor="middle">নতুন মৌল তৈরি হয়েছে</text></g>
 </svg>
 :::
 
-ছবির বাঁ পাশে $\mathrm{Na}$ একটি ইলেকট্রন হারিয়ে $\mathrm{Na^+}$ হলো, কিন্তু প্রোটন $11$টিই আছে, তাই সেটি এখনও সোডিয়াম। ডান পাশে ইউরেনিয়ামের নিউক্লিয়াস ভেঙে বেরিয়াম ও ক্রিপ্টন হলো। প্রোটন সংখ্যা বদলালে মৌলও বদলে যায়।
+ছবির বাঁ পাশে $\mathrm{Na}$ একটি ইলেকট্রন হারিয়ে $\mathrm{Na^+}$ হলো, কিন্তু প্রোটন $11$টিই আছে, তাই সেটি এখনও সোডিয়াম। ডান পাশে ইউরেনিয়ামের নিউক্লিয়াস ভেঙে বেরিয়াম ও ক্রিপ্টন হলো, সঙ্গে $3$টি নিউট্রন (n) বেরিয়ে এল। প্রোটন সংখ্যা বদলালে মৌলও বদলে যায়।
 
 ::: compare রাসায়নিক বিক্রিয়া বনাম নিউক্লিয়ার বিক্রিয়া
 | বৈশিষ্ট্য | রাসায়নিক বিক্রিয়া | নিউক্লিয়ার বিক্রিয়া |
@@ -49,7 +49,9 @@
 | উদাহরণ | $\mathrm{C + O_2 \longrightarrow CO_2}$ | $\mathrm{{}^{2}_{1}H + {}^{3}_{1}H \longrightarrow {}^{4}_{2}He + {}^{1}_{0}n}$ |
 :::
 
-::: tree নিউক্লিয়ার বিক্রিয়ার প্রধান দুই ধরন
+নিউক্লিয়ার বিক্রিয়া নানা রকমের হয়। এদের মধ্যে উল্লেখযোগ্য দুটি হলো ফিশন ও ফিউশন।
+
+::: tree নিউক্লিয়ার বিক্রিয়ার দুটি উল্লেখযোগ্য ধরন
 - **নিউক্লিয়ার বিক্রিয়া** — নিউক্লিয়াসের পরিবর্তন
   - **ফিশন** — বড় নিউক্লিয়াস ভেঙে ছোট হয়
     - **উদাহরণ** — $\mathrm{{}^{235}_{92}U}$ ভেঙে $\mathrm{Ba}$ ও $\mathrm{Kr}$
@@ -130,7 +132,7 @@ $$\mathrm{{}^{235}_{92}U + {}^{1}_{0}n \longrightarrow {}^{141}_{56}Ba + {}^{92}
 </svg>
 :::
 
-::: example উদাহরণ ১: ফিশনের সমতা যাচাই
+::: example বাড়তি উদাহরণ ১: ফিশনের সমতা যাচাই
 দেখাও যে, $\mathrm{{}^{235}_{92}U + {}^{1}_{0}n \longrightarrow {}^{141}_{56}Ba + {}^{92}_{36}Kr + 3\,{}^{1}_{0}n}$ বিক্রিয়ায় ভর সংখ্যা ও প্রোটন সংখ্যা দুই পাশে সমান।
 
 ::: sol
@@ -150,7 +152,7 @@ $$\begin{aligned}
 :::
 :::
 
-::: example বাড়তি উদাহরণ ১: নিউট্রনের সংখ্যা বের করা
+::: example বাড়তি উদাহরণ ২: নিউট্রনের সংখ্যা বের করা
 $\mathrm{{}^{235}_{92}U}$ অন্যভাবেও ভাঙতে পারে। নিচের বিক্রিয়ায় $x$ এর মান কত?
 $$\mathrm{{}^{235}_{92}U + {}^{1}_{0}n \longrightarrow {}^{140}_{54}Xe + {}^{94}_{38}Sr} + x\,\mathrm{{}^{1}_{0}n} + \text{শক্তি}$$
 
@@ -177,7 +179,7 @@ x &= 236 - 234 = 2
 ### নিউক্লিয়ার ফিউশন (Fusion)
 
 ::: concept দুই ফোঁটা মিলে এক ফোঁটা
-কচুপাতায় দুটি ছোট পানির ফোঁটা গড়িয়ে কাছে এলে মিশে একটি বড় ফোঁটা হয়। ফিউশনও এমন: দুটি হালকা নিউক্লিয়াস মিশে একটি বড় নিউক্লিয়াস হয়। তবে নিউক্লিয়াস দুটিই ধনাত্মক চার্জের, একে অন্যকে ঠেলে সরিয়ে দেয়। তাই তাদের মেলাতে অত্যন্ত উচ্চ তাপমাত্রা লাগে।
+কচুপাতায় দুটি ছোট পানির ফোঁটা গড়িয়ে কাছে এলে মিশে একটি বড় ফোঁটা হয়। ফিউশনও এমন: দুটি হালকা নিউক্লিয়াস মিশে একটি বড় নিউক্লিয়াস হয়। তবে নিউক্লিয়াস দুটিই ধনাত্মক চার্জের, একে অন্যকে ঠেলে সরিয়ে দেয়। তাই তাদের মেলাতে অত্যন্ত উচ্চ তাপমাত্রা লাগে (বাড়তি তথ্য)।
 :::
 
 ::: formula নিউক্লিয়ার ফিউশন (Nuclear Fusion)
@@ -216,9 +218,9 @@ $$\mathrm{{}^{2}_{1}H + {}^{3}_{1}H \longrightarrow {}^{4}_{2}He + {}^{1}_{0}n} 
   পাঁচটি কণার চারটি হিলিয়ামে যায়, বাকি একটি বেরিয়ে আসে।
 :::
 
-**ব্যবহার:** ফিউশন বিক্রিয়ার সাহায্যে **হাইড্রোজেন বোমা** তৈরি করা হয়। সূর্যের শক্তিও আসে হাইড্রোজেন নিউক্লিয়াসের ফিউশন থেকে।
+**ব্যবহার:** ফিউশন বিক্রিয়ার সাহায্যে **হাইড্রোজেন বোমা** তৈরি করা হয়। সূর্যের শক্তিও আসে হাইড্রোজেন নিউক্লিয়াসের ফিউশন থেকে (বাড়তি তথ্য)।
 
-::: example বাড়তি উদাহরণ ২: অজানা নিউক্লিয়াস চেনা
+::: example বাড়তি উদাহরণ ৩: অজানা নিউক্লিয়াস চেনা
 $\mathrm{{}^{2}_{1}H + {}^{2}_{1}H \longrightarrow {}^{A}_{Z}X + {}^{1}_{0}n}$ বিক্রিয়ায় $\mathrm{X}$ কোন মৌলের নিউক্লিয়াস?
 
 ::: sol

@@ -31,7 +31,7 @@
 :::
 
 ::: fig চিত্র: গণসংখ্যা আয়তলেখ ও প্রচুরক (ওয়েব সংস্করণে ধাপে ধাপে আঁকা হয়)
-<svg viewBox="0 0 582 332" width="410" class="anim">
+<svg viewBox="0 0 582 332" width="440" class="anim">
 <line x1="48" y1="244" x2="524" y2="244" class="grid"/>
 <text x="41" y="249" class="num" text-anchor="end">5</text>
 <line x1="48" y1="214" x2="524" y2="214" class="grid"/>

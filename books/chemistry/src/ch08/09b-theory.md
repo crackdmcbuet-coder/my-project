@@ -1,7 +1,7 @@
 ### নিউক্লিয়ার চেইন বিক্রিয়া (Chain Reaction)
 
 ::: concept সারি সারি ডমিনো
-ডমিনোর সারিতে প্রথমটিকে একবার ঠেলে দিলেই হলো। সেটি পরেরটিকে ফেলে, পরেরটি তার পরেরটিকে; তোমাকে আর হাত লাগাতে হয় না। এখন ভাবো, প্রতিটি ডমিনো একসঙ্গে তিনটিকে ফেলছে। চেইন বিক্রিয়ায় ঠিক এটাই ঘটে, আর ঠেলা দেওয়ার কাজটি করে নিউট্রন।
+ডমিনোর সারিতে প্রথমটিকে একবার ঠেলে দিলেই হলো। সেটি পরেরটিকে ফেলে, পরেরটি তার পরেরটিকে; তোমাকে আর হাত লাগাতে হয় না। এখন ভাবো, প্রতিটি ডমিনো একসঙ্গে তিনটিকে ফেলছে। চেইন বিক্রিয়াও অনেকটা এমন, আর ঠেলা দেওয়ার কাজটি করে নিউট্রন।
 :::
 
 ::: formula নিউক্লিয়ার চেইন বিক্রিয়া (Nuclear Chain Reaction)
@@ -10,7 +10,7 @@
 নিউক্লিয়ার ফিশন বিক্রিয়াগুলোই মূলত চেইন বিক্রিয়া।
 :::
 
-::: fig চিত্র: নিউক্লিয়ার চেইন বিক্রিয়া (২য় ও ৩য় ধাপের Ba, Kr ও শক্তি জায়গা বাঁচাতে দেখানো হয়নি)
+::: fig চিত্র: নিউক্লিয়ার চেইন বিক্রিয়া (ছোট বৃত্তের U মানেও U-235; ২য় ও ৩য় ধাপের Ba, Kr ও শক্তি জায়গা বাঁচাতে দেখানো হয়নি)
 <svg viewBox="0 0 640 484" width="560" class="anim">
 <text x="48" y="24" class="bn b tA" text-anchor="middle">শুরু</text>
 <text x="150" y="24" class="bn b tA" text-anchor="middle">১ম ধাপ</text>
@@ -23,27 +23,27 @@
 <g class="s2"><line x1="172.692" y1="212.962" x2="322.485" y2="109.606" class="arrow sC"/><circle cx="240.099" cy="166.452" r="9" class="fillC sC"/><text x="240.099" y="170.452" class="num small" text-anchor="middle">n</text></g>
 <g class="s3"><circle cx="348" cy="92" r="25" class="fillY sN"/><text x="349.38" y="90.32" class="num" text-anchor="end" style="font-size:9.5px">235</text><text x="349.38" y="100.68" class="num" text-anchor="end" style="font-size:9.5px">92</text><text x="351.38" y="96.76" class="num b" text-anchor="start" style="font-size:14.0px">U</text></g>
 <g class="s4"><line x1="374.369" y1="86.1987" x2="524.561" y2="53.1567" class="arrow sC"/><circle cx="449.465" cy="69.6777" r="8" class="fillC sC"/><text x="449.465" y="73.6777" class="num small" text-anchor="middle">n</text></g>
-<g class="s5"><circle cx="548" cy="48" r="18" class="fillY sN"/><text x="548.7" y="46.8" class="num" text-anchor="end" style="font-size:6.8px">235</text><text x="548.7" y="54.2" class="num" text-anchor="end" style="font-size:6.8px">92</text><text x="550.7" y="51.4" class="num b" text-anchor="start" style="font-size:10.0px">U</text></g>
+<g class="s5"><circle cx="548" cy="48" r="18" class="fillY sN"/><text x="548" y="53" class="num b" text-anchor="middle" style="font-size:15px">U</text></g>
 <g class="s4"><line x1="375" y1="92" x2="524" y2="92" class="arrow sC"/><circle cx="449.5" cy="92" r="8" class="fillC sC"/><text x="449.5" y="96" class="num small" text-anchor="middle">n</text></g>
-<g class="s5"><circle cx="548" cy="92" r="18" class="fillY sN"/><text x="548.7" y="90.8" class="num" text-anchor="end" style="font-size:6.8px">235</text><text x="548.7" y="98.2" class="num" text-anchor="end" style="font-size:6.8px">92</text><text x="550.7" y="95.4" class="num b" text-anchor="start" style="font-size:10.0px">U</text></g>
+<g class="s5"><circle cx="548" cy="92" r="18" class="fillY sN"/><text x="548" y="97" class="num b" text-anchor="middle" style="font-size:15px">U</text></g>
 <g class="s4"><line x1="374.369" y1="97.8013" x2="524.561" y2="130.843" class="arrow sC"/><circle cx="449.465" cy="114.322" r="8" class="fillC sC"/><text x="449.465" y="118.322" class="num small" text-anchor="middle">n</text></g>
-<g class="s5"><circle cx="548" cy="136" r="18" class="fillY sN"/><text x="548.7" y="134.8" class="num" text-anchor="end" style="font-size:6.8px">235</text><text x="548.7" y="142.2" class="num" text-anchor="end" style="font-size:6.8px">92</text><text x="550.7" y="139.4" class="num b" text-anchor="start" style="font-size:10.0px">U</text></g>
+<g class="s5"><circle cx="548" cy="136" r="18" class="fillY sN"/><text x="548" y="141" class="num b" text-anchor="middle" style="font-size:15px">U</text></g>
 <g class="s2"><line x1="178" y1="230" x2="317" y2="230" class="arrow sC"/><circle cx="240.55" cy="230" r="9" class="fillC sC"/><text x="240.55" y="234" class="num small" text-anchor="middle">n</text></g>
 <g class="s3"><circle cx="348" cy="230" r="25" class="fillY sN"/><text x="349.38" y="228.32" class="num" text-anchor="end" style="font-size:9.5px">235</text><text x="349.38" y="238.68" class="num" text-anchor="end" style="font-size:9.5px">92</text><text x="351.38" y="234.76" class="num b" text-anchor="start" style="font-size:14.0px">U</text></g>
 <g class="s4"><line x1="374.369" y1="224.199" x2="524.561" y2="191.157" class="arrow sC"/><circle cx="449.465" cy="207.678" r="8" class="fillC sC"/><text x="449.465" y="211.678" class="num small" text-anchor="middle">n</text></g>
-<g class="s5"><circle cx="548" cy="186" r="18" class="fillY sN"/><text x="548.7" y="184.8" class="num" text-anchor="end" style="font-size:6.8px">235</text><text x="548.7" y="192.2" class="num" text-anchor="end" style="font-size:6.8px">92</text><text x="550.7" y="189.4" class="num b" text-anchor="start" style="font-size:10.0px">U</text></g>
+<g class="s5"><circle cx="548" cy="186" r="18" class="fillY sN"/><text x="548" y="191" class="num b" text-anchor="middle" style="font-size:15px">U</text></g>
 <g class="s4"><line x1="375" y1="230" x2="524" y2="230" class="arrow sC"/><circle cx="449.5" cy="230" r="8" class="fillC sC"/><text x="449.5" y="234" class="num small" text-anchor="middle">n</text></g>
-<g class="s5"><circle cx="548" cy="230" r="18" class="fillY sN"/><text x="548.7" y="228.8" class="num" text-anchor="end" style="font-size:6.8px">235</text><text x="548.7" y="236.2" class="num" text-anchor="end" style="font-size:6.8px">92</text><text x="550.7" y="233.4" class="num b" text-anchor="start" style="font-size:10.0px">U</text></g>
+<g class="s5"><circle cx="548" cy="230" r="18" class="fillY sN"/><text x="548" y="235" class="num b" text-anchor="middle" style="font-size:15px">U</text></g>
 <g class="s4"><line x1="374.369" y1="235.801" x2="524.561" y2="268.843" class="arrow sC"/><circle cx="449.465" cy="252.322" r="8" class="fillC sC"/><text x="449.465" y="256.322" class="num small" text-anchor="middle">n</text></g>
-<g class="s5"><circle cx="548" cy="274" r="18" class="fillY sN"/><text x="548.7" y="272.8" class="num" text-anchor="end" style="font-size:6.8px">235</text><text x="548.7" y="280.2" class="num" text-anchor="end" style="font-size:6.8px">92</text><text x="550.7" y="277.4" class="num b" text-anchor="start" style="font-size:10.0px">U</text></g>
+<g class="s5"><circle cx="548" cy="274" r="18" class="fillY sN"/><text x="548" y="279" class="num b" text-anchor="middle" style="font-size:15px">U</text></g>
 <g class="s2"><line x1="172.692" y1="247.038" x2="322.485" y2="350.394" class="arrow sC"/><circle cx="240.099" cy="293.548" r="9" class="fillC sC"/><text x="240.099" y="297.548" class="num small" text-anchor="middle">n</text></g>
 <g class="s3"><circle cx="348" cy="368" r="25" class="fillY sN"/><text x="349.38" y="366.32" class="num" text-anchor="end" style="font-size:9.5px">235</text><text x="349.38" y="376.68" class="num" text-anchor="end" style="font-size:9.5px">92</text><text x="351.38" y="372.76" class="num b" text-anchor="start" style="font-size:14.0px">U</text></g>
 <g class="s4"><line x1="374.369" y1="362.199" x2="524.561" y2="329.157" class="arrow sC"/><circle cx="449.465" cy="345.678" r="8" class="fillC sC"/><text x="449.465" y="349.678" class="num small" text-anchor="middle">n</text></g>
-<g class="s5"><circle cx="548" cy="324" r="18" class="fillY sN"/><text x="548.7" y="322.8" class="num" text-anchor="end" style="font-size:6.8px">235</text><text x="548.7" y="330.2" class="num" text-anchor="end" style="font-size:6.8px">92</text><text x="550.7" y="327.4" class="num b" text-anchor="start" style="font-size:10.0px">U</text></g>
+<g class="s5"><circle cx="548" cy="324" r="18" class="fillY sN"/><text x="548" y="329" class="num b" text-anchor="middle" style="font-size:15px">U</text></g>
 <g class="s4"><line x1="375" y1="368" x2="524" y2="368" class="arrow sC"/><circle cx="449.5" cy="368" r="8" class="fillC sC"/><text x="449.5" y="372" class="num small" text-anchor="middle">n</text></g>
-<g class="s5"><circle cx="548" cy="368" r="18" class="fillY sN"/><text x="548.7" y="366.8" class="num" text-anchor="end" style="font-size:6.8px">235</text><text x="548.7" y="374.2" class="num" text-anchor="end" style="font-size:6.8px">92</text><text x="550.7" y="371.4" class="num b" text-anchor="start" style="font-size:10.0px">U</text></g>
+<g class="s5"><circle cx="548" cy="368" r="18" class="fillY sN"/><text x="548" y="373" class="num b" text-anchor="middle" style="font-size:15px">U</text></g>
 <g class="s4"><line x1="374.369" y1="373.801" x2="524.561" y2="406.843" class="arrow sC"/><circle cx="449.465" cy="390.322" r="8" class="fillC sC"/><text x="449.465" y="394.322" class="num small" text-anchor="middle">n</text></g>
-<g class="s5"><circle cx="548" cy="412" r="18" class="fillY sN"/><text x="548.7" y="410.8" class="num" text-anchor="end" style="font-size:6.8px">235</text><text x="548.7" y="418.2" class="num" text-anchor="end" style="font-size:6.8px">92</text><text x="550.7" y="415.4" class="num b" text-anchor="start" style="font-size:10.0px">U</text></g>
+<g class="s5"><circle cx="548" cy="412" r="18" class="fillY sN"/><text x="548" y="417" class="num b" text-anchor="middle" style="font-size:15px">U</text></g>
 <rect x="8" y="442" width="624" height="34" rx="8" class="fillC sC"/>
 <text x="320" y="464" class="bn" text-anchor="middle">ধাপে ধাপে ভাঙা U-235 এর সংখ্যা: 1 → 3 → 9 → 27 → … (সব নিউট্রন কাজে লাগলে)</text>
 </svg>
@@ -57,7 +57,7 @@
 5. **পুনরাবৃত্তি:** সেগুলো ভেঙে আরও নিউট্রন বের হয়, এভাবে বিক্রিয়াটি নিজে নিজেই চলতে থাকে।
 :::
 
-::: example বাড়তি উদাহরণ ৩: কোন ধাপে কয়টি ভাঙবে?
+::: example বাড়তি উদাহরণ ৪: কোন ধাপে কয়টি ভাঙবে?
 ধরো, প্রতিটি ফিশনের $3$টি নিউট্রনই একটি করে নতুন $\mathrm{{}^{235}_{92}U}$ নিউক্লিয়াস ভাঙে। প্রথম ধাপে $1$টি ভাঙলে পঞ্চম ধাপে কয়টি ভাঙবে? প্রথম পাঁচ ধাপে মোট কয়টি?
 
 ::: sol
@@ -133,7 +133,7 @@
 <g class="s4"><polygon points="370,142 450,116 450,204 370,178" class="fillB sB"/><line x1="384" y1="142.45" x2="384" y2="177.55" class="sB thin"/><line x1="398" y1="137.9" x2="398" y2="182.1" class="sB thin"/><line x1="412" y1="133.35" x2="412" y2="186.65" class="sB thin"/><line x1="426" y1="128.8" x2="426" y2="191.2" class="sB thin"/><line x1="440" y1="124.25" x2="440" y2="195.75" class="sB thin"/><text x="434" y="104" class="bn b tB" text-anchor="middle">৩. টারবাইন</text></g>
 <g class="s5"><line x1="450" y1="160" x2="492" y2="160" style="stroke:#5b6676;stroke-width:6"/><rect x="492" y="130" width="78" height="60" rx="8" class="fillC sC"/><text x="531" y="166" class="num b big" text-anchor="middle">G</text><text x="531" y="120" class="bn b tC" text-anchor="middle">৪. জেনারেটর</text></g>
 <g class="s6"><line x1="570" y1="150" x2="606" y2="150" class="sN"/><line x1="570" y1="168" x2="594" y2="168" class="sN"/><path d="M620 88 L602 206 M620 88 L638 206 M606 180 L634 180 M611 148 L629 148 M600 112 H640 M604 128 H636 M606 180 L629 148 M634 180 L611 148" class="sN"/><text x="618" y="226" class="bn b tB" text-anchor="middle">৫. বিদ্যুৎ</text></g>
-<g class="s7"><path d="M410 192 V240" style="fill:none;stroke:#9db4cc;stroke-width:9"/><rect x="366" y="236" width="92" height="48" rx="8" class="fillA sA"/><path d="M366 268 H314" style="fill:none;stroke:#3b82f6;stroke-width:6"/><path d="M458 250 H516" style="fill:none;stroke:#3b82f6;stroke-width:6"/><path d="M458 272 H512" style="fill:none;stroke:#3b82f6;stroke-width:6"/><text x="412" y="306" class="bn" text-anchor="middle">বাষ্প ঠান্ডা হয়ে</text><text x="412" y="323" class="bn" text-anchor="middle">আবার পানি</text></g>
+<g class="s7"><path d="M436 198 V240" style="fill:none;stroke:#9db4cc;stroke-width:9"/><rect x="366" y="236" width="92" height="48" rx="8" class="fillA sA"/><path d="M366 268 H314" style="fill:none;stroke:#3b82f6;stroke-width:6"/><path d="M458 250 H516" style="fill:none;stroke:#3b82f6;stroke-width:6"/><path d="M458 272 H512" style="fill:none;stroke:#3b82f6;stroke-width:6"/><text x="412" y="306" class="bn" text-anchor="middle">বাষ্প ঠান্ডা হয়ে</text><text x="412" y="323" class="bn" text-anchor="middle">আবার পানি</text></g>
 <g class="s7"><path d="M504.0 310 Q530.88 265.6 521.28 236 H582.72 Q573.12 265.6 600.0 310 Z" class="fillGray sG"/><circle cx="545" cy="226" r="8" class="fillGray nostroke"/><circle cx="556" cy="216" r="10" class="fillGray nostroke"/><text x="552" y="330" class="bn" text-anchor="middle">শীতলীকরণ টাওয়ার</text></g>
 </svg>
 :::
@@ -191,7 +191,7 @@
 
 ### পারমাণবিক বিদ্যুৎ বনাম জীবাশ্ম জ্বালানির বিদ্যুৎ
 
-দুই ধরনের কেন্দ্রেই তাপ দিয়ে বাষ্প বানিয়ে টারবাইন ঘোরানো যায়। আসল পার্থক্য তাপের উৎসে।
+দুই ধরনের কেন্দ্রেই তাপ দিয়ে বাষ্প বানিয়ে টারবাইন ঘোরানো যায়। আসল পার্থক্য তাপের উৎসে। (পাঠ্যবই এই তুলনা আলাদা করে দেয়নি; নিচের তুলনা ও মতামত তোমার প্রস্তুতির জন্য বাড়তি আলোচনা।)
 
 ::: fig চিত্র: তাপের উৎস আলাদা, তারপরের যন্ত্রপাতি এক
 <svg viewBox="0 0 624 220" width="540" class="anim">
@@ -204,7 +204,7 @@
 <g class="s4"><line x1="483" y1="100" x2="504" y2="100" class="arrow"/></g>
 <g class="s4"><rect x="506" y="76" width="104" height="48" rx="8" class="fillC sC"/><text x="558" y="105" class="bn b" text-anchor="middle">জেনারেটর</text></g>
 <g class="s4"><text x="430" y="152" class="bn tA" text-anchor="middle">এই অংশটুকু দুই ধরনের কেন্দ্রেই একই</text></g>
-<g class="s1"><line x1="162" y1="206" x2="162" y2="206" class="nostroke"/><text x="101" y="212" class="bn small tR" text-anchor="middle">সঙ্গে CO<tspan dy="3" font-size="0.72em">2</tspan><tspan dy="-3"> গ্যাস</tspan></text></g>
+<g class="s1"><text x="101" y="212" class="bn small tR" text-anchor="middle">সঙ্গে CO<tspan dy="3" font-size="0.72em">2</tspan><tspan dy="-3"> গ্যাস</tspan></text></g>
 </svg>
 :::
 
@@ -224,7 +224,7 @@
 পরীক্ষায় এমন প্রশ্নে দুই দিক দেখিয়ে নিজের যুক্তিসহ সিদ্ধান্ত লিখতে হয়।
 
 ::: sol
-**পক্ষে:** অল্প জ্বালানিতে প্রচুর বিদ্যুৎ মেলে। চলার সময় $\mathrm{CO_2}$ বের হয় না, তাই বৈশ্বিক উষ্ণায়ন বাড়ায় না। গ্যাস ও কয়লার সীমিত মজুদের উপর চাপ কমে।
+**পক্ষে:** অল্প জ্বালানিতে প্রচুর বিদ্যুৎ মেলে। চলার সময় $\mathrm{CO_2}$ বের হয় না, তাই বৈশ্বিক উষ্ণায়নে এর ভূমিকা অনেক কম। গ্যাস ও কয়লার সীমিত মজুদের উপর চাপ কমে।
 
 **বিপক্ষে:** চেইন বিক্রিয়া নিয়ন্ত্রণ করা জটিল। বর্জ্য তেজস্ক্রিয়, দীর্ঘদিন নিরাপদে রাখতে হয়। দুর্ঘটনা হলে ক্ষতি ব্যাপক, আর নির্মাণ ব্যয়ও বেশি।
 
@@ -307,7 +307,7 @@ $\mathrm{{}^{235}_{92}U + {}^{1}_{0}n \longrightarrow {}^{141}_{56}Ba + X + 3\,{
 :::
 
 ::: q MCQ ৪
-পারমাণবিক বিদ্যুৎ কেন্দ্রে শক্তি রূপান্তরের সঠিক ক্রম কোনটি?
+পারমাণবিক বিদ্যুৎ কেন্দ্রে বিদ্যুৎ উৎপাদনের ধাপগুলোর সঠিক ক্রম কোনটি?
 
 (ক) টারবাইন → বাষ্প → তাপ → বিদ্যুৎ
 

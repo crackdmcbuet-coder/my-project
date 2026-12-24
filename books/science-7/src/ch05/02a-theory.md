@@ -1,6 +1,6 @@
 ## ৫.২ পরিপাকতন্ত্রের অঙ্গ ও পরিপাকগ্রন্থি
 
-দুপুরে তুমি ভাত, মাছ আর ডাল খেলে। কয়েক ঘণ্টা পরে সেই খাবারের সারটুকু রক্তে মিশে গেল। মাঝখানের সময়টায় খাবারটি শরীরের ভিতরে কোন কোন জায়গা ঘুরে এল? এই অংশে আমরা খাবারের সঙ্গে সেই পথটা ঘুরে দেখব।
+আগের অংশে খাদ্যকে পাকস্থলির দরজা পর্যন্ত পৌঁছাতে দেখেছ। এরপর কোন কোন অঙ্গ পেরিয়ে তার সারটুকু রক্তে মেশে? এই অংশে আমরা মুখ থেকে পায়ু পর্যন্ত পুরো পথটা অঙ্গ ধরে ধরে ঘুরে দেখব।
 
 ### পরিপাকনালি ও গ্রন্থি: পুরো ব্যবস্থাটা এক নজরে (পাঠ ৩-৫)
 
@@ -10,11 +10,7 @@
 আমাদের **পরিপাকনালি** হলো সেই চলার পথ। আর **পরিপাকগ্রন্থি** হলো রস সরবরাহের যন্ত্র।
 :::
 
-::: formula হজমক্রিয়া বা পরিপাক (digestion)
-যে রাসায়নিক প্রক্রিয়ায় জটিল খাদ্য ভেঙে সরল, পানিতে দ্রবণীয় ও শোষণের উপযোগী হয়, তাকে **হজমক্রিয়া** বা **পরিপাক** বলে।
-
-**কেন দরকার?** দেহের কোষ জটিল খাদ্য সরাসরি নিতে পারে না।
-:::
+পরিপাকের সংজ্ঞা ৫.১-এ পড়েছ। এর আরেক নাম **হজমক্রিয়া**। হজমের কাজে সাহায্য করা রসকে বলে **জারক রস** বা **পাচক রস**।
 
 ::: formula পৌষ্টিকনালি বা পরিপাকনালি (alimentary canal)
 মুখছিদ্র থেকে মলদ্বার পর্যন্ত বিস্তৃত যে নালির ভিতর দিয়ে খাদ্য চলে ও পরিপাক হয়, তাকে **পৌষ্টিকনালি** বা **পরিপাকনালি** বলে।
@@ -29,6 +25,69 @@
   - **পরিপাকগ্রন্থি** — রস তৈরি করে
     - **আলাদা গ্রন্থি** — লালাগ্রন্থি, যকৃৎ, অগ্ন্যাশয়
     - **নালির প্রাচীরের ক্ষুদ্র গ্রন্থি** — গ্যাস্ট্রিক গ্রন্থি, আন্ত্রিক গ্রন্থি
+:::
+
+::: fig চিত্র: খাদ্যের যাত্রাপথ ও প্রতিটি অংশের কাজ
+<svg viewBox="0 0 520 410" width="515" class="anim">
+<g class="s1">
+<rect x="6" y="6" width="238" height="72" rx="9" class="fillGray sG"/>
+<text x="125" y="28" class="bn b" text-anchor="middle">১. মুখছিদ্র</text>
+<text x="125" y="52" class="bn small" text-anchor="middle">ঠোঁট খুলে খাদ্য ঢোকে</text>
+</g>
+<g class="s2">
+<rect x="276" y="6" width="238" height="72" rx="9" class="fillR sR"/>
+<text x="395" y="28" class="bn b" text-anchor="middle">২. মুখগহ্বর</text>
+<text x="395" y="49" class="bn small" text-anchor="middle">দাঁত পেষে, লালা মেশে,</text>
+<text x="395" y="66" class="bn small" text-anchor="middle">শ্বেতসার আংশিক ভাঙে</text>
+<line x1="246" y1="42" x2="274" y2="42" class="arrow thick"/>
+</g>
+<g class="s3">
+<rect x="276" y="104" width="238" height="72" rx="9" class="fillN sN"/>
+<text x="395" y="126" class="bn b" text-anchor="middle">৩. গলবিল</text>
+<text x="395" y="147" class="bn small" text-anchor="middle">খাদ্যের পথ মাত্র;</text>
+<text x="395" y="164" class="bn small" text-anchor="middle">পরিপাক হয় না</text>
+<line x1="395" y1="80" x2="395" y2="102" class="arrow thick"/>
+</g>
+<g class="s4">
+<rect x="6" y="104" width="238" height="72" rx="9" class="fillN sN"/>
+<text x="125" y="126" class="bn b" text-anchor="middle">৪. অন্ননালি</text>
+<text x="125" y="147" class="bn small" text-anchor="middle">ক্রমসংকোচনে খাদ্য</text>
+<text x="125" y="164" class="bn small" text-anchor="middle">পাকস্থলিতে ঠেলে দেয়</text>
+<line x1="274" y1="140" x2="246" y2="140" class="arrow thick"/>
+</g>
+<g class="s5">
+<rect x="6" y="202" width="238" height="104" rx="9" class="fillB sB"/>
+<text x="125" y="238" class="bn b" text-anchor="middle">৫. পাকস্থলি</text>
+<text x="125" y="262" class="bn small" text-anchor="middle">সাময়িক জমা রাখে,</text>
+<text x="125" y="280" class="bn small" text-anchor="middle">পাচক রস মেশে</text>
+<line x1="125" y1="178" x2="125" y2="200" class="arrow thick"/>
+</g>
+<g class="s6">
+<rect x="276" y="202" width="238" height="104" rx="9" class="fillC sC"/>
+<text x="395" y="224" class="bn b" text-anchor="middle">৬. ক্ষুদ্রান্ত্র</text>
+<text x="395" y="246" class="bn small" text-anchor="middle">ডিওডেনাম: রস মেশে, পরিপাক</text>
+<text x="395" y="267" class="bn small" text-anchor="middle">জেজুনাম: মাঝের অংশ</text>
+<text x="395" y="288" class="bn small" text-anchor="middle">ইলিয়াম: ভিলাই দিয়ে শোষণ</text>
+<line x1="246" y1="254" x2="274" y2="254" class="arrow thick"/>
+</g>
+<g class="s7">
+<rect x="276" y="330" width="238" height="72" rx="9" class="fillD sD"/>
+<text x="395" y="350" class="bn b" text-anchor="middle">৭. বৃহদান্ত্র</text>
+<text x="395" y="368" class="bn small" text-anchor="middle">সিকাম → কোলন → মলাশয়</text>
+<text x="395" y="384" class="bn small" text-anchor="middle">পানি শোষণ, মল জমা</text>
+<line x1="395" y1="308" x2="395" y2="328" class="arrow thick"/>
+</g>
+<g class="s8">
+<rect x="6" y="330" width="238" height="72" rx="9" class="fillGray sG"/>
+<text x="125" y="352" class="bn b" text-anchor="middle">৮. মলদ্বার বা পায়ু</text>
+<text x="125" y="376" class="bn small" text-anchor="middle">মল দেহের বাইরে যায়</text>
+<line x1="274" y1="366" x2="246" y2="366" class="arrow thick"/>
+</g>
+</svg>
+:::
+
+::: tip ক্রম মনে রাখার উপায়
+**"ছি-গ-গ-অ-পা-ক্ষু-বৃ-ম"**: মুখ**ছি**দ্র → মুখ**গ**হ্বর → **গ**লবিল → **অ**ন্ননালি → **পা**কস্থলি → **ক্ষু**দ্রান্ত্র → **বৃ**হদান্ত্র → **ম**লদ্বার।
 :::
 
 ::: fig চিত্র ৫.১: পৌষ্টিকতন্ত্র (ওয়েব সংস্করণে খাদ্যের পথ ধরে অঙ্গগুলো একে একে আসে)
@@ -202,69 +261,6 @@
 :::
 
 **ডায়াফ্রাম** বুক ও পেটের মাঝের পর্দা। এটি পরিপাকনালির অংশ নয়। ছবিতে এটি আছে যেন বোঝা যায়, অন্ননালি পর্দাটি পার হয়ে পেটের ভিতরে পাকস্থলিতে পৌঁছায়।
-
-::: fig চিত্র: খাদ্যের যাত্রাপথ ও প্রতিটি অংশের কাজ
-<svg viewBox="0 0 520 410" width="515" class="anim">
-<g class="s1">
-<rect x="6" y="6" width="238" height="72" rx="9" class="fillGray sG"/>
-<text x="125" y="28" class="bn b" text-anchor="middle">১. মুখছিদ্র</text>
-<text x="125" y="52" class="bn small" text-anchor="middle">ঠোঁট খুলে খাদ্য ঢোকে</text>
-</g>
-<g class="s2">
-<rect x="276" y="6" width="238" height="72" rx="9" class="fillR sR"/>
-<text x="395" y="28" class="bn b" text-anchor="middle">২. মুখগহ্বর</text>
-<text x="395" y="49" class="bn small" text-anchor="middle">দাঁত পেষে, লালা মেশে,</text>
-<text x="395" y="66" class="bn small" text-anchor="middle">শ্বেতসার আংশিক ভাঙে</text>
-<line x1="246" y1="42" x2="274" y2="42" class="arrow thick"/>
-</g>
-<g class="s3">
-<rect x="276" y="104" width="238" height="72" rx="9" class="fillN sN"/>
-<text x="395" y="126" class="bn b" text-anchor="middle">৩. গলবিল</text>
-<text x="395" y="147" class="bn small" text-anchor="middle">খাদ্যের পথ মাত্র;</text>
-<text x="395" y="164" class="bn small" text-anchor="middle">পরিপাক হয় না</text>
-<line x1="395" y1="80" x2="395" y2="102" class="arrow thick"/>
-</g>
-<g class="s4">
-<rect x="6" y="104" width="238" height="72" rx="9" class="fillN sN"/>
-<text x="125" y="126" class="bn b" text-anchor="middle">৪. অন্ননালি</text>
-<text x="125" y="147" class="bn small" text-anchor="middle">ক্রমসংকোচনে খাদ্য</text>
-<text x="125" y="164" class="bn small" text-anchor="middle">পাকস্থলিতে ঠেলে দেয়</text>
-<line x1="274" y1="140" x2="246" y2="140" class="arrow thick"/>
-</g>
-<g class="s5">
-<rect x="6" y="202" width="238" height="104" rx="9" class="fillB sB"/>
-<text x="125" y="238" class="bn b" text-anchor="middle">৫. পাকস্থলি</text>
-<text x="125" y="262" class="bn small" text-anchor="middle">সাময়িক জমা রাখে,</text>
-<text x="125" y="280" class="bn small" text-anchor="middle">পাচক রস মেশে</text>
-<line x1="125" y1="178" x2="125" y2="200" class="arrow thick"/>
-</g>
-<g class="s6">
-<rect x="276" y="202" width="238" height="104" rx="9" class="fillC sC"/>
-<text x="395" y="224" class="bn b" text-anchor="middle">৬. ক্ষুদ্রান্ত্র</text>
-<text x="395" y="246" class="bn small" text-anchor="middle">ডিওডেনাম: রস মেশে, পরিপাক</text>
-<text x="395" y="267" class="bn small" text-anchor="middle">জেজুনাম: মাঝের অংশ</text>
-<text x="395" y="288" class="bn small" text-anchor="middle">ইলিয়াম: ভিলাই দিয়ে শোষণ</text>
-<line x1="246" y1="254" x2="274" y2="254" class="arrow thick"/>
-</g>
-<g class="s7">
-<rect x="276" y="330" width="238" height="72" rx="9" class="fillD sD"/>
-<text x="395" y="350" class="bn b" text-anchor="middle">৭. বৃহদান্ত্র</text>
-<text x="395" y="368" class="bn small" text-anchor="middle">সিকাম → কোলন → মলাশয়</text>
-<text x="395" y="384" class="bn small" text-anchor="middle">পানি শোষণ, মল জমা</text>
-<line x1="395" y1="308" x2="395" y2="328" class="arrow thick"/>
-</g>
-<g class="s8">
-<rect x="6" y="330" width="238" height="72" rx="9" class="fillGray sG"/>
-<text x="125" y="352" class="bn b" text-anchor="middle">৮. মলদ্বার বা পায়ু</text>
-<text x="125" y="376" class="bn small" text-anchor="middle">মল দেহের বাইরে যায়</text>
-<line x1="274" y1="366" x2="246" y2="366" class="arrow thick"/>
-</g>
-</svg>
-:::
-
-::: tip ক্রম মনে রাখার উপায়
-**“ছি-গ-গ-অ-পা-ক্ষু-বৃ-ম”**: মুখ**ছি**দ্র → মুখ**গ**হ্বর → **গ**লবিল → **অ**ন্ননালি → **পা**কস্থলি → **ক্ষু**দ্রান্ত্র → **বৃ**হদান্ত্র → **ম**লদ্বার।
-:::
 
 ### ১. মুখছিদ্র (mouth opening)
 

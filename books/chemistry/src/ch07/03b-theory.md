@@ -32,7 +32,7 @@ $$\mathrm{Zn(s) + H_{2}SO_{4}(aq) \longrightarrow  ZnSO_{4}(aq) + H_{2}(g)}$$
 <text x="4" y="106" class="bn" text-anchor="start">সালফিউরিক</text>
 <text x="4" y="125" class="bn" text-anchor="start">এসিড (H₂SO₄)</text>
 <line x1="104" y1="112" x2="152" y2="104" class="lead"/>
-<text x="4" y="162" class="bn s3" text-anchor="start">H₂-এর বুদবুদ</text>
+<text x="4" y="162" class="bn s3" text-anchor="start">H₂-এর বুদ্‌বুদ</text>
 <line x1="94" y1="158" x2="160" y2="170" class="lead s3"/>
 <text x="4" y="210" class="bn b" text-anchor="start">জিংক (Zn)</text>
 <line x1="76" y1="206" x2="162" y2="202" class="lead"/>
@@ -157,6 +157,15 @@ $\mathrm{C + O_{2} \longrightarrow  CO_{2}}$ দহন, আবার দুই �
 
 ### চার রেডক্স বিক্রিয়ায় জারণ সংখ্যা একসাথে
 
+| ধরন | উদাহরণ | জারণ (বিজারক) | বিজারণ (জারক) | স্থানান্তরিত ইলেকট্রন |
+|:---|:---|:---:|:---:|:---:|
+| সংযোজন | $\mathrm{2FeCl_{2} + Cl_{2} \longrightarrow  2FeCl_{3}}$ | Fe: $+2 \to +3$ | Cl: $0 \to -1$ | $2$ |
+| সংযোজন | $\mathrm{N_{2} + 3H_{2} \longrightarrow  2NH_{3}}$ | H: $0 \to +1$ | N: $0 \to -3$ | $6$ |
+| বিয়োজন | $\mathrm{PCl_{5} \longrightarrow  PCl_{3} + Cl_{2}}$ | Cl: $-1 \to 0$ | P: $+5 \to +3$ | $2$ |
+| বিয়োজন | $\mathrm{2H_{2}O \longrightarrow  2H_{2} + O_{2}}$ | O: $-2 \to 0$ | H: $+1 \to 0$ | $4$ |
+| প্রতিস্থাপন | $\mathrm{Zn + H_{2}SO_{4} \longrightarrow  ZnSO_{4} + H_{2}}$ | Zn: $0 \to +2$ | H: $+1 \to 0$ | $2$ |
+| দহন | $\mathrm{CH_{4} + 2O_{2} \longrightarrow  CO_{2} + 2H_{2}O}$ | C: $-4 \to +4$ | O: $0 \to -2$ | $8$ |
+
 ::: fig চিত্র: জারণ সংখ্যার সিঁড়ি; কমলা তির = জারণ (বাড়ে), নীল তির = বিজারণ (কমে)
 <svg viewBox="0 0 520 366" width="500" class="anim">
 <line x1="44" y1="266" x2="514" y2="266" class="grid"/>
@@ -218,15 +227,6 @@ $\mathrm{C + O_{2} \longrightarrow  CO_{2}}$ দহন, আবার দুই �
 <text x="14" y="22" class="bn small" text-anchor="start">জারণ সংখ্যা</text>
 </svg>
 :::
-
-| ধরন | উদাহরণ | জারণ (বিজারক) | বিজারণ (জারক) | স্থানান্তরিত ইলেকট্রন |
-|:---|:---|:---:|:---:|:---:|
-| সংযোজন | $\mathrm{2FeCl_{2} + Cl_{2} \longrightarrow  2FeCl_{3}}$ | Fe: $+2 \to +3$ | Cl: $0 \to -1$ | $2$ |
-| সংযোজন | $\mathrm{N_{2} + 3H_{2} \longrightarrow  2NH_{3}}$ | H: $0 \to +1$ | N: $0 \to -3$ | $6$ |
-| বিয়োজন | $\mathrm{PCl_{5} \longrightarrow  PCl_{3} + Cl_{2}}$ | Cl: $-1 \to 0$ | P: $+5 \to +3$ | $2$ |
-| বিয়োজন | $\mathrm{2H_{2}O \longrightarrow  2H_{2} + O_{2}}$ | O: $-2 \to 0$ | H: $+1 \to 0$ | $4$ |
-| প্রতিস্থাপন | $\mathrm{Zn + H_{2}SO_{4} \longrightarrow  ZnSO_{4} + H_{2}}$ | Zn: $0 \to +2$ | H: $+1 \to 0$ | $2$ |
-| দহন | $\mathrm{CH_{4} + 2O_{2} \longrightarrow  CO_{2} + 2H_{2}O}$ | C: $-4 \to +4$ | O: $0 \to -2$ | $8$ |
 
 ::: example বাড়তি উদাহরণ ২: ছাড়া আর নেওয়া কি সমান?
 $\mathrm{CH_{4} + 2O_{2} \longrightarrow  CO_{2} + 2H_{2}O}$ বিক্রিয়ায় দেখাও যে, ত্যাগ করা ও গ্রহণ করা ইলেকট্রনের সংখ্যা সমান।

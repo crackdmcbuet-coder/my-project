@@ -25,7 +25,7 @@
 <g class="s4" style="stroke:#4d3319"><circle cx="250" cy="206" r="16" style="fill:#7d5630"/><circle cx="281" cy="198" r="17" style="fill:#7d5630"/><circle cx="312" cy="207" r="16" style="fill:#7d5630"/><circle cx="343" cy="198" r="17" style="fill:#7d5630"/><circle cx="374" cy="207" r="16" style="fill:#7d5630"/><circle cx="401" cy="200" r="13" style="fill:#7d5630"/></g>
 <line x1="428" y1="202" x2="456" y2="202" class="arrow s4" style="stroke:#d33a2c;stroke-width:2.5"/>
 <text x="508" y="207" class="bn small s4" text-anchor="middle">খুব ধীরে</text>
-<text x="312" y="260" class="bn small s4" text-anchor="middle">শুকনা, শক্ত মল</text>
+<text x="312" y="260" class="bn small s4" text-anchor="middle">শুকনো, শক্ত মল</text>
 <line x1="312" y1="246" x2="312" y2="218" class="lead s4"/>
 </svg>
 :::

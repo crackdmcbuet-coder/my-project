@@ -149,6 +149,10 @@
 :::
 :::
 
+::: tip কেন $95$ ডিগ্রিতেই সতর্ক হতে হয়?
+$95$ থেকে $100$ মাত্র $5$ ডিগ্রি দূরে। তাই ঐ সময় থেকেই চোখ রাখলে ফোটা শুরুর মুহূর্তটি হাতছাড়া হয় না। একই কারণে মোমের বেলায় $57$ ডিগ্রির কাছাকাছি এলে মন দিয়ে দেখতে হয়।
+:::
+
 ::: fig চিত্র ৭.৫: স্ফুটনাঙ্ক নির্ণয়
 <svg viewBox="0 0 520 424" width="520" class="anim">
 <g class="s1"><rect x="135.0" y="277" width="210" height="6" rx="2" class="" style="fill:#8d99ae;stroke:#465064;stroke-width:1"/><path d="M143.0 283 L133.0 384" style="stroke:#5c677d;stroke-width:4"/><path d="M337.0 283 L347.0 384" style="stroke:#5c677d;stroke-width:4"/><rect x="145.0" y="270" width="190" height="7" rx="0" class="" style="fill:#d5d9e0;stroke:#4a5568;stroke-width:1"/><path d="M148 277 l7 -7 M148 270 l7 7 M155 277 l7 -7 M155 270 l7 7 M162 277 l7 -7 M162 270 l7 7 M169 277 l7 -7 M169 270 l7 7 M176 277 l7 -7 M176 270 l7 7 M183 277 l7 -7 M183 270 l7 7 M190 277 l7 -7 M190 270 l7 7 M197 277 l7 -7 M197 270 l7 7 M204 277 l7 -7 M204 270 l7 7 M211 277 l7 -7 M211 270 l7 7 M218 277 l7 -7 M218 270 l7 7 M225 277 l7 -7 M225 270 l7 7 M232 277 l7 -7 M232 270 l7 7 M239 277 l7 -7 M239 270 l7 7 M246 277 l7 -7 M246 270 l7 7 M253 277 l7 -7 M253 270 l7 7 M260 277 l7 -7 M260 270 l7 7 M267 277 l7 -7 M267 270 l7 7 M274 277 l7 -7 M274 270 l7 7 M281 277 l7 -7 M281 270 l7 7 M288 277 l7 -7 M288 270 l7 7 M295 277 l7 -7 M295 270 l7 7 M302 277 l7 -7 M302 270 l7 7 M309 277 l7 -7 M309 270 l7 7 M316 277 l7 -7 M316 270 l7 7 M323 277 l7 -7 M323 270 l7 7" style="stroke:#6b7688;stroke-width:.7"/><rect x="236" y="334" width="8" height="14" rx="0" class="" style="fill:#cbb393;stroke:#6b5a45;stroke-width:1"/><path d="M229 346 H251 L270 361 Q274 384 264 384 H216 Q206 384 210 361 Z" style="fill:#c9d8f0;stroke:#33507a;stroke-width:1.4"/><path d="M210 364 H270 Q272 383 263 383 H217 Q208 383 210 364 Z" style="fill:#8f7ad6;stroke:none;opacity:.75"/><rect x="228" y="342" width="24" height="6" rx="1" class="" style="fill:#5a6b85;stroke:#33415a;stroke-width:1"/><text x="240" y="408" class="bn" text-anchor="middle">স্পিরিট ল্যাম্প</text></g>
@@ -159,10 +163,6 @@
 <g class="s6"><text x="375" y="145" class="bn" text-anchor="start">বিকার</text><line x1="370" y1="140" x2="320" y2="150" class="lead "/><circle cx="320" cy="150" r="1.8" class="" style="fill:#5b6573;stroke:none"/><text x="375" y="217" class="bn" text-anchor="start">ফুটন্ত পানি</text><line x1="370" y1="212" x2="306" y2="225" class="lead "/><circle cx="306" cy="225" r="1.8" class="" style="fill:#5b6573;stroke:none"/><text x="375" y="259" class="bn" text-anchor="start">তারজালি</text><line x1="370" y1="254" x2="328" y2="273" class="lead "/><circle cx="328" cy="273" r="1.8" class="" style="fill:#5b6573;stroke:none"/><text x="375" y="330" class="bn" text-anchor="start">ত্রিপদী স্ট্যান্ড</text><line x1="370" y1="325" x2="341" y2="325" class="lead "/><circle cx="341" cy="325" r="1.8" class="" style="fill:#5b6573;stroke:none"/></g>
 <g class="s7"><rect x="14" y="34" width="130" height="50" rx="8" class="fillR sR"/><text x="79" y="55" class="bn" text-anchor="middle">পানি ফুটছে</text><text x="79" y="75" class="bn b tB" text-anchor="middle">100° সে.</text><line x1="146" y1="56" x2="233" y2="54" class="lead"/></g>
 </svg>
-:::
-
-::: tip কেন $95$ ডিগ্রিতেই সতর্ক হতে হয়?
-$95$ থেকে $100$ মাত্র $5$ ডিগ্রি দূরে। তাই ঐ সময় থেকেই চোখ রাখলে ফোটা শুরুর মুহূর্তটি হাতছাড়া হয় না। একই কারণে মোমের বেলায় $57$ ডিগ্রির কাছাকাছি এলে মন দিয়ে দেখতে হয়।
 :::
 
 ### ইথার বা স্পিরিটের স্ফুটনাঙ্ক: সরাসরি তাপ নয়

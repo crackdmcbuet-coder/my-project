@@ -13,7 +13,7 @@ $2^{x-2}$ বা $-\left(\dfrac12\right)^x$ এর মতো ফাংশন আ
 | $y=f(-x)$ | $y$-অক্ষ সাপেক্ষে উল্টে যায় | $2^{-x}$ |
 :::
 
-::: example নিজে করে দেখি: সরানো ও উল্টানো
+::: example অতিরিক্ত উদাহরণ: সরানো ও উল্টানো
 লেখচিত্র আঁকো এবং ডোমেন ও রেঞ্জ লেখো: (ক) $y=2^{x-2}$  (খ) $y=-\left(\dfrac12\right)^x$
 
 ::: sol
@@ -53,17 +53,13 @@ $\left(\dfrac12\right)^x$ এর প্রতিটি মানের চিহ
 <line x1="362" y1="58.0" x2="362" y2="202.0" class="aux thin arrow s2"/><circle cx="362" cy="202.0" r="3" class="dot s3"/><circle cx="362" cy="58.0" r="3" class="dot"/>
 <line x1="396" y1="94.0" x2="396" y2="166.0" class="aux thin arrow s2"/><circle cx="396" cy="166.0" r="3" class="dot s3"/><circle cx="396" cy="94.0" r="3" class="dot"/>
 <line x1="430" y1="112.0" x2="430" y2="148.0" class="aux thin arrow s2"/><circle cx="430" cy="148.0" r="3" class="dot s3"/><circle cx="430" cy="112.0" r="3" class="dot"/>
-<text x="395.0" y="65.2" class="num tA s1" text-anchor="start">(½)<tspan dy="-6" font-size="12">x</tspan></text><text x="400.4" y="202.4" class="num tB s4" text-anchor="start">−(½)<tspan dy="-6" font-size="12">x</tspan></text><text x="438.0" y="109.0" class="num small" text-anchor="start">1</text>
+<text x="395.0" y="65.2" class="num tA s1" text-anchor="start">(½)<tspan dy="-6" font-size="12">x</tspan></text><text x="456.0" y="184.0" class="num tB s4" text-anchor="start">−(½)<tspan dy="-6" font-size="12">x</tspan></text><text x="438.0" y="109.0" class="num small" text-anchor="start">1</text><text x="438.0" y="62.0" class="num small" text-anchor="start">4</text><text x="438.0" y="206.0" class="num small" text-anchor="start">−4</text><text x="358.0" y="143.0" class="num small" text-anchor="end">−2</text><text x="392.0" y="143.0" class="num small" text-anchor="end">−1</text>
 <text x="438.0" y="160.0" class="num small s3" text-anchor="start">−1</text><text x="430.0" y="270.0" class="bn" text-anchor="middle">চিত্র (খ)</text>
 </svg>
 :::
 
 **উত্তর:** (ক) ডোমেন $(-\infty,\infty)$, রেঞ্জ $(0,\infty)$; (খ) ডোমেন $(-\infty,\infty)$, রেঞ্জ $(-\infty,0)$।
 :::
-:::
-
-::: warn
-$-2^x$ আর $(-2)^x$ এক নয়। $-2^x$ মানে $-(2^x)$, সব বাস্তব $x$ এর জন্য সংজ্ঞায়িত। $(-2)^x$ এ $x=\dfrac12$ বসালে $\sqrt{-2}$ আসে, যা বাস্তব নয়; তাই এটি সূচকীয় ফাংশনই নয়।
 :::
 
 ### $y=\log_a x$ এর লেখচিত্র
@@ -93,7 +89,7 @@ $a^y$ সবসময় ধনাত্মক, তাই $x>0$। ফলে ল
 <text x="90.0" y="241.0" class="lbl" text-anchor="middle">Y′</text><text x="85.0" y="139.0" class="lbl" text-anchor="end">O</text><circle cx="124" cy="125" r="3" class="dot s1"/>
 <text x="128.0" y="116.0" class="num small s1" text-anchor="start">(1, 0)</text><path d="M124.0 125.0 L125.4 126.6 L126.8 128.2 L128.3 129.8 L129.8 131.4 L131.4 133.0 L133.0 134.6 L134.8 136.1 L136.6 137.7 L138.4 139.3 L140.4 140.9 L142.4 142.5 L144.5 144.1 L146.7 145.7 L149.0 147.3 L151.3 148.9 L153.8 150.5 L156.3 152.1 L159.0 153.7 L161.8 155.3 L164.6 156.9 L167.6 158.4 L170.7 160.0 L174.0 161.6 L177.3 163.2 L180.8 164.8 L184.5 166.4 L188.3 168.0 L192.2 169.6 L196.3 171.2 L200.6 172.8 L205.0 174.4 L209.6 176.0 L214.4 177.6 L219.4 179.1 L224.6 180.7 L230.0 182.3 L235.6 183.9 L241.5 185.5 L247.5 187.1 L253.8 188.7 L260.4 190.3 L267.2 191.9 L274.4 193.5 L281.7 195.1 L289.4 196.7 L297.4 198.3 L305.7 199.8 L314.4 201.4" pathLength="1" class="hl thick draw s2"/><path d="M124.0 125.0 L122.5 123.2 L121.1 121.4 L119.8 119.6 L118.5 117.8 L117.3 116.1 L116.1 114.3 L115.0 112.5 L113.9 110.7 L112.9 108.9 L111.9 107.1 L110.9 105.3 L110.0 103.6 L109.2 101.8 L108.3 100.0 L107.5 98.2 L106.8 96.4 L106.1 94.6 L105.4 92.8 L104.7 91.0 L104.1 89.2 L103.5 87.5 L102.9 85.7 L102.3 83.9 L101.8 82.1 L101.3 80.3 L100.8 78.5 L100.3 76.7 L99.9 75.0 L99.5 73.2 L99.0 71.4 L98.7 69.6 L98.3 67.8 L97.9 66.0 L97.6 64.2 L97.3 62.4 L96.9 60.6 L96.6 58.9 L96.4 57.1 L96.1 55.3 L95.8 53.5 L95.6 51.7 L95.3 49.9 L95.1 48.1 L94.9 46.4 L94.7 44.6 L94.5 42.8 L94.3 41.0 L94.1 39.2" pathLength="1" class="hl thick draw s3"/>
 <line x1="314.4" y1="201.4" x2="321.7" y2="202.7" class="hl thick arrow s4"/><line x1="94.1" y1="39.2" x2="93.8" y2="36.6" class="hl thick arrow s4"/><circle cx="154.6" cy="151" r="3" class="dot s5"/>
-<circle cx="107.9" cy="99" r="3" class="dot s5"/><text x="116.9" y="97.0" class="num small s5" text-anchor="start">(a, 1)</text><text x="239.6" y="75.6" class="num tB s2" text-anchor="middle">y = log<tspan dy="4" font-size="11">a</tspan><tspan dy="-4"> x</tspan></text>
+<circle cx="107.9" cy="99" r="3" class="dot s5"/><text x="116.9" y="97.0" class="num small s5" text-anchor="start">(a, 1)</text><text x="163.0" y="147.0" class="num small s5" text-anchor="start">(1/a, −1)</text><text x="239.6" y="75.6" class="num tB s2" text-anchor="middle">y = log<tspan dy="4" font-size="11">a</tspan><tspan dy="-4"> x</tspan></text>
 <text x="239.6" y="94.6" class="num small tB s2" text-anchor="middle">0 &lt; a &lt; 1</text>
 </svg>
 :::
@@ -149,9 +145,9 @@ $f(x)=\log_{10}x$ এর লেখচিত্র আঁকো।
 <text x="491.0" y="110.0" class="lbl" text-anchor="start">X</text><text x="33.0" y="110.0" class="lbl" text-anchor="end">X′</text><text x="80.0" y="21.5" class="lbl" text-anchor="middle">Y</text>
 <text x="80.0" y="233.5" class="lbl" text-anchor="middle">Y′</text><text x="75.0" y="119.0" class="lbl" text-anchor="end">O</text><text x="224.0" y="120.0" class="num small" text-anchor="middle">4</text>
 <text x="296.0" y="120.0" class="num small" text-anchor="middle">6</text><text x="368.0" y="120.0" class="num small" text-anchor="middle">8</text><text x="440.0" y="120.0" class="num small" text-anchor="middle">10</text>
-<text x="74.0" y="199.5" class="num small" text-anchor="end">−2</text><text x="74.0" y="154.5" class="num small" text-anchor="end">−1</text><text x="74.0" y="64.5" class="num small" text-anchor="end">1</text>
+<text x="68.0" y="199.5" class="num small" text-anchor="end">−2</text><text x="74.0" y="154.5" class="num small" text-anchor="end">−1</text><text x="74.0" y="64.5" class="num small" text-anchor="end">1</text>
 <circle cx="116" cy="105" r="3" class="dot s1"/><text x="120.0" y="120.0" class="num small s1" text-anchor="start">(1, 0)</text><circle cx="83.6" cy="150" r="3" class="dot s2"/>
-<text x="92.6" y="154.0" class="num small s2" text-anchor="start">(0.1, −1)</text><circle cx="80.4" cy="195" r="3" class="dot s3"/><text x="89.4" y="199.0" class="num small s3" text-anchor="start">(0.01, −2)</text>
+<text x="92.6" y="154.0" class="num small s2" text-anchor="start">(0.1, −1)</text><circle cx="80.4" cy="195" r="3" class="dot s3"/><text x="95.0" y="199.0" class="num small s3" text-anchor="start">(0.01, −2)</text>
 <circle cx="193.8" cy="82.5" r="3" class="dot s4"/><text x="193.8" y="72.5" class="num small s4" text-anchor="middle">(3.16, 0.5)</text><circle cx="440" cy="60" r="3" class="dot s5"/>
 <text x="440.0" y="51.0" class="num small s5" text-anchor="middle">(10, 1)</text><path d="M80.2 204.0 L80.3 201.0 L80.3 197.9 L80.4 194.9 L80.4 191.8 L80.5 188.8 L80.6 185.8 L80.7 182.7 L80.8 179.7 L80.9 176.7 L81.1 173.6 L81.3 170.6 L81.5 167.5 L81.7 164.5 L82.0 161.5 L82.3 158.4 L82.7 155.4 L83.2 152.3 L83.7 149.3 L84.4 146.3 L85.1 143.2 L85.9 140.2 L86.9 137.1 L88.1 134.1 L89.5 131.1 L91.1 128.0 L92.9 125.0 L95.1 122.0 L97.7 118.9 L100.6 115.9 L104.1 112.8 L108.2 109.8 L112.9 106.8 L118.4 103.7 L124.9 100.7 L132.5 97.6 L141.3 94.6 L151.6 91.6 L163.6 88.5 L177.7 85.5 L194.1 82.4 L213.3 79.4 L235.8 76.4 L262.0 73.3 L292.6 70.3 L328.4 67.3 L370.2 64.2 L419.0 61.2 L476.0 58.1" pathLength="1" class="hl thick draw s6"/><line x1="80.2" y1="204.0" x2="80.0" y2="209.0" class="hl thick arrow s7"/>
 <line x1="476.0" y1="58.1" x2="481.0" y2="57.8" class="hl thick arrow s7"/><text x="332.0" y="89.2" class="num tB s6" text-anchor="middle">y = log<tspan dy="4" font-size="11">10</tspan><tspan dy="-4"> x</tspan></text>
@@ -205,7 +201,7 @@ $\ln x$ মানে $\log_ex$, যেখানে $e\approx2.718$। ধরি,
 (খ) $y=\log_ex$ এর লেখচিত্র আঁকার জন্য (ক) এর মতো টেবিল তৈরি করো ও লেখচিত্র আঁকো।
 
 ::: sol
-**(ক)** $x$-অক্ষে প্রতি ঘর $1$ একক এবং $y$-অক্ষে প্রতি ঘর $0.5$ একক ধরে টেবিলের আটটি বিন্দু বসাই এবং মসৃণ রেখায় যোগ করি। ($\log_{10}12=1.0791\ldots$, তাই দুই দশমিক স্থানে সঠিক আসন্ন মান $1.08$; টেবিলে $1.07$ দেওয়া আছে। ছবিতে এই পার্থক্য চোখে পড়ে না।)
+**(ক)** $x$-অক্ষে প্রতি ঘর $1$ একক এবং $y$-অক্ষে প্রতি ঘর $0.5$ একক ধরে টেবিলের আটটি বিন্দু বসাই এবং মসৃণ রেখায় যোগ করি। ($\log_{10}12=1.0791\ldots$, তাই দুই দশমিক স্থানে সঠিক আসন্ন মান $1.08$; পাঠ্যবইয়ের টেবিলে $1.07$ ছাপা আছে। নিচের ছবিতে $1.08$ নেওয়া হয়েছে; এত ছোট পার্থক্য ছক কাগজে ধরা পড়ে না।)
 
 ::: fig চিত্র: টেবিলের বিন্দু থেকে $y=\log_{10}x$
 <svg viewBox="0 0 555 300" width="555" class="anim">

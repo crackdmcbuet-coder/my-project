@@ -72,17 +72,13 @@ $$a^{x+h}=a^x\cdot a^h>a^x$$
 
 রেঞ্জে সব ধনাত্মক সংখ্যা কেন আছে? যেকোনো $y>0$ নাও; $x=\log_a y$ বসালে $a^x=y$ হয়। অর্থাৎ প্রতিটি ধনাত্মক $y$ কোনো না কোনো $x$ থেকে পাওয়া যায়, আর শূন্য বা ঋণাত্মক $y$ কখনোই পাওয়া যায় না।
 
-::: warn
-রেখাটি বাঁ দিকে $x$-অক্ষের *খুব কাছে* যায়, কিন্তু তাকে ছোঁয় না, কাটেও না। কারণ $a^x=0$ সমীকরণের কোনো সমাধান নেই। খাতায় আঁকার সময় রেখাটিকে $x$-অক্ষের সাথে মিশিয়ে দিলে রেঞ্জ $(0,\infty)$ এর সাথে ছবিটি মিলবে না।
-:::
-
 #### (ii) যখন $0<a<1$
 
 ::: concept অর্ধেক হওয়ার গল্প
 একটি ওষুধের পরিমাণ রক্তে প্রতি ঘণ্টায় অর্ধেক হয়। এখন $1$ একক থাকলে $x$ ঘণ্টা পরে থাকে $\left(\dfrac12\right)^x$ একক: $\dfrac12,\dfrac14,\dfrac18,\ldots$। এবার সামনে গেলে কমে, আর পেছনে তাকালে বাড়ে। গল্পটি আগেরটির ঠিক উল্টো।
 :::
 
-**ধাপ ১ (ডান দিক):** ভগ্নাংশকে বারবার নিজের সাথে গুণ করলে ছোট হতে থাকে। তাই $x\to\infty$ হলে $y\to0$।
+**ধাপ ১ (ডান দিক):** $0$ ও $1$ এর মাঝের সংখ্যাকে বারবার নিজের সাথে গুণ করলে ছোট হতে থাকে। সাধারণভাবে $h>0$ হলে $0<a^h<1$, তাই $a^{x+h}=a^x\cdot a^h<a^x$; অর্থাৎ $x$ বাড়লে $y$ কমে, আর $x\to\infty$ হলে $y\to0$।
 
 **ধাপ ২ (মাঝখান):** $x=0$ হলে $y=a^0=1$; এই রেখাও $(0,1)$ বিন্দুগামী।
 
@@ -112,10 +108,12 @@ $n\to\infty$ হলে $2^n\to\infty$, অর্থাৎ $y\to\infty$।
 ডোমেন $D_f=(-\infty,\infty)$, রেঞ্জ $R_f=(0,\infty)$। রেখাটি $(0,1)$ বিন্দুগামী এবং সর্বত্র নিম্নগামী।
 :::
 
-**দুই ক্ষেত্রের সম্পর্ক:** $\left(\dfrac12\right)^x=2^{-x}$। তাই $2^x$ এ $x=2$ বসালে যা পাও, $\left(\dfrac12\right)^x$ এ $x=-2$ বসালেও তা-ই পাও। একটি রেখা অন্যটির $y$-অক্ষ সাপেক্ষে আয়না-ছবি। সাধারণভাবে $y=a^x$ ও $y=\left(\dfrac1a\right)^x$ এর জন্যও কথাটি সত্য।
+**দুই ক্ষেত্রের সম্পর্ক:** $\left(\dfrac12\right)^x=2^{-x}$। তাই $2^x$ এ $x=2$ বসালে যা পাও, $\left(\dfrac12\right)^x$ এ $x=-2$ বসালেও তা-ই পাও। একটি রেখা অন্যটির $y$-অক্ষ সাপেক্ষে আয়না-ছবি।
+
+সাধারণভাবে $y=a^x$ ও $y=\left(\dfrac1a\right)^x$ এর জন্যও কথাটি সত্য।
 
 ::: fig চিত্র: $y=2^x$ ও $y=\left(\frac12\right)^x$ পরস্পরের প্রতিবিম্ব; আয়না হলো $y$-অক্ষ
-<svg viewBox="0 0 380 300" width="370" class="anim">
+<svg viewBox="-10 0 400 300" width="390" class="anim">
 <path d="M54 31.0V259M96 31.0V259M138 31.0V259M180 31.0V259M222 31.0V259M264 31.0V259M306 31.0V259M33.0 259H327.0M33.0 235H327.0M33.0 211H327.0M33.0 187H327.0M33.0 163H327.0M33.0 139H327.0M33.0 115H327.0M33.0 91H327.0M33.0 67H327.0M33.0 43H327.0" class="grid"/><line x1="25.0" y1="235" x2="337.0" y2="235" class="axis arrow2"/><line x1="180" y1="267.0" x2="180" y2="21.0" class="axis arrow2"/>
 <text x="342.0" y="240.0" class="lbl" text-anchor="start">X</text><text x="22.0" y="240.0" class="lbl" text-anchor="end">X′</text><text x="180.0" y="15.0" class="lbl" text-anchor="middle">Y</text>
 <text x="180.0" y="284.0" class="lbl" text-anchor="middle">Y′</text><text x="175.0" y="249.0" class="lbl" text-anchor="end">O</text><text x="54.0" y="250.0" class="num small" text-anchor="middle">−3</text>
@@ -126,8 +124,8 @@ $n\to\infty$ হলে $2^n\to\infty$, অর্থাৎ $y\to\infty$।
 <line x1="322.8" y1="232.7" x2="327.8" y2="232.9" class="hl thick arrow s4"/><line x1="138" y1="187" x2="222" y2="187" class="dash thin s5"/><circle cx="222" cy="187" r="3" class="dot s5"/>
 <text x="231.0" y="193.0" class="num small s5" text-anchor="start">(1, 2)</text><circle cx="138" cy="187" r="3" class="dot s5"/><text x="129.0" y="193.0" class="num small s5" text-anchor="end">(−1, 2)</text>
 <line x1="96" y1="139" x2="264" y2="139" class="dash thin s6"/><circle cx="264" cy="139" r="3" class="dot s6"/><text x="273.0" y="145.0" class="num small s6" text-anchor="start">(2, 4)</text>
-<circle cx="96" cy="139" r="3" class="dot s6"/><text x="87.0" y="145.0" class="num small s6" text-anchor="end">(−2, 4)</text><text x="298.6" y="100.6" class="num tA s1" text-anchor="start">y = 2<tspan dy="-6" font-size="12">x</tspan></text>
-<text x="61.4" y="100.6" class="num tB s3" text-anchor="end">y = (½)<tspan dy="-6" font-size="12">x</tspan></text>
+<circle cx="96" cy="139" r="3" class="dot s6"/><text x="87.0" y="145.0" class="num small s6" text-anchor="end">(−2, 4)</text><text x="306.0" y="104.0" class="num tA s1" text-anchor="start">y = 2<tspan dy="-6" font-size="12">x</tspan></text>
+<text x="51.0" y="104.0" class="num tB s3" text-anchor="end">y = (½)<tspan dy="-6" font-size="12">x</tspan></text>
 </svg>
 :::
 
