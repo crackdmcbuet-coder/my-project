@@ -19,7 +19,7 @@
 ::: fig চিত্র: বদ্ধ সংবহনতন্ত্র: রক্ত সব সময় হৃৎপিণ্ড ও রক্তনালির ভেতরেই থাকে
 <svg viewBox="0 0 560 252" width="500" class="anim">
 <g class="s2"><path d="M108 92 V66 Q108 46 128 46 H330" style="stroke:#e5484d;stroke-width:13;fill:none"/><path d="M150 46 H320" class="arrow" style="stroke:#fff"/><text x="228" y="30" class="bn small b tR" text-anchor="middle">ধমনি: রক্ত হৃৎপিণ্ড থেকে অঙ্গে যায়</text></g>
-<g class="s3"><rect x="352" y="82" width="112" height="96" rx="14" class="fillN sN"/><path d="M330 46 C360 46 360 90 372 130" style="stroke:#e5484d;stroke-width:3;fill:none"/><path d="M372 130 C360 170 360 214 330 214" style="stroke:#3b82f6;stroke-width:3;fill:none"/><path d="M330 46 C386 46 386 90 392 130" style="stroke:#e5484d;stroke-width:3;fill:none"/><path d="M392 130 C386 170 386 214 330 214" style="stroke:#3b82f6;stroke-width:3;fill:none"/><path d="M330 46 C412 46 412 90 412 130" style="stroke:#e5484d;stroke-width:3;fill:none"/><path d="M412 130 C412 170 412 214 330 214" style="stroke:#3b82f6;stroke-width:3;fill:none"/><path d="M330 46 C438 46 438 90 432 130" style="stroke:#e5484d;stroke-width:3;fill:none"/><path d="M432 130 C438 170 438 214 330 214" style="stroke:#3b82f6;stroke-width:3;fill:none"/><text x="478" y="120" class="bn" text-anchor="start">অঙ্গের</text><text x="478" y="139" class="bn b" text-anchor="start">কৈশিকনালি</text><text x="478" y="157" class="bn small" text-anchor="start">(অতি সরু)</text></g>
+<g class="s3"><rect x="352" y="82" width="112" height="96" rx="14" class="fillN sN"/><path d="M330 46 C360 46 360 90 372 130" style="stroke:#e5484d;stroke-width:3;fill:none"/><path d="M372 130 C360 170 360 214 330 214" style="stroke:#3b82f6;stroke-width:3;fill:none"/><path d="M330 46 C386 46 386 90 392 130" style="stroke:#e5484d;stroke-width:3;fill:none"/><path d="M392 130 C386 170 386 214 330 214" style="stroke:#3b82f6;stroke-width:3;fill:none"/><path d="M330 46 C412 46 412 90 412 130" style="stroke:#e5484d;stroke-width:3;fill:none"/><path d="M412 130 C412 170 412 214 330 214" style="stroke:#3b82f6;stroke-width:3;fill:none"/><path d="M330 46 C438 46 438 90 432 130" style="stroke:#e5484d;stroke-width:3;fill:none"/><path d="M432 130 C438 170 438 214 330 214" style="stroke:#3b82f6;stroke-width:3;fill:none"/><text x="478" y="120" class="bn" text-anchor="start">অঙ্গের</text><text x="478" y="139" class="bn b" text-anchor="start">কৈশিক নালি</text><text x="478" y="157" class="bn small" text-anchor="start">(অতি সরু)</text></g>
 <g class="s4"><path d="M330 214 H40 Q22 214 22 194 V112 Q22 94 62 108" style="stroke:#3b82f6;stroke-width:13;fill:none"/><path d="M320 214 H150" class="arrow" style="stroke:#fff"/><text x="228" y="240" class="bn small b tA" text-anchor="middle">শিরা: রক্ত অঙ্গ থেকে হৃৎপিণ্ডে ফেরে</text></g>
 <g class="s5"><text x="224" y="116" class="bn" text-anchor="middle">এক পাক পূর্ণ হতে</text><text x="224" y="138" class="bn b tB" text-anchor="middle">এক মিনিট বা তারও কম</text></g>
 <g class="s1"><g transform="translate(92 130) rotate(0) scale(1.25)"><path d="M0 34 C-46 2 -38 -34 -14 -32 Q-3 -31 0 -18 Q3 -31 14 -32 C38 -34 46 2 0 34 Z" style="fill:#f08a8d;stroke:#9f1f24"/></g><text x="92" y="196" class="bn b" text-anchor="middle">হৃৎপিণ্ড</text></g>
@@ -57,7 +57,7 @@
     - **হৃৎপিণ্ড** — রক্ত পাম্প করে
     - **ধমনি** — হৃৎপিণ্ড থেকে রক্ত নেয়
     - **শিরা** — হৃৎপিণ্ডে রক্ত ফেরায়
-    - **কৈশিকনালি** — অতি সরু নালি
+    - **কৈশিক নালি** — অতি সরু নালি
   - **লসিকাতন্ত্র** — Lymphatic system
     - **লসিকা** — তন্ত্রের তরল
     - **লসিকানালি** — ল্যাকটিয়েলনালিও বলা হয়
@@ -81,7 +81,7 @@
 - **জন্মস্থান**
   হাড়ের লাল অস্থিমজ্জায় রক্তকোষ তৈরি হয়।
 - **চলার পথ**
-  হৃৎপিণ্ড, ধমনি, শাখা ধমনি, কৈশিকনালি, উপশিরা ও শিরা।
+  হৃৎপিণ্ড, ধমনি, শাখা ধমনি, কৈশিক নালি, উপশিরা ও শিরা।
 :::
 
 ::: fig চিত্র: রক্তনালি থেকে বেরিয়ে আসা রক্তের উপাদান (পাঠ্যবই চিত্র ৬.০৬ ও ৬.০৭ মিলিয়ে)
@@ -162,7 +162,7 @@
 এ ছাড়া অল্প পরিমাণে **সোডিয়াম ক্লোরাইড** ($\mathrm{NaCl}$), **সোডিয়াম বাইকার্বোনেট** ($\mathrm{NaHCO_3}$) ও **অ্যামাইনো এসিড** থাকে।
 
 ::: tip মনে রাখার সংকেত
-আটটি নামের প্রথম অংশ জুড়ে সংকেত বানাও: **"প্রো-গ্লু-চর্বি, খনি-ভিটা, হর-এন্টি-বর্জ্য"** → প্রোটিন, গ্লুকোজ, চর্বিকণা; খনিজ লবণ, ভিটামিন; হরমোন, এন্টিবডি, বর্জ্য। আর তিন প্রোটিনের সংকেত **"অ্যা-গ্লো-ফা"**: অ্যালবুমিন, গ্লোবিউলিন, ফাইব্রিনোজেন।
+আটটি নামের প্রথম অংশ জুড়ে সংকেত বানাও: **«প্রো-গ্লু-চর্বি, খনি-ভিটা, হর-এন্টি-বর্জ্য»** → প্রোটিন, গ্লুকোজ, চর্বিকণা; খনিজ লবণ, ভিটামিন; হরমোন, এন্টিবডি, বর্জ্য। আর তিন প্রোটিনের সংকেত **«অ্যা-গ্লো-ফা»**: অ্যালবুমিন, গ্লোবিউলিন, ফাইব্রিনোজেন।
 :::
 
 **পুষ্টি পরিবহণ:** আমরা যা খাই তা পরিপাকের পর অন্ত্রের গাত্রে শোষিত হয়ে রক্তরসে মেশে। রক্তরস সেই পুষ্টি সারা দেহে ছড়িয়ে দেয়। কোষ তা নিয়ে দেহের পুষ্টিসাধন ও ক্ষয়পূরণ করে।

@@ -14,7 +14,7 @@ $$\therefore 1\text{টি অণুর ভর} = \frac{18}{6.023\times10^{23}}\
 :::
 :::
 
-::: fig $1$ মোলের ভরকে অণুর সংখ্যা দিয়ে ভাগ করলে $1$টি অণুর ভর
+::: fig চিত্র: $1$ মোলের ভরকে অণুর সংখ্যা দিয়ে ভাগ করলে $1$টি অণুর ভর
 <svg viewBox="0 0 540 160" width="520" class="anim">
 <rect x="6" y="20" width="170" height="130" rx="8" class="fillA sA s1"/>
 <path d="M56 60 V122 H126 V60" class="s1"/>
@@ -79,7 +79,7 @@ $1\,\mathrm{g}$ $\mathrm{H_2SO_4}$ এ কতগুলো $\mathrm{H}$, $\mathrm
 $1\,\mathrm{g}$ $\mathrm{H_2SO_4}$ এ অণুর সংখ্যা
 $$N = \frac{6.023\times10^{23}}{98} = 6.146\times10^{21}\text{ টি}$$
 
-::: fig $\mathrm{H_2SO_4}$ এর অণুর সংখ্যা $N$ জানা থাকলে প্রতিটি পরমাণুর সংখ্যা
+::: fig চিত্র: $\mathrm{H_2SO_4}$ এর অণুর সংখ্যা $N$ জানা থাকলে প্রতিটি পরমাণুর সংখ্যা
 <svg viewBox="0 0 540 202" width="520" class="anim">
 <line x1="130" y1="100" x2="78" y2="100" class="s1"/>
 <line x1="130" y1="100" x2="182" y2="100" class="s1"/>
@@ -135,7 +135,7 @@ $$\begin{aligned}
 $$\text{প্রমাণ অবস্থায় } 1 \text{ মোল গ্যাসের আয়তন} = 22.4 \text{ লিটার}$$
 :::
 
-::: fig প্রমাণ অবস্থা: $0^\circ\mathrm{C}$ ও $1$ বায়ুমণ্ডল চাপে $1$ মোল গ্যাসের জায়গা
+::: fig চিত্র: প্রমাণ অবস্থা: $0^\circ\mathrm{C}$ ও $1$ বায়ুমণ্ডল চাপে $1$ মোল গ্যাসের জায়গা
 <svg viewBox="0 0 540 256" width="520" class="anim">
 <path d="M200 90 H330 V220 H200 Z" class="fillA sA s1"/>
 <path d="M200 90 L245 50 H375 L330 90 Z" class="fillA sA s1"/>
@@ -169,7 +169,7 @@ $$\text{প্রমাণ অবস্থায় } 1 \text{ মোল গ্�
 </svg>
 :::
 
-::: fig প্রমাণ অবস্থায় তিন গ্যাসের $1$ মোল করে (প্রতিটি পাত্রে সমান সংখ্যক অণু আঁকা)
+::: fig চিত্র: প্রমাণ অবস্থায় তিন গ্যাসের $1$ মোল করে (প্রতিটি পাত্রে সমান সংখ্যক অণু আঁকা)
 <svg viewBox="0 0 540 264" width="520" class="anim">
 <text x="92" y="20" class="num b big s1" text-anchor="middle">H<tspan dy="4" font-size="72%">2</tspan></text>
 <rect x="30" y="32" width="124" height="112" rx="12" class="fillA sA s1"/>
@@ -253,7 +253,7 @@ $$n=\frac{w}{M} \qquad\quad n=\frac{V}{22.4} \qquad\quad n=\frac{N}{6.023\times1
 
 $$\frac{w}{M}=\frac{V}{22.4}=\frac{N}{6.023\times10^{23}}$$
 
-::: fig মোল-সেতু: ভর, আয়তন ও কণার সংখ্যার মাঝে যাতায়াত সব সময় মোল হয়ে
+::: fig চিত্র: মোল-সেতু: ভর, আয়তন ও কণার সংখ্যার মাঝে যাতায়াত সব সময় মোল হয়ে
 <svg viewBox="0 0 580 326" width="520" class="anim">
 <circle cx="245" cy="110" r="46" class="fillY sG"/>
 <text x="245" y="106" class="bn b big" text-anchor="middle">মোল</text>

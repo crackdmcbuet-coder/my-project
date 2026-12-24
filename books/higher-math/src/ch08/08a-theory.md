@@ -41,29 +41,31 @@ $\theta$ সূক্ষ্মকোণ $\left(0<\theta<\dfrac{\pi}{2}\right)$ �
 **পদ্ধতি ১: অভেদের সাহায্যে**
 
 $$\begin{aligned}
-\sin^2\theta &= 1-\cos^2\theta \\
-&= 1-\left(\frac45\right)^2 \\
-&= \frac{25-16}{25}=\frac{9}{25} \\
+\sin^2\theta &= 1-\cos^2\theta \\[6pt]
+&= 1-\left(\frac45\right)^2 \\[9pt]
+&= \frac{25-16}{25}=\frac{9}{25} \\[9pt]
 \therefore \sin\theta &= \pm\frac35
 \end{aligned}$$
 
 $\theta$ সূক্ষ্মকোণ, অর্থাৎ প্রথম চতুর্ভাগে; সেখানে সব অনুপাত ধনাত্মক। তাই $\sin\theta=\dfrac35$।
 
 $$\begin{aligned}
-\tan\theta &= \frac{\sin\theta}{\cos\theta}=\frac35\div\frac45=\frac35\times\frac54=\frac34 \\
-\cot\theta &= \frac{\cos\theta}{\sin\theta}=\frac45\div\frac35=\frac45\times\frac53=\frac43 \\
-\sec\theta &= \frac{1}{\cos\theta}=\frac54 \\
+\tan\theta &= \frac{\sin\theta}{\cos\theta}=\frac35\div\frac45=\frac35\times\frac54=\frac34 \\[9pt]
+\cot\theta &= \frac{\cos\theta}{\sin\theta}=\frac45\div\frac35=\frac45\times\frac53=\frac43 \\[9pt]
+\sec\theta &= \frac{1}{\cos\theta}=\frac54 \\[9pt]
 \cosec\theta &= \frac{1}{\sin\theta}=\frac53
 \end{aligned}$$
 
 **অন্য অভেদ দিয়ে মিলিয়ে নেওয়া:** $\theta$ প্রথম চতুর্ভাগে বলে ধনাত্মক বর্গমূল নিয়ে
 
 $$\begin{aligned}
-\tan\theta &= \sqrt{\sec^2\theta-1}=\sqrt{\frac{25}{16}-1}=\sqrt{\frac{9}{16}}=\frac34 \\
+\tan\theta &= \sqrt{\sec^2\theta-1}=\sqrt{\frac{25}{16}-1}=\sqrt{\frac{9}{16}}=\frac34 \\[9pt]
 \cot\theta &= \sqrt{\cosec^2\theta-1}=\sqrt{\frac{25}{9}-1}=\sqrt{\frac{16}{9}}=\frac43
 \end{aligned}$$
 
 **পদ্ধতি ২ (বিকল্প): সমকোণী ত্রিভুজের সাহায্যে**
+
+$\cos\theta=\dfrac{\text{ভূমি}}{\text{অতিভুজ}}=\dfrac45$, তাই ভূমি $OQ=4$ একক ও অতিভুজ $OP=5$ একক ধরি।
 
 ::: fig চিত্র: $OQ=4$, $OP=5$ নিয়ে সমকোণী ত্রিভুজ $POQ$; $PQ=3$
 <svg viewBox="0 0 300 220" width="300" class="anim">
@@ -87,15 +89,13 @@ $$\begin{aligned}
 </svg>
 :::
 
-$\cos\theta=\dfrac{\text{ভূমি}}{\text{অতিভুজ}}=\dfrac45$, তাই ভূমি $OQ=4$ একক ও অতিভুজ $OP=5$ একক ধরি।
-
 $$\begin{aligned}
 PQ &= \sqrt{OP^2-OQ^2} \\
 &= \sqrt{5^2-4^2}=\sqrt9=3 \text{ একক}
 \end{aligned}$$
 
 $$\begin{aligned}
-\sin\theta &= \frac{PQ}{OP}=\frac35, & \tan\theta &= \frac{PQ}{OQ}=\frac34, & \cot\theta &= \frac{OQ}{PQ}=\frac43 \\
+\sin\theta &= \frac{PQ}{OP}=\frac35, & \tan\theta &= \frac{PQ}{OQ}=\frac34, & \cot\theta &= \frac{OQ}{PQ}=\frac43 \\[9pt]
 \sec\theta &= \frac{OP}{OQ}=\frac54, & \cosec\theta &= \frac{OP}{PQ}=\frac53
 \end{aligned}$$
 
@@ -157,6 +157,8 @@ $\theta$ দ্বিতীয় চতুর্ভাগে। তাই $\sin
 
 **পদ্ধতি ১: সমকোণী ত্রিভুজের সাহায্যে**
 
+$\tan\theta=\dfrac{y}{x}=-\dfrac12$। দ্বিতীয় চতুর্ভাগে $x<0$, $y>0$; তাই $x=-2$, $y=1$ ধরি। প্রান্তিক রশ্মির ওপর $P(-2,1)$ বিন্দু নিয়ে $PQ\perp OX'$ আঁকি।
+
 ::: fig চিত্র: দ্বিতীয় চতুর্ভাগে $P(-2,1)$ বিন্দু; $OP=\sqrt5$
 <svg viewBox="0 0 330 200" width="330" class="anim">
 <line x1="20" y1="155" x2="305" y2="155" class="axis arrow"/>
@@ -179,12 +181,10 @@ $\theta$ দ্বিতীয় চতুর্ভাগে। তাই $\sin
 </svg>
 :::
 
-$\tan\theta=\dfrac{y}{x}=-\dfrac12$। দ্বিতীয় চতুর্ভাগে $x<0$, $y>0$; তাই $x=-2$, $y=1$ ধরি। প্রান্তিক রশ্মির ওপর $P(-2,1)$ বিন্দু নিয়ে $PQ\perp OX'$ আঁকি।
-
 $$r=OP=\sqrt{(-2)^2+1^2}=\sqrt5$$
 
 $$\begin{aligned}
-\sin\theta &= \frac{y}{r}=\frac{1}{\sqrt5}, & \cos\theta &= \frac{x}{r}=-\frac{2}{\sqrt5}, & \cot\theta &= \frac{x}{y}=-2 \\
+\sin\theta &= \frac{y}{r}=\frac{1}{\sqrt5}, & \cos\theta &= \frac{x}{r}=-\frac{2}{\sqrt5}, & \cot\theta &= \frac{x}{y}=-2 \\[9pt]
 \sec\theta &= \frac{r}{x}=-\frac{\sqrt5}{2}, & \cosec\theta &= \frac{r}{y}=\sqrt5
 \end{aligned}$$
 
@@ -193,10 +193,10 @@ $$\begin{aligned}
 $$\cot\theta=\frac{1}{\tan\theta}=-2$$
 
 $$\begin{aligned}
-\sec^2\theta &= 1+\tan^2\theta=1+\frac14=\frac54 \\
-\therefore \sec\theta &= -\frac{\sqrt5}{2} \qquad [\text{২য় চতুর্ভাগে } \sec\theta<0] \\
-\cos\theta &= \frac{1}{\sec\theta}=-\frac{2}{\sqrt5} \\
-\sin\theta &= \tan\theta\cdot\cos\theta=\left(-\frac12\right)\left(-\frac{2}{\sqrt5}\right)=\frac{1}{\sqrt5} \\
+\sec^2\theta &= 1+\tan^2\theta=1+\frac14=\frac54 \\[9pt]
+\therefore \sec\theta &= -\frac{\sqrt5}{2} \qquad [\text{২য় চতুর্ভাগে } \sec\theta<0] \\[9pt]
+\cos\theta &= \frac{1}{\sec\theta}=-\frac{2}{\sqrt5} \\[9pt]
+\sin\theta &= \tan\theta\cdot\cos\theta=\left(-\frac12\right)\left(-\frac{2}{\sqrt5}\right)=\frac{1}{\sqrt5} \\[9pt]
 \cosec\theta &= \frac{1}{\sin\theta}=\sqrt5
 \end{aligned}$$
 
@@ -210,33 +210,33 @@ $$\begin{aligned}
 $\sec\theta=\dfrac{13}{5}$ এবং $\dfrac{3\pi}{2}<\theta<2\pi$ হলে $\sin\theta$ ও $\tan\theta$ এর মান নির্ণয় করো।
 
 ::: sol
-::: fig চিত্র: চতুর্থ চতুর্ভাগে $P(5,-12)$ বিন্দু; $\theta$ এর প্রান্তিক রশ্মি $OP$, চাপে $-(2\pi-\theta)$ কোণ
+$\cos\theta=\dfrac{1}{\sec\theta}=\dfrac{5}{13}$। চতুর্থ চতুর্ভাগে $\sin\theta$ ও $\tan\theta$ দুটিই ঋণাত্মক।
+
+::: fig চিত্র: চতুর্থ চতুর্ভাগে $P(5,-12)$ বিন্দু; ঘড়ির কাঁটার বিপরীতে ঘুরে $\theta$ কোণ
 <svg viewBox="0 0 300 300" width="270" class="anim">
-<line x1="25" y1="50" x2="270" y2="50" class="axis arrow"/>
-<line x1="75" y1="285" x2="75" y2="15" class="axis arrow"/>
-<text x="273" y="66" class="lbl" text-anchor="middle">X</text>
-<text x="88" y="23" class="lbl" text-anchor="middle">Y</text>
-<polygon points="75,50 147.5,50 147.5,224" class="fillA s4"/>
-<line x1="75" y1="50" x2="165.6" y2="267.5" pathLength="1" class="draw s1"/>
-<path d="M99 50 A24 24 0 0 1 84.2 72.2" pathLength="1" class="arc draw s1"/>
-<text x="105.8" y="75.5" class="lbl s1" text-anchor="middle">θ</text>
-<circle cx="147.5" cy="224" r="3" class="dot s2"/>
-<text x="141.5" y="241" class="lbl s2" text-anchor="middle">P</text>
-<line x1="147.5" y1="224" x2="147.5" y2="50" pathLength="1" class="aux draw s3"/>
-<path d="M137.5 50 v10 h10" class="thin s3"/>
-<text x="147.5" y="42" class="lbl s3" text-anchor="middle">Q</text>
-<text x="111.2" y="42" class="num tA s2" text-anchor="middle">5</text>
-<text x="155.5" y="142" class="num tB s4" text-anchor="start">−12</text>
-<text x="96.5" y="148.2" class="num s2" text-anchor="middle">13</text>
-<text x="64" y="44" class="lbl" text-anchor="middle">O</text>
+<line x1="30" y1="60" x2="270" y2="60" class="axis arrow"/>
+<line x1="95" y1="285" x2="95" y2="15" class="axis arrow"/>
+<text x="273" y="76" class="lbl" text-anchor="middle">X</text>
+<text x="108" y="23" class="lbl" text-anchor="middle">Y</text>
+<polygon points="95,60 167.5,60 167.5,234" class="fillA s4"/>
+<line x1="95" y1="60" x2="185.6" y2="277.5" pathLength="1" class="draw s1"/>
+<path d="M119 60 A24 24 0 1 0 104.2 82.2" pathLength="1" class="arc draw s1"/>
+<text x="68.8" y="38.8" class="lbl s1" text-anchor="middle">θ</text>
+<circle cx="167.5" cy="234" r="3" class="dot s2"/>
+<text x="152.5" y="239" class="lbl s2" text-anchor="middle">P</text>
+<line x1="167.5" y1="234" x2="167.5" y2="60" pathLength="1" class="aux draw s3"/>
+<path d="M157.5 60 v10 h10" class="thin s3"/>
+<text x="167.5" y="52" class="lbl s3" text-anchor="middle">Q</text>
+<text x="131.2" y="52" class="num tA s2" text-anchor="middle">5</text>
+<text x="175.5" y="152" class="num tB s4" text-anchor="start">−12</text>
+<text x="116.5" y="158.2" class="num s2" text-anchor="middle">13</text>
+<text x="85" y="77" class="lbl" text-anchor="middle">O</text>
 </svg>
 :::
 
-$\cos\theta=\dfrac{1}{\sec\theta}=\dfrac{5}{13}$। চতুর্থ চতুর্ভাগে $\sin\theta$ ও $\tan\theta$ দুটিই ঋণাত্মক।
-
 $$\begin{aligned}
-\sin\theta &= -\sqrt{1-\cos^2\theta}=-\sqrt{1-\frac{25}{169}} \\
-&= -\sqrt{\frac{144}{169}}=-\frac{12}{13} \\
+\sin\theta &= -\sqrt{1-\cos^2\theta}=-\sqrt{1-\frac{25}{169}} \\[9pt]
+&= -\sqrt{\frac{144}{169}}=-\frac{12}{13} \\[9pt]
 \tan\theta &= \frac{\sin\theta}{\cos\theta}=-\frac{12}{13}\times\frac{13}{5}=-\frac{12}{5}
 \end{aligned}$$
 
@@ -301,20 +301,20 @@ $A$ ও $B$ সূক্ষ্মকোণ, তাই সব অনুপাত 
 
 **$\tan A$ নির্ণয়:**
 $$\begin{aligned}
-\sin A &= \sqrt{1-\cos^2A}=\sqrt{1-\frac{16}{25}}=\sqrt{\frac{9}{25}}=\frac35 \\
+\sin A &= \sqrt{1-\cos^2A}=\sqrt{1-\frac{16}{25}}=\sqrt{\frac{9}{25}}=\frac35 \\[9pt]
 \tan A &= \frac{\sin A}{\cos A}=\frac35\times\frac54=\frac34
 \end{aligned}$$
 
 **$\tan B$ নির্ণয়:**
 $$\begin{aligned}
-\cos B &= \sqrt{1-\sin^2B}=\sqrt{1-\frac{144}{169}}=\sqrt{\frac{25}{169}}=\frac{5}{13} \\
+\cos B &= \sqrt{1-\sin^2B}=\sqrt{1-\frac{144}{169}}=\sqrt{\frac{25}{169}}=\frac{5}{13} \\[9pt]
 \tan B &= \frac{\sin B}{\cos B}=\frac{12}{13}\times\frac{13}{5}=\frac{12}{5}
 \end{aligned}$$
 
 **মান বসিয়ে:**
 $$\begin{aligned}
-\frac{\tan B-\tan A}{1+\tan B\cdot\tan A} &= \frac{\dfrac{12}{5}-\dfrac34}{1+\dfrac{12}{5}\cdot\dfrac34} \\[4pt]
-&= \frac{\dfrac{48-15}{20}}{\dfrac{20+36}{20}} \\[4pt]
+\frac{\tan B-\tan A}{1+\tan B\cdot\tan A} &= \frac{\dfrac{12}{5}-\dfrac34}{1+\dfrac{12}{5}\cdot\dfrac34} \\[9pt]
+&= \frac{\dfrac{48-15}{20}}{\dfrac{20+36}{20}} \\[9pt]
 &= \frac{33}{20}\times\frac{20}{56}=\frac{33}{56}
 \end{aligned}$$
 

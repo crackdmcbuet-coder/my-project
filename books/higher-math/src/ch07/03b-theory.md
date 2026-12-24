@@ -1,7 +1,7 @@
 ### ধারায় চলক থাকলে: সমষ্টি কখন থাকবে
 
 ::: concept $x$ বদলালে অনুপাত বদলায়
-$\dfrac{1}{2x+1}+\dfrac{1}{(2x+1)^2}+\dfrac{1}{(2x+1)^3}+\ldots$ আসলে একটি ধারা নয়, ধারার একটি পরিবার। $x=1$ বসালে $\dfrac13+\dfrac19+\dfrac1{27}+\ldots$ — পদগুলো দ্রুত ছোট হয়, সমষ্টি আছে। $x=-\dfrac14$ বসালে $2x+1=\dfrac12$, ধারাটি $2+4+8+\ldots$ — পদ বাড়তেই থাকে, সমষ্টি নেই। তাই প্রশ্ন ওঠে: $x$-এর ঠিক কোন কোন মানে সমষ্টি থাকবে? উত্তর দেয় একটিই শর্ত, $|r|<1$।
+$\dfrac{1}{2x+1}+\dfrac{1}{(2x+1)^2}+\dfrac{1}{(2x+1)^3}+\cdots$ আসলে একটি ধারা নয়, ধারার একটি পরিবার। $x=1$ বসালে $\dfrac13+\dfrac19+\dfrac1{27}+\cdots$ — পদগুলো দ্রুত ছোট হয়, সমষ্টি আছে। $x=-\dfrac14$ বসালে $2x+1=\dfrac12$, ধারাটি $2+4+8+\cdots$ — পদ বাড়তেই থাকে, সমষ্টি নেই। তাই প্রশ্ন ওঠে: $x$-এর ঠিক কোন কোন মানে সমষ্টি থাকবে? উত্তর দেয় একটিই শর্ত, $|r|<1$।
 :::
 
 ::: steps চলকযুক্ত গুণোত্তর ধারার সমষ্টি বের করার ধাপ
@@ -31,15 +31,15 @@ $$\left|\frac1t\right|<1 \iff |t|>1 \iff t<-1 \ \text{ অথবা }\ t>1$$
 <line x1="306.7" y1="62" x2="456" y2="62" pathLength="1" class="thick sC draw s3"/>
 <circle cx="173.3" cy="62" r="5" class="fillW s1"/><text x="173.3" y="86" class="num b s1" text-anchor="middle">−1</text>
 <circle cx="306.7" cy="62" r="5" class="fillW s1"/><text x="306.7" y="86" class="num b s1" text-anchor="middle">1</text>
-<text x="100.0" y="32" class="bn tC s2" text-anchor="middle">t &lt; −1</text>
-<text x="380.0" y="32" class="bn tC s3" text-anchor="middle">t &gt; 1</text>
+<text x="100.0" y="32" class="num tC s2" text-anchor="middle">t &lt; −1</text>
+<text x="380.0" y="32" class="num tC s3" text-anchor="middle">t &gt; 1</text>
 <text x="240.0" y="32" class="bn tB s1" text-anchor="middle">বাদ</text>
 <text x="474" y="67" class="lbl">t</text>
 </svg>
 :::
 
 ::: example উদাহরণ ৪
-$\dfrac{1}{2x+1}+\dfrac{1}{(2x+1)^2}+\dfrac{1}{(2x+1)^3}+\ldots$ একটি অনন্ত গুণোত্তর ধারা।
+$\dfrac{1}{2x+1}+\dfrac{1}{(2x+1)^2}+\dfrac{1}{(2x+1)^3}+\cdots$ একটি অনন্ত গুণোত্তর ধারা।
 
 (ক) $x=1$ হলে ধারাটির সাধারণ অনুপাত নির্ণয় করো।
 
@@ -48,14 +48,14 @@ $\dfrac{1}{2x+1}+\dfrac{1}{(2x+1)^2}+\dfrac{1}{(2x+1)^3}+\ldots$ একটি �
 (গ) $x$-এর উপর কী শর্ত আরোপ করলে ধারাটির অসীমতক সমষ্টি থাকবে? সেই সমষ্টি নির্ণয় করো।
 
 ::: sol
-**(ক)** $x=1$ হলে $2x+1=2\cdot1+1=3$। ধারাটি $\dfrac13+\dfrac1{3^2}+\dfrac1{3^3}+\ldots$
+**(ক)** $x=1$ হলে $2x+1=2\cdot1+1=3$। ধারাটি $\dfrac13+\dfrac1{3^2}+\dfrac1{3^3}+\cdots$
 $$r=\frac{\text{দ্বিতীয় পদ}}{\text{প্রথম পদ}}=\frac{1}{3^2}\div\frac13=\frac{1}{9}\times3=\frac13$$
 
-**(খ)** $x=\dfrac32$ হলে $2x+1=2\cdot\dfrac32+1=4$। ধারাটি $\dfrac14+\dfrac1{4^2}+\dfrac1{4^3}+\ldots$
+**(খ)** $x=\dfrac32$ হলে $2x+1=2\cdot\dfrac32+1=4$। ধারাটি $\dfrac14+\dfrac1{4^2}+\dfrac1{4^3}+\cdots$
 
 এখানে $a=\dfrac14$ এবং $r=\dfrac1{4^2}\div\dfrac14=\dfrac14<1$।
 
-$n$তম পদ $ar^{n-1}$, তাই
+$n$ তম পদ $ar^{n-1}$, তাই
 $$\text{পঞ্চম পদ}=ar^{5-1}=\frac14\cdot\left(\frac14\right)^4=\frac1{4^5}=\frac{1}{1024}$$
 
 $r<1$ বলে $S_n=\dfrac{a(1-r^n)}{1-r}$; এখানে $n=10$।
@@ -113,8 +113,8 @@ $$S_\infty=\frac{a}{1-r}=\frac{\dfrac{1}{2x+1}}{1-\dfrac{1}{2x+1}}=\frac{1}{(2x+
 <line x1="280.0" y1="62" x2="456" y2="62" pathLength="1" class="thick sC draw s3"/>
 <circle cx="200.0" cy="62" r="5" class="fillW s1"/><text x="200.0" y="86" class="num b s1" text-anchor="middle">−1</text>
 <circle cx="280.0" cy="62" r="5" class="fillW s1"/><text x="280.0" y="86" class="num b s1" text-anchor="middle">0</text>
-<text x="112.0" y="32" class="bn tC s2" text-anchor="middle">x &lt; −1</text>
-<text x="368.0" y="32" class="bn tC s3" text-anchor="middle">x &gt; 0</text>
+<text x="112.0" y="32" class="num tC s2" text-anchor="middle">x &lt; −1</text>
+<text x="368.0" y="32" class="num tC s3" text-anchor="middle">x &gt; 0</text>
 <text x="240.0" y="32" class="bn tB s1" text-anchor="middle">বাদ</text>
 <text x="474" y="67" class="lbl">x</text>
 </svg>
@@ -122,7 +122,7 @@ $$S_\infty=\frac{a}{1-r}=\frac{\dfrac{1}{2x+1}}{1-\dfrac{1}{2x+1}}=\frac{1}{(2x+
 
 **কৌশল দিয়ে মিলিয়ে দেখো:** $t=2x+1$ ধরলে $|t|>1$, অর্থাৎ $2x+1>1$ অথবা $2x+1<-1$; সরল করলে $x>0$ অথবা $x<-1$ — একই উত্তর।
 
-**সমষ্টি মিলিয়ে দেখো:** $x=1$ হলে ধারাটি $\dfrac13+\dfrac19+\ldots$, যার সমষ্টি $\dfrac{1/3}{1-1/3}=\dfrac12$; আর $\dfrac{1}{2x}=\dfrac12$ ✓। $x=-2$ হলে $a=r=-\dfrac13$, সমষ্টি $\dfrac{-1/3}{1+1/3}=-\dfrac14$; আর $\dfrac1{2x}=-\dfrac14$ ✓।
+**সমষ্টি মিলিয়ে দেখো:** $x=1$ হলে ধারাটি $\dfrac13+\dfrac19+\cdots$, যার সমষ্টি $\dfrac{1/3}{1-1/3}=\dfrac12$; আর $\dfrac{1}{2x}=\dfrac12$ ✓। $x=-2$ হলে $a=r=-\dfrac13$, সমষ্টি $\dfrac{-1/3}{1+1/3}=-\dfrac14$; আর $\dfrac1{2x}=-\dfrac14$ ✓।
 
 নিচের লেখচিত্রে অনুপাত $r=\dfrac{1}{2x+1}$ আঁকা আছে। সবুজ ফিতাটি হলো $-1<r<1$। বক্ররেখা যেখানে ফিতার ভেতরে, শুধু সেখানকার $x$-এর জন্যই সমষ্টি আছে।
 
@@ -163,17 +163,9 @@ $$S_\infty=\frac{a}{1-r}=\frac{\dfrac{1}{2x+1}}{1-\dfrac{1}{2x+1}}=\frac{1}{(2x+
 </svg>
 :::
 
-::: compare দুই ক্ষেত্রে কী বদলায়
-| | $2x+1>0$ | $2x+1<0$ |
-|---|---|---|
-| $\left\lvert\dfrac{1}{2x+1}\right\rvert$ | $\dfrac{1}{2x+1}$ | $-\dfrac{1}{2x+1}$ |
-| $2x+1$ দিয়ে গুণ করলে চিহ্ন | একই থাকে | উল্টে যায় |
-| প্রাপ্ত শর্ত | $x>0$ | $x<-1$ |
-:::
-
 ::: warn
 - $\dfrac{1}{2x+1}<1$ থেকে সরাসরি $1<2x+1$ লিখে থেমে গেলে $x<-1$ অংশটি হারিয়ে যায়। চলকযুক্ত রাশি দিয়ে গুণ করার আগে তার চিহ্ন ধরে নাও।
-- $-1\leq x\leq0$ হলে সমষ্টি নেই। $x=0$ হলে ধারাটি $1+1+1+\ldots$, $x=-1$ হলে $-1+1-1+\ldots$, আর $x=-\dfrac12$ হলে হর $0$ — ধারাটিই অর্থহীন।
+- $-1\leq x\leq0$ হলে সমষ্টি নেই। $x=0$ হলে ধারাটি $1+1+1+\cdots$, $x=-1$ হলে $-1+1-1+\cdots$, আর $x=-\dfrac12$ হলে হর $0$ — ধারাটিই অর্থহীন।
 - শুধু $S_\infty=\dfrac1{2x}$ লিখলে উত্তর অসম্পূর্ণ; শর্তটিও লিখতে হবে।
 - "$x<-1$ অথবা $x>0$"-কে $0<x<-1$ লেখা যায় না — এমন কোনো সংখ্যাই নেই।
 :::
@@ -185,9 +177,9 @@ $$S_\infty=\frac{a}{1-r}=\frac{\dfrac{1}{2x+1}}{1-\dfrac{1}{2x+1}}=\frac{1}{(2x+
 ::: example অতিরিক্ত উদাহরণ ২
 $x$-এর উপর কী শর্ত থাকলে নিচের ধারা দুটির অসীমতক সমষ্টি থাকবে? সমষ্টিও নির্ণয় করো।
 
-(ক) $\dfrac{1}{3x-2}+\dfrac{1}{(3x-2)^2}+\dfrac{1}{(3x-2)^3}+\ldots$
+(ক) $\dfrac{1}{3x-2}+\dfrac{1}{(3x-2)^2}+\dfrac{1}{(3x-2)^3}+\cdots$
 
-(খ) $1+\dfrac{x-1}{2}+\dfrac{(x-1)^2}{4}+\dfrac{(x-1)^3}{8}+\ldots$
+(খ) $1+\dfrac{x-1}{2}+\dfrac{(x-1)^2}{4}+\dfrac{(x-1)^3}{8}+\cdots$
 
 ::: sol
 **(ক)** $a=\dfrac{1}{3x-2}$, $r=\dfrac{1}{3x-2}$। শর্ত $\left|\dfrac{1}{3x-2}\right|<1$, অর্থাৎ $|3x-2|>1$।
@@ -225,22 +217,9 @@ $$S_\infty=\frac{1}{1-\dfrac{x-1}{2}}=\frac{2}{2-(x-1)}=\frac{2}{3-x}$$
 <line x1="140.0" y1="62" x2="340.0" y2="62" pathLength="1" class="thick sC draw s2"/>
 <circle cx="140.0" cy="62" r="5" class="fillW s1"/><text x="140.0" y="86" class="num b s1" text-anchor="middle">−1</text>
 <circle cx="340.0" cy="62" r="5" class="fillW s1"/><text x="340.0" y="86" class="num b s1" text-anchor="middle">3</text>
-<text x="240.0" y="32" class="bn tC s2" text-anchor="middle">−1 &lt; x &lt; 3</text>
+<text x="240.0" y="32" class="num tC s2" text-anchor="middle">−1 &lt; x &lt; 3</text>
 <text x="80.0" y="32" class="bn tB s1" text-anchor="middle">বাদ</text>
 <text x="400.0" y="32" class="bn tB s1" text-anchor="middle">বাদ</text>
 <text x="474" y="67" class="lbl">x</text>
 </svg>
 :::
-
-### সূত্রগুলো একবার ঝালিয়ে নাও
-
-অনুশীলনীতে যাওয়ার আগে দেখে নাও কোন প্রশ্নে কোন সূত্র লাগবে।
-
-| কী চাওয়া হয়েছে | সূত্র | শর্ত |
-|:---|---|---|
-| গুণোত্তর ধারার $n$তম পদ | $ar^{n-1}$ | $n\in\mathbb N$ |
-| প্রথম $n$ পদের সমষ্টি | $S_n=\dfrac{a(1-r^n)}{1-r}$ | $r\neq1$ ($r<1$ হলে সুবিধাজনক) |
-| প্রথম $n$ পদের সমষ্টি | $S_n=\dfrac{a(r^n-1)}{r-1}$ | $r\neq1$ ($r>1$ হলে সুবিধাজনক) |
-| অসীমতক সমষ্টি | $S_\infty=\dfrac{a}{1-r}$ | $\lvert r\rvert<1$ |
-| আবৃত্ত দশমিকের অনুপাত | $r=\dfrac{1}{10^k}$ | আবৃত্ত অংশে $k$টি অঙ্ক |
-| অনুপাত $\dfrac1t$ হলে সমষ্টির শর্ত | $\lvert t\rvert>1$ | $t\neq0$ |

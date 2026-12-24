@@ -4,8 +4,16 @@
 কাগজে $\angle AOB$ আঁকো। $O$ বিন্দু দিয়ে কাগজটি এমনভাবে ভাঁজ করো যেন $OA$ রশ্মি $OB$ রশ্মির উপর পড়ে। ভাঁজের দাগ বরাবর $OC$ আঁকো। চাঁদা দিয়ে $\angle AOC$ ও $\angle COB$ মেপে দেখো।
 
 ::: sol
+১. ধরি, $\angle AOB=70^\circ$ এঁকেছি।
+
+২. ভাঁজ করার পর $OA$ আর $OB$ মিলে গেছে। তাই ভাঁজের এক পাশের কোণটি অন্য পাশের কোণের উপর হুবহু বসেছে।
+
+৩. ভাঁজ খুলে দাগ বরাবর $OC$ আঁকি। চাঁদায় মেপে পাই $\angle AOC=35^\circ$ এবং $\angle COB=35^\circ$।
+
+৪. মিলিয়ে দেখি: $35^\circ+35^\circ=70^\circ=\angle AOB$।
+
 ::: fig চিত্র: কাগজ ভাঁজ করে $\angle AOB$ কে সমান দুই ভাগ করা (এখানে $\angle AOB=70^\circ$ ধরা হয়েছে)
-<svg viewBox="0 0 550 222" width="520" class="anim">
+<svg viewBox="0 30 550 186" width="520" class="anim">
 <path d="M 20 165 L 140 165 A 120 120 0 0 0 61 52.2 Z" class="fillA"/>
 <line x1="20" y1="165" x2="118.3" y2="96.2" class="dash aux"/>
 <text x="20" y="185" class="lbl" text-anchor="middle">O</text>
@@ -31,14 +39,6 @@
 </svg>
 :::
 
-১. ধরি, $\angle AOB=70^\circ$ এঁকেছি।
-
-২. ভাঁজ করার পর $OA$ আর $OB$ মিলে গেছে। তাই ভাঁজের এক পাশের কোণটি অন্য পাশের কোণের উপর হুবহু বসেছে।
-
-৩. ভাঁজ খুলে দাগ বরাবর $OC$ আঁকি। চাঁদায় মেপে পাই $\angle AOC=35^\circ$ এবং $\angle COB=35^\circ$।
-
-৪. মিলিয়ে দেখি: $35^\circ+35^\circ=70^\circ=\angle AOB$।
-
 **উত্তর:** $\angle AOC=\angle COB$। তুমি অন্য মাপের কোণ নিলেও দুই ভাগ সমানই হবে। $OC$ হলো $\angle AOB$ এর সমদ্বিখণ্ডক।
 :::
 :::
@@ -55,7 +55,7 @@ $$\angle AOC=\angle COB=\frac12\times\angle AOB$$
 **বিশেষ নির্বচন:** মনে করি, $\angle BAC$ একটি নির্দিষ্ট কোণ। একে সমান দুই ভাগ করতে হবে।
 
 ::: fig চিত্র: $\angle BAC$ এর সমদ্বিখণ্ডক $AD$
-<svg viewBox="0 0 320 235" width="330" class="anim">
+<svg viewBox="0 43 320 185" width="330" class="anim">
 <line x1="40" y1="205" x2="265" y2="205" class="arrow"/>
 <line x1="40" y1="205" x2="171.8" y2="48" class="arrow"/>
 <circle cx="40" cy="205" r="2.8" class="dot "/>
@@ -84,7 +84,7 @@ $$\angle AOC=\angle COB=\frac12\times\angle AOB$$
 **কেন ঠিক হলো?** $B, D$ এবং $C, D$ যোগ করলে একটি ঘুড়ির মতো ছবি হয়।
 
 ::: fig চিত্র: $AD$ বরাবর ভাঁজ করলে দুই পাশ মিলে যায়
-<svg viewBox="0 0 250 235" width="230">
+<svg viewBox="0 88 250 141" width="230">
 <polygon points="40,205 160,205 208.1,126.6" class="fillA nostroke"/>
 <polygon points="40,205 117.1,113.1 208.1,126.6" class="fillB nostroke"/>
 <line x1="40" y1="205" x2="160" y2="205"/>
@@ -118,7 +118,7 @@ $$\angle AOC=\angle COB=\frac12\times\angle AOB$$
 
 ::: sol
 ::: fig চিত্র: $B$ ও $C$ কেন্দ্র করে তিন রকম ব্যাসার্ধে চাপ
-<svg viewBox="0 0 560 222" width="520" class="anim">
+<svg viewBox="0 35 560 182" width="520" class="anim">
 <line x1="95" y1="170" x2="95" y2="60" class="dash aux"/>
 <path d="M 132.2 162.1 A 38 38 0 0 0 82 134.3" pathLength="1" class="draw arc sC s1"/>
 <path d="M 132.2 67.9 A 38 38 0 0 1 82 95.7" pathLength="1" class="draw arc sD s2"/>
@@ -168,11 +168,9 @@ $BC$ এর অর্ধেক মেপে বের করতে হয় ন
 (খ) $OC$ রেখা $\angle AOB$ এর সমদ্বিখণ্ডক এবং $\angle COB=28^\circ$। $\angle AOB$ কত?
 
 ::: sol
-**(ক)** সমদ্বিখণ্ডক কোণকে সমান দুই ভাগ করে।
-$$\angle BAD=\frac{130^\circ}{2}=65^\circ$$
+**(ক)** সমদ্বিখণ্ডক কোণকে সমান দুই ভাগ করে। তাই $\angle BAD=130^\circ\div 2=65^\circ$।
 
-**(খ)** $\angle AOC=\angle COB=28^\circ$। তাই
-$$\angle AOB=28^\circ+28^\circ=56^\circ$$
+**(খ)** $\angle AOC=\angle COB=28^\circ$। তাই $\angle AOB=28^\circ+28^\circ=56^\circ$।
 
 **উত্তর:** (ক) $65^\circ$; (খ) $56^\circ$
 :::
@@ -187,7 +185,7 @@ $60^\circ$, $120^\circ$, $30^\circ$, $45^\circ$ — এমন কিছু ক�
 :::
 
 ::: fig চিত্র: রুলার-কম্পাসে $\angle BOA=60^\circ$
-<svg viewBox="0 0 300 225" width="320" class="anim">
+<svg viewBox="0 24 300 190" width="285" class="anim">
 <line x1="15" y1="190" x2="270" y2="190" class="arrow2 s1"/>
 <circle cx="60" cy="190" r="2.8" class="dot s1"/>
 <text x="46" y="209" class="lbl s1" text-anchor="middle">O</text>
@@ -212,7 +210,7 @@ $60^\circ$, $120^\circ$, $30^\circ$, $45^\circ$ — এমন কিছু ক�
 
 ::: concept কোণটি ঠিক $60^\circ$ হলো কেন?
 ::: fig চিত্র: তিন বাহুই সমান, তাই তিন কোণও সমান
-<svg viewBox="0 0 250 225" width="215">
+<svg viewBox="0 53 250 161" width="185">
 <polygon points="60,190 190,190 125,77.4" class="fillC"/>
 <line x1="125" y1="196" x2="125" y2="184" class="thin"/>
 <line x1="162.7" y1="130.7" x2="152.3" y2="136.7" class="thin"/>
@@ -239,15 +237,6 @@ $$\angle BOA=180^\circ\div3=60^\circ$$
 দ্বিতীয় চাপ আঁকার আগে কম্পাসের ফাঁক একটুও বদলালে ত্রিভুজটি আর সমবাহু থাকে না, কোণটিও $60^\circ$ হয় না। কম্পাসের স্ক্রু শক্ত করে নাও।
 :::
 
-::: tree কোন কোণ কোথা থেকে আসে
-- **চাঁদা ছাড়া কোণ**
-  - **$60^\circ$** — সম্পাদ্য ৯
-    - **$30^\circ$** — $60^\circ$ এর অর্ধেক
-    - **$120^\circ$** — পরপর দুটি $60^\circ$
-  - **$90^\circ$** — রেখার উপর লম্ব (সম্পাদ্য ৪)
-    - **$45^\circ$** — $90^\circ$ এর অর্ধেক
-:::
-
 ::: task কাজ ১ (পাঠ্যবই পৃষ্ঠা ১৩৪, দ্বিতীয় বক্স)
 চাঁদা ব্যবহার না করে আঁকো: $45^\circ$, $30^\circ$, $120^\circ$।
 
@@ -265,7 +254,7 @@ $$\angle BOA=180^\circ\div3=60^\circ$$
 ৫. $O, D$ যোগ করি। $OD$ হলো $\angle AOQ$ এর সমদ্বিখণ্ডক, তাই $\angle AOD=90^\circ\div2=45^\circ$।
 
 ::: fig চিত্র: আগে $90^\circ$, তারপর তার অর্ধেক $45^\circ$
-<svg viewBox="0 0 310 235" width="320" class="anim">
+<svg viewBox="0 51 310 177" width="320" class="anim">
 <line x1="25" y1="205" x2="290" y2="205" class="arrow2"/>
 <circle cx="150" cy="205" r="2.8" class="dot "/>
 <text x="150" y="225" class="lbl" text-anchor="middle">O</text>
@@ -294,7 +283,7 @@ $$\angle BOA=180^\circ\div3=60^\circ$$
 #### $30^\circ$ কোণ: $60^\circ$ কে সমদ্বিখণ্ডিত করি
 
 ::: fig চিত্র: আগে $60^\circ$, তারপর তার অর্ধেক $30^\circ$
-<svg viewBox="0 0 310 225" width="320" class="anim">
+<svg viewBox="0 42 310 171" width="320" class="anim">
 <line x1="20" y1="190" x2="290" y2="190" class="arrow2"/>
 <circle cx="50" cy="190" r="2.8" class="dot "/>
 <text x="50" y="210" class="lbl" text-anchor="middle">O</text>
@@ -324,7 +313,7 @@ $$\angle BOA=180^\circ\div3=60^\circ$$
 #### $120^\circ$ কোণ: পরপর দুবার $60^\circ$
 
 ::: fig চিত্র: পরপর দুটি $60^\circ$ মিলে $\angle AOC=120^\circ$
-<svg viewBox="0 0 315 205" width="320" class="anim">
+<svg viewBox="0 35 315 163" width="320" class="anim">
 <line x1="20" y1="175" x2="295" y2="175" class="arrow2"/>
 <circle cx="150" cy="175" r="2.8" class="dot "/>
 <text x="150" y="195" class="lbl" text-anchor="middle">O</text>
@@ -368,4 +357,13 @@ $$\angle BOA=180^\circ\div3=60^\circ$$
 
 **$150^\circ$:** $180^\circ-30^\circ=150^\circ$। একটি সরলরেখার উপর $O$ বিন্দুতে $30^\circ$ আঁকলে রেখার অন্য পাশের সন্নিহিত কোণটিই $150^\circ$।
 :::
+:::
+
+::: tree কোন কোণ কোথা থেকে আসে
+- **চাঁদা ছাড়া কোণ**
+  - **$60^\circ$** — সম্পাদ্য ৯
+    - **$30^\circ$** — $60^\circ$ এর অর্ধেক
+    - **$120^\circ$** — পরপর দুটি $60^\circ$
+  - **$90^\circ$** — রেখার উপর লম্ব (সম্পাদ্য ৪)
+    - **$45^\circ$** — $90^\circ$ এর অর্ধেক
 :::

@@ -299,12 +299,12 @@ $$\text{স্থিতিস্থাপক গুণাঙ্ক} = \frac{\tex
 <text x="60" y="264" class="num" text-anchor="end">0</text>
 <line x1="70" y1="250" x2="230" y2="110" pathLength="1" class="draw s1 thick sA"/>
 <g class="s2">
-<text x="128" y="236" class="bn small" text-anchor="start">হুকের সূত্র খাটে</text>
+<text x="96" y="238" class="bn small" text-anchor="start">হুকের সূত্র খাটে</text>
 </g>
 <g class="s3">
 <circle cx="230" cy="110" r="4.5" class="fillRed"/>
 <text x="78" y="88" class="bn small b" text-anchor="start">স্থিতিস্থাপক সীমা</text>
-<line x1="142" y1="86" x2="226" y2="108" class="lead"/>
+<line x1="172" y1="92" x2="226" y2="108" class="lead"/>
 </g>
 <path d="M230 110 C262 82 320 62 420 56" pathLength="1" class="draw s4 thick sB"/>
 <g class="s5">

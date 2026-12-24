@@ -132,8 +132,8 @@ $$1 \text{ রেডিয়ান} = \frac{2}{\pi} \text{ সমকোণ}$$
 ধরো, $\angle MON$-এর বৃত্তীয় পরিমাপ বের করতে হবে। $O$ কে কেন্দ্র করে $OA=r$ ব্যাসার্ধের বৃত্ত আঁকি; বৃত্তটি $OM$ ও $ON$ কে যথাক্রমে $A$ ও $B$ বিন্দুতে ছেদ করে। ধরি, চাপ $AB=s$। এবার বৃত্ত বরাবর $r$-এর সমান চাপ $AP$ নিই। তাহলে $\angle AOP=1$ রেডিয়ান, আর প্রতিজ্ঞা ২ অনুসারে
 
 $$\begin{aligned}
-\frac{\angle MON}{\angle AOP} &= \frac{\text{চাপ } AB}{\text{চাপ } AP} = \frac{s}{r} \\
-\therefore \angle MON &= \frac{s}{r}\times\angle AOP \\
+\frac{\angle MON}{\angle AOP} &= \frac{\text{চাপ } AB}{\text{চাপ } AP} = \frac{s}{r} \\[9pt]
+\therefore \angle MON &= \frac{s}{r}\times\angle AOP \\[9pt]
 &= \frac{s}{r}\times 1 \text{ রেডিয়ান} = \frac{s}{r} \text{ রেডিয়ান}
 \end{aligned}$$
 
@@ -163,13 +163,13 @@ $r$ ব্যাসার্ধের বৃত্তে $s$ দৈর্ঘ্�
 $$s=r\theta$$
 :::
 
-::: fig চিত্র: চাপ $AB=s$, চাপ $PB=r$, $\angle AOB=\theta^c$, $\angle POB=1^c$
+::: fig চিত্র: চাপ $AB=s$, $\angle AOB=\theta^c$, $\angle POB=1^c$; বাইরের তিরচিহ্ন শুধু দেখায়, বৃত্তের $B$ থেকে $P$ পর্যন্ত চাপটির দৈর্ঘ্য $r$
 <svg viewBox="0 0 350 250" width="315" class="anim">
 <circle cx="165" cy="130" r="95"/>
 <circle cx="165" cy="130" r="2.5" class="dot"/>
 <text x="152" y="136" class="lbl" text-anchor="middle">O</text>
 <line x1="165" y1="130" x2="260" y2="130" pathLength="1" class="draw s1"/>
-<text x="274" y="135" class="lbl s1" text-anchor="middle">B</text>
+<text x="270" y="149" class="lbl s1" text-anchor="middle">B</text>
 <text x="215" y="148" class="lbl s1" text-anchor="middle">r</text>
 <line x1="165" y1="130" x2="239.9" y2="71.5" pathLength="1" class="aux draw s2"/>
 <text x="251.7" y="67.3" class="lbl s2" text-anchor="middle">A</text>
@@ -178,8 +178,11 @@ $$s=r\theta$$
 <path d="M 199 130 A 34 34 0 0 0 191.8 109.1" pathLength="1" class="aux draw s2"/>
 <text x="210.7" y="120.2" class="lbl s2" text-anchor="middle">θ</text>
 <line x1="165" y1="130" x2="216.3" y2="50.1" pathLength="1" class="hl draw s3"/>
-<text x="220" y="38.6" class="lbl s3" text-anchor="middle">P</text>
-<path d="M 293 130 A 128 128 0 0 0 234.2 22.3" pathLength="1" class="arc draw s4"/>
+<path d="M 239.9 71.5 A 95 95 0 0 0 216.3 50.1" pathLength="1" class="hl thick draw s3"/>
+<text x="207" y="35" class="lbl s3" text-anchor="middle">P</text>
+<line x1="264" y1="130" x2="299" y2="130" class="thin dash s4"/>
+<line x1="218.5" y1="46.7" x2="237.4" y2="17.2" class="thin dash s4"/>
+<path d="M 293 130 A 128 128 0 0 0 234.2 22.3" class="arc arrow2 s4"/>
 <text x="289.5" y="68.8" class="lbl tB s4" text-anchor="middle">r</text>
 <text x="56" y="135" class="lbl" text-anchor="middle">C</text>
 </svg>
@@ -238,8 +241,8 @@ $s=r\theta$ সূত্রে $\theta$ অবশ্যই **রেডিয়�
 প্রতিজ্ঞা ৩ থেকেই সম্পর্কটি বেরিয়ে আসে:
 
 $$\begin{aligned}
-1^c &= \frac{2}{\pi} \text{ সমকোণ} \\
-\therefore 1 \text{ সমকোণ} &= \left(\frac{\pi}{2}\right)^c \\
+1^c &= \frac{2}{\pi} \text{ সমকোণ} \\[9pt]
+\therefore 1 \text{ সমকোণ} &= \left(\frac{\pi}{2}\right)^c \\[9pt]
 \text{বা, } 90^\circ &= \left(\frac{\pi}{2}\right)^c
 \end{aligned}$$
 
@@ -354,7 +357,7 @@ $$1^c=\left(\frac{180}{\pi}\right)^\circ=57.29578^\circ=57^\circ17'44.81'' \text
 দ্বিতীয় মানটি ভেঙে দেখি ($\pi=3.14159265\ldots$ ধরে):
 
 $$\begin{aligned}
-\frac{180}{\pi} &= 57.2957795\ldots \\
+\frac{180}{\pi} &= 57.2957795\ldots \\[6pt]
 0.2957795\times 60' &\approx 17.74677' \\
 0.74677\times 60'' &\approx 44.81''
 \end{aligned}$$
@@ -366,7 +369,7 @@ $$\begin{aligned}
 ::: compare দুই পদ্ধতি পাশাপাশি
 | বৈশিষ্ট্য | ষাটমূলক পদ্ধতি | বৃত্তীয় পদ্ধতি |
 |---|---|---|
-| মূল একক | ডিগ্রি ($1$ সমকোণের $90$ ভাগের $1$ ভাগ) | রেডিয়ান (ব্যাসার্ধ-সমান চাপের কোণ) |
+| মূল একক | সমকোণ; তার $90$ ভাগের $1$ ভাগ $=1$ ডিগ্রি | রেডিয়ান (ব্যাসার্ধ-সমান চাপের কোণ) |
 | চিহ্ন | $^\circ,\ ',\ ''$ | $c$, সাধারণত উহ্য |
 | এক সমকোণ | $90^\circ$ | $\dfrac{\pi}{2}$ |
 | এক পূর্ণ পাক | $360^\circ$ | $2\pi$ |

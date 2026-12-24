@@ -5,7 +5,7 @@
 ### কোণ ও বিপরীত বাহুর নাম (পাঠ্যবই ৯.৫)
 
 ::: concept সামনের বাহুই বিপরীত বাহু
-একটি কোণের শীর্ষে দাঁড়িয়ে ত্রিভুজের ভেতরের দিকে তাকাও। ঠিক সামনে যে বাহুটি দেখবে, সেটিই ওই কোণের **বিপরীত বাহু**। সহজে চেনার উপায়: বিপরীত বাহুর নামে কোণের শীর্ষের অক্ষরটি থাকে না। যেমন $\angle A$-এর বিপরীত বাহু $BC$; এই নামে $A$ নেই।
+একটি কোণের শীর্ষে দাঁড়িয়ে ত্রিভুজের ভিতরের দিকে তাকাও। ঠিক সামনে যে বাহুটি দেখবে, সেটিই ঐ কোণের **বিপরীত বাহু**। সহজে চেনার উপায়: বিপরীত বাহুর নামে কোণের শীর্ষের অক্ষরটি থাকে না। যেমন $\angle A$-এর বিপরীত বাহু $BC$; এই নামে $A$ নেই।
 :::
 
 ::: fig চিত্র: একই রঙের কোণ ও বাহু পরস্পরের বিপরীত
@@ -92,7 +92,7 @@ $$\triangle ABC\text{-এ } AB=AC \ \Rightarrow\ \angle ABC=\angle ACB$$
 
 এখানে আমরা মেপে দেখলাম; যুক্তি দিয়ে প্রমাণ আছে পরের অধ্যায়ে। তবে এই অধ্যায়ের প্রমাণগুলোতে বৈশিষ্ট্যটি ব্যবহার করা যাবে। কারণ হিসেবে লিখবে: "সমদ্বিবাহু ত্রিভুজের ভূমি সংলগ্ন কোণদ্বয় সমান"।
 
-::: example নিজস্ব উদাহরণ ১
+::: example উদাহরণ ৯ — সমদ্বিবাহু ত্রিভুজের কোণ
 $\triangle PQR$-এ $PQ=PR$ এবং $\angle PQR=70^\circ$। বাকি দুটি কোণ নির্ণয় করো।
 
 ::: sol
@@ -115,7 +115,7 @@ $$\begin{aligned}
 ### বাহু অসমান হলে কোণ কেমন হয়
 
 ::: concept কাঁচির মুখ
-কাঁচি অল্প খুললে মুখের দুই আগার দূরত্ব কম, বেশি খুললে দূরত্ব বেশি। ত্রিভুজের কোণও যেন কাঁচির মুখ, আর তার বিপরীত বাহু হলো দুই আগার দূরত্ব। এ থেকে অনুমান করা যায়, বড় কোণের সামনে বড় বাহু থাকে। একই ত্রিভুজের ভেতরেও কথাটি সত্য কি না, এবার মেপে দেখব, তারপর প্রমাণ করব।
+কাঁচি অল্প খুললে মুখের দুই আগার দূরত্ব কম, বেশি খুললে দূরত্ব বেশি। ত্রিভুজের কোণও যেন কাঁচির মুখ, আর তার বিপরীত বাহু হলো দুই আগার দূরত্ব। এ থেকে অনুমান করা যায়, বড় কোণের সামনে বড় বাহু থাকে। একই ত্রিভুজের ভিতরেও কথাটি সত্য কি না, এবার মেপে দেখব, তারপর প্রমাণ করব।
 :::
 
 ::: fig চিত্র: দুই বাহু একই রেখে মাঝের কোণ বড় করলে সামনের বাহু (কমলা) বড় হয়
@@ -151,11 +151,11 @@ $$\begin{aligned}
 <text x="12.3" y="157" class="lbl" text-anchor="middle">A</text>
 <text x="155.6" y="117.1" class="num small" text-anchor="middle">4</text>
 <path d="M 38 150 A 14 14 0 0 0 35.3 141.7" class="thin"/>
-<text x="54.4" y="144.5" class="num small" text-anchor="middle">36°</text>
+<text x="56.3" y="143.9" class="num small" text-anchor="middle">36°</text>
 <text x="215.8" y="156.7" class="lbl" text-anchor="middle">C</text>
 <text x="53.1" y="118.2" class="num small" text-anchor="middle">3</text>
 <path d="M 190 150 A 14 14 0 0 1 191.5 143.8" class="thin"/>
-<text x="172.8" y="147.2" class="num small" text-anchor="middle">26°</text>
+<text x="161.2" y="144.5" class="num small" text-anchor="middle">26°</text>
 <text x="92.8" y="89.8" class="lbl" text-anchor="middle">B</text>
 <text x="114" y="166.5" class="num small" text-anchor="middle">6</text>
 <path d="M 85.2 105 A 14 14 0 0 0 109 102.9" class="arc"/>
@@ -166,11 +166,11 @@ $$\begin{aligned}
 <text x="236.7" y="158.5" class="lbl" text-anchor="middle">A</text>
 <text x="357.2" y="108.9" class="num small" text-anchor="middle">4</text>
 <path d="M 262 150 A 14 14 0 0 0 256.4 138.8" class="thin"/>
-<text x="276.6" y="140.2" class="num small" text-anchor="middle">53°</text>
+<text x="278.4" y="139.3" class="num small" text-anchor="middle">53°</text>
 <text x="409.5" y="157.9" class="lbl" text-anchor="middle">C</text>
 <text x="265.4" y="111.3" class="num small" text-anchor="middle">3</text>
 <path d="M 384 150 A 14 14 0 0 1 386.8 141.6" class="thin"/>
-<text x="367.6" y="144.4" class="num small" text-anchor="middle">37°</text>
+<text x="365.7" y="143.7" class="num small" text-anchor="middle">37°</text>
 <text x="298.6" y="71" class="lbl" text-anchor="middle">B</text>
 <text x="323" y="166.5" class="num small" text-anchor="middle">5</text>
 <path d="M 293.6 89.2 A 14 14 0 0 0 313.2 86.4" class="arc"/>
@@ -181,11 +181,11 @@ $$\begin{aligned}
 <text x="435" y="159.4" class="lbl" text-anchor="middle">B</text>
 <text x="590.6" y="87.3" class="num small" text-anchor="middle">5</text>
 <path d="M 460 150 A 14 14 0 0 0 454.4 138.8" class="thin"/>
-<text x="474.6" y="140.2" class="num small" text-anchor="middle">53°</text>
+<text x="476.4" y="139.3" class="num small" text-anchor="middle">53°</text>
 <text x="637" y="159.4" class="lbl" text-anchor="middle">C</text>
 <text x="481.4" y="87.3" class="num small" text-anchor="middle">5</text>
 <path d="M 612 150 A 14 14 0 0 1 617.6 138.8" class="thin"/>
-<text x="597.4" y="140.2" class="num small" text-anchor="middle">53°</text>
+<text x="595.6" y="139.3" class="num small" text-anchor="middle">53°</text>
 <text x="536" y="22.5" class="lbl" text-anchor="middle">A</text>
 <text x="536" y="166.5" class="num small" text-anchor="middle">6</text>
 <path d="M 527.6 41.2 A 14 14 0 0 0 544.4 41.2" class="arc"/>
@@ -226,7 +226,7 @@ $$\begin{aligned}
 
 **প্রমাণের বুদ্ধি:** সমান বাহু পেলে সমান কোণ পাওয়া যায়, এটুকু আমরা জানি। তাই বড় বাহু $AC$ থেকে ছোট বাহু $AB$-এর সমান অংশ কেটে নিয়ে একটি সমদ্বিবাহু ত্রিভুজ বানাব।
 
-::: fig চিত্র: উপপাদ্য ২, $AD=AB$; কমলা কোণ দুটি সমান
+::: fig চিত্র: উপপাদ্য ২, $AD=AB$; কমলা কোণ দুটি সমান, বেগুনি কোণ $\angle ABC$, সবুজ কোণ $\angle ACB$
 <svg viewBox="0 0 340 220" width="320" class="anim">
 <polygon points="80,30 55,190 300,190" class="fillA"/>
 <text x="78" y="20.5" class="lbl" text-anchor="middle">A</text>
@@ -246,7 +246,7 @@ $$\begin{aligned}
 
 **বিশেষ নির্বচন:** মনে করি, $\triangle ABC$-এ $AC>AB$। প্রমাণ করতে হবে যে, $\angle ABC>\angle ACB$।
 
-**অঙ্কন:** $AC$ থেকে $AB$-এর সমান করে $AD$ অংশ কেটে নিই। $B$, $D$ যোগ করি। ($AC>AB$ বলে $D$ বিন্দুটি $A$ ও $C$-এর মাঝখানে পড়ে।)
+**অঙ্কন:** $AC$ থেকে $AB$-এর সমান করে $AD$ অংশ কেটে নিই। $B$, $D$ যোগ করি। ($AC>AB$ বলে $D$ বিন্দুটি $AC$ বাহুর ভিতরেই থাকে।)
 
 **প্রমাণ:**
 
@@ -258,10 +258,10 @@ $$\begin{aligned}
 
 ::: tip প্রমাণটি এক লাইনে মনে রাখো
 $$\angle ABC>\angle ABD=\angle ADB>\angle ACB$$
-প্রথম ধাপে পুরো কোণ ও তার অংশ, মাঝে সমদ্বিবাহু ত্রিভুজ, শেষে বহিঃস্থ কোণ।
+বাঁ দিক থেকে পড়ো: শুরুতে পুরো কোণ ও তার অংশ, মাঝে সমদ্বিবাহু ত্রিভুজ, শেষে বহিঃস্থ কোণ।
 :::
 
-::: example নিজস্ব উদাহরণ ২: বাহু থেকে কোণের ক্রম
+::: example উদাহরণ ১০ — বাহু থেকে কোণের ক্রম
 $\triangle ABC$-এ $AB=7$ সেমি, $BC=9$ সেমি ও $CA=5$ সেমি। কোণগুলোকে বড় থেকে ছোট ক্রমে সাজাও।
 
 ::: sol
@@ -327,7 +327,7 @@ $\triangle ABC$-এ $AB=7$ সেমি, $BC=9$ সেমি ও $CA=5$ সে�
 | কখন ব্যবহার করবে | কোণ তুলনা করতে হলে | বাহু তুলনা করতে হলে |
 :::
 
-::: example নিজস্ব উদাহরণ ৩: কোণ থেকে বাহুর ক্রম
+::: example উদাহরণ ১১ — কোণ থেকে বাহুর ক্রম
 $\triangle ABC$-এ $\angle A=50^\circ$ ও $\angle B=70^\circ$। কোন বাহু সবচেয়ে বড় আর কোনটি সবচেয়ে ছোট?
 
 ::: sol
@@ -345,5 +345,5 @@ $$\angle C=180^\circ-(50^\circ+70^\circ)=60^\circ$$
 
 ::: warn দুটি প্রচলিত ভুল
 - বাহুর **পাশের** কোণ নয়, **বিপরীত** কোণ তুলনা করবে। $AB$-এর জন্য $\angle A$ বা $\angle B$ নয়, $\angle C$।
-- বাহু দ্বিগুণ হলেই কোণ দ্বিগুণ হয় না। ওপরের (i) নম্বর ত্রিভুজে $CA=6$ সেমি, $AB=3$ সেমির দ্বিগুণ; কিন্তু কোণ $117^\circ$ ও $26^\circ$, দ্বিগুণের অনেক বেশি। উপপাদ্য দুটি শুধু কোনটি বড় তা বলে, কত গুণ তা বলে না।
+- বাহু দ্বিগুণ হলেই কোণ দ্বিগুণ হয় না। উপরের (i) নম্বর ত্রিভুজে $CA=6$ সেমি, $AB=3$ সেমির দ্বিগুণ; কিন্তু কোণ $117^\circ$ ও $26^\circ$, দ্বিগুণের অনেক বেশি। উপপাদ্য দুটি শুধু কোনটি বড় তা বলে, কত গুণ তা বলে না।
 :::

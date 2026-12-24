@@ -9,7 +9,7 @@
 :::
 
 ::: fig চিত্র: বইয়ের ধার, পরস্পর লম্ব দুটি রেখা এবং লম্ব নয় এমন দুটি রেখা
-<svg viewBox="0 0 540 210" width="520">
+<svg viewBox="0 22 540 181" width="520">
 <polygon points="20,40 120,40 120,150 20,150" class="fillA"/>
 <line x1="30" y1="40" x2="30" y2="150" class="thin"/>
 <path d="M109 150 v-11 h11" class="thin hl"/>
@@ -67,7 +67,7 @@ $$\begin{aligned}
 
 ::: sol
 ::: fig চিত্র: দুবার ভাঁজ করলে ভাঁজের দাগ দুটি পরস্পর লম্ব হয়
-<svg viewBox="0 0 550 155" width="520" class="anim">
+<svg viewBox="0 24 550 126" width="520" class="anim">
 <polygon points="20,30 130,30 130,120 20,120" class="fillA"/>
 <text x="75" y="145" class="bn" text-anchor="middle">১. কাগজ</text>
 <polygon points="190,30 245,30 245,120 190,120" class="fillB s1"/>
@@ -123,7 +123,7 @@ $$\begin{aligned}
 ত্রিকোণীর (সেটস্কোয়ার) একটি কোণ সবসময় $90^\circ$। সেই কোনাটি $P$-তে বসাতে পারলেই কাজ প্রায় শেষ।
 
 ::: fig চিত্র: ত্রিকোণী ও রুলার দিয়ে $P$ বিন্দুতে লম্ব
-<svg viewBox="0 0 490 290" width="480" class="anim">
+<svg viewBox="0 17 490 267" width="480" class="anim">
 <line x1="15" y1="85" x2="225" y2="85" class="arrow2"/>
 <circle cx="165" cy="85" r="2.8" class="dot"/>
 <text x="30" y="77" class="lbl" text-anchor="middle">A</text>
@@ -194,7 +194,7 @@ $$\begin{aligned}
 3. $PQ$ কোন দাগ দিয়ে গেছে পড়ি। প্রয়োজনে $PQ$ একটু লম্বা করে নিই।
 
 ::: fig চিত্র: চাঁদার $90$ দাগ বরাবর $PQ$ গেছে
-<svg viewBox="0 0 340 185" width="320" class="anim">
+<svg viewBox="0 11 340 163" width="320" class="anim">
 <path d="M 65 150 A 105 105 0 0 1 275 150 Z" class="fillA"/>
 <line x1="275" y1="150" x2="264" y2="150" class="thin"/>
 <line x1="273.4" y1="131.8" x2="267.5" y2="132.8" class="thin"/>

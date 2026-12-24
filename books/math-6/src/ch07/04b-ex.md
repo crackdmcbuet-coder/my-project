@@ -5,7 +5,7 @@ $AB$ সরলরেখার $C$ বিন্দুতে $CD$ লম্ব আ
 একই কাজ দুবার করতে হবে (সম্পাদ্য ৪, পদ্ধতি ২): প্রথমে $AB$ রেখার $C$ বিন্দুতে, পরে $CD$ রেখার $E$ বিন্দুতে।
 
 ::: fig চিত্র: $C$ বিন্দুতে $CD\perp AB$ এবং $E$ বিন্দুতে $EF\perp CD$
-<svg viewBox="0 0 400 390" width="370" class="anim">
+<svg viewBox="0 115 400 253" width="370" class="anim">
 <line x1="30" y1="340" x2="360" y2="340" class="arrow2 s1"/>
 <circle cx="180" cy="340" r="2.6" class="dot s1"/>
 <text x="34" y="364" class="lbl s1" text-anchor="middle">A</text>
@@ -68,7 +68,7 @@ $AB$ সরলরেখার $C$ বিন্দুতে $CD$ লম্ব আ
 **বুদ্ধিটা কী:** $45^\circ$ হলো $90^\circ$ এর অর্ধেক। তাই আগে লম্ব এঁকে $90^\circ$ বানাব, তারপর কোণটিকে সমদ্বিখণ্ডিত করব।
 
 ::: fig চিত্র: আগে $90^\circ$, তারপর তার অর্ধেক $45^\circ$
-<svg viewBox="0 0 400 290" width="370" class="anim">
+<svg viewBox="0 45 400 223" width="370" class="anim">
 <line x1="40" y1="240" x2="370" y2="240" class="arrow2 s1"/>
 <circle cx="180" cy="240" r="2.6" class="dot s1"/>
 <text x="180" y="264" class="lbl s1" text-anchor="middle">O</text>
@@ -124,7 +124,7 @@ $ABC$ ত্রিভুজের তিনটি কোণের সমদ্�
 কোণের সমদ্বিখণ্ডন (সম্পাদ্য ৮) তিনবার করতে হবে, প্রতিটি কোণে একবার।
 
 ::: fig চিত্র: $\triangle ABC$ এর তিন কোণের সমদ্বিখণ্ডক $O$ বিন্দুতে মেলে
-<svg viewBox="0 0 440 370" width="410" class="anim">
+<svg viewBox="0 10 440 339" width="410" class="anim">
 <polygon points="170,35 45,325 400,325" class="fillA"/>
 <text x="170" y="24" class="lbl s1" text-anchor="middle">A</text>
 <text x="30" y="335" class="lbl s1" text-anchor="middle">B</text>
@@ -180,7 +180,7 @@ $ABC$ ত্রিভুজের তিনটি কোণের সমদ্�
 পাশের চিত্রে (এখানে নিচে),
 
 ::: fig চিত্র: $E, C, A$ এক সরলরেখায়; $D, C, B$ এক সরলরেখায়; $A, B, F$ এক সরলরেখায়
-<svg viewBox="0 0 430 280" width="350">
+<svg viewBox="0 0 430 266" width="350">
 <line x1="40" y1="240" x2="405" y2="240"/>
 <line x1="310" y1="240" x2="129.6" y2="25"/>
 <line x1="150" y1="240" x2="190.8" y2="8.6"/>
@@ -207,7 +207,7 @@ $ABC$ ত্রিভুজের তিনটি কোণের সমদ্�
 চিত্র থেকে পাই, $\angle DCE=50^\circ$ এবং $\angle ABC=50^\circ$। (পাঠ্যবইয়ের ছবিতে কোণ দুটি মাপমতো আঁকা নেই; এখানে মাপ ঠিক রেখে আঁকা হয়েছে।)
 
 ::: fig চিত্র: $\angle CBF$, $\angle ACB$ ও $\angle ECB$ চেনা
-<svg viewBox="0 0 430 280" width="350" class="anim">
+<svg viewBox="0 0 430 266" width="350" class="anim">
 <line x1="40" y1="240" x2="405" y2="240"/>
 <line x1="310" y1="240" x2="129.6" y2="25"/>
 <line x1="150" y1="240" x2="190.8" y2="8.6"/>

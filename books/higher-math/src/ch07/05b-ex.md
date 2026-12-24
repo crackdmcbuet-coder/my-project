@@ -17,6 +17,14 @@
 
 **(ক)** ধরি, বর্গক্ষেত্র $ABCD$-এর কেন্দ্র $O$ এবং $AB=1$ কিমি। কেন্দ্রের দিকে মুখ করে দাঁড়ালে $A$-এর ডানে $B$, $B$-এর ডানে $C$, $C$-এর ডানে $D$, $D$-এর ডানে $A$।
 
+**প্রথম দৌড়ের পর:** কুকুরগুলো $AB, BC, CD, DA$ বাহুর মধ্যবিন্দু $P, Q, R, S$-এ পৌঁছায়। প্রত্যেকে দৌড়ায় $\dfrac12$ কিমি।
+
+সমকোণী $\triangle PBQ$-এ $PB=BQ=\dfrac12$, তাই পিথাগোরাসের উপপাদ্য অনুসারে
+
+$$PQ=\sqrt{\left(\frac12\right)^2+\left(\frac12\right)^2}=\sqrt{\frac12}=\frac{1}{\sqrt2}$$
+
+একইভাবে $QR=RS=SP=\dfrac{1}{\sqrt2}$। আবার $\angle BPQ=\angle APS=45^\circ$, তাই $\angle SPQ=180^\circ-45^\circ-45^\circ=90^\circ$; অন্য কোণগুলোও এভাবে $90^\circ$। $\therefore PQRS$ একটি বর্গ, যার বাহু আগের বাহুর $\dfrac{1}{\sqrt2}$ গুণ।
+
 ::: fig চিত্র: প্রতি ধাপে নতুন ছোট বর্গ; কমলা রেখা $A$ কোণার কুকুরের পথ
 <svg viewBox="0 0 340 300" width="340" class="anim">
 <polygon points="50,30 50,270 290,270 290,30" class="fillA"/>
@@ -47,14 +55,6 @@
 </svg>
 :::
 
-**প্রথম দৌড়ের পর:** কুকুরগুলো $AB, BC, CD, DA$ বাহুর মধ্যবিন্দু $P, Q, R, S$-এ পৌঁছায়। প্রত্যেকে দৌড়ায় $\dfrac12$ কিমি।
-
-সমকোণী $\triangle PBQ$-এ $PB=BQ=\dfrac12$, তাই পিথাগোরাসের উপপাদ্য অনুসারে
-
-$$PQ=\sqrt{\left(\frac12\right)^2+\left(\frac12\right)^2}=\sqrt{\frac12}=\frac{1}{\sqrt2}$$
-
-একইভাবে $QR=RS=SP=\dfrac{1}{\sqrt2}$। আবার $\angle BPQ=\angle APS=45^\circ$, তাই $\angle SPQ=180^\circ-45^\circ-45^\circ=90^\circ$; অন্য কোণগুলোও এভাবে $90^\circ$। $\therefore PQRS$ একটি বর্গ, যার বাহু আগের বাহুর $\dfrac{1}{\sqrt2}$ গুণ।
-
 **পরের ধাপগুলো:** প্রতিবার একই ঘটনা ঘটে, শুধু বাহু $\dfrac{1}{\sqrt2}$ গুণ হয়।
 
 | দৌড় | শুরুতে বর্গের বাহু (কিমি) | প্রত্যেকের দৌড় (কিমি) |
@@ -62,11 +62,11 @@ $$PQ=\sqrt{\left(\frac12\right)^2+\left(\frac12\right)^2}=\sqrt{\frac12}=\frac{1
 | ১ম | $1$ | $\dfrac12$ |
 | ২য় | $\dfrac{1}{\sqrt2}$ | $\dfrac12\cdot\dfrac{1}{\sqrt2}$ |
 | ৩য় | $\left(\dfrac{1}{\sqrt2}\right)^2=\dfrac12$ | $\dfrac12\cdot\left(\dfrac{1}{\sqrt2}\right)^2$ |
-| $n$-তম | $\left(\dfrac{1}{\sqrt2}\right)^{n-1}$ | $\dfrac12\cdot\left(\dfrac{1}{\sqrt2}\right)^{n-1}$ |
+| $n$ তম | $\left(\dfrac{1}{\sqrt2}\right)^{n-1}$ | $\dfrac12\cdot\left(\dfrac{1}{\sqrt2}\right)^{n-1}$ |
 
 **শেষ অবস্থান:** $\triangle OAP$ ও $\triangle OBQ$-এ $OA=OB$, $AP=BQ$ এবং $\angle OAP=\angle OBQ=45^\circ$। তাই ত্রিভুজ দুটি সর্বসম এবং $OP=OQ$। একইভাবে $OP=OQ=OR=OS$, অর্থাৎ নতুন বর্গের কেন্দ্রও $O$। সব বর্গের কেন্দ্র একই, আর $n$ যথেষ্ট বড় হলে বাহু $\left(\dfrac{1}{\sqrt2}\right)^{n-1}\to0$। তাই কুকুর চারটি পরিশেষে বর্গক্ষেত্রের **কেন্দ্র $O$-তে** (কর্ণদ্বয়ের ছেদবিন্দুতে) মিলিত হবে।
 
-**প্রত্যেকের মোট দূরত্ব:** $\dfrac12+\dfrac12\cdot\dfrac{1}{\sqrt2}+\dfrac12\cdot\left(\dfrac{1}{\sqrt2}\right)^2+\ldots$ একটি অসীম গুণোত্তর ধারা, যেখানে $a=\dfrac12$ এবং $r=\dfrac{1}{\sqrt2}<1$।
+**প্রত্যেকের মোট দূরত্ব:** $\dfrac12+\dfrac12\cdot\dfrac{1}{\sqrt2}+\dfrac12\cdot\left(\dfrac{1}{\sqrt2}\right)^2+\cdots$ একটি অসীম গুণোত্তর ধারা, যেখানে $a=\dfrac12$ এবং $r=\dfrac{1}{\sqrt2}<1$।
 
 $$\begin{aligned}
 S_\infty &= \frac{a}{1-r}=\frac{\dfrac12}{1-\dfrac{1}{\sqrt2}}=\frac12\times\frac{\sqrt2}{\sqrt2-1} \\
@@ -113,11 +113,11 @@ PQ &= \sqrt{PB^2+BQ^2}=\sqrt{\left(\frac{k-1}{k}\right)^2+\left(\frac1k\right)^2
 
 $$r=\frac{\sqrt{k^2-2k+2}}{k}$$
 
-$k>1$ হলে $-2k+2<0$, তাই $k^2-2k+2<k^2$, অর্থাৎ $0<r<1$।
+মূলের ভিতরের রাশি $k^2-2k+2=(k-1)^2+1>0$, তাই $r>0$। আবার $k>1$ হলে $-2k+2<0$, তাই $k^2-2k+2<k^2$ এবং $r<1$। অর্থাৎ $0<r<1$।
 
 **শেষ অবস্থান:** (ক)-এর মতোই $\triangle OAP\cong\triangle OBQ\cong\triangle OCR\cong\triangle ODS$, তাই সব বর্গের কেন্দ্র $O$ এবং বাহু $r^{n-1}\to0$। কুকুরগুলো আগের মতোই কেন্দ্র $O$-তে মিলিত হবে।
 
-**প্রত্যেকের মোট দূরত্ব:** $\dfrac1k+\dfrac1k\,r+\dfrac1k\,r^2+\ldots$ ধারাটির প্রথম পদ $\dfrac1k$, সাধারণ অনুপাত $r$।
+**প্রত্যেকের মোট দূরত্ব:** $\dfrac1k+\dfrac1k\,r+\dfrac1k\,r^2+\cdots$ ধারাটির প্রথম পদ $\dfrac1k$, সাধারণ অনুপাত $r$।
 
 $$\begin{aligned}
 S_\infty &= \frac{\dfrac1k}{1-\dfrac{\sqrt{k^2-2k+2}}{k}}=\frac{1}{k-\sqrt{k^2-2k+2}} \\
@@ -143,7 +143,8 @@ S_\infty &= \frac{\dfrac1k}{1-\dfrac{\sqrt{k^2-2k+2}}{k}}=\frac{1}{k-\sqrt{k^2-2
 <line x1="110" y1="151.2" x2="145" y2="211.9" pathLength="1" class="draw s3 hl thick"/>
 <line x1="145" y1="211.9" x2="180" y2="211.9" pathLength="1" class="draw s5 hl thick"/>
 <circle cx="180" cy="191.7" r="2.5" class="dot"/>
-<text x="183" y="189.7" class="lbl small">G</text>
+<line x1="180" y1="191.7" x2="282" y2="82" class="thin dash"/>
+<text x="287" y="80" class="lbl">G</text>
 <circle cx="180" cy="30" r="5" class="fillB sB"><animate attributeName="cx" dur="8s" repeatCount="indefinite" keyTimes="0.0000;0.4251;0.6376;0.7438;0.7970;0.8235;0.8368;0.8435;0.8468;0.8484;0.8493;0.8497;0.8499;0.8500;1" values="180;110;145;180;188.8;184.4;180;178.9;179.5;180;180.1;180.1;180;180;180"/><animate attributeName="cy" dur="8s" repeatCount="indefinite" keyTimes="0.0000;0.4251;0.6376;0.7438;0.7970;0.8235;0.8368;0.8435;0.8468;0.8484;0.8493;0.8497;0.8499;0.8500;1" values="30;151.2;211.9;211.9;196.7;189.1;189.1;191;192;192;191.7;191.6;191.6;191.6;191.6"/></circle>
 <circle cx="40" cy="272.5" r="5" class="fillB sB"><animate attributeName="cx" dur="8s" repeatCount="indefinite" keyTimes="0.0000;0.4251;0.6376;0.7438;0.7970;0.8235;0.8368;0.8435;0.8468;0.8484;0.8493;0.8497;0.8499;0.8500;1" values="40;180;215;197.5;180;175.6;177.8;180;180.5;180.3;180;179.9;180;180;180"/><animate attributeName="cy" dur="8s" repeatCount="indefinite" keyTimes="0.0000;0.4251;0.6376;0.7438;0.7970;0.8235;0.8368;0.8435;0.8468;0.8484;0.8493;0.8497;0.8499;0.8500;1" values="272.5;272.5;211.9;181.6;181.6;189.1;192.9;192.9;192;191.5;191.5;191.6;191.7;191.7;191.7"/></circle>
 <circle cx="320" cy="272.5" r="5" class="fillB sB"><animate attributeName="cx" dur="8s" repeatCount="indefinite" keyTimes="0.0000;0.4251;0.6376;0.7438;0.7970;0.8235;0.8368;0.8435;0.8468;0.8484;0.8493;0.8497;0.8499;0.8500;1" values="320;250;180;162.5;171.2;180;182.2;181.1;180;179.7;179.9;180;180;180;180"/><animate attributeName="cy" dur="8s" repeatCount="indefinite" keyTimes="0.0000;0.4251;0.6376;0.7438;0.7970;0.8235;0.8368;0.8435;0.8468;0.8484;0.8493;0.8497;0.8499;0.8500;1" values="272.5;151.2;151.2;181.6;196.7;196.7;192.9;191;191;191.5;191.7;191.7;191.7;191.6;191.6"/></circle>
@@ -158,7 +159,7 @@ S_\infty &= \frac{\dfrac1k}{1-\dfrac{\sqrt{k^2-2k+2}}{k}}=\frac{1}{k-\sqrt{k^2-2
 
 প্রথম দৌড়ের পর কুকুরগুলো বাহুগুলোর মধ্যবিন্দু $P, Q, R$-এ থাকে। ত্রিভুজের দুই বাহুর মধ্যবিন্দুর সংযোজক রেখাংশ তৃতীয় বাহুর অর্ধেক, তাই $PQ=QR=RP=\dfrac12$। অর্থাৎ $\triangle PQR$-ও সমবাহু এবং প্রতি ধাপে বাহু $\dfrac12$ গুণ হয়।
 
-প্রত্যেকের দৌড়ের দূরত্ব $\dfrac12+\dfrac14+\dfrac18+\ldots$, যেখানে $a=\dfrac12,\ r=\dfrac12<1$।
+প্রত্যেকের দৌড়ের দূরত্ব $\dfrac12+\dfrac14+\dfrac18+\cdots$, যেখানে $a=\dfrac12,\ r=\dfrac12<1$।
 
 $$S_\infty=\frac{a}{1-r}=\frac{\dfrac12}{1-\dfrac12}=1$$
 
@@ -194,7 +195,7 @@ $$BN=BQ\cos60^\circ=\frac{1}{2k},\qquad QN=BQ\sin60^\circ=\frac{\sqrt3}{2k}$$
 
 $$PN=PB-BN=\frac{k-1}{k}-\frac{1}{2k}=\frac{2k-3}{2k}$$
 
-($k<\dfrac32$ হলে $N$ থাকে $P$-এর উপরে; তখন $PN=\dfrac{3-2k}{2k}$, কিন্তু $PN^2$ একই থাকে।)
+($k<\dfrac32$ হলে $N$ থাকে $P$-এর উপরে; তখন $PN=\dfrac{3-2k}{2k}$, কিন্তু $PN^2$ একই থাকে। $k=\dfrac32$ হলে $N$ ও $P$ একই বিন্দু, $PN=0$ ও $PQ=QN$; নিচের সূত্রটি তখনও খাটে।)
 
 সমকোণী $\triangle PNQ$ থেকে
 
@@ -204,7 +205,7 @@ PQ^2 &= PN^2+QN^2=\frac{(2k-3)^2}{4k^2}+\frac{3}{4k^2} \\
 \therefore\ PQ &= \frac{\sqrt{k^2-3k+3}}{k}
 \end{aligned}$$
 
-$\triangle PBQ,\ \triangle QCR,\ \triangle RAP$ সর্বসম (বাহু-কোণ-বাহু), তাই $PQ=QR=RP$; নতুন ত্রিভুজটিও সমবাহু। প্রতি ধাপে বাহুর অনুপাত $r=\dfrac{\sqrt{k^2-3k+3}}{k}$। $k>1$ হলে $-3k+3<0$, তাই $0<r<1$।
+$\triangle PBQ,\ \triangle QCR,\ \triangle RAP$ সর্বসম (বাহু-কোণ-বাহু), তাই $PQ=QR=RP$; নতুন ত্রিভুজটিও সমবাহু। প্রতি ধাপে বাহুর অনুপাত $r=\dfrac{\sqrt{k^2-3k+3}}{k}$। মূলের ভিতরের রাশি $k^2-3k+3=\left(k-\dfrac32\right)^2+\dfrac34>0$, তাই $r>0$। আবার $k>1$ হলে $-3k+3<0$, তাই $k^2-3k+3<k^2$ এবং $r<1$। অর্থাৎ $0<r<1$।
 
 $$\begin{aligned}
 S_\infty &= \frac{\dfrac1k}{1-\dfrac{\sqrt{k^2-3k+3}}{k}}=\frac{1}{k-\sqrt{k^2-3k+3}} \\

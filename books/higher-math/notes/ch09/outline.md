@@ -3,7 +3,7 @@
 PDF pages 198-227 (printed pages 193-222). Chapter 10 starts on PDF 228.
 The textbook's headings are un-numbered. There are no উপপাদ্য and no সম্পাদ্য; the numbered results are **সূত্র ১-১০**,
 **অনুসিদ্ধান্ত ১-২**, **সংজ্ঞা ১-৬** (plus un-numbered সংজ্ঞা of মূল, লগারিদম, লগারিদমিক ফাংশন), **উদাহরণ ১-৩৬** and
-**10 কাজ boxes**. Exercises: **অনুশীলনী ৯.১** (PDF 210-212, 9 questions), **অনুশীলনী ৯.২** (PDF 225-226, 8 questions),
+**9 কাজ boxes** (PDF 203, 210, 216, 217, 218, 219, 220, 222, 225). Exercises: **অনুশীলনী ৯.১** (PDF 210-212, 9 questions), **অনুশীলনী ৯.২** (PDF 225-226, 8 questions),
 **নমুনা প্রশ্ন** (PDF 227, 6 questions). No answers are printed anywhere (see answers.md).
 
 Order in the book: indices theory (198-210) → অনুশীলনী ৯.১ → logarithm (212-216) → exponential / logarithmic /
@@ -358,7 +358,7 @@ Shared stem printed between Q2 and Q3: "৩ ও ৪ নং প্রশ্নে
    Restate the question with $6^{y-2}$ and add one line saying how it is printed.
 2. PDF 204 (ii): stray "−" before $\sqrt[n]{a}$ (see theory list). PDF 217: second row of সারণি ৩ labelled $x$ instead of $y$;
    "$x^x$" listed among exponential functions. PDF 219: "ডোমেন $R$ … রেঞ্জ $D$". PDF 225: "$(4, \infty) \cap (-\infty, 4) = \varnothing$" should
-   be $(4, \infty) \cap (-\infty, -4)$. PDF 219 উদাহরণ ৩১ says "$a > 0$ এবং পূর্ণসংখ্যা" (the argument does not need $a$ to be an integer).
+   be $(4, \infty) \cap (-\infty, -4)$. PDF 205 last দ্রষ্টব্য prints "$q \in Z, n > 1$" — should be $q \in N$, $q > 1$ (as in সূত্র ৯). PDF 219 উদাহরণ ৩১ says "$a > 0$ এবং পূর্ণসংখ্যা" (the argument does not need $a$ to be an integer).
 3. উদাহরণ ৩০ ($\frac{x}{|x|}$, PDF 219) uses $|x|$ before the sub-heading পরমমান (PDF 220-221); the plan puts both in the same
    theory part so the writer can introduce $|x|$ first.
 4. The index questions silently assume positive bases ($a, b, c, x, \ldots > 0$, bases $\ne 1$ where exponents are compared,

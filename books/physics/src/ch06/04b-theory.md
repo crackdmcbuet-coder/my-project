@@ -270,12 +270,12 @@
 <circle cx="334" cy="103" r="12" class="fillW sG s2"/>
 <text x="334" y="108" class="bn b s2" text-anchor="middle">২</text>
 <text x="354" y="99" class="bn s2" text-anchor="start">জলীয় বাষ্পে ভরা বাতাস</text>
-<text x="354" y="119" class="bn s2" text-anchor="start">উপরে ওঠে</text>
+<text x="354" y="119" class="bn s2" text-anchor="start">ওপরে ওঠে</text>
 <line x1="431" y1="131" x2="431" y2="141" class="arrow hl s3"/>
 <rect x="312" y="142" width="238" height="54" rx="8" class="fillGray sG s3"/>
 <circle cx="334" cy="169" r="12" class="fillW sG s3"/>
 <text x="334" y="174" class="bn b s3" text-anchor="middle">৩</text>
-<text x="354" y="165" class="bn s3" text-anchor="start">উপরে বাষ্প ঘনীভূত হয়ে</text>
+<text x="354" y="165" class="bn s3" text-anchor="start">ওপরে বাষ্প ঘনীভূত হয়ে</text>
 <text x="354" y="185" class="bn s3" text-anchor="start">জলকণা হয়</text>
 <line x1="431" y1="197" x2="431" y2="207" class="arrow hl s4"/>
 <rect x="312" y="208" width="238" height="54" rx="8" class="fillR sR s4"/>

@@ -9,7 +9,7 @@
 #### পদ্ধতি ১: শুধু রুলার দিয়ে
 
 ::: fig চিত্র: রুলার দিয়ে $4.7$ সেমি রেখাংশ $AB$
-<svg viewBox="0 0 440 138" width="400" class="anim">
+<svg viewBox="0 11 440 123" width="400" class="anim">
 <rect x="28" y="46" width="384" height="44" rx="3" class="fillY sN thin "/>
 <path d="M40 46v14M46 46v6M52 46v6M58 46v6M64 46v6M70 46v10M76 46v6M82 46v6M88 46v6M94 46v6M100 46v14M106 46v6M112 46v6M118 46v6M124 46v6M130 46v10M136 46v6M142 46v6M148 46v6M154 46v6M160 46v14M166 46v6M172 46v6M178 46v6M184 46v6M190 46v10M196 46v6M202 46v6M208 46v6M214 46v6M220 46v14M226 46v6M232 46v6M238 46v6M244 46v6M250 46v10M256 46v6M262 46v6M268 46v6M274 46v6M280 46v14M286 46v6M292 46v6M298 46v6M304 46v6M310 46v10M316 46v6M322 46v6M328 46v6M334 46v6M340 46v14M346 46v6M352 46v6M358 46v6M364 46v6M370 46v10M376 46v6M382 46v6M388 46v6M394 46v6M400 46v14" class="thin "/>
 <text x="40" y="74" class="num small " text-anchor="middle">0</text>
@@ -37,7 +37,7 @@
 #### পদ্ধতি ২: রুলার ও কাঁটা কম্পাস দিয়ে (আরও নিখুঁত)
 
 ::: fig চিত্র: কাঁটা কম্পাসে $4.7$ সেমি মেপে $AB$ আঁকা
-<svg viewBox="0 0 500 420" width="385" class="anim">
+<svg viewBox="0 33 500 383" width="385" class="anim">
 <rect x="58" y="150" width="346" height="42" rx="3" class="fillY sN thin s2"/>
 <path d="M70 150v14M74.6 150v6M79.2 150v6M83.8 150v6M88.4 150v6M93 150v10M97.6 150v6M102.2 150v6M106.8 150v6M111.4 150v6M116 150v14M120.6 150v6M125.2 150v6M129.8 150v6M134.4 150v6M139 150v10M143.6 150v6M148.2 150v6M152.8 150v6M157.4 150v6M162 150v14M166.6 150v6M171.2 150v6M175.8 150v6M180.4 150v6M185 150v10M189.6 150v6M194.2 150v6M198.8 150v6M203.4 150v6M208 150v14M212.6 150v6M217.2 150v6M221.8 150v6M226.4 150v6M231 150v10M235.6 150v6M240.2 150v6M244.8 150v6M249.4 150v6M254 150v14M258.6 150v6M263.2 150v6M267.8 150v6M272.4 150v6M277 150v10M281.6 150v6M286.2 150v6M290.8 150v6M295.4 150v6M300 150v14M304.6 150v6M309.2 150v6M313.8 150v6M318.4 150v6M323 150v10M327.6 150v6M332.2 150v6M336.8 150v6M341.4 150v6M346 150v14M350.6 150v6M355.2 150v6M359.8 150v6M364.4 150v6M369 150v10M373.6 150v6M378.2 150v6M382.8 150v6M387.4 150v6M392 150v14" class="thin s2"/>
 <text x="70" y="178" class="num small s2" text-anchor="middle">0</text>
@@ -107,7 +107,7 @@ $AB$ একটি দেওয়া রেখাংশ। $AB$-এর **সম�
 #### পদ্ধতি ২: রুলার ও পেন্সিল কম্পাস দিয়ে
 
 ::: fig চিত্র: $AB$-এর সমান করে $CD$ আঁকা
-<svg viewBox="0 0 540 238" width="500" class="anim">
+<svg viewBox="0 41 540 189" width="500" class="anim">
 <line x1="30" y1="180" x2="200" y2="180" pathLength="1" class="draw thick aux s1"/>
 <text x="30" y="204" class="lbl s1" text-anchor="middle">A</text>
 <text x="200" y="204" class="lbl s1" text-anchor="middle">B</text>
@@ -173,7 +173,7 @@ $CE$ রশ্মি যেন $AB$-এর চেয়ে **লম্বা** �
 
 ::: sol
 ::: fig চিত্র: $7$ সেমি রেখাংশের সমান রেখাংশ এঁকে রুলারে যাচাই
-<svg viewBox="0 0 490 176" width="440" class="anim">
+<svg viewBox="0 12 490 159" width="440" class="anim">
 <line x1="50" y1="40" x2="386" y2="40" pathLength="1" class="draw thick aux s1"/>
 <circle cx="50" cy="40" r="3" class="dot s1"/>
 <circle cx="386" cy="40" r="3" class="dot s1"/>

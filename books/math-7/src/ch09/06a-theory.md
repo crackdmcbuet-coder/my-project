@@ -1,6 +1,6 @@
 ## ৯.৩ ত্রিভুজ অঙ্কন
 
-### ত্রিভুজ আঁকতে কী কী জানা লাগে
+### ত্রিভুজ আঁকতে কী কী জানা লাগে (পাঠ্যবই ৯.৭)
 
 ::: concept বন্ধুকে ফোনে ত্রিভুজ বোঝানো
 তোমার খাতায় একটি ত্রিভুজ আঁকা আছে। বন্ধু ফোনের ওপারে, সে ছবিটি দেখতে পাচ্ছে না। কতটুকু মাপ বললে সে **হুবহু একই** ত্রিভুজ আঁকতে পারবে?
@@ -29,7 +29,7 @@
 - **৪. দুটি কোণ ও একটির বিপরীত বাহু**
   $\angle A,\ \angle B,\ a$ — সম্পাদ্য ৪
 - **৫. দুটি বাহু ও একটির বিপরীত কোণ**
-  $b,\ c,\ \angle B$ — সম্পাদ্য ৫
+  $b,\ c,\ \angle B$ — সম্পাদ্য ৫ (কখনো দুটি ত্রিভুজ হয়)
 - **৬. সমকোণী ত্রিভুজের অতিভুজ ও আরেকটি বাহু বা কোণ**
   সমকোণটি আগে থেকেই জানা — সম্পাদ্য ৬
 :::
@@ -40,27 +40,27 @@
 তিনটি কোণ একই রেখে ছোট ত্রিভুজও আঁকা যায়, বড় ত্রিভুজও। তাই উপাত্তের মধ্যে **অন্তত একটি বাহু** থাকতেই হবে।
 
 ::: fig চিত্র: কোণ তিনটি একই, কিন্তু ত্রিভুজ দুটি আলাদা মাপের
-<svg viewBox="0 0 290 140" width="290">
-<polygon points="50.9,73.4 24.0,120.0 90.0,120.0" class="fillA" stroke="none"/>
-<line x1="50.9" y1="73.4" x2="24.0" y2="120.0" class=""/>
-<line x1="24.0" y1="120.0" x2="90.0" y2="120.0" class=""/>
-<line x1="90.0" y1="120.0" x2="50.9" y2="73.4" class=""/>
+<svg viewBox="0 0 310 145" width="310">
+<polygon points="60.7,56.5 24.0,120.0 114.0,120.0" class="fillA" stroke="none"/>
+<line x1="60.7" y1="56.5" x2="24.0" y2="120.0" class=""/>
+<line x1="24.0" y1="120.0" x2="114.0" y2="120.0" class=""/>
+<line x1="114.0" y1="120.0" x2="60.7" y2="56.5" class=""/>
 <path d="M 37.5 120.0 A 13.5 13.5 0 0 0 30.8 108.3" class="arc"/>
-<path d="M 81.3 109.7 A 13.5 13.5 0 0 0 76.5 120.0" class="arc"/>
-<path d="M 44.9 83.8 A 12.0 12.0 0 0 0 58.6 82.6" class="arc"/>
+<path d="M 105.3 109.7 A 13.5 13.5 0 0 0 100.5 120.0" class="arc"/>
+<path d="M 54.7 66.9 A 12.0 12.0 0 0 0 68.4 65.7" class="arc"/>
 <text x="46.1" y="111.2" class="num small" text-anchor="middle">60°</text>
-<text x="66.9" y="113.2" class="num small" text-anchor="middle">50°</text>
-<text x="53.0" y="101.3" class="num small" text-anchor="middle">70°</text>
-<polygon points="186.4,31.0 135.0,120.0 261.0,120.0" class="fillB" stroke="none"/>
-<line x1="186.4" y1="31.0" x2="135.0" y2="120.0" class=""/>
-<line x1="135.0" y1="120.0" x2="261.0" y2="120.0" class=""/>
-<line x1="261.0" y1="120.0" x2="186.4" y2="31.0" class=""/>
-<path d="M 148.5 120.0 A 13.5 13.5 0 0 0 141.8 108.3" class="arc"/>
-<path d="M 252.3 109.7 A 13.5 13.5 0 0 0 247.5 120.0" class="arc"/>
-<path d="M 180.4 41.4 A 12.0 12.0 0 0 0 194.1 40.2" class="arc"/>
-<text x="157.1" y="111.2" class="num small" text-anchor="middle">60°</text>
-<text x="237.9" y="113.2" class="num small" text-anchor="middle">50°</text>
-<text x="188.4" y="59.0" class="num small" text-anchor="middle">70°</text>
+<text x="90.9" y="113.2" class="num small" text-anchor="middle">50°</text>
+<text x="62.8" y="84.4" class="num small" text-anchor="middle">70°</text>
+<polygon points="200.8,26.8 147.0,120.0 279.0,120.0" class="fillB" stroke="none"/>
+<line x1="200.8" y1="26.8" x2="147.0" y2="120.0" class=""/>
+<line x1="147.0" y1="120.0" x2="279.0" y2="120.0" class=""/>
+<line x1="279.0" y1="120.0" x2="200.8" y2="26.8" class=""/>
+<path d="M 160.5 120.0 A 13.5 13.5 0 0 0 153.7 108.3" class="arc"/>
+<path d="M 270.3 109.7 A 13.5 13.5 0 0 0 265.5 120.0" class="arc"/>
+<path d="M 194.8 37.2 A 12.0 12.0 0 0 0 208.5 36.0" class="arc"/>
+<text x="169.1" y="111.2" class="num small" text-anchor="middle">60°</text>
+<text x="255.9" y="113.2" class="num small" text-anchor="middle">50°</text>
+<text x="202.9" y="54.7" class="num small" text-anchor="middle">70°</text>
 </svg>
 :::
 :::
@@ -83,7 +83,7 @@
 <text x="12.0" y="145.0" class="lbl" text-anchor="middle">O</text>
 <path d="M 86.4 140.6 A 64.6 64.6 0 0 0 59.1 82.1" pathLength="1" class="arc draw s1"/>
 <text x="95.6" y="150.0" class="lbl s1" text-anchor="middle">P</text>
-<text x="55.2" y="82.0" class="lbl s1" text-anchor="middle">Q</text>
+<text x="59.2" y="73.0" class="lbl s1" text-anchor="middle">Q</text>
 <text x="46.8" y="127.9" class="lbl" text-anchor="middle">x</text>
 <line x1="86.6" y1="135.0" x2="65.2" y2="87.0" class="dash aux s4"/>
 <line x1="220.0" y1="135.0" x2="376.4" y2="135.0" class="arrow s2"/>
@@ -93,7 +93,7 @@
 <text x="293.6" y="150.0" class="lbl s3" text-anchor="middle">M</text>
 <path d="M 275.5 83.2 A 52.6 52.6 0 0 0 252.2 93.6" pathLength="1" class="arc draw s5"/>
 <line x1="284.6" y1="135.0" x2="263.2" y2="87.0" class="dash aux s5"/>
-<text x="251.2" y="83.0" class="lbl s5" text-anchor="middle">N</text>
+<text x="257.2" y="72.0" class="lbl s5" text-anchor="middle">N</text>
 <line x1="220.0" y1="135.0" x2="304.2" y2="41.5" pathLength="1" class="hl s6 draw"/>
 <text x="314.2" y="43.5" class="lbl s6" text-anchor="middle">E</text>
 <text x="244.8" y="127.9" class="lbl s7" text-anchor="middle">x</text>
@@ -105,10 +105,10 @@
 ::: steps কৌশল ২: রেখার $B$ বিন্দুতে লম্ব আঁকা
 1. **দুই পাশে সমান দাগ:** $B$ কে কেন্দ্র করে একই ব্যাসার্ধে রেখাটির দুই পাশে $P$ ও $Q$ বিন্দু কাটো। ফলে $BP=BQ$।
 2. **দুটি চাপ:** $BP$ এর চেয়ে বড় ব্যাসার্ধ নিয়ে $P$ ও $Q$ কে কেন্দ্র করে রেখার একই পাশে দুটি চাপ আঁকো।
-3. **যোগ করো:** $B$ থেকে চাপ দুটির ছেদবিন্দুর মধ্য দিয়ে $BE$ আঁকো। $BE\perp BD$।
+3. **যোগ করো:** $B$ থেকে চাপ দুটির ছেদবিন্দু $R$ এর মধ্য দিয়ে $BE$ আঁকো। $BE\perp BD$।
 :::
 
-::: fig চিত্র: $B$ বিন্দুতে $BD$ এর ওপর লম্ব $BE$
+::: fig চিত্র: $B$ বিন্দুতে $BD$ এর উপর লম্ব $BE$
 <svg viewBox="0 0 290 175" width="290" class="anim">
 <line x1="46.0" y1="150.0" x2="270.0" y2="150.0" class=""/>
 <circle cx="150.0" cy="150.0" r="2.5" class="dot"/>
@@ -120,11 +120,14 @@
 <text x="207.0" y="168.0" class="lbl s1" text-anchor="middle">Q</text>
 <path d="M 164.3 93.6 A 84.0 84.0 0 0 0 133.3 72.0" pathLength="1" class="arc draw s2"/>
 <path d="M 166.7 72.0 A 84.0 84.0 0 0 0 135.7 93.6" pathLength="1" class="arc draw s3"/>
+<text x="174.0" y="86.0" class="lbl s3" text-anchor="middle">R</text>
 <line x1="150.0" y1="150.0" x2="150.0" y2="34.0" pathLength="1" class="hl s4 draw"/>
 <text x="162.0" y="42.0" class="lbl s4" text-anchor="middle">E</text>
 <path d="M161.2 150.0 L161.2 138.8 L150.0 138.8" class="thin s5"/>
 </svg>
 :::
+
+কেন লম্ব হয়? $BP=BQ$, $PR=QR$ এবং $BR$ সাধারণ বাহু। তিন বাহু সমান বলে $\triangle PBR$ ও $\triangle QBR$ হুবহু একই, তাই $\angle PBR=\angle QBR$। কোণ দুটি মিলে এক সরলকোণ $180^\circ$, তাই প্রতিটি $90^\circ$।
 
 ::: tip কম্পাস নাকি চাঁদা?
 কোণটি **এঁকে** দেওয়া থাকলে কম্পাস দিয়ে নকল করো। কোণের **মান** (যেমন $50^\circ$) দেওয়া থাকলে চাঁদা দিয়ে কোণটি এঁকে নাও। পেনসিলের মাথা সরু রাখো এবং অঙ্কনের চাপগুলো মুছে ফেলো না — চাপই দেখায় তুমি কীভাবে এঁকেছ।
@@ -230,264 +233,31 @@ $c$ হলো $AB$, তাই $c$ ব্যাসার্ধের চাপ $B
 **(২)** একইভাবে $BC=12$ সেমি নিয়ে $B$ থেকে $6$ সেমি ও $C$ থেকে $5$ সেমি ব্যাসার্ধে চাপ আঁকি।
 
 ::: fig চিত্র: $12$, $5$ ও $6$ সেমি — চাপ দুটি মেলে না
-<svg viewBox="0 0 385 170" width="385" class="anim">
-<line x1="22.0" y1="125.0" x2="358.0" y2="125.0" pathLength="1" class="s1 draw"/>
-<text x="13.0" y="139.0" class="lbl s1" text-anchor="middle">B</text>
-<text x="367.0" y="139.0" class="lbl s1" text-anchor="middle">C</text>
-<text x="190.0" y="163.0" class="num s1" text-anchor="middle">12 সেমি</text>
-<path d="M 188.7 145.5 A 168.0 168.0 0 0 0 146.8 12.6" pathLength="1" class="arc draw s2"/>
-<path d="M 254.0 31.3 A 140.0 140.0 0 0 0 219.0 142.1" pathLength="1" class="arc draw s3"/>
-<line x1="22.0" y1="125.0" x2="159.6" y2="28.6" class="dash aux s2"/>
-<line x1="358.0" y1="125.0" x2="243.3" y2="44.7" class="dash aux s3"/>
-<text x="83.9" y="71.0" class="num s2" text-anchor="middle">6 সেমি</text>
-<text x="307.5" y="79.0" class="num s3" text-anchor="middle">5 সেমি</text>
-<line x1="190.0" y1="125.0" x2="218.0" y2="125.0" pathLength="1" class="thick hl s4 draw"/>
-<text x="204.0" y="11.0" class="bn tB s4" text-anchor="middle">1 সেমি ফাঁক</text>
-<line x1="204.0" y1="20.0" x2="204.0" y2="118.0" class="thin arrow s4"/>
+<svg viewBox="0 0 385 185" width="385" class="anim">
+<line x1="22.0" y1="142.0" x2="358.0" y2="142.0" pathLength="1" class="s1 draw"/>
+<text x="13.0" y="156.0" class="lbl s1" text-anchor="middle">B</text>
+<text x="367.0" y="156.0" class="lbl s1" text-anchor="middle">C</text>
+<text x="190.0" y="180.0" class="num s1" text-anchor="middle">12 সেমি</text>
+<path d="M 188.7 162.5 A 168.0 168.0 0 0 0 146.8 29.6" pathLength="1" class="arc draw s2"/>
+<path d="M 254.0 48.3 A 140.0 140.0 0 0 0 219.0 159.1" pathLength="1" class="arc draw s3"/>
+<line x1="22.0" y1="142.0" x2="159.6" y2="45.6" class="dash aux s2"/>
+<line x1="358.0" y1="142.0" x2="243.3" y2="61.7" class="dash aux s3"/>
+<text x="75.9" y="76.5" class="num s2" text-anchor="middle">6 সেমি</text>
+<text x="315.6" y="84.6" class="num s3" text-anchor="middle">5 সেমি</text>
+<line x1="190.0" y1="142.0" x2="218.0" y2="142.0" pathLength="1" class="thick hl s4 draw"/>
+<text x="204.0" y="28.0" class="bn tB s4" text-anchor="middle">1 সেমি ফাঁক</text>
+<line x1="204.0" y1="37.0" x2="204.0" y2="135.0" class="thin arrow s4"/>
 </svg>
 :::
 
 না, চেষ্টা সফল হলো না। চাপ দুটি পরস্পরকে কোথাও ছেদ করে না, তাই $A$ বিন্দু পাওয়া যায় না।
 
-**কারণ:** $5+6=11$, যা $12$ এর চেয়ে ছোট। বাহু দুটিকে $BC$ এর ওপর একদম শুইয়ে দিলেও মাঝে $12-11=1$ সেমি ফাঁক থেকে যায়।
+**কারণ:** $5+6=11$, যা $12$ এর চেয়ে ছোট। বাহু দুটিকে $BC$ এর উপর একদম শুইয়ে দিলেও মাঝে $12-11=1$ সেমি ফাঁক থেকে যায়।
 
 **উত্তর:** (১) ত্রিভুজটি আঁকা হলো; (২) এই মাপে কোনো ত্রিভুজ আঁকা সম্ভব নয়।
 :::
 :::
 
 ::: formula মন্তব্য: কখন তিন বাহু দিয়ে ত্রিভুজ হয়
-প্রদত্ত বাহুগুলোর **যেকোনো দুটির** দৈর্ঘ্যের যোগফল তৃতীয়টির চেয়ে বড় হতে হবে। তবেই ত্রিভুজটি আঁকা সম্ভব।
-:::
-
-::: tip এক ধাক্কায় যাচাই
-তিনবার যোগ করার দরকার নেই। শুধু **ছোট দুটি** বাহু যোগ করে **সবচেয়ে বড়টির** সাথে তুলনা করো। যোগফল বড় হলেই ত্রিভুজ হবে; সমান বা ছোট হলে হবে না।
-:::
-
-### সম্পাদ্য ২: দুটি বাহু ও তাদের অন্তর্ভুক্ত কোণ
-
-::: concept কাঁচির মতো ভাবো
-কাঁচির দুটি ফলা হলো দুটি বাহু, আর ফলা দুটির মাঝের ফাঁক হলো অন্তর্ভুক্ত কোণ। ফলার মাপ ও ফাঁক ঠিক থাকলে মাথা দুটির দূরত্ব আপনাআপনি ঠিক হয়ে যায়। সেই দূরত্বই তৃতীয় বাহু।
-:::
-
-::: formula সম্পাদ্য ২
-কোনো ত্রিভুজের দুটি বাহু $a,\ b$ এবং তাদের অন্তর্ভুক্ত কোণ $\angle x$ দেওয়া আছে। ত্রিভুজটি আঁকতে হবে।
-:::
-
-::: fig চিত্র: সম্পাদ্য ২ — বাঁয়ে প্রদত্ত উপাত্ত, ডানে অঙ্কন
-<svg viewBox="0 0 470 185" width="470" class="anim">
-<line x1="26.0" y1="22.0" x2="189.2" y2="22.0" class="thick"/>
-<text x="14.0" y="25.0" class="lbl" text-anchor="middle">a</text>
-<line x1="26.0" y1="42.0" x2="151.8" y2="42.0" class="thick"/>
-<text x="14.0" y="45.0" class="lbl" text-anchor="middle">b</text>
-<line x1="18.0" y1="134.0" x2="80.0" y2="134.0" class=""/>
-<line x1="18.0" y1="134.0" x2="53.6" y2="83.2" class=""/>
-<path d="M 48.5 136.7 A 30.6 30.6 0 0 0 31.4 106.5" class="arc"/>
-<path d="M 41.5 106.6 A 28.3 28.3 0 0 0 30.2 112.5" class="arc"/>
-<text x="34.3" y="129.5" class="lbl" text-anchor="middle">x</text>
-<polygon points="323.0,57.0 232.0,160.0 395.2,160.0" class="fillA s8" stroke="none"/>
-<line x1="232.0" y1="160.0" x2="429.2" y2="160.0" class="arrow s1"/>
-<text x="222.0" y="172.0" class="lbl s1" text-anchor="middle">B</text>
-<text x="437.2" y="178.0" class="lbl s1" text-anchor="middle">D</text>
-<path d="M 394.0 179.9 A 163.2 163.2 0 0 0 394.0 140.1" pathLength="1" class="arc draw s2"/>
-<text x="404.2" y="178.0" class="lbl s2" text-anchor="middle">C</text>
-<text x="313.6" y="179.0" class="lbl s2" text-anchor="middle">a</text>
-<path d="M 381.8 132.5 A 30.6 30.6 0 0 0 364.7 162.7" pathLength="1" class="arc draw s3"/>
-<path d="M 383.0 138.5 A 28.3 28.3 0 0 0 371.7 132.6" pathLength="1" class="arc draw s4"/>
-<text x="379.5" y="155.8" class="lbl s4" text-anchor="middle">x</text>
-<line x1="395.2" y1="160.0" x2="308.4" y2="36.1" pathLength="1" class="s5 draw"/>
-<text x="297.4" y="38.1" class="lbl s5" text-anchor="middle">E</text>
-<path d="M 342.0 46.0 A 125.8 125.8 0 0 0 306.2 71.0" pathLength="1" class="arc draw s6"/>
-<text x="337.0" y="55.0" class="lbl s6" text-anchor="middle">A</text>
-<circle cx="323.0" cy="57.0" r="2.5" class="dot s6"/>
-<text x="372.2" y="103.3" class="lbl s6" text-anchor="middle">b</text>
-<line x1="232.0" y1="160.0" x2="323.0" y2="57.0" pathLength="1" class="hl s7 draw"/>
-</svg>
-:::
-
-**অঙ্কনের বিবরণ:**
-
-1. যেকোনো রশ্মি $BD$ থেকে $a$ এর সমান করে $BC$ নিই।
-2. $BC$ রেখাংশের $C$ বিন্দুতে $\angle x$ এর সমান করে $\angle BCE$ আঁকি।
-3. $CE$ থেকে $b$ এর সমান করে $CA$ কাটি। $A,B$ যোগ করি। $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
-
-**প্রমাণ:**
-
-| ধাপ | যথার্থতা |
-|:---|:---|
-| ১. $BC=a$ এবং $CA=b$ | অঙ্কন অনুসারে |
-| ২. $\angle ACB=\angle BCE=\angle x$ | $A$ বিন্দুটি $CE$ এর ওপর আছে |
-| ৩. $BC$ ও $CA$ এর অন্তর্ভুক্ত কোণ $\angle ACB$ | দুটি বাহুই $C$ বিন্দুতে মিলেছে |
-| ৪. $\therefore \triangle ABC$-ই নির্দিষ্ট ত্রিভুজ | ধাপ ১, ২ ও ৩ **(প্রমাণিত)** |
-
-::: warn
-কোণটি অবশ্যই দুই বাহুর **মিলনবিন্দুতে** আঁকবে। $BC=a$ ও $CA=b$ নিলে মিলনবিন্দু $C$; তাই কোণ বসবে $C$-তে, $B$-তে নয়।
-:::
-
-::: example উদাহরণ: $5$ সেমি, $4$ সেমি ও অন্তর্ভুক্ত কোণ $50^\circ$
-একটি ত্রিভুজের দুটি বাহু $5$ সেমি ও $4$ সেমি এবং তাদের অন্তর্ভুক্ত কোণ $50^\circ$। ত্রিভুজটি আঁকো।
-
-::: sol
-::: fig চিত্র: $BC=5$ সেমি, $CA=4$ সেমি, $\angle C=50^\circ$
-<svg viewBox="0 0 260 185" width="260" class="anim">
-<polygon points="106.6,50.8 24.0,155.0 194.0,155.0" class="fillA s8" stroke="none"/>
-<line x1="24.0" y1="155.0" x2="228.0" y2="155.0" class="arrow s1"/>
-<text x="14.0" y="167.0" class="lbl s1" text-anchor="middle">B</text>
-<text x="236.0" y="173.0" class="lbl s1" text-anchor="middle">D</text>
-<path d="M 192.7 175.7 A 170.0 170.0 0 0 0 192.7 134.3" pathLength="1" class="arc draw s2"/>
-<text x="203.0" y="173.0" class="lbl s2" text-anchor="middle">C</text>
-<text x="109.0" y="174.0" class="num s2" text-anchor="middle">5 সেমি</text>
-<path d="M 180.0 131.7 A 27.2 27.2 0 0 0 166.9 157.4" pathLength="1" class="arc draw s3"/>
-<path d="M 181.0 136.9 A 23.0 23.0 0 0 0 171.6 132.5" pathLength="1" class="arc draw s4"/>
-<text x="156.4" y="141.5" class="num s4" text-anchor="middle">50°</text>
-<line x1="194.0" y1="155.0" x2="90.2" y2="31.3" pathLength="1" class="s5 draw"/>
-<text x="79.2" y="33.3" class="lbl s5" text-anchor="middle">E</text>
-<path d="M 126.0 37.2 A 136.0 136.0 0 0 0 89.8 67.6" pathLength="1" class="arc draw s6"/>
-<text x="120.6" y="48.8" class="lbl s6" text-anchor="middle">A</text>
-<circle cx="106.6" cy="50.8" r="2.5" class="dot s6"/>
-<text x="171.7" y="88.9" class="num s6" text-anchor="middle">4 সেমি</text>
-<line x1="24.0" y1="155.0" x2="106.6" y2="50.8" pathLength="1" class="hl s7 draw"/>
-</svg>
-:::
-
-1. রশ্মি $BD$ থেকে $BC=5$ সেমি কাটি।
-2. $C$ বিন্দুতে $\angle BCE=50^\circ$ আঁকি।
-3. $CE$ থেকে $CA=4$ সেমি কাটি এবং $A,B$ যোগ করি।
-
-$\triangle ABC$-এ $BC=5$ সেমি, $CA=4$ সেমি, $\angle ACB=50^\circ$; তাই এটিই নির্ণেয় ত্রিভুজ।
-
-**মিলিয়ে দেখো:** রুলার দিয়ে মাপলে $AB$ প্রায় $3.9$ সেমি হওয়ার কথা।
-:::
-:::
-
-### সম্পাদ্য ৩: একটি বাহু ও তার সংলগ্ন দুটি কোণ
-
-::: concept দুই পাড়ের দুটি টর্চ
-$BC$ রেখাংশের দুই প্রান্তে দুজন টর্চ হাতে দাঁড়িয়ে। $B$ থেকে আলো যায় $\angle x$ কোণে, $C$ থেকে $\angle y$ কোণে। আলো দুটি যেখানে মেলে, সেটিই তৃতীয় শীর্ষ $A$।
-:::
-
-::: formula সম্পাদ্য ৩
-কোনো ত্রিভুজের একটি বাহু $a$ এবং তার সংলগ্ন দুটি কোণ $\angle x,\ \angle y$ দেওয়া আছে। ত্রিভুজটি আঁকতে হবে।
-
-**শর্ত:** $\angle x+\angle y$ দুই সমকোণ বা $180^\circ$ এর চেয়ে ছোট।
-:::
-
-::: fig চিত্র: সম্পাদ্য ৩ — বাঁয়ে প্রদত্ত উপাত্ত, ডানে অঙ্কন
-<svg viewBox="0 0 470 190" width="470" class="anim">
-<line x1="26.0" y1="22.0" x2="189.2" y2="22.0" class="thick"/>
-<text x="14.0" y="25.0" class="lbl" text-anchor="middle">a</text>
-<line x1="18.0" y1="114.0" x2="80.0" y2="114.0" class=""/>
-<line x1="18.0" y1="114.0" x2="44.2" y2="57.8" class=""/>
-<path d="M 45.1 116.4 A 27.2 27.2 0 0 0 25.5 87.9" class="arc"/>
-<path d="M 35.4 86.4 A 29.2 29.2 0 0 0 24.4 93.5" class="arc"/>
-<text x="31.8" y="109.2" class="lbl" text-anchor="middle">x</text>
-<line x1="113.0" y1="114.0" x2="175.0" y2="114.0" class=""/>
-<line x1="113.0" y1="114.0" x2="160.5" y2="74.1" class=""/>
-<path d="M 140.1 116.4 A 27.2 27.2 0 0 0 130.8 93.5" class="arc"/>
-<path d="M 137.9 95.5 A 18.6 18.6 0 0 0 130.1 98.4" class="arc"/>
-<text x="128.3" y="112.4" class="lbl" text-anchor="middle">y</text>
-<polygon points="277.9,66.6 232.0,165.0 395.2,165.0" class="fillA s9" stroke="none"/>
-<line x1="232.0" y1="165.0" x2="429.2" y2="165.0" class="arrow s1"/>
-<text x="222.0" y="177.0" class="lbl s1" text-anchor="middle">B</text>
-<text x="437.2" y="183.0" class="lbl s1" text-anchor="middle">D</text>
-<path d="M 394.3 182.1 A 163.2 163.2 0 0 0 394.3 147.9" pathLength="1" class="arc draw s2"/>
-<text x="404.2" y="183.0" class="lbl s2" text-anchor="middle">C</text>
-<text x="313.6" y="184.0" class="lbl s2" text-anchor="middle">a</text>
-<path d="M 259.1 167.4 A 27.2 27.2 0 0 0 239.5 138.9" pathLength="1" class="arc draw s3"/>
-<path d="M 249.4 137.4 A 29.2 29.2 0 0 0 238.4 144.5" pathLength="1" class="arc draw s4"/>
-<text x="245.8" y="160.2" class="lbl s4" text-anchor="middle">x</text>
-<line x1="232.0" y1="165.0" x2="289.4" y2="41.9" pathLength="1" class="hl s5 draw"/>
-<text x="299.4" y="43.9" class="lbl s5" text-anchor="middle">E</text>
-<path d="M 377.4 144.5 A 27.2 27.2 0 0 0 368.1 167.4" pathLength="1" class="arc draw s6"/>
-<path d="M 378.1 149.4 A 18.6 18.6 0 0 0 370.3 146.5" pathLength="1" class="arc draw s7"/>
-<text x="378.6" y="163.0" class="lbl s7" text-anchor="middle">y</text>
-<line x1="395.2" y1="165.0" x2="257.1" y2="49.1" pathLength="1" class="hl s8 draw"/>
-<text x="247.1" y="51.1" class="lbl s8" text-anchor="middle">F</text>
-<circle cx="277.9" cy="66.6" r="2.5" class="dot s9"/>
-<text x="277.9" y="55.6" class="lbl s9" text-anchor="middle">A</text>
-</svg>
-:::
-
-**অঙ্কনের বিবরণ:**
-
-1. যেকোনো রশ্মি $BD$ থেকে $a$ এর সমান করে $BC$ নিই।
-2. $BC$ এর একই পাশে $B$ বিন্দুতে $\angle x$ এর সমান $\angle CBE$ এবং $C$ বিন্দুতে $\angle y$ এর সমান $\angle BCF$ আঁকি। $BE$ ও $CF$ পরস্পর $A$ বিন্দুতে ছেদ করে।
-3. $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
-
-**প্রমাণ:**
-
-| ধাপ | যথার্থতা |
-|:---|:---|
-| ১. $BC=a$ | অঙ্কন অনুসারে |
-| ২. $\angle ABC=\angle CBE=\angle x$ | $A$ বিন্দুটি $BE$ এর ওপর আছে |
-| ৩. $\angle ACB=\angle BCF=\angle y$ | $A$ বিন্দুটি $CF$ এর ওপর আছে |
-| ৪. $\therefore \triangle ABC$-ই নির্দিষ্ট ত্রিভুজ | ধাপ ১, ২ ও ৩ **(প্রমাণিত)** |
-
-::: formula মন্তব্য: দুই কোণের শর্ত
-ত্রিভুজের তিন কোণের যোগফল দুই সমকোণ। তৃতীয় কোণের জন্য কিছু বাকি থাকতে হবে। তাই প্রদত্ত কোণ দুটির যোগফল **দুই সমকোণের চেয়ে ছোট** না হলে কোনো ত্রিভুজ আঁকা যায় না।
-:::
-
-::: task কাজ (পাঠ্যবই পৃষ্ঠা ১৩৯)
-**১.** $7$ সেমি দৈর্ঘ্যের বাহু এবং $50^\circ$ ও $60^\circ$ কোণবিশিষ্ট একটি ত্রিভুজ আঁকো।
-
-**২.** $6$ সেমি দৈর্ঘ্যের বাহু এবং $140^\circ$ ও $70^\circ$ কোণবিশিষ্ট একটি ত্রিভুজ আঁকার চেষ্টা করো। চেষ্টা সফল হলো কি? কেন, ব্যাখ্যা করো।
-
-::: sol
-**(১)** কোণ দুটিকে $7$ সেমি বাহুর সংলগ্ন ধরি। $50^\circ+60^\circ=110^\circ<180^\circ$, তাই ত্রিভুজ আঁকা যাবে।
-
-::: fig চিত্র: $BC=7$ সেমি, $\angle B=50^\circ$, $\angle C=60^\circ$
-<svg viewBox="0 0 300 230" width="300" class="anim">
-<polygon points="148.4,51.7 24.0,200.0 234.0,200.0" class="fillA s9" stroke="none"/>
-<line x1="24.0" y1="200.0" x2="264.0" y2="200.0" class="arrow s1"/>
-<text x="14.0" y="212.0" class="lbl s1" text-anchor="middle">B</text>
-<text x="272.0" y="218.0" class="lbl s1" text-anchor="middle">D</text>
-<path d="M 232.8 222.0 A 210.0 210.0 0 0 0 232.8 178.0" pathLength="1" class="arc draw s2"/>
-<text x="243.0" y="218.0" class="lbl s2" text-anchor="middle">C</text>
-<text x="129.0" y="219.0" class="num s2" text-anchor="middle">7 সেমি</text>
-<path d="M 47.9 202.1 A 24.0 24.0 0 0 0 36.4 179.4" pathLength="1" class="arc draw s3"/>
-<path d="M 43.8 180.2 A 20.3 20.3 0 0 0 35.5 184.0" pathLength="1" class="arc draw s4"/>
-<text x="57.2" y="188.5" class="num s4" text-anchor="middle">50°</text>
-<line x1="24.0" y1="200.0" x2="163.8" y2="33.4" pathLength="1" class="hl s5 draw"/>
-<text x="173.8" y="35.4" class="lbl s5" text-anchor="middle">E</text>
-<path d="M 225.4 177.6 A 24.0 24.0 0 0 0 210.1 202.1" pathLength="1" class="arc draw s6"/>
-<path d="M 226.4 182.4 A 24.0 24.0 0 0 0 217.0 177.0" pathLength="1" class="arc draw s7"/>
-<text x="201.5" y="185.2" class="num s7" text-anchor="middle">60°</text>
-<line x1="234.0" y1="200.0" x2="136.4" y2="31.0" pathLength="1" class="hl s8 draw"/>
-<text x="126.4" y="33.0" class="lbl s8" text-anchor="middle">F</text>
-<circle cx="148.4" cy="51.7" r="2.5" class="dot s9"/>
-<text x="148.4" y="40.7" class="lbl s9" text-anchor="middle">A</text>
-</svg>
-:::
-
-1. রশ্মি $BD$ থেকে $BC=7$ সেমি কাটি।
-2. $B$ বিন্দুতে $\angle CBE=50^\circ$ এবং $C$ বিন্দুতে $\angle BCF=60^\circ$ আঁকি।
-3. $BE$ ও $CF$ যেখানে ছেদ করে, সেটি $A$। $\triangle ABC$-ই নির্ণেয় ত্রিভুজ।
-
-**মিলিয়ে দেখো:** $\angle A=180^\circ-110^\circ=70^\circ$ হওয়ার কথা। চাঁদা দিয়ে মেপে নাও।
-
-**(২)** $BC=6$ সেমি নিয়ে $B$-তে $140^\circ$ ও $C$-তে $70^\circ$ কোণ আঁকি।
-
-::: fig চিত্র: $140^\circ$ ও $70^\circ$ — রশ্মি দুটি মেলে না
-<svg viewBox="0 0 340 165" width="340" class="anim">
-<line x1="130.0" y1="130.0" x2="310.0" y2="130.0" pathLength="1" class="s1 draw"/>
-<text x="130.0" y="148.0" class="lbl s1" text-anchor="middle">B</text>
-<text x="314.0" y="148.0" class="lbl s1" text-anchor="middle">C</text>
-<text x="220.0" y="149.0" class="num s1" text-anchor="middle">6 সেমি</text>
-<path d="M 151.0 130.0 A 21.0 21.0 0 0 0 113.9 116.5" pathLength="1" class="arc draw s2"/>
-<line x1="130.0" y1="130.0" x2="24.3" y2="41.3" class="hl arrow s2"/>
-<text x="158.5" y="107.5" class="num s2" text-anchor="middle">140°</text>
-<text x="16.3" y="37.3" class="lbl s2" text-anchor="middle">E</text>
-<path d="M 302.8 110.3 A 21.0 21.0 0 0 0 289.0 130.0" pathLength="1" class="arc draw s3"/>
-<line x1="310.0" y1="130.0" x2="273.1" y2="28.5" class="hl arrow s3"/>
-<text x="277.5" y="113.4" class="num s3" text-anchor="middle">70°</text>
-<text x="284.1" y="28.5" class="lbl s3" text-anchor="middle">F</text>
-<text x="188.0" y="42.0" class="bn small s4" text-anchor="middle">রশ্মি দুটি দূরে সরে যাচ্ছে</text>
-</svg>
-:::
-
-না, চেষ্টা সফল হলো না। রশ্মি $BE$ ও $CF$ যত ওপরে যায়, তত পরস্পর থেকে দূরে সরে; তাই ছেদবিন্দু $A$ পাওয়া যায় না।
-
-**কারণ:** $140^\circ+70^\circ=210^\circ$, যা $180^\circ$ এর চেয়ে বড়। অথচ ত্রিভুজের **তিনটি** কোণ মিলেই হয় $180^\circ$। তাই $6$ সেমি বাহুটি যেখানেই বসাই, এমন ত্রিভুজ হতে পারে না।
-
-**উত্তর:** (১) ত্রিভুজটি আঁকা হলো; (২) এমন ত্রিভুজ আঁকা সম্ভব নয়।
-:::
+প্রদত্ত বাহুগুলোর **যেকোনো দুটির** দৈর্ঘ্যের যোগফল তৃতীয়টির চেয়ে বড় হতে হবে। তবেই ত্রিভুজটি আঁকা সম্ভব। যাচাইয়ের সহজ উপায় (৯.২ অংশে দেখেছ): ছোট দুটির যোগফল সবচেয়ে বড়টির চেয়ে বড় কি না দেখো।
 :::

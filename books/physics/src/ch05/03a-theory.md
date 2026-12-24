@@ -98,7 +98,7 @@
 <rect x="168" y="264" width="94" height="20" class="fillA nostroke"/>
 <path d="M130 90 V290 H170 V284 H260 V290 H420 V80" class=""/>
 <path d="M170 90 V264 H260 V80" class=""/>
-<g><animateTransform attributeName="transform" type="translate" values="0 -80;0 0;0 0;0 -80" keyTimes="0;0.45;0.75;1" dur="6s" repeatCount="indefinite"/><rect x="131" y="200" width="38" height="20" class="fillGray"/><rect x="146" y="120" width="8" height="80" class="fillGray"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 -80;0 0;0 0;0 -80" keyTimes="0;0.45;0.75;1" dur="6s" repeatCount="indefinite"/><rect x="131" y="200" width="38" height="20" class="fillGray"/><rect x="146" y="160" width="8" height="40" class="fillGray"/><line x1="150" y1="116" x2="150" y2="156" class="arrow thick hl s1"/><text x="178" y="138" class="lbl tB s1" text-anchor="start">F₁</text></g>
 <g><animateTransform attributeName="transform" type="translate" values="0 20;0 0;0 0;0 20" keyTimes="0;0.45;0.75;1" dur="6s" repeatCount="indefinite"/><rect x="261" y="100" width="158" height="20" class="fillGray"/><rect x="332" y="70" width="16" height="30" class="fillGray"/></g>
 <line x1="98" y1="140" x2="130" y2="140" class="dash thin"/>
 <line x1="98" y1="220" x2="130" y2="220" class="dash thin"/>
@@ -108,8 +108,6 @@
 <line x1="420" y1="120" x2="452" y2="120" class="dash thin"/>
 <line x1="440" y1="120" x2="440" y2="140" class="sC thick s4"/>
 <text x="462" y="136" class="lbl tC s4" text-anchor="start">l₂</text>
-<line x1="150" y1="62" x2="150" y2="98" class="arrow thick hl s1"/>
-<text x="150" y="50" class="lbl tB s1" text-anchor="middle">F₁</text>
 <line x1="340" y1="62" x2="340" y2="8" class="arrow thick hl s3"/>
 <text x="358" y="26" class="lbl tB s3" text-anchor="start">F₂</text>
 <line x1="100" y1="60" x2="136" y2="206" class="lead"/>

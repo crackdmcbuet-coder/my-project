@@ -20,7 +20,7 @@ $28^\circ$ কোণের সম্পূরক কোণ কত?
 $$180^\circ-28^\circ=152^\circ$$
 
 ::: fig চিত্র: $\angle BOC=28^\circ$ ও তার সম্পূরক $\angle AOC=152^\circ$
-<svg viewBox="0 0 340 130" width="320" class="anim">
+<svg viewBox="0 17 340 105" width="320" class="anim">
 <line x1="20" y1="100" x2="320" y2="100" pathLength="1" class="draw  s1"/>
 <line x1="170" y1="100" x2="293.6" y2="34.3" pathLength="1" class="draw hl s2"/>
 <path d="M 218 100 A 48 48 0 0 0 212.4 77.5" pathLength="1" class="draw arc s3"/>
@@ -55,7 +55,7 @@ $62^\circ$ হলো $28^\circ$-এর **পূরক** কোণ, কারণ 
 দুইটি কোণ মিলে এক সমকোণ হলে তারা পরস্পর পূরক। এক সমকোণ $=90^\circ$। যেমন $35^\circ$ ও $55^\circ$ পরস্পর পূরক, কারণ $35^\circ+55^\circ=90^\circ$।
 
 ::: fig চিত্র: দুই পূরক কোণ মিলে এক সমকোণ
-<svg viewBox="0 0 240 180" width="220" class="anim">
+<svg viewBox="0 15 240 140" width="220" class="anim">
 <line x1="50" y1="150" x2="210" y2="150" pathLength="1" class="draw  s1"/>
 <line x1="50" y1="150" x2="50" y2="20" pathLength="1" class="draw  s1"/>
 <path d="M64 150 v-14 h-14 v14" class="thin s1"/>
@@ -79,7 +79,7 @@ $62^\circ$ হলো $28^\circ$-এর **পূরক** কোণ, কারণ 
 জ্যামিতি বাক্সে দুইটি ত্রিকোণী থাকে। একটির কোণ $90^\circ, 45^\circ, 45^\circ$; অন্যটির $90^\circ, 60^\circ, 30^\circ$। যেটিতে $45^\circ$ কোণ আছে, তার সবচেয়ে বড় কোণটি $90^\circ$।
 
 ::: fig চিত্র: $45^\circ$ কোণের ত্রিকোণী
-<svg viewBox="0 0 240 190" width="210" class="anim">
+<svg viewBox="0 5 240 150" width="210" class="anim">
 <polygon points="50,150 190,150 50,10" class="fillA"/>
 <path d="M64 150 v-14 h-14 v14" class="thin"/>
 <path d="M 166 126 A 34 34 0 0 0 156 150" class="arc"/>
@@ -101,7 +101,7 @@ $62^\circ$ হলো $28^\circ$-এর **পূরক** কোণ, কারণ 
 নিচের চিত্রের আলোকে ৪ ও ৫ নং প্রশ্নের উত্তর দাও।
 
 ::: fig চিত্র: তিনটি সরলরেখা একই বিন্দুতে ছেদ করেছে
-<svg viewBox="0 0 400 250" width="360">
+<svg viewBox="0 5 400 240" width="360">
 <line x1="200" y1="125" x2="370" y2="125" class=""/>
 <line x1="200" y1="125" x2="30" y2="125" class=""/>
 <line x1="200" y1="125" x2="314.9" y2="28.6" class="arrow"/>
@@ -154,7 +154,7 @@ $$\begin{aligned}
 \end{aligned}$$
 
 ::: fig চিত্র: নিচের তিন কোণ মিলে $40^\circ+90^\circ+50^\circ=180^\circ$
-<svg viewBox="0 0 400 250" width="360" class="anim">
+<svg viewBox="0 5 400 240" width="360" class="anim">
 <line x1="200" y1="125" x2="370" y2="125" class=""/>
 <line x1="200" y1="125" x2="30" y2="125" class=""/>
 <line x1="200" y1="125" x2="314.9" y2="28.6" class="arrow"/>
@@ -192,7 +192,7 @@ $$\begin{aligned}
 - **(iii) সঠিক নয়:** চাঁদা কোণ মাপার ও আঁকার যন্ত্র। বৃত্ত আঁকতে লাগে পেন্সিল কম্পাস।
 
 ::: fig চিত্র: একই চাঁদায় $45^\circ$ ও $155^\circ$
-<svg viewBox="0 0 380 215" width="350" class="anim">
+<svg viewBox="0 34 380 170" width="350" class="anim">
 <path d="M 330 180 A 140 140 0 0 0 50 180" class=""/>
 <line x1="50" y1="180" x2="330" y2="180" class=""/>
 <line x1="330" y1="180" x2="316" y2="180" class="thin"/>

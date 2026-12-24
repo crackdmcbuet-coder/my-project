@@ -8,7 +8,7 @@
 (গ) এমন একটি ত্রিভুজ আঁকো, যার একটি বাহু $b$ এবং $\angle B$ এর বিপরীত বাহু $2a$ হয়।
 :::
 ::: sol
-**(ক)** প্রদত্ত $\angle B=30^\circ$ থেকে কম্পাস দিয়ে হুবহু একই মাপের কোণ তুলে আনব।
+**(ক)** প্রশ্নে কোণটি আঁকা নেই, শুধু মাপ দেওয়া আছে। তাই আগে চাঁদা দিয়ে $\angle B=30^\circ$ এঁকে নিই। তারপর কম্পাস দিয়ে হুবহু একই মাপের আরেকটি কোণ আঁকব।
 
 ::: fig চিত্র: $\angle B$ (বামে) এর সমান করে $\angle EDF$ (ডানে) আঁকা
 <svg viewBox="0 0 388 121" width="388" class="anim">
@@ -23,14 +23,14 @@
 <circle cx="106.6" cy="91.6" r="2.5" class="dot s2"/>
 <circle cx="95.4" cy="49.8" r="2.5" class="dot s2"/>
 <text x="117.6" y="107.6" text-anchor="middle" class="lbl s2">M</text>
-<text x="92.4" y="39.8" text-anchor="middle" class="lbl s2">N</text>
+<text x="115.6" y="62" text-anchor="middle" class="lbl s2">N</text>
 <path d="M 308.5 100.3 A 83.6 83.6 0 0 0 289.4 37.9" class="arc s3 draw" pathLength="1"/>
 <circle cx="309" cy="91.6" r="2.5" class="dot s3"/>
 <text x="320" y="107.6" text-anchor="middle" class="lbl s3">P</text>
 <line x1="106.6" y1="91.6" x2="95.4" y2="49.8" class="dash aux s4"/>
 <path d="M 309.8 48.3 A 43.3 43.3 0 0 0 286.7 54.5" class="arc s4 draw" pathLength="1"/>
 <circle cx="297.8" cy="49.8" r="2.5" class="dot s4"/>
-<text x="294.8" y="38.8" text-anchor="middle" class="lbl s4">Q</text>
+<text x="318" y="62" text-anchor="middle" class="lbl s4">Q</text>
 <line x1="225.4" y1="91.6" x2="351.1" y2="19" class="hl s5 draw" pathLength="1"/>
 <text x="361.1" y="21" text-anchor="middle" class="lbl s5">F</text>
 <text x="259.4" y="86.6" text-anchor="middle" class="num s5">30°</text>
@@ -39,15 +39,11 @@
 
 **অঙ্কনের বিবরণ:**
 
-১. যেকোনো রশ্মি $DE$ আঁকি।
-
-২. $B$ কে কেন্দ্র করে যেকোনো ব্যাসার্ধের একটি চাপ আঁকি। চাপটি $\angle B$ এর দুই বাহুকে $M$ ও $N$ বিন্দুতে কাটে।
-
-৩. $D$ কে কেন্দ্র করে **একই ব্যাসার্ধ** নিয়ে আরেকটি চাপ আঁকি, যা $DE$ কে $P$ বিন্দুতে কাটে।
-
-৪. কম্পাসে $MN$ এর সমান ফাঁক নিই। $P$ কে কেন্দ্র করে ঐ ব্যাসার্ধে চাপ আঁকি, যা আগের চাপকে $Q$ বিন্দুতে কাটে।
-
-৫. $D$ থেকে $Q$ দিয়ে $DF$ রশ্মি আঁকি। তাহলে $\angle EDF=\angle B=30^\circ$। চাঁদা দিয়ে মেপে মিলিয়ে নাও।
+1. যেকোনো রশ্মি $DE$ আঁকি।
+2. $B$ কে কেন্দ্র করে যেকোনো ব্যাসার্ধের একটি চাপ আঁকি। চাপটি $\angle B$ এর দুই বাহুকে $M$ ও $N$ বিন্দুতে কাটে।
+3. $D$ কে কেন্দ্র করে **একই ব্যাসার্ধ** নিয়ে আরেকটি চাপ আঁকি, যা $DE$ কে $P$ বিন্দুতে কাটে।
+4. কম্পাসে $MN$ এর সমান ফাঁক নিই। $P$ কে কেন্দ্র করে ঐ ব্যাসার্ধে চাপ আঁকি, যা আগের চাপকে $Q$ বিন্দুতে কাটে।
+5. $D$ থেকে $Q$ দিয়ে $DF$ রশ্মি আঁকি। তাহলে $\angle EDF=\angle B=30^\circ$। চাঁদা দিয়ে মেপে মিলিয়ে নাও।
 
 **(খ)** দুই বাহু ও তাদের অন্তর্ভুক্ত কোণ জানা, তাই **সম্পাদ্য ২** এর নিয়ম। ত্রিভুজটির নাম দিই $PQR$।
 
@@ -59,7 +55,7 @@
 <text x="289.4" y="181.7" text-anchor="middle" class="lbl s1">T</text>
 <path d="M 210.3 180.9 A 186 186 0 0 0 210.3 148.5" class="arc s2 draw" pathLength="1"/>
 <circle cx="211" cy="164.7" r="2.5" class="dot s2"/>
-<text x="211" y="184.7" text-anchor="middle" class="lbl s2">R</text>
+<text x="223" y="181.7" text-anchor="middle" class="lbl s2">R</text>
 <text x="118" y="184.7" text-anchor="middle" class="num s2">a = 3 সেমি</text>
 <path d="M 99 172.5 A 74.4 74.4 0 0 0 83.6 118.9" class="arc s3 draw" pathLength="1"/>
 <path d="M 100.1 126.2 A 38.5 38.5 0 0 0 79.6 131.7" class="arc s3 draw" pathLength="1"/>
@@ -68,7 +64,7 @@
 <text x="65" y="157.7" text-anchor="middle" class="num s4">30°</text>
 <path d="M 249.8 59.9 A 248 248 0 0 0 228.1 22.5" class="arc s5 draw" pathLength="1"/>
 <circle cx="239.8" cy="40.7" r="2.5" class="dot s5"/>
-<text x="236.8" y="27.7" text-anchor="middle" class="lbl s5">P</text>
+<text x="213" y="45" text-anchor="middle" class="lbl s5">P</text>
 <text x="136.5" y="81.4" text-anchor="end" class="num s5">b = 4 সেমি</text>
 <line x1="239.8" y1="40.7" x2="211" y2="164.7" class="thick s6 draw" pathLength="1"/>
 </svg>
@@ -76,13 +72,10 @@
 
 **অঙ্কনের বিবরণ:**
 
-১. যেকোনো রশ্মি $QT$ থেকে $QR=a=3$ সেমি কেটে নিই।
-
-২. $Q$ বিন্দুতে (ক) এর নিয়মে $\angle B$ এর সমান $\angle RQS$ আঁকি।
-
-৩. $QS$ থেকে $QP=b=4$ সেমি কেটে নিই।
-
-৪. $P, R$ যোগ করি। তাহলে $\triangle PQR$-ই উদ্দিষ্ট ত্রিভুজ।
+1. যেকোনো রশ্মি $QT$ থেকে $QR=a=3$ সেমি কেটে নিই।
+2. $Q$ বিন্দুতে (ক) এর নিয়মে $\angle B$ এর সমান $\angle RQS$ আঁকি।
+3. $QS$ থেকে $QP=b=4$ সেমি কেটে নিই।
+4. $P, R$ যোগ করি। তাহলে $\triangle PQR$-ই উদ্দিষ্ট ত্রিভুজ।
 
 **প্রমাণ:** অঙ্কন অনুসারে $QR=a=3$ সেমি, $QP=b=4$ সেমি এবং এদের অন্তর্ভুক্ত $\angle PQR=\angle B=30^\circ$। $\therefore \triangle PQR$-ই নির্ণেয় ত্রিভুজ।
 
@@ -104,13 +97,13 @@
 <text x="150.1" y="110" text-anchor="middle" class="num s3">30°</text>
 <path d="M 253 54.2 A 152 152 0 0 0 237.1 26.7" class="arc s4 draw" pathLength="1"/>
 <circle cx="245.8" cy="40" r="2.5" class="dot s4"/>
-<text x="241.8" y="27" text-anchor="middle" class="lbl s4">A</text>
+<text x="219" y="44" text-anchor="middle" class="lbl s4">A</text>
 <text x="179.8" y="63.3" text-anchor="end" class="num s4">b = 4 সেমি</text>
 <path d="M 24 93.1 A 228 228 0 0 0 468.4 89.2" class="arc s5 draw" pathLength="1"/>
 <circle cx="460.7" cy="116" r="2.5" class="dot s5"/>
 <text x="474.7" y="108" text-anchor="middle" class="lbl s5">C</text>
 <circle cx="30.8" cy="116" r="2.5" class="dot s5"/>
-<text x="20.8" y="108" text-anchor="middle" class="lbl s5">H</text>
+<text x="20.8" y="134" text-anchor="middle" class="lbl s5">H</text>
 <line x1="245.8" y1="40" x2="460.7" y2="116" class="thick s6 draw" pathLength="1"/>
 <text x="359.2" y="68" text-anchor="start" class="num s6">2a = 6 সেমি</text>
 </svg>
@@ -118,15 +111,11 @@
 
 **অঙ্কনের বিবরণ:**
 
-১. যেকোনো রশ্মি $BD$ আঁকি।
-
-২. $B$ বিন্দুতে (ক) এর নিয়মে $\angle DBE=30^\circ$ আঁকি।
-
-৩. $BE$ থেকে $BA=b=4$ সেমি কেটে নিই।
-
-৪. $A$ কে কেন্দ্র করে $2a=6$ সেমি ব্যাসার্ধ নিয়ে চাপ আঁকি। চাপটি $BD$ রশ্মিকে $C$ বিন্দুতে ছেদ করে।
-
-৫. $A, C$ যোগ করি। তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
+1. যেকোনো রশ্মি $BD$ আঁকি।
+2. $B$ বিন্দুতে (ক) এর নিয়মে $\angle DBE=30^\circ$ আঁকি।
+3. $BE$ থেকে $BA=b=4$ সেমি কেটে নিই।
+4. $A$ কে কেন্দ্র করে $2a=6$ সেমি ব্যাসার্ধ নিয়ে চাপ আঁকি। চাপটি $BD$ রশ্মিকে $C$ বিন্দুতে ছেদ করে।
+5. $A, C$ যোগ করি। তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
 
 **প্রমাণ:** অঙ্কন অনুসারে $AB=b=4$ সেমি, $\angle ABC=\angle B=30^\circ$ এবং এই কোণের বিপরীত বাহু $AC=2a=6$ সেমি। $\therefore \triangle ABC$-ই নির্ণেয় ত্রিভুজ।
 
@@ -161,7 +150,7 @@
 ::: sol
 প্রশ্নের চিত্রে কোনো মাপ লেখা নেই, তাই আগে রুলার দিয়ে মাপতে হবে। পাঠ্যবইয়ের চিত্র মেপে পাওয়া যায় প্রায় $AB=3.4$ সেমি, $BC=4.6$ সেমি; আর $\angle B=90^\circ$ চিত্রেই দেখানো আছে।
 
-::: warn
+::: tip
 তোমার বইয়ে মাপ একটু আলাদা হতে পারে। তখন **নিজের মাপটিই** ব্যবহার করবে; আঁকার নিয়ম একই থাকবে।
 :::
 
@@ -175,7 +164,7 @@
 <text x="341.6" y="227.2" text-anchor="middle" class="lbl s1">D</text>
 <path d="M 290.8 228.6 A 211.6 211.6 0 0 0 290.8 191.8" class="arc s2 draw" pathLength="1"/>
 <circle cx="291.6" cy="210.2" r="2.5" class="dot s2"/>
-<text x="291.6" y="230.2" text-anchor="middle" class="lbl s2">C</text>
+<text x="303.6" y="227.2" text-anchor="middle" class="lbl s2">C</text>
 <text x="185.8" y="230.2" text-anchor="middle" class="num s2">4.6 সেমি</text>
 <path d="M 121.4 210.2 A 41.4 41.4 0 0 0 53.4 178.5" class="arc s3 draw" pathLength="1"/>
 <path d="M 106.6 171.5 A 41.4 41.4 0 0 0 95.3 178" class="arc s4 draw" pathLength="1"/>
@@ -188,7 +177,7 @@
 <path d="M 96.3 54.7 A 156.4 156.4 0 0 0 63.7 54.7" class="arc s7 draw" pathLength="1"/>
 <circle cx="80" cy="53.8" r="2.5" class="dot s7"/>
 <text x="66" y="49.8" text-anchor="middle" class="lbl s7">A</text>
-<text x="72" y="138.5" text-anchor="end" class="num s7">3.4 সেমি</text>
+<text x="72" y="112.5" text-anchor="end" class="num s7">3.4 সেমি</text>
 <line x1="80" y1="53.8" x2="291.6" y2="210.2" class="thick s8 draw" pathLength="1"/>
 <text x="195.8" y="126" text-anchor="start" class="num s8">5.7 সেমি</text>
 </svg>
@@ -196,13 +185,10 @@
 
 **অঙ্কনের বিবরণ:**
 
-১. যেকোনো রশ্মি $BD$ থেকে $BC=4.6$ সেমি কেটে নিই।
-
-২. $B$ বিন্দুতে $BC$ এর উপর লম্ব $BE$ আঁকি।
-
-৩. $BE$ থেকে $BA=3.4$ সেমি কেটে নিই।
-
-৪. $A, C$ যোগ করি। তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ, কারণ এর $BC=4.6$ সেমি, $AB=3.4$ সেমি ও $\angle ABC=90^\circ$।
+1. যেকোনো রশ্মি $BD$ থেকে $BC=4.6$ সেমি কেটে নিই।
+2. $B$ বিন্দুতে $BC$ এর উপর লম্ব $BE$ আঁকি।
+3. $BE$ থেকে $BA=3.4$ সেমি কেটে নিই।
+4. $A, C$ যোগ করি। তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ, কারণ এর $BC=4.6$ সেমি, $AB=3.4$ সেমি ও $\angle ABC=90^\circ$।
 
 **(খ)** সমকোণ $\angle B$ এর বিপরীত বাহু $AC$, তাই $AC$-ই অতিভুজ। রুলার দিয়ে মেপে পাই, $AC=5.7$ সেমি (প্রায়)।
 
@@ -222,14 +208,14 @@
 <circle cx="149" cy="167" r="2.5" class="dot s2"/>
 <circle cx="160.7" cy="131.3" r="2.5" class="dot s2"/>
 <text x="138" y="183" text-anchor="middle" class="lbl s2">M</text>
-<text x="166.7" y="121.3" text-anchor="middle" class="lbl s2">N</text>
+<text x="175" y="127" text-anchor="middle" class="lbl s2">N</text>
 <path d="M 366.2 125 A 60 60 0 0 0 349.3 173.3" class="arc s3 draw" pathLength="1"/>
 <circle cx="349" cy="167" r="2.5" class="dot s3"/>
 <text x="338" y="183" text-anchor="middle" class="lbl s3">K</text>
 <line x1="149" y1="167" x2="160.7" y2="131.3" class="dash aux s4"/>
 <path d="M 369 135.2 A 37.5 37.5 0 0 0 351.8 129.6" class="arc s4 draw" pathLength="1"/>
 <circle cx="360.7" cy="131.3" r="2.5" class="dot s4"/>
-<text x="366.7" y="120.3" text-anchor="middle" class="lbl s4">L</text>
+<text x="375" y="127" text-anchor="middle" class="lbl s4">L</text>
 <line x1="409" y1="167" x2="299.6" y2="86.2" class="hl s5 draw" pathLength="1"/>
 <text x="291.6" y="80.2" text-anchor="middle" class="lbl s5">T</text>
 </svg>
@@ -237,15 +223,11 @@
 
 **অঙ্কনের বিবরণ:**
 
-১. যেকোনো রশ্মি $RS$ আঁকি।
-
-২. $C$ কে কেন্দ্র করে যেকোনো ব্যাসার্ধের চাপ আঁকি। চাপটি $CB$ কে $M$ ও $CA$ কে $N$ বিন্দুতে কাটে।
-
-৩. $R$ কে কেন্দ্র করে একই ব্যাসার্ধে আরেকটি চাপ আঁকি, যা $RS$ কে $K$ বিন্দুতে কাটে।
-
-৪. $K$ কে কেন্দ্র করে $MN$ এর সমান ব্যাসার্ধ নিয়ে চাপ আঁকি, যা আগের চাপকে $L$ বিন্দুতে কাটে।
-
-৫. $R$ থেকে $L$ দিয়ে $RT$ রশ্মি আঁকি। তাহলে $\angle SRT=\angle ACB$। চাঁদা দিয়ে মাপলে দুটি কোণই প্রায় $36^\circ$ পাবে।
+1. যেকোনো রশ্মি $RS$ আঁকি।
+2. $C$ কে কেন্দ্র করে যেকোনো ব্যাসার্ধের চাপ আঁকি। চাপটি $CB$ কে $M$ ও $CA$ কে $N$ বিন্দুতে কাটে।
+3. $R$ কে কেন্দ্র করে একই ব্যাসার্ধে আরেকটি চাপ আঁকি, যা $RS$ কে $K$ বিন্দুতে কাটে।
+4. $K$ কে কেন্দ্র করে $MN$ এর সমান ব্যাসার্ধ নিয়ে চাপ আঁকি, যা আগের চাপকে $L$ বিন্দুতে কাটে।
+5. $R$ থেকে $L$ দিয়ে $RT$ রশ্মি আঁকি। তাহলে $\angle SRT=\angle ACB$। চাঁদা দিয়ে মাপলে দুটি কোণই প্রায় $36^\circ$ পাবে।
 
 **(গ)** নতুন অতিভুজ $=5.7+2=7.7$ সেমি। ধরি ত্রিভুজটি $PQR$, যার $\angle Q$ সমকোণ, অতিভুজ $PR=7.7$ সেমি এবং $\angle PRQ=\angle ACB$।
 
@@ -259,10 +241,10 @@
 <path d="M 78.4 190.5 A 35 35 0 0 0 62.3 195.8" class="arc s2 draw" pathLength="1"/>
 <line x1="25" y1="225.5" x2="301.6" y2="21" class="s3 draw" pathLength="1"/>
 <text x="311.6" y="21" text-anchor="middle" class="lbl s3">T</text>
-<text x="69" y="217.5" text-anchor="start" class="num s3">∠ACB</text>
+<text x="87" y="217.5" text-anchor="start" class="num s3">∠ACB</text>
 <path d="M 284.9 60.1 A 308 308 0 0 0 259.3 25.6" class="arc s4 draw" pathLength="1"/>
 <circle cx="272.7" cy="42.4" r="2.5" class="dot s4"/>
-<text x="266.7" y="29.4" text-anchor="middle" class="lbl s4">P</text>
+<text x="244" y="50" text-anchor="middle" class="lbl s4">P</text>
 <text x="138.8" y="123.9" text-anchor="end" class="num s4">7.7 সেমি</text>
 <path d="M 183.9 217.2 A 196 196 0 0 0 361.4 217.2" class="arc s5 draw" pathLength="1"/>
 <circle cx="202.7" cy="225.5" r="2.5" class="dot s5"/>
@@ -271,27 +253,25 @@
 <text x="334.7" y="217.5" text-anchor="middle" class="lbl s5">N</text>
 <path d="M 261.5 301.3 A 96 96 0 0 0 282.1 279.4" class="arc s6 draw" pathLength="1"/>
 <path d="M 263.3 279.4 A 96 96 0 0 0 283.8 301.3" class="arc s6 draw" pathLength="1"/>
-<text x="288.7" y="299.2" text-anchor="middle" class="lbl s6">K</text>
+<text x="296.7" y="296.2" text-anchor="middle" class="lbl s6">K</text>
 <line x1="272.7" y1="42.4" x2="272.7" y2="303.2" class="aux s7 draw" pathLength="1"/>
 <circle cx="272.7" cy="225.5" r="2.5" class="dot s7"/>
-<text x="261.7" y="242.5" text-anchor="middle" class="lbl s7">Q</text>
+<text x="260.7" y="255.5" text-anchor="middle" class="lbl s7">Q</text>
 <path d="M 272.7 214.5 L 261.7 214.5 L 261.7 225.5" class="thin s7"/>
 </svg>
 :::
 
 **অঙ্কনের বিবরণ:**
 
-১. যেকোনো রশ্মি $RS$ আঁকি এবং $R$ বিন্দুতে (খ) এর নিয়মে $\angle ACB$ এর সমান $\angle SRT$ আঁকি।
-
-২. $RT$ থেকে $RP=7.7$ সেমি কেটে নিই।
-
-৩. $P$ থেকে $RS$ এর উপর লম্ব আঁকি। এজন্য $P$ কে কেন্দ্র করে একটি চাপ আঁকি, যা $RS$ কে $M$ ও $N$ বিন্দুতে কাটে। $M$ ও $N$ কে কেন্দ্র করে সমান ব্যাসার্ধের দুটি চাপ আঁকি; তারা $K$ বিন্দুতে ছেদ করে। $P, K$ যোগ করলে তা $RS$ কে $Q$ বিন্দুতে ছেদ করে।
+1. যেকোনো রশ্মি $RS$ আঁকি এবং $R$ বিন্দুতে (খ) এর নিয়মে $\angle ACB$ এর সমান $\angle SRT$ আঁকি।
+2. $RT$ থেকে $RP=7.7$ সেমি কেটে নিই।
+3. $P$ থেকে $RS$ এর উপর লম্ব আঁকি। এজন্য $P$ কে কেন্দ্র করে একটি চাপ আঁকি, যা $RS$ কে $M$ ও $N$ বিন্দুতে কাটে। $M$ ও $N$ কে কেন্দ্র করে সমান ব্যাসার্ধের দুটি চাপ আঁকি; তারা $K$ বিন্দুতে ছেদ করে। $P, K$ যোগ করলে তা $RS$ কে $Q$ বিন্দুতে ছেদ করে।
 
 তাহলে $\triangle PQR$-ই উদ্দিষ্ট ত্রিভুজ।
 
 **প্রমাণ:** অঙ্কন অনুসারে $PQ\perp RS$, তাই $\angle PQR=$ এক সমকোণ এবং $PR$ অতিভুজ। আবার $PR=7.7$ সেমি $=AC+2$ সেমি এবং $\angle PRQ=\angle ACB$। $\therefore \triangle PQR$-ই নির্ণেয় ত্রিভুজ।
 
-**উত্তর:** (ক) $\triangle ABC$, (খ) অতিভুজ প্রায় $5.7$ সেমি ও $\angle SRT=\angle ACB$, (গ) অতিভুজ $7.7$ সেমি বিশিষ্ট $\triangle PQR$।
+**উত্তর:** (ক) $\triangle ABC$, (খ) অতিভুজ প্রায় $5.7$ সেমি ও $\angle SRT=\angle ACB$, (গ) $\triangle PQR$, যার অতিভুজ $7.7$ সেমি।
 :::
 
 ::: q ১৬
@@ -304,7 +284,7 @@ $AB$ ও $CD$ দুটি সমান্তরাল সরলরেখা। 
 (গ) দেখাও যে, $\angle AEF+\angle CFE=2$ সমকোণ
 :::
 ::: sol
-**(ক)**
+**(ক)** $AB$ ও $CD$ দুটি সমান্তরাল সরলরেখা আঁকি। তারপর $PQ$ ছেদক আঁকি, যা $AB$ কে $E$ এবং $CD$ কে $F$ বিন্দুতে ছেদ করে।
 
 ::: fig চিত্র: $AB\parallel CD$ এবং ছেদক $PQ$
 <svg viewBox="0 0 327 241" width="327" class="anim">
@@ -327,14 +307,12 @@ $AB$ ও $CD$ দুটি সমান্তরাল সরলরেখা। 
 <text x="97.8" y="229" text-anchor="middle" class="lbl s3">Q</text>
 <circle cx="187" cy="74" r="2.5" class="dot s4"/>
 <circle cx="136" cy="170" r="2.5" class="dot s4"/>
-<text x="201" y="91" text-anchor="middle" class="lbl s4">E</text>
+<text x="208" y="68" text-anchor="middle" class="lbl s4">E</text>
 <text x="150" y="187" text-anchor="middle" class="lbl s4">F</text>
 </svg>
 :::
 
-$AB$ ও $CD$ দুটি সমান্তরাল সরলরেখা আঁকি। তারপর $PQ$ ছেদক আঁকি, যা $AB$ কে $E$ এবং $CD$ কে $F$ বিন্দুতে ছেদ করে।
-
-**(খ)**
+**(খ)** **বিশেষ নির্বচন:** $AB\parallel CD$ এবং $PQ$ ছেদক এদের $E$ ও $F$ বিন্দুতে ছেদ করেছে। দেখাতে হবে, $\angle AEP=\angle CFE$।
 
 ::: fig চিত্র: $\angle1=\angle AEP$, $\angle2=\angle CFE$, $\angle3=\angle BEF$
 <svg viewBox="0 0 327 241" width="327" class="anim">
@@ -357,7 +335,7 @@ $AB$ ও $CD$ দুটি সমান্তরাল সরলরেখা আ
 <text x="97.8" y="229" text-anchor="middle" class="lbl s3">Q</text>
 <circle cx="187" cy="74" r="2.5" class="dot s4"/>
 <circle cx="136" cy="170" r="2.5" class="dot s4"/>
-<text x="201" y="91" text-anchor="middle" class="lbl s4">E</text>
+<text x="208" y="68" text-anchor="middle" class="lbl s4">E</text>
 <text x="150" y="187" text-anchor="middle" class="lbl s4">F</text>
 <path d="M 197.3 54.6 A 22 22 0 0 0 165 74" class="arc s5 draw" pathLength="1"/>
 <path d="M 146.3 150.6 A 22 22 0 0 0 114 170" class="arc s5 draw" pathLength="1"/>
@@ -367,8 +345,6 @@ $AB$ ও $CD$ দুটি সমান্তরাল সরলরেখা আ
 <text x="201" y="108" text-anchor="middle" class="num s6">3</text>
 </svg>
 :::
-
-**বিশেষ নির্বচন:** $AB\parallel CD$ এবং $PQ$ ছেদক এদের $E$ ও $F$ বিন্দুতে ছেদ করেছে। দেখাতে হবে, $\angle AEP=\angle CFE$।
 
 **প্রমাণ:**
 
@@ -380,7 +356,7 @@ $AB$ ও $CD$ দুটি সমান্তরাল সরলরেখা আ
 
 *লক্ষ করো:* $\angle AEP$ ও $\angle CFE$ আসলে এক জোড়া **অনুরূপ কোণ**। দুটিই ছেদকের বাম পাশে এবং নিজ নিজ রেখার উপরে।
 
-**(গ)**
+**(গ)** **বিশেষ নির্বচন:** $AB\parallel CD$ এবং $PQ$ ছেদক এদের $E$ ও $F$ বিন্দুতে ছেদ করেছে। দেখাতে হবে, $\angle AEF+\angle CFE=2$ সমকোণ।
 
 ::: fig চিত্র: $\angle1=\angle AEP$, $\angle2=\angle CFE$, $\angle4=\angle AEF$
 <svg viewBox="0 0 327 241" width="327" class="anim">
@@ -403,7 +379,7 @@ $AB$ ও $CD$ দুটি সমান্তরাল সরলরেখা আ
 <text x="97.8" y="229" text-anchor="middle" class="lbl s3">Q</text>
 <circle cx="187" cy="74" r="2.5" class="dot s4"/>
 <circle cx="136" cy="170" r="2.5" class="dot s4"/>
-<text x="201" y="91" text-anchor="middle" class="lbl s4">E</text>
+<text x="208" y="68" text-anchor="middle" class="lbl s4">E</text>
 <text x="150" y="187" text-anchor="middle" class="lbl s4">F</text>
 <path d="M 197.3 54.6 A 22 22 0 0 0 165 74" class="arc s5 draw" pathLength="1"/>
 <text x="171" y="52" text-anchor="middle" class="num s5">1</text>
@@ -413,8 +389,6 @@ $AB$ ও $CD$ দুটি সমান্তরাল সরলরেখা আ
 <text x="120" y="148" text-anchor="middle" class="num s6">2</text>
 </svg>
 :::
-
-**বিশেষ নির্বচন:** $AB\parallel CD$ এবং $PQ$ ছেদক এদের $E$ ও $F$ বিন্দুতে ছেদ করেছে। দেখাতে হবে, $\angle AEF+\angle CFE=2$ সমকোণ।
 
 **প্রমাণ:**
 

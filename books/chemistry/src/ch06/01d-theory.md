@@ -67,7 +67,7 @@ V &= 5\times22.4 = 112\text{ লিটার}
 :::
 :::
 
-::: fig ভর থেকে আয়তন: সরাসরি নয়, মোলের সেতু পেরিয়ে
+::: fig চিত্র: ভর থেকে আয়তন: সরাসরি নয়, মোলের সেতু পেরিয়ে
 <svg viewBox="0 0 540 116" width="520" class="anim">
 <rect x="8" y="24" width="120" height="76" rx="8" class="fillB sB s1"/>
 <text x="68" y="58" class="num b big s1" text-anchor="middle">10 g</text>
@@ -106,7 +106,7 @@ N &= 0.1\times6.023\times10^{23} = 6.023\times10^{22}\text{ টি}
 
 আণবিক সংকেত শুধু নাম লেখার সংক্ষিপ্ত উপায় নয়; এর ভেতরে আস্ত একটি হিসাবের খাতা লুকানো। সংকেত থেকে আণবিক ভর, আর আণবিক ভর থেকে মোল পাওয়া যায়।
 
-::: fig সংকেত থেকে মোল: চারটি ঘরের পথ
+::: fig চিত্র: সংকেত থেকে মোল: চারটি ঘরের পথ
 <svg viewBox="0 0 540 112" width="520" class="anim">
 <rect x="4" y="24" width="112" height="76" rx="8" class="fillA sA s1"/>
 <text x="60" y="58" class="num b big s1" text-anchor="middle">H<tspan dy="4" font-size="72%">2</tspan><tspan dy="-4">O</tspan></text>
@@ -147,7 +147,7 @@ N &= 0.1\times6.023\times10^{23} = 6.023\times10^{22}\text{ টি}
 
 #### $\mathrm{H_2O}$ সংকেত থেকে সাতটি তথ্য
 
-::: fig এক অণু পানি থেকে এক মোল পানি
+::: fig চিত্র: এক অণু পানি থেকে এক মোল পানি
 <svg viewBox="0 0 540 208" width="520" class="anim">
 <rect x="6" y="8" width="150" height="192" rx="8" class="fillA sA s1"/>
 <text x="81" y="34" class="bn b s1" text-anchor="middle">1টি H<tspan dy="4" font-size="72%">2</tspan><tspan dy="-4">O অণু</tspan></text>

@@ -20,7 +20,7 @@
 :::
 
 ::: task কাজ ১ (পাঠ্যবই পৃষ্ঠা ১৩৩)
-বিভিন্ন মাপের ১৫টি কাঠি জোগাড় করো। যেকোনো তিনটি নিয়ে ত্রিভুজ বানানোর চেষ্টা করো। প্রতিবারই কি পারা যায়? কখন পারা যায় না, ব্যাখ্যা করো।
+বিভিন্ন মাপের $15$টি কাঠি জোগাড় করো। যেকোনো তিনটি নিয়ে ত্রিভুজ বানানোর চেষ্টা করো। প্রতিবারই কি পারা যায়? কখন পারা যায় না, ব্যাখ্যা করো।
 
 ::: sol
 না, প্রতিবার পারা যায় না। $2$ সেমি ও $3$ সেমি কাঠি দুটি একই রেখে শুধু লম্বা কাঠিটি বদলে দেখি।
@@ -71,32 +71,32 @@
 নমুনা হিসেবে নিচের মাপের তিনটি ত্রিভুজ নেওয়া হলো। তোমার আঁকা ত্রিভুজের মাপ আলাদা হবে, কিন্তু শেষ কলামে সব ঘরেই "সত্য" আসবে।
 
 ::: fig চিত্র: তিনটি নমুনা ত্রিভুজ (বাহুর মাপ সেমিতে)
-<svg viewBox="0 0 590 182" width="520">
-<polygon points="25,125 187,125 142,57.7" class="fillA"/>
-<text x="12.4" y="132.6" class="lbl" text-anchor="middle">B</text>
-<text x="199.4" y="133.5" class="lbl" text-anchor="middle">C</text>
-<text x="148.1" y="50.7" class="lbl" text-anchor="middle">A</text>
-<text x="174.5" y="89.2" class="num small" text-anchor="middle">3</text>
-<text x="77.5" y="85.4" class="num small" text-anchor="middle">5</text>
-<text x="106" y="141.5" class="num small" text-anchor="middle">6</text>
-<polygon points="300,125 408,125 273,-7.3" class="fillA"/>
-<text x="293.2" y="140.6" class="lbl" text-anchor="middle">P</text>
-<text x="419.4" y="135.7" class="lbl" text-anchor="middle">Q</text>
-<text x="266.2" y="-13.9" class="lbl" text-anchor="middle">R</text>
-<text x="348.9" y="54.8" class="num small" text-anchor="middle">7</text>
-<text x="274.7" y="65.8" class="num small" text-anchor="middle">5</text>
-<text x="354" y="141.5" class="num small" text-anchor="middle">4</text>
-<polygon points="450,125 558,125 558,44" class="fillA"/>
-<text x="437.8" y="134.1" class="lbl" text-anchor="middle">X</text>
-<text x="568.4" y="137.3" class="lbl" text-anchor="middle">Y</text>
-<text x="565.2" y="37.7" class="lbl" text-anchor="middle">Z</text>
-<text x="570" y="89" class="num small" text-anchor="middle">3</text>
-<text x="496.8" y="79.4" class="num small" text-anchor="middle">5</text>
-<text x="504" y="141.5" class="num small" text-anchor="middle">4</text>
-<path d="M 548 125 v -10 h 10" class="thin"/>
-<text x="106" y="172.5" class="bn" text-anchor="middle">(i)</text>
-<text x="345" y="172.5" class="bn" text-anchor="middle">(ii)</text>
-<text x="504" y="172.5" class="bn" text-anchor="middle">(iii)</text>
+<svg viewBox="0 0 612 210" width="540">
+<polygon points="25,155 187,155 142,87.7" class="fillA"/>
+<text x="12.4" y="162.6" class="lbl" text-anchor="middle">B</text>
+<text x="199.4" y="163.5" class="lbl" text-anchor="middle">C</text>
+<text x="148.1" y="80.7" class="lbl" text-anchor="middle">A</text>
+<text x="174.5" y="119.2" class="num small" text-anchor="middle">3</text>
+<text x="77.5" y="115.4" class="num small" text-anchor="middle">5</text>
+<text x="106" y="171.5" class="num small" text-anchor="middle">6</text>
+<polygon points="300,155 408,155 273,22.7" class="fillA"/>
+<text x="293.2" y="170.6" class="lbl" text-anchor="middle">P</text>
+<text x="419.4" y="165.7" class="lbl" text-anchor="middle">Q</text>
+<text x="266.2" y="16.1" class="lbl" text-anchor="middle">R</text>
+<text x="348.9" y="84.8" class="num small" text-anchor="middle">7</text>
+<text x="274.7" y="95.8" class="num small" text-anchor="middle">5</text>
+<text x="354" y="171.5" class="num small" text-anchor="middle">4</text>
+<polygon points="472,155 580,155 580,74" class="fillA"/>
+<text x="459.8" y="164.1" class="lbl" text-anchor="middle">X</text>
+<text x="590.4" y="167.3" class="lbl" text-anchor="middle">Y</text>
+<text x="587.2" y="67.7" class="lbl" text-anchor="middle">Z</text>
+<text x="592" y="119" class="num small" text-anchor="middle">3</text>
+<text x="518.8" y="109.4" class="num small" text-anchor="middle">5</text>
+<text x="526" y="171.5" class="num small" text-anchor="middle">4</text>
+<path d="M 570 155 v -10 h 10" class="thin"/>
+<text x="106" y="202.5" class="bn" text-anchor="middle">(i)</text>
+<text x="345" y="202.5" class="bn" text-anchor="middle">(ii)</text>
+<text x="526" y="202.5" class="bn" text-anchor="middle">(iii)</text>
 </svg>
 :::
 
@@ -125,6 +125,8 @@
 | $ZX-XY<YZ$; $\ 5-4=1<3$ | $XY+YZ>ZX$; $\ 4+3=7>5$ | সত্য |
 
 বিয়োগফল ঋণাত্মক হলে তা যেকোনো দৈর্ঘ্যের চেয়ে ছোট, তাই উক্তিটি নিজে থেকেই সত্য। আসল পরীক্ষা হয় বড় দৈর্ঘ্য থেকে ছোট দৈর্ঘ্য বিয়োগ করলে।
+
+**উত্তর:** সব কটি উক্তিই সত্য। যেকোনো দুই বাহুর বিয়োগফল তৃতীয় বাহুর চেয়ে ছোট, আর যোগফল তৃতীয় বাহুর চেয়ে বড়।
 :::
 :::
 
@@ -190,7 +192,7 @@ $$b-c<a,\qquad c-a<b,\qquad a-b<c$$
 </svg>
 :::
 
-**১.** $1+2=3$। ছোট দুই দৈর্ঘ্যের যোগফল বৃহত্তমটির সমান। চাপ দুটি ভূমির ওপরেই ছোঁয়, তাই তিনটি রেখাংশ এক রেখায় মিশে যায়। ত্রিভুজ আঁকা সম্ভব নয়।
+**১.** $1+2=3$। ছোট দুই দৈর্ঘ্যের যোগফল বৃহত্তমটির সমান। চাপ দুটি ভূমির উপরেই ছোঁয়, তাই তিনটি রেখাংশ এক রেখায় মিশে যায়। ত্রিভুজ আঁকা সম্ভব নয়।
 
 **২.** $1+2=3<4$। যোগফল বৃহত্তমটির চেয়ে ছোট। চাপ দুটির মাঝে $4-3=1$ সেমি ফাঁক থাকে। ত্রিভুজ আঁকা সম্ভব নয়।
 
@@ -212,7 +214,7 @@ $$b-c<a,\qquad c-a<b,\qquad a-b<c$$
 
 **প্রমাণের বুদ্ধি:** $AB$ ও $AC$ দুই দিকে ছড়িয়ে আছে। $AC$-কে ঘুরিয়ে $BA$-এর সোজা বসালে যোগফলটি একটিমাত্র রেখাংশ $BD$ হয়ে যায়। তখন উপপাদ্য ৩ দিয়ে $BD$ ও $BC$ তুলনা করা যায়।
 
-::: fig চিত্র: উপপাদ্য ৪, $AD=AC$; কমলা কোণ দুটি সমান
+::: fig চিত্র: উপপাদ্য ৪, $AD=AC$; কমলা কোণ দুটি সমান, বেগুনি কোণ $\angle BCD$
 <svg viewBox="0 0 330 230" width="320" class="anim">
 <polygon points="190,120 30,200 250,200" class="fillA"/>
 <text x="182" y="107.5" class="lbl" text-anchor="middle">A</text>
@@ -239,7 +241,7 @@ $$b-c<a,\qquad c-a<b,\qquad a-b<c$$
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\triangle ADC$-এ $AD=AC$। $\therefore \angle ACD=\angle ADC$, অর্থাৎ $\angle ACD=\angle BDC$ | সমদ্বিবাহু ত্রিভুজের ভূমি সংলগ্ন কোণদ্বয় সমান; $B$, $A$, $D$ এক রেখায় |
+| ১. $\triangle ADC$-এ $AD=AC$। $\therefore \angle ACD=\angle ADC$, অর্থাৎ $\angle ACD=\angle BDC$ | সমদ্বিবাহু ত্রিভুজের ভূমি সংলগ্ন কোণদ্বয় সমান; $BAD$ একটি সরলরেখা |
 | ২. $\angle BCD>\angle ACD$। $\therefore \angle BCD>\angle BDC$ | $\angle ACD$ হলো $\angle BCD$-এর একটি অংশ; আর ধাপ ১ |
 | ৩. $\triangle BCD$-এ $\angle BCD>\angle BDC$। $\therefore BD>BC$ | বৃহত্তর কোণের বিপরীত বাহু বৃহত্তর (উপপাদ্য ৩) |
 | ৪. কিন্তু $BD=AB+AD=AB+AC$। $\therefore (AB+AC)>BC$ **(প্রমাণিত)** | যেহেতু $AD=AC$ |
@@ -248,7 +250,7 @@ $$b-c<a,\qquad c-a<b,\qquad a-b<c$$
 $BC$ বৃহত্তম বাহু হলে $BC$ একাই $AB$ বা $AC$-এর চেয়ে ছোট নয়। তার সঙ্গে আরেকটি বাহু যোগ করলে যোগফল অবশ্যই বড় হয়। অর্থাৎ $BC+AC>AB$ এবং $BC+AB>AC$ আলাদা করে প্রমাণ করতে হয় না।
 :::
 
-::: cards এই অংশের প্রমাণগুলো যেসব যুক্তির ওপর দাঁড়িয়ে
+::: cards এই অংশের প্রমাণগুলো যেসব যুক্তির উপর দাঁড়িয়ে
 - **সমান বাহু, সমান কোণ**
   উপপাদ্য ২, ৩ ও ৪, তিনটিতেই লাগে।
 - **বহিঃস্থ কোণ বড়**
@@ -261,7 +263,7 @@ $BC$ বৃহত্তম বাহু হলে $BC$ একাই $AB$ বা 
 
 ### সম্পর্কটির ব্যবহার
 
-::: example নিজস্ব উদাহরণ ৪: তৃতীয় বাহুর সীমা
+::: example উদাহরণ ১২ — তৃতীয় বাহুর সীমা
 একটি ত্রিভুজের দুটি বাহু $7$ সেমি ও $4$ সেমি। তৃতীয় বাহুটি কত হতে পারে? দৈর্ঘ্যটি পূর্ণসংখ্যা হলে সম্ভাব্য মানগুলো লেখো।
 
 ::: sol
@@ -313,7 +315,7 @@ $BC$ বৃহত্তম বাহু হলে $BC$ একাই $AB$ বা 
 :::
 :::
 
-::: example নিজস্ব উদাহরণ ৫: সমদ্বিবাহু ত্রিভুজের লুকানো ফাঁদ
+::: example উদাহরণ ১৩ — সমদ্বিবাহু ত্রিভুজের লুকানো ফাঁদ
 একটি সমদ্বিবাহু ত্রিভুজের দুটি বাহু $3$ সেমি ও $8$ সেমি। এর পরিসীমা কত?
 
 ::: sol
@@ -328,12 +330,12 @@ $BC$ বৃহত্তম বাহু হলে $BC$ একাই $AB$ বা 
 :::
 :::
 
-::: example নিজস্ব উদাহরণ ৬: প্রমাণে উপপাদ্য ৪
+::: example উদাহরণ ১৪ — প্রমাণে উপপাদ্য ৪
 $ABCD$ একটি চতুর্ভুজ। প্রমাণ করো যে, $AB+BC+CD>AD$।
 
 ::: sol
 ::: fig চিত্র: চতুর্ভুজ $ABCD$ ও কর্ণ $AC$
-<svg viewBox="0 0 330 235" width="280" class="anim">
+<svg viewBox="0 0 330 235" width="205" class="anim">
 <polygon points="90,40 40,185 245,205 285,75" class="fillA"/>
 <text x="82" y="29.5" class="lbl" text-anchor="middle">A</text>
 <text x="26" y="195.5" class="lbl" text-anchor="middle">B</text>
@@ -359,12 +361,12 @@ $ABCD$ একটি চতুর্ভুজ। প্রমাণ করো য
 :::
 
 ::: cards প্রশ্ন দেখে কোন উপপাদ্য ধরবে
-- **কোণ তুলনা করতে বলেছে**
+- **কোণের তুলনা**
   বিপরীত বাহু দুটি তুলনা করো (উপপাদ্য ২)।
-- **বাহু তুলনা করতে বলেছে**
+- **বাহুর তুলনা**
   বিপরীত কোণ দুটি তুলনা করো (উপপাদ্য ৩)।
-- **দুই বাহুর যোগফল আছে**
+- **বাহুর যোগফল**
   উপপাদ্য ৪ ধরো; দরকারে একটি বাহু বাড়াও বা কর্ণ টানো।
-- **ত্রিভুজ হবে কি না জানতে চেয়েছে**
+- **ত্রিভুজ হবে কি?**
   ছোট দুটির যোগফল ও বড়টি তুলনা করো।
 :::

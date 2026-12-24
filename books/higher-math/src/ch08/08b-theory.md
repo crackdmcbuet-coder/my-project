@@ -18,8 +18,8 @@ $\sin^2\dfrac{\pi}{6}$ মানে $\left(\sin\dfrac{\pi}{6}\right)^2$: আগ�
 এখানে $\sin\dfrac{\pi}{6}=\dfrac12$, $\cos\dfrac{\pi}{4}=\dfrac{1}{\sqrt2}$, $\tan\dfrac{\pi}{3}=\sqrt3$ এবং $\cot\dfrac{\pi}{2}=\dfrac{\cos\frac{\pi}{2}}{\sin\frac{\pi}{2}}=\dfrac01=0$।
 
 $$\begin{aligned}
-\text{প্রদত্ত রাশি} &= \left(\frac12\right)^2+\left(\frac{1}{\sqrt2}\right)^2+\left(\sqrt3\right)^2+0^2 \\
-&= \frac14+\frac12+3 \\
+\text{প্রদত্ত রাশি} &= \left(\frac12\right)^2+\left(\frac{1}{\sqrt2}\right)^2+\left(\sqrt3\right)^2+0^2 \\[9pt]
+&= \frac14+\frac12+3 \\[9pt]
 &= \frac{1+2+12}{4}=\frac{15}{4}=3\frac34
 \end{aligned}$$
 
@@ -40,23 +40,23 @@ $$\frac{\sin^2\frac{\pi}{3}+\sin\frac{\pi}{3}\cos\frac{\pi}{3}+\cos^2\frac{\pi}{
 ::: sol
 **(ক)**
 $$\begin{aligned}
-\text{প্রদত্ত রাশি} &= \left(\frac{1}{\sqrt2}\right)^2\left(\frac12\right)^2+\left(\frac{1}{\sqrt3}\right)^2(2)^2+\left(\frac{1}{\sqrt3}\right)^2\left(\sqrt2\right)^2 \\
-&= \frac12\cdot\frac14+\frac13\cdot4+\frac13\cdot2 \\
-&= \frac18+\frac43+\frac23 \\
+\text{প্রদত্ত রাশি} &= \left(\frac{1}{\sqrt2}\right)^2\left(\frac12\right)^2+\left(\frac{1}{\sqrt3}\right)^2(2)^2+\left(\frac{1}{\sqrt3}\right)^2\left(\sqrt2\right)^2 \\[9pt]
+&= \frac12\cdot\frac14+\frac13\cdot4+\frac13\cdot2 \\[9pt]
+&= \frac18+\frac43+\frac23 \\[9pt]
 &= \frac18+2=\frac{17}{8}=2\frac18
 \end{aligned}$$
 
 **উত্তর:** $2\dfrac18$
 
-**(খ)** লেখা ছোট করতে $s=\sin\dfrac{\pi}{3}=\dfrac{\sqrt3}{2}$ এবং $c=\cos\dfrac{\pi}{3}=\dfrac12$ ধরি। তাহলে
+**(খ)** লেখা ছোটো করতে $s=\sin\dfrac{\pi}{3}=\dfrac{\sqrt3}{2}$ এবং $c=\cos\dfrac{\pi}{3}=\dfrac12$ ধরি। তাহলে
 $$s^2+c^2=1,\qquad sc=\frac{\sqrt3}{4},\qquad s^2-c^2=\frac34-\frac14=\frac12$$
 
 $$\begin{aligned}
-\text{প্রদত্ত রাশি} &= \frac{1+sc}{s+c}-\frac{1-sc}{s-c} \\
-&= \frac{(1+sc)(s-c)-(1-sc)(s+c)}{(s+c)(s-c)} \\
-&= \frac{(s-c+s^2c-sc^2)-(s+c-s^2c-sc^2)}{s^2-c^2} \\
-&= \frac{-2c+2s^2c}{s^2-c^2} \\
-&= \frac{-2c(1-s^2)}{s^2-c^2} \\
+\text{প্রদত্ত রাশি} &= \frac{1+sc}{s+c}-\frac{1-sc}{s-c} \\[9pt]
+&= \frac{(1+sc)(s-c)-(1-sc)(s+c)}{(s+c)(s-c)} \\[9pt]
+&= \frac{(s-c+s^2c-sc^2)-(s+c-s^2c-sc^2)}{s^2-c^2} \\[9pt]
+&= \frac{-2c+2s^2c}{s^2-c^2} \\[9pt]
+&= \frac{-2c(1-s^2)}{s^2-c^2} \\[9pt]
 &= \frac{-2c^3}{s^2-c^2} \qquad [\because 1-s^2=c^2]
 \end{aligned}$$
 
@@ -91,14 +91,15 @@ $7\sin^2\theta+3\cos^2\theta=4$ হলে প্রমাণ করো যে, $
 $$\begin{aligned}
 & 7\sin^2\theta+3\cos^2\theta=4 \\
 \Rightarrow\ & 7\sin^2\theta+3(1-\sin^2\theta)=4 \\
-\Rightarrow\ & 4\sin^2\theta+3=4 \\
+\Rightarrow\ & 7\sin^2\theta+3-3\sin^2\theta=4 \\
+\Rightarrow\ & 4\sin^2\theta=1 \\[6pt]
 \Rightarrow\ & \sin^2\theta=\frac14
 \end{aligned}$$
 
 তাহলে $\cos^2\theta=1-\dfrac14=\dfrac34$।
 
 $$\begin{aligned}
-\tan^2\theta &= \frac{\sin^2\theta}{\cos^2\theta}=\frac14\times\frac43=\frac13 \\
+\tan^2\theta &= \frac{\sin^2\theta}{\cos^2\theta}=\frac14\times\frac43=\frac13 \\[9pt]
 \therefore \tan\theta &= \pm\frac{1}{\sqrt3}
 \end{aligned}$$
 **(প্রমাণিত)**
@@ -107,7 +108,7 @@ $$\begin{aligned}
 $$\begin{aligned}
 & 7\tan^2\theta+3=4\sec^2\theta \\
 \Rightarrow\ & 7\tan^2\theta+3=4(1+\tan^2\theta) \\
-\Rightarrow\ & 3\tan^2\theta=1 \\
+\Rightarrow\ & 3\tan^2\theta=1 \\[6pt]
 \Rightarrow\ & \tan\theta=\pm\frac{1}{\sqrt3}
 \end{aligned}$$
 :::
@@ -180,13 +181,13 @@ $$\therefore \sin\theta=\frac45 \quad\text{অথবা}\quad \sin\theta=-\frac2
 
 **$\sin\theta=\dfrac45$ হলে:**
 $$\begin{aligned}
-\cos\theta &= \sqrt{1-\frac{16}{25}}=\sqrt{\frac{9}{25}}=\frac35 \\
+\cos\theta &= \sqrt{1-\frac{16}{25}}=\sqrt{\frac{9}{25}}=\frac35 \\[9pt]
 \cot\theta &= \frac{\cos\theta}{\sin\theta}=\frac35\times\frac54=\frac34
 \end{aligned}$$
 
 **$\sin\theta=-\dfrac23$ হলে:**
 $$\begin{aligned}
-\cos\theta &= \sqrt{1-\frac49}=\sqrt{\frac59}=\frac{\sqrt5}{3} \\
+\cos\theta &= \sqrt{1-\frac49}=\sqrt{\frac59}=\frac{\sqrt5}{3} \\[9pt]
 \cot\theta &= \frac{\cos\theta}{\sin\theta}=\frac{\sqrt5}{3}\times\left(-\frac32\right)=-\frac{\sqrt5}{2}
 \end{aligned}$$
 
@@ -197,20 +198,21 @@ $$\begin{aligned}
 :::
 
 ::: warn
-- $\sin\theta$ ঋণাত্মক এলেই বাদ দেবে না; আগে $\theta$ এর সীমা দেখো। এখানে সীমা $0<\theta<\dfrac{\pi}{2}$ হলে তবেই $-\dfrac23$ বাদ যেত।
+- $\sin\theta$ ঋণাত্মক এলেই বাদ দেবে না; আগে $\theta$ এর সীমা দেখো। এখানে সীমা $0<\theta<\dfrac{\pi}{2}$ হলে $-\dfrac23$ বাদ যেত, কারণ প্রথম চতুর্ভাগে $\sin\theta$ ধনাত্মক।
+
 - $\sin\theta=\dfrac32$ বা $\cos\theta=-2$ এর মতো মান এলে সেটি অবশ্যই বাদ, কারণ $\lvert\sin\theta\rvert\leq1$ ও $\lvert\cos\theta\rvert\leq1$।
 :::
 
 ### নির্দিষ্ট কোণে সূত্র যাচাই
 
 ::: concept $\sin(A+B)$ কি $\sin A+\sin B$?
-$A=\dfrac{\pi}{3}$, $B=\dfrac{\pi}{6}$ নিয়ে দেখি। $\sin(A+B)=\sin\dfrac{\pi}{2}=1$। কিন্তু $\sin A+\sin B=\dfrac{\sqrt3}{2}+\dfrac12\approx1.37$, যা $1$ এর চেয়ে বড়। তাহলে $\sin$ আলাদা আলাদা করে যোগ করা যায় না। সঠিক সম্পর্কে $\sin$ ও $\cos$ মিশে থাকে: $\sin A\cos B+\cos A\sin B=\dfrac34+\dfrac14=1$।
+$A=\dfrac{\pi}{3}$, $B=\dfrac{\pi}{6}$ নিয়ে দেখি। $\sin(A+B)=\sin\dfrac{\pi}{2}=1$। কিন্তু $\sin A+\sin B=\dfrac{\sqrt3}{2}+\dfrac12\approx1.37$, যা $1$ এর চেয়ে বড়ো। তাহলে $\sin$ আলাদা আলাদা করে যোগ করা যায় না। সঠিক সম্পর্কে $\sin$ ও $\cos$ মিশে থাকে: $\sin A\cos B+\cos A\sin B=\dfrac34+\dfrac14=1$।
 :::
 
 ::: fig চিত্র: $A=\dfrac{\pi}{3}$, $B=\dfrac{\pi}{6}$ এর জন্য তিনটি রাশির মান তুলনা
-<svg viewBox="0 -10 430 280" width="400" class="anim">
-<line x1="40" y1="205" x2="400" y2="205" class="axis"/>
-<line x1="40" y1="55" x2="400" y2="55" class="dash aux s1"/>
+<svg viewBox="0 -10 430 262" width="400" class="anim">
+<line x1="40" y1="205" x2="420" y2="205" class="axis"/>
+<line x1="40" y1="55" x2="420" y2="55" class="dash aux s1"/>
 <text x="34" y="60" class="num tA s1" text-anchor="end">1</text>
 <rect x="70" y="55" width="60" height="150" class="fillA sA s1"/>
 <text x="100" y="135" class="num s1" text-anchor="middle">1</text>
@@ -218,15 +220,15 @@ $A=\dfrac{\pi}{3}$, $B=\dfrac{\pi}{6}$ নিয়ে দেখি। $\sin(A+B
 <text x="220" y="153.8" class="num s2" text-anchor="middle">3/4</text>
 <rect x="190" y="55" width="60" height="37.5" class="fillB sB s2"/>
 <text x="220" y="78.8" class="num s2" text-anchor="middle">1/4</text>
-<rect x="310" y="75.1" width="60" height="129.9" class="fillC sC s3"/>
-<text x="340" y="145" class="num s3" text-anchor="middle">√3/2</text>
-<rect x="310" y="0.1" width="60" height="75" class="fillB sB s3"/>
-<text x="340" y="42.6" class="num s3" text-anchor="middle">1/2</text>
+<rect x="330" y="75.1" width="60" height="129.9" class="fillC sC s3"/>
+<text x="360" y="145" class="num s3" text-anchor="middle">√3/2</text>
+<rect x="330" y="0.1" width="60" height="75" class="fillB sB s3"/>
+<text x="360" y="42.6" class="num s3" text-anchor="middle">1/2</text>
 <text x="100" y="223" class="num s1" text-anchor="middle">sin(A+B)</text>
 <text x="220" y="223" class="num small s2" text-anchor="middle">sin A cos B + cos A sin B</text>
-<text x="340" y="241" class="num s3" text-anchor="middle">sin A + sin B</text>
+<text x="360" y="223" class="num s3" text-anchor="middle">sin A + sin B</text>
 <text x="220" y="241" class="bn tC s2" text-anchor="middle">সমান</text>
-<text x="340" y="259" class="bn tB s3" text-anchor="middle">বেশি, মেলে না</text>
+<text x="360" y="241" class="bn tB s3" text-anchor="middle">বেশি, মেলে না</text>
 </svg>
 :::
 
@@ -243,8 +245,8 @@ $A=\dfrac{\pi}{3}$ ও $B=\dfrac{\pi}{6}$ হলে প্রমাণ করো
 **(ক)** বামপক্ষ $=\sin\left(\dfrac{\pi}{3}+\dfrac{\pi}{6}\right)=\sin\dfrac{\pi}{2}=1$
 
 $$\begin{aligned}
-\text{ডানপক্ষ} &= \sin\frac{\pi}{3}\cos\frac{\pi}{6}+\cos\frac{\pi}{3}\sin\frac{\pi}{6} \\
-&= \frac{\sqrt3}{2}\cdot\frac{\sqrt3}{2}+\frac12\cdot\frac12 \\
+\text{ডানপক্ষ} &= \sin\frac{\pi}{3}\cos\frac{\pi}{6}+\cos\frac{\pi}{3}\sin\frac{\pi}{6} \\[9pt]
+&= \frac{\sqrt3}{2}\cdot\frac{\sqrt3}{2}+\frac12\cdot\frac12 \\[9pt]
 &= \frac34+\frac14=1
 \end{aligned}$$
 $\therefore$ বামপক্ষ $=$ ডানপক্ষ **(প্রমাণিত)**
@@ -252,9 +254,9 @@ $\therefore$ বামপক্ষ $=$ ডানপক্ষ **(প্রমা�
 **(খ)** বামপক্ষ $=\tan\left(\dfrac{\pi}{3}-\dfrac{\pi}{6}\right)=\tan\dfrac{\pi}{6}=\dfrac{1}{\sqrt3}$
 
 $$\begin{aligned}
-\text{ডানপক্ষ} &= \frac{\tan\dfrac{\pi}{3}-\tan\dfrac{\pi}{6}}{1+\tan\dfrac{\pi}{3}\tan\dfrac{\pi}{6}} \\[4pt]
-&= \frac{\sqrt3-\dfrac{1}{\sqrt3}}{1+\sqrt3\cdot\dfrac{1}{\sqrt3}} \\[4pt]
-&= \frac{\dfrac{3-1}{\sqrt3}}{1+1} \\[4pt]
+\text{ডানপক্ষ} &= \frac{\tan\dfrac{\pi}{3}-\tan\dfrac{\pi}{6}}{1+\tan\dfrac{\pi}{3}\tan\dfrac{\pi}{6}} \\[9pt]
+&= \frac{\sqrt3-\dfrac{1}{\sqrt3}}{1+\sqrt3\cdot\dfrac{1}{\sqrt3}} \\[9pt]
+&= \frac{\dfrac{3-1}{\sqrt3}}{1+1} \\[9pt]
 &= \frac{2}{\sqrt3}\times\frac12=\frac{1}{\sqrt3}
 \end{aligned}$$
 $\therefore$ বামপক্ষ $=$ ডানপক্ষ **(প্রমাণিত)**
@@ -277,21 +279,21 @@ $A=\dfrac{\pi}{3}$ ও $B=\dfrac{\pi}{6}$ এর জন্য প্রমাণ
 
 **(ক)** বামপক্ষ $=\sin\dfrac{\pi}{6}=\dfrac12$
 $$\begin{aligned}
-\text{ডানপক্ষ} &= \sin\frac{\pi}{3}\cos\frac{\pi}{6}-\cos\frac{\pi}{3}\sin\frac{\pi}{6} \\
+\text{ডানপক্ষ} &= \sin\frac{\pi}{3}\cos\frac{\pi}{6}-\cos\frac{\pi}{3}\sin\frac{\pi}{6} \\[9pt]
 &= \frac{\sqrt3}{2}\cdot\frac{\sqrt3}{2}-\frac12\cdot\frac12=\frac34-\frac14=\frac12
 \end{aligned}$$
 $\therefore$ বামপক্ষ $=$ ডানপক্ষ **(প্রমাণিত)**
 
 **(খ)** বামপক্ষ $=\cos\dfrac{\pi}{2}=0$
 $$\begin{aligned}
-\text{ডানপক্ষ} &= \cos\frac{\pi}{3}\cos\frac{\pi}{6}-\sin\frac{\pi}{3}\sin\frac{\pi}{6} \\
+\text{ডানপক্ষ} &= \cos\frac{\pi}{3}\cos\frac{\pi}{6}-\sin\frac{\pi}{3}\sin\frac{\pi}{6} \\[9pt]
 &= \frac12\cdot\frac{\sqrt3}{2}-\frac{\sqrt3}{2}\cdot\frac12=\frac{\sqrt3}{4}-\frac{\sqrt3}{4}=0
 \end{aligned}$$
 $\therefore$ বামপক্ষ $=$ ডানপক্ষ **(প্রমাণিত)**
 
 **(গ)** বামপক্ষ $=\cos\dfrac{\pi}{6}=\dfrac{\sqrt3}{2}$
 $$\begin{aligned}
-\text{ডানপক্ষ} &= \cos\frac{\pi}{3}\cos\frac{\pi}{6}+\sin\frac{\pi}{3}\sin\frac{\pi}{6} \\
+\text{ডানপক্ষ} &= \cos\frac{\pi}{3}\cos\frac{\pi}{6}+\sin\frac{\pi}{3}\sin\frac{\pi}{6} \\[9pt]
 &= \frac{\sqrt3}{4}+\frac{\sqrt3}{4}=\frac{2\sqrt3}{4}=\frac{\sqrt3}{2}
 \end{aligned}$$
 $\therefore$ বামপক্ষ $=$ ডানপক্ষ **(প্রমাণিত)**
@@ -299,7 +301,7 @@ $\therefore$ বামপক্ষ $=$ ডানপক্ষ **(প্রমা�
 **(ঘ)** বামপক্ষ $=\tan\dfrac{\pi}{3}=\sqrt3$
 $$\begin{aligned}
 \text{ডানপক্ষ} &= \frac{2\tan\dfrac{\pi}{6}}{1-\tan^2\dfrac{\pi}{6}}
-= \frac{2\cdot\dfrac{1}{\sqrt3}}{1-\dfrac13} \\[4pt]
+= \frac{2\cdot\dfrac{1}{\sqrt3}}{1-\dfrac13} \\[9pt]
 &= \frac{2}{\sqrt3}\times\frac32=\frac{3}{\sqrt3}=\sqrt3
 \end{aligned}$$
 $\therefore$ বামপক্ষ $=$ ডানপক্ষ **(প্রমাণিত)**
@@ -308,6 +310,8 @@ $\therefore$ বামপক্ষ $=$ ডানপক্ষ **(প্রমা�
 
 ::: warn
 - এখানে সূত্রগুলো কেবল $A=\dfrac{\pi}{3}$, $B=\dfrac{\pi}{6}$ এর জন্য দেখানো হলো। একটি মানে মিললেই সব কোণের জন্য প্রমাণ হয়ে যায় না; সাধারণ প্রমাণ আলাদা, আর তা উচ্চতর শ্রেণিতে শিখবে।
+
 - যা প্রমাণ করতে হবে তা ধরে নিয়ে শুরু কোরো না। দুই পক্ষের মান আলাদা বের করো, শেষে সমান দেখাও।
+
 - $\tan2B\neq2\tan B$। এখানে $\tan2B=\sqrt3$, কিন্তু $2\tan B=\dfrac{2}{\sqrt3}$।
 :::

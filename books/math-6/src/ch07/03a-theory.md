@@ -26,7 +26,7 @@
 :::
 
 ::: fig চিত্র: চাঁদায় $40^\circ$ — ভেতরের স্কেলের $0$ আছে $AB$ রশ্মির উপর, তাই ভেতরের স্কেলের $40$ পড়া হয়েছে
-<svg viewBox="0 0 460 250" width="440" class="anim">
+<svg viewBox="0 44 460 195" width="440" class="anim">
 <path d="M 65 215 A 165 165 0 0 1 395 215 Z" class="fillA sA s2"/>
 <path d="M 157.4 179 A 72.6 72.6 0 0 1 302.6 179 Z" class="fillW sA thin s2"/>
 <line x1="395" y1="215" x2="386" y2="215" class="thin s2"/>
@@ -148,7 +148,7 @@ $PQ$ রশ্মিটি $P$ থেকে **বাঁ দিকে** গেছ
 **উত্তর:** $\angle QPR=70^\circ$। এটি সূক্ষ্মকোণ, ছবিতেও সমকোণের চেয়ে ছোট দেখাচ্ছে।
 
 ::: fig চিত্র: রশ্মি বাঁ দিকে গেলে বাইরের স্কেলের $0$ থেকে গুনতে হয় — এখানে $\angle QPR=70^\circ$
-<svg viewBox="0 0 460 250" width="400" class="anim">
+<svg viewBox="0 17 460 222" width="400" class="anim">
 <path d="M 65 215 A 165 165 0 0 1 395 215 Z" class="fillA sA s2"/>
 <path d="M 157.4 179 A 72.6 72.6 0 0 1 302.6 179 Z" class="fillW sA thin s2"/>
 <line x1="395" y1="215" x2="386" y2="215" class="thin s2"/>
@@ -259,7 +259,7 @@ $PQ$ রশ্মিটি $P$ থেকে **বাঁ দিকে** গেছ
 **বিশেষ নির্বচন:** মনে করি, $\angle A$ দেওয়া আছে। এর সমান একটি কোণ আঁকতে হবে।
 
 ::: fig চিত্র: $\angle A$ এর সমান $\angle RPQ$ আঁকা — নীল ভাঙা রেখা দুটির দৈর্ঘ্য সমান ($QR=BC$)
-<svg viewBox="0 0 520 242" width="500" class="anim">
+<svg viewBox="0 67 520 170" width="500" class="anim">
 <line x1="35" y1="190" x2="210" y2="190" class="arrow"/>
 <line x1="35" y1="190" x2="165.1" y2="72.9" class="arrow"/>
 <circle cx="35" cy="190" r="2.8" class="dot "/>
@@ -320,7 +320,7 @@ $\angle A$ দেওয়া আছে। চাঁদা ছাড়া $\ang
 ৩. $P$ ও $S$ যোগ করি।
 
 ::: fig চিত্র: $\angle A=42^\circ$ হলে পরপর দুবার বসিয়ে $\angle SPQ=84^\circ$
-<svg viewBox="0 0 260 215" width="270" class="anim">
+<svg viewBox="0 25 260 183" width="270" class="anim">
 <line x1="60" y1="185" x2="225" y2="185" class="arrow"/>
 <circle cx="60" cy="185" r="2.8" class="dot"/>
 <text x="60" y="205" class="lbl" text-anchor="middle">P</text>

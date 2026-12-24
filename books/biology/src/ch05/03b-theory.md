@@ -191,9 +191,9 @@ $$\text{শক্তি (কিলোক্যালরি)} = \frac{\text{খ�
 **হিসাব:**
 
 $$\begin{aligned}
-\text{চাল} &= \frac{200}{100}\times 346 = 692 \\
-\text{মসুর} &= \frac{50}{100}\times 343 = 171.5 \\
-\text{তেল} &= \frac{10}{100}\times 900 = 90 \\
+\text{চাল} &= \frac{200}{100}\times 346 = 692 \\[5pt]
+\text{মসুর} &= \frac{50}{100}\times 343 = 171.5 \\[5pt]
+\text{তেল} &= \frac{10}{100}\times 900 = 90 \\[5pt]
 \text{মোট} &= 692+171.5+90 = 953.5
 \end{aligned}$$
 

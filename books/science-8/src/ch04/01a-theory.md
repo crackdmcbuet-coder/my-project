@@ -104,6 +104,17 @@
 প্রধানত নিম্নশ্রেণির উদ্ভিদ যে অতি ক্ষুদ্র দানার মতো অংশ তৈরি করে বংশ রক্ষা করে, তাকে **স্পোর** বা **অণুবীজ** বলে।
 :::
 
+::: cards চারটি শব্দ চিনে রাখো
+- **অণুবীজথলি**
+  উদ্ভিদের দেহকোষ বদলে গিয়ে তৈরি অণুবীজবাহী অঙ্গ।
+- **থলির অণুবীজ**
+  একটি থলিতে সাধারণত অসংখ্য অণুবীজ থাকে। কখনো কখনো থাকে মাত্র একটি। উদাহরণ: <i>Mucor</i> (থলিতে অসংখ্য)।
+- **বহিঃঅণুবীজ**
+  থলির ভিতরে নয়, বাইরে উৎপন্ন অণুবীজ।
+- **কনিডিয়াম**
+  কোনো কোনো বহিঃঅণুবীজের নাম। একটি হলে কনিডিয়াম, অনেকগুলো হলে কনিডিয়া। উদাহরণ: <i>Penicillium</i>।
+:::
+
 ::: fig চিত্র: দুই জায়গায় অণুবীজ — থলির ভিতরে ও থলির বাইরে
 <svg viewBox="0 0 592 296" width="540">
 <rect x="6" y="34" width="280" height="256" rx="10" class="nostroke" style="fill:#fbf7ee"/>
@@ -218,17 +229,6 @@
 </svg>
 :::
 
-::: cards চারটি শব্দ চিনে রাখো
-- **অণুবীজথলি**
-  উদ্ভিদের দেহকোষ বদলে গিয়ে তৈরি অণুবীজবাহী অঙ্গ।
-- **থলির অণুবীজ**
-  একটি থলিতে সাধারণত অসংখ্য অণুবীজ থাকে। কখনো কখনো থাকে মাত্র একটি। উদাহরণ: <i>Mucor</i> (থলিতে অসংখ্য)।
-- **বহিঃঅণুবীজ**
-  থলির ভিতরে নয়, বাইরে উৎপন্ন অণুবীজ।
-- **কনিডিয়াম**
-  কোনো কোনো বহিঃঅণুবীজের নাম। একটি হলে কনিডিয়াম, অনেকগুলো হলে কনিডিয়া। উদাহরণ: <i>Penicillium</i>।
-:::
-
 ::: warn অণুবীজ কিন্তু বীজ নয়
 নামে "বীজ" থাকলেও অণুবীজ আর বীজ এক জিনিস নয়। বীজ তৈরি হয় ফুল থেকে, যৌন জননের ফলে। অণুবীজ তৈরি হয় জননকোষের মিলন ছাড়াই।
 :::
@@ -289,8 +289,14 @@
 
 কোনো কোনো উদ্ভিদের মূল থেকেই নতুন উদ্ভিদ জন্মায়, যেমন **পটল** ও **সেগুন**। আবার কিছু মূল খাদ্য জমিয়ে বেশ মোটা ও রসালো হয়। এমন মূলের গায়ে কুঁড়ি হয়, আর সেই কুঁড়ি থেকে গজায় নতুন উদ্ভিদ, যেমন **মিষ্টি আলু**।
 
+::: steps মিষ্টি আলু থেকে নতুন গাছ
+1. **খাদ্য জমা:** মূলে খাদ্য জমে মূলটি মোটা ও রসালো হয়।
+2. **কুঁড়ি:** মূলের গায়ে কুঁড়ি সৃষ্টি হয়।
+3. **নতুন গাছ:** কুঁড়ি বেড়ে নতুন উদ্ভিদ হয়।
+:::
+
 ::: fig চিত্র: মিষ্টি আলুর রসালো মূল থেকে নতুন উদ্ভিদ
-<svg viewBox="0 0 540 326" width="540" class="anim">
+<svg viewBox="0 0 540 326" width="425" class="anim">
 <rect x="110" y="130" width="320" height="190" class="nostroke" style="fill:#e9d9c2"/><line x1="110" y1="130" x2="430" y2="130" class="thick" style="stroke:#a9824f"/><circle cx="375.9" cy="247.7" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="307.7" cy="141.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="341.8" cy="144" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="263.2" cy="163.5" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="226.8" cy="294.7" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="346.5" cy="281.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="207.8" cy="206.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="302.3" cy="144" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="243" cy="309.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="348.2" cy="289.8" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="208" cy="259.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="359" cy="262" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="250.7" cy="168.8" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="121.5" cy="294.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="403" cy="186.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="348.8" cy="209.7" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="309.3" cy="286.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="214.9" cy="247.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="194.8" cy="228" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="125.3" cy="184.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="204.4" cy="299" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="156.8" cy="271.5" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="142.7" cy="311.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="167.1" cy="154.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="181.2" cy="302.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="322" cy="294.7" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="269.8" cy="158.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="220.9" cy="218.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="421" cy="167.3" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="191.2" cy="286.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="151.1" cy="309" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="207.4" cy="237.8" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="319.5" cy="297.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="139.3" cy="287" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="171.2" cy="264.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="124.4" cy="272.9" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="171.8" cy="174.3" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="126.7" cy="195.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="217.1" cy="311" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="302.9" cy="202.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="421" cy="168.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="182.2" cy="306.3" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="409" cy="258.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="417.4" cy="148.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="394.3" cy="262" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="321.8" cy="286.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="148.1" cy="173.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="158.4" cy="222.3" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="284.2" cy="233.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="227.6" cy="268.9" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="374.2" cy="271.5" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="127.7" cy="164.9" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="183.5" cy="179.9" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="292.7" cy="172.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="308.4" cy="198.6" r="1.1" class="nostroke" style="fill:#c9ad84"/>
 <path d="M200 130 C190 100 170 88 130 78" style="stroke:#2f8f4e;stroke-width:3.4;fill:none"/>
 <path d="M200 130 C212 96 236 84 262 72" style="stroke:#2f8f4e;stroke-width:3.4;fill:none"/>
@@ -330,10 +336,4 @@
 <line x1="435" y1="231" x2="382" y2="234" class="lead"/>
 <text x="440" y="236" class="bn" text-anchor="start">রসালো মূল</text>
 </svg>
-:::
-
-::: steps মিষ্টি আলু থেকে নতুন গাছ
-1. **খাদ্য জমা:** মূলে খাদ্য জমে মূলটি মোটা ও রসালো হয়।
-2. **কুঁড়ি:** মূলের গায়ে কুঁড়ি সৃষ্টি হয়।
-3. **নতুন গাছ:** কুঁড়ি বেড়ে নতুন উদ্ভিদ হয়।
 :::

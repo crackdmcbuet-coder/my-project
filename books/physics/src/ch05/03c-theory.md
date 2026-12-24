@@ -238,28 +238,7 @@ h_2&=h_1\times\frac{\rho_1}{\rho_2}\\
 :::
 :::
 
-::: fig চিত্র: একই বাতাসের চাপে তিন তরলের স্তম্ভের উচ্চতা; ঘনত্ব যত কম, স্তম্ভ তত উঁচু
-<svg viewBox="0 0 500 318" width="430" class="anim">
-<line x1="60" y1="270" x2="480" y2="270" class="axis"/>
-<text x="52" y="275" class="num" text-anchor="end">0 m</text>
-<line x1="60" y1="180" x2="470" y2="180" class="grid"/>
-<text x="52" y="185" class="num" text-anchor="end">5 m</text>
-<line x1="60" y1="90" x2="470" y2="90" class="grid"/>
-<text x="52" y="95" class="num" text-anchor="end">10 m</text>
-<rect x="100" y="256.3" width="40" height="13.7" class="s1" style="fill:#8f9bab;stroke:#4a5361"/>
-<text x="120" y="290" class="bn b s1" text-anchor="middle">পারদ</text>
-<text x="120" y="308" class="num small s1" text-anchor="middle">13.6 gm/cm³</text>
-<text x="120" y="248" class="num b s1" text-anchor="middle">76 cm</text>
-<rect x="230" y="84.6" width="40" height="185.4" class="s2" style="fill:#74b3f0;stroke:#4a5361"/>
-<text x="250" y="290" class="bn b s2" text-anchor="middle">পানি</text>
-<text x="250" y="308" class="num small s2" text-anchor="middle">1 gm/cm³</text>
-<text x="250" y="77" class="num b s2" text-anchor="middle">10.3 m</text>
-<rect x="360" y="37.4" width="40" height="232.6" class="s3" style="fill:#f5b75c;stroke:#4a5361"/>
-<text x="380" y="290" class="bn b s3" text-anchor="middle">কেরোসিন</text>
-<text x="380" y="308" class="num small s3" text-anchor="middle">0.8 gm/cm³</text>
-<text x="380" y="29" class="num b s3" text-anchor="middle">12.92 m</text>
-</svg>
-:::
+পারদ, পানি ও কেরোসিনের এই তিন উচ্চতার তুলনা ৫.২ অংশের বারচিত্রেই দেখেছ: ঘনত্ব যত কম, স্তম্ভ তত উঁচু।
 
 ::: tip ব্যারোমিটারে পারদ কেন সুবিধাজনক
 পারদের ঘনত্ব অনেক বেশি, তাই $1$ মিটারের মতো লম্বা নলেই কাজ হয়। পানি দিয়ে বানালে নল লাগত $10.3\,\mathrm{m}$-এর বেশি লম্বা। মনে রাখো: **ঘনত্ব বেশি, উচ্চতা কম** ($h\propto\dfrac1\rho$)।

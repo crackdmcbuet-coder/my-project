@@ -14,7 +14,7 @@
 :::
 ::: sol
 ::: fig চিত্র: কম্পাস দিয়ে $AB$ এর সমান $CD$ আঁকা (ধাপে ধাপে)
-<svg viewBox="0 0 430 180" width="410" class="anim">
+<svg viewBox="0 16 430 153" width="410" class="anim">
 <line x1="40" y1="45" x2="360" y2="45" pathLength="1" class="draw  s1"/>
 <circle cx="40" cy="45" r="2.6" class="dot s1"/>
 <circle cx="360" cy="45" r="2.6" class="dot s1"/>
@@ -53,7 +53,7 @@
 :::
 ::: sol
 ::: fig চিত্র: $6$ সেমি রেখাংশের সমদ্বিখণ্ডন
-<svg viewBox="0 0 360 300" width="340" class="anim">
+<svg viewBox="0 14 360 272" width="340" class="anim">
 <line x1="60" y1="150" x2="300" y2="150" pathLength="1" class="draw  s1"/>
 <circle cx="60" cy="150" r="2.6" class="dot s1"/>
 <circle cx="300" cy="150" r="2.6" class="dot s1"/>
@@ -104,7 +104,7 @@
 **বুদ্ধিটা কী:** একটি ফিতাকে মাঝখানে ভাঁজ করলে $2$ ভাগ হয়, আবার ভাঁজ করলে $4$ ভাগ। এখানেও তাই করব। আগে পুরো রেখাংশকে, পরে প্রতিটি অর্ধেককে সমদ্বিখণ্ডিত করব।
 
 ::: fig চিত্র: $8$ সেমি রেখাংশকে সমান চার ভাগ (প্রথমে দুই ভাগ, পরে প্রতি ভাগ আবার দুই ভাগ)
-<svg viewBox="0 0 420 320" width="400" class="anim">
+<svg viewBox="0 13 420 295" width="400" class="anim">
 <line x1="50" y1="160" x2="370" y2="160" pathLength="1" class="draw  s1"/>
 <circle cx="50" cy="160" r="2.6" class="dot s1"/>
 <circle cx="370" cy="160" r="2.6" class="dot s1"/>
@@ -164,7 +164,7 @@
 
 তাহলে $M, O, N$ বিন্দু তিনটি $AB$ কে সমান চার ভাগে ভাগ করে।
 
-**কেন ঠিক হলো:**
+**কেন ঠিক হলো:** সমদ্বিখণ্ডন করলে প্রতিবার দৈর্ঘ্য ঠিক অর্ধেক হয়।
 
 $$\begin{aligned}
 AO &= OB = 8\div 2 = 4 \text{ সেমি} \\
@@ -182,7 +182,7 @@ $7$ সেমি দৈর্ঘ্যের রেখাংশের মধ্�
 :::
 ::: sol
 ::: fig চিত্র: $7$ সেমি রেখাংশের মধ্যবিন্দু $P$-তে লম্ব $CD$
-<svg viewBox="0 0 360 320" width="340" class="anim">
+<svg viewBox="0 8 360 303" width="340" class="anim">
 <line x1="61" y1="160" x2="299" y2="160" pathLength="1" class="draw  s1"/>
 <circle cx="61" cy="160" r="2.6" class="dot s1"/>
 <circle cx="299" cy="160" r="2.6" class="dot s1"/>
@@ -237,7 +237,7 @@ $4$ সেমি দৈর্ঘ্যের রেখাংশের মধ্�
 কোন যন্ত্র দিয়ে আঁকতে হবে, প্রশ্নে তা বলা নেই। তাই এবার রুলার ও ত্রিকোণীর সহজ পদ্ধতিটি নিই (সম্পাদ্য ৪, পদ্ধতি ১)।
 
 ::: fig চিত্র: রুলার ও ত্রিকোণী দিয়ে $AB$ এর মধ্যবিন্দু $P$-তে লম্ব $PQ$
-<svg viewBox="0 0 360 260" width="340" class="anim">
+<svg viewBox="0 20 360 221" width="340" class="anim">
 <line x1="80" y1="190" x2="280" y2="190" pathLength="1" class="draw  s1"/>
 <circle cx="80" cy="190" r="2.6" class="dot s1"/>
 <circle cx="280" cy="190" r="2.6" class="dot s1"/>

@@ -10,7 +10,7 @@ $$AO=OB=\dfrac{1}{2}AB$$
 :::
 
 ::: fig চিত্র: $AB$ রেখাংশের সমদ্বিখণ্ডন
-<svg viewBox="0 0 376 331" width="340" class="anim">
+<svg viewBox="0 11 376 310" width="340" class="anim">
 <line x1="50" y1="165.7" x2="326" y2="165.7" pathLength="1" class="draw thick s1"/>
 <circle cx="50" cy="165.7" r="3" class="dot s1"/>
 <circle cx="326" cy="165.7" r="3" class="dot s1"/>
@@ -42,7 +42,7 @@ $$AO=OB=\dfrac{1}{2}AB$$
 #### কেন $O$ ঠিক মাঝখানে?
 
 ::: fig চিত্র: চারটি নীল রেখাংশই সমান (একই ব্যাসার্ধ)
-<svg viewBox="0 0 450 279" width="380" class="anim">
+<svg viewBox="0 9 450 261" width="380" class="anim">
 <polygon points="50,139.8 170,34 170,245.7" class="fillA nostroke s3"/>
 <polygon points="290,139.8 170,34 170,245.7" class="fillB nostroke s3"/>
 <line x1="50" y1="139.8" x2="290" y2="139.8" class="thick"/>
@@ -81,7 +81,7 @@ $$AO=OB=\dfrac{1}{2}AB$$
 #### ব্যাসার্ধ কেন অর্ধেকের বেশি?
 
 ::: fig চিত্র: তিন রকম ব্যাসার্ধে কী হয়
-<svg viewBox="0 0 544 234" width="510">
+<svg viewBox="0 17 544 212" width="510">
 <line x1="24" y1="100" x2="156" y2="100" class="thick"/>
 <circle cx="24" cy="100" r="3" class="dot "/>
 <circle cx="156" cy="100" r="3" class="dot "/>
@@ -131,7 +131,7 @@ $A$ থেকে চাপ আঁকার পর কম্পাসের ফ�
 
 ::: sol
 ::: fig চিত্র: $7$ সেমি রেখাংশের সমদ্বিখণ্ডন
-<svg viewBox="0 0 394 325" width="360" class="anim">
+<svg viewBox="0 8 394 309" width="360" class="anim">
 <line x1="50" y1="162.8" x2="344" y2="162.8" pathLength="1" class="draw thick s1"/>
 <circle cx="50" cy="162.8" r="3" class="dot s1"/>
 <circle cx="344" cy="162.8" r="3" class="dot s1"/>
@@ -172,7 +172,7 @@ $A$ থেকে চাপ আঁকার পর কম্পাসের ফ�
 **বুদ্ধি:** একবার সমদ্বিখণ্ডিত করলে $2$ ভাগ। প্রতিটি ভাগকে আবার সমদ্বিখণ্ডিত করলে $2\times 2=4$ ভাগ।
 
 ::: fig চিত্র: $8$ সেমি রেখাংশকে সমান চার ভাগ
-<svg viewBox="0 0 460 352" width="340" class="anim">
+<svg viewBox="0 7 460 338" width="340" class="anim">
 <line x1="46" y1="176" x2="414" y2="176" pathLength="1" class="draw thick s1"/>
 <path d="M248.6 67 A230 230 0 0 0 207.3 12.1" pathLength="1" class="draw arc s2"/>
 <path d="M211.4 285 A230 230 0 0 0 252.7 339.9" pathLength="1" class="draw arc sD s2"/>

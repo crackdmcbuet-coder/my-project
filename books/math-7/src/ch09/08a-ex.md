@@ -22,7 +22,7 @@
 <text x="220.1" y="258.9" text-anchor="middle" class="lbl s1">D</text>
 <path d="M 168.2 264.2 A 136 136 0 0 0 168.2 221.6" class="arc s2 draw" pathLength="1"/>
 <circle cx="169.9" cy="242.9" r="2.5" class="dot s2"/>
-<text x="169.9" y="260.9" text-anchor="middle" class="lbl s2">C</text>
+<text x="181.9" y="259.9" text-anchor="middle" class="lbl s2">C</text>
 <text x="101.9" y="260.9" text-anchor="middle" class="num s2">4 সেমি</text>
 <path d="M 71.3 242.9 A 37.4 37.4 0 0 0 9.8 214.3" class="arc s3 draw" pathLength="1"/>
 <path d="M 57.9 208 A 37.4 37.4 0 0 0 47.7 213.8" class="arc s4 draw" pathLength="1"/>
@@ -42,13 +42,10 @@
 
 **অঙ্কনের বিবরণ:**
 
-১. যেকোনো রশ্মি $BD$ আঁকি। $BD$ থেকে $BC=b=4$ সেমি কেটে নিই।
-
-২. $B$ বিন্দুতে $BC$ এর উপর লম্ব $BE$ আঁকি। এজন্য $B$ কে কেন্দ্র করে একটি বড় চাপ আঁকি, যা $BD$ কে ছেদ করে। **একই ব্যাসার্ধ** নিয়ে ঐ ছেদবিন্দু থেকে চাপের উপর পরপর দুটি দাগ কাটি। দাগ দুটিকে কেন্দ্র করে একই ব্যাসার্ধের দুটি চাপ আঁকলে তারা যেখানে ছেদ করে, সেখান দিয়েই $BE$ যায়।
-
-৩. $C$ কে কেন্দ্র করে $a=7$ সেমি ব্যাসার্ধ নিয়ে $BE$ এর উপর একটি চাপ আঁকি। চাপটি $BE$ কে $A$ বিন্দুতে ছেদ করে।
-
-৪. $A, C$ যোগ করি। তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
+1. যেকোনো রশ্মি $BD$ আঁকি। $BD$ থেকে $BC=b=4$ সেমি কেটে নিই।
+2. $B$ বিন্দুতে $BC$ এর উপর লম্ব $BE$ আঁকি। এজন্য $B$ কে কেন্দ্র করে একটি বড় চাপ আঁকি, যা $BD$ কে ছেদ করে। **একই ব্যাসার্ধ** নিয়ে ঐ ছেদবিন্দু থেকে চাপের উপর প্রথম দাগ কাটি, তারপর প্রথম দাগ থেকে দ্বিতীয় দাগ কাটি। দাগ দুটিকে কেন্দ্র করে একই ব্যাসার্ধের দুটি চাপ আঁকলে তারা যেখানে ছেদ করে, সেখান দিয়েই $BE$ যায়।
+3. $C$ কে কেন্দ্র করে $a=7$ সেমি ব্যাসার্ধ নিয়ে $BE$ এর উপর একটি চাপ আঁকি। চাপটি $BE$ কে $A$ বিন্দুতে ছেদ করে।
+4. $A, C$ যোগ করি। তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
 
 **প্রমাণ:** অঙ্কন অনুসারে $\triangle ABC$-এ $BC=4$ সেমি, $AC=7$ সেমি এবং $\angle ABC=$ এক সমকোণ। সমকোণের বিপরীত বাহু $AC$, তাই $AC$-ই অতিভুজ। $\therefore \triangle ABC$-ই নির্ণেয় ত্রিভুজ।
 
@@ -70,7 +67,7 @@
 <text x="234" y="196.1" text-anchor="middle" class="lbl s1">D</text>
 <path d="M 166.5 201.7 A 138 138 0 0 0 166.5 158.5" class="arc s2 draw" pathLength="1"/>
 <circle cx="168.2" cy="180.1" r="2.5" class="dot s2"/>
-<text x="168.2" y="198.1" text-anchor="middle" class="lbl s2">C</text>
+<text x="180.2" y="197.1" text-anchor="middle" class="lbl s2">C</text>
 <text x="99.2" y="198.1" text-anchor="middle" class="num s2">3 সেমি</text>
 <path d="M 64.7 180.1 A 34.5 34.5 0 0 0 8 153.7" class="arc s3 draw" pathLength="1"/>
 <path d="M 52.3 147.9 A 34.5 34.5 0 0 0 43 153.3" class="arc s4 draw" pathLength="1"/>
@@ -90,13 +87,10 @@
 
 **অঙ্কনের বিবরণ:**
 
-১. যেকোনো রশ্মি $BD$ থেকে $BC=b=3$ সেমি কেটে নিই।
-
-২. $B$ বিন্দুতে (ক) এর মতো করে লম্ব $BE$ আঁকি।
-
-৩. $C$ কে কেন্দ্র করে $a=4$ সেমি ব্যাসার্ধ নিয়ে চাপ আঁকি। চাপটি $BE$ কে $A$ বিন্দুতে ছেদ করে।
-
-৪. $A, C$ যোগ করি। তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
+1. যেকোনো রশ্মি $BD$ থেকে $BC=b=3$ সেমি কেটে নিই।
+2. $B$ বিন্দুতে (ক) এর মতো করে লম্ব $BE$ আঁকি।
+3. $C$ কে কেন্দ্র করে $a=4$ সেমি ব্যাসার্ধ নিয়ে চাপ আঁকি। চাপটি $BE$ কে $A$ বিন্দুতে ছেদ করে।
+4. $A, C$ যোগ করি। তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
 
 **প্রমাণ:** অঙ্কন অনুসারে $BC=3$ সেমি, অতিভুজ $AC=4$ সেমি এবং $\angle ABC=$ এক সমকোণ। $\therefore \triangle ABC$-ই নির্ণেয় ত্রিভুজ।
 
@@ -123,7 +117,7 @@ $5$ সেমি বাহুটিকে সমকোণ-সংলগ্ন ব
 <text x="323.4" y="299.8" text-anchor="middle" class="lbl s1">D</text>
 <path d="M 275.1 303.8 A 230 230 0 0 0 275.1 263.8" class="arc s2 draw" pathLength="1"/>
 <circle cx="276" cy="283.8" r="2.5" class="dot s2"/>
-<text x="276" y="301.8" text-anchor="middle" class="lbl s2">C</text>
+<text x="288" y="300.8" text-anchor="middle" class="lbl s2">C</text>
 <text x="161" y="301.8" text-anchor="middle" class="num s2">5 সেমি</text>
 <path d="M 96.6 283.8 A 50.6 50.6 0 0 0 13.5 245" class="arc s3 draw" pathLength="1"/>
 <path d="M 78.5 236.6 A 50.6 50.6 0 0 0 64.8 244.5" class="arc s4 draw" pathLength="1"/>
@@ -144,8 +138,8 @@ $5$ সেমি বাহুটিকে সমকোণ-সংলগ্ন ব
 <path d="M 226 225.3 A 50.6 50.6 0 0 0 226 241.1" class="arc s9 draw" pathLength="1"/>
 <line x1="276" y1="283.8" x2="23" y2="30.8" class="aux s10 draw" pathLength="1"/>
 <text x="13" y="30.8" text-anchor="middle" class="lbl s10">F</text>
-<path d="M 258.1 265.9 A 25.3 25.3 0 0 0 250.7 283.8" class="arc s10 draw" pathLength="1"/>
-<text x="230" y="276.8" text-anchor="middle" class="num s10">45°</text>
+<path d="M 261.4 269.2 A 20.7 20.7 0 0 0 255.3 283.8" class="arc s10 draw" pathLength="1"/>
+<text x="240" y="277.8" text-anchor="middle" class="num s10">45°</text>
 <circle cx="46" cy="53.8" r="2.5" class="dot s10"/>
 <text x="32" y="65.8" text-anchor="middle" class="lbl s10">A</text>
 <path d="M 46 81.4 A 27.6 27.6 0 0 0 65.5 73.3" class="arc s11 draw" pathLength="1"/>
@@ -155,13 +149,10 @@ $5$ সেমি বাহুটিকে সমকোণ-সংলগ্ন ব
 
 **অঙ্কনের বিবরণ:**
 
-১. যেকোনো রশ্মি $BD$ থেকে $BC=5$ সেমি কেটে নিই।
-
-২. $B$ বিন্দুতে $BC$ এর উপর লম্ব $BE$ আঁকি। তাহলে $\angle CBE=90^\circ$।
-
-৩. $C$ বিন্দুতে $BC$ এর উপর লম্ব $CG$ আঁকি এবং $\angle BCG$ কে সমান দুই ভাগ করে $CF$ রেখা আঁকি। তাহলে $\angle BCF=\dfrac{90^\circ}{2}=45^\circ$।
-
-৪. $BE$ ও $CF$ পরস্পর $A$ বিন্দুতে ছেদ করে। তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
+1. যেকোনো রশ্মি $BD$ থেকে $BC=5$ সেমি কেটে নিই।
+2. $B$ বিন্দুতে $BC$ এর উপর লম্ব $BE$ আঁকি। তাহলে $\angle CBE=90^\circ$।
+3. $C$ বিন্দুতে $BC$ এর উপর লম্ব $CG$ আঁকি এবং $\angle BCG$ কে সমান দুই ভাগ করে $CF$ রেখা আঁকি। তাহলে $\angle BCF=\dfrac{90^\circ}{2}=45^\circ$।
+4. $BE$ ও $CF$ পরস্পর $A$ বিন্দুতে ছেদ করে। তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
 
 **প্রমাণ:** অঙ্কন অনুসারে $\triangle ABC$-এ $BC=5$ সেমি, $\angle ABC=90^\circ$ এবং $\angle ACB=45^\circ$। $\therefore \triangle ABC$-ই নির্ণেয় সমকোণী ত্রিভুজ।
 
@@ -225,33 +216,31 @@ $5$ সেমি বাহুটিকে সমকোণ-সংলগ্ন ব
 **(খ)** $A$ থেকে $BC$ এর উপর লম্ব আঁকতে হবে।
 
 ::: fig চিত্র: শীর্ষ $A$ থেকে ভূমি $BC$ এর উপর লম্ব $AM$
-<svg viewBox="0 0 292 298" width="292" class="anim">
+<svg viewBox="0 0 292 314" width="251" class="anim">
 <polygon points="113,31 25,189.4 267,189.4" class="fillA"/>
 <text x="113" y="21" text-anchor="middle" class="lbl">A</text>
 <text x="13" y="199.4" text-anchor="middle" class="lbl">B</text>
 <text x="279" y="199.4" text-anchor="middle" class="lbl">C</text>
-<path d="M 17.6 178.9 A 176 176 0 0 0 208.4 178.9" class="arc s1 draw" pathLength="1"/>
-<circle cx="36.3" cy="189.4" r="2.5" class="dot s1"/>
-<circle cx="189.7" cy="189.4" r="2.5" class="dot s1"/>
-<text x="27.3" y="181.4" text-anchor="middle" class="lbl s1">P</text>
-<text x="198.7" y="181.4" text-anchor="middle" class="lbl s1">Q</text>
-<path d="M 98.8 285.2 A 114.4 114.4 0 0 0 125.3 261.2" class="arc s2 draw" pathLength="1"/>
-<path d="M 100.7 261.2 A 114.4 114.4 0 0 0 127.2 285.2" class="arc s3 draw" pathLength="1"/>
-<text x="129" y="280.3" text-anchor="middle" class="lbl s3">D</text>
-<line x1="113" y1="31" x2="113" y2="289.7" class="aux s4 draw" pathLength="1"/>
+<path d="M 40.6 181.7 A 167.2 167.2 0 0 0 185.4 181.7" class="arc s1 draw" pathLength="1"/>
+<circle cx="59.5" cy="189.4" r="2.5" class="dot s1"/>
+<circle cx="166.5" cy="189.4" r="2.5" class="dot s1"/>
+<text x="50.5" y="176" text-anchor="middle" class="lbl s1">P</text>
+<text x="175.5" y="176" text-anchor="middle" class="lbl s1">Q</text>
+<path d="M 96.5 297.6 A 114.4 114.4 0 0 0 128.2 280.9" class="arc s2 draw" pathLength="1"/>
+<path d="M 97.8 280.9 A 114.4 114.4 0 0 0 129.5 297.6" class="arc s3 draw" pathLength="1"/>
+<text x="139" y="295.5" text-anchor="middle" class="lbl s3">D</text>
+<line x1="113" y1="31" x2="113" y2="305.9" class="aux s4 draw" pathLength="1"/>
 <circle cx="113" cy="189.4" r="2.5" class="dot s4"/>
-<text x="124" y="206.4" text-anchor="middle" class="lbl s4">M</text>
+<text x="125" y="216.4" text-anchor="middle" class="lbl s4">M</text>
 <path d="M 124 189.4 L 124 178.4 L 113 178.4" class="thin s5"/>
 </svg>
 :::
 
 **অঙ্কনের বিবরণ:**
 
-১. $A$ কে কেন্দ্র করে এমন ব্যাসার্ধ নিই যেন চাপটি $BC$ কে দুটি বিন্দুতে কাটে। বিন্দু দুটি $P$ ও $Q$।
-
-২. $P$ ও $Q$ কে কেন্দ্র করে সমান ব্যাসার্ধ ($PQ$ এর অর্ধেকের বেশি) নিয়ে $BC$ এর যে পাশে $A$ আছে তার বিপরীত পাশে দুটি চাপ আঁকি। চাপ দুটি $D$ বিন্দুতে ছেদ করে।
-
-৩. $A, D$ যোগ করি। $AD$ রেখা $BC$ কে $M$ বিন্দুতে ছেদ করে।
+1. $A$ কে কেন্দ্র করে এমন ব্যাসার্ধ নিই যেন চাপটি $BC$ কে দুটি বিন্দুতে কাটে। বিন্দু দুটি $P$ ও $Q$।
+2. $P$ ও $Q$ কে কেন্দ্র করে সমান ব্যাসার্ধ ($PQ$ এর অর্ধেকের বেশি) নিয়ে $BC$ এর যে পাশে $A$ আছে তার বিপরীত পাশে দুটি চাপ আঁকি। চাপ দুটি $D$ বিন্দুতে ছেদ করে।
+3. $A, D$ যোগ করি। $AD$ রেখা $BC$ কে $M$ বিন্দুতে ছেদ করে।
 
 তাহলে $AM\perp BC$, অর্থাৎ $AM$-ই নির্ণেয় লম্ব। এটি $\triangle ABC$ এর একটি **উচ্চতা**। চাঁদা দিয়ে মাপলে $\angle AMC=90^\circ$ পাবে।
 
@@ -260,59 +249,56 @@ $5$ সেমি বাহুটিকে সমকোণ-সংলগ্ন ব
 **(গ)** ভূমি $BC$ হবে অতিভুজ। তাহলে সমকোণটি থাকবে $BC$ এর বিপরীতে। বাকি দুই কোণ সমান, আর তাদের যোগফল $90^\circ$। তাই প্রতিটি $\dfrac{90^\circ}{2}=45^\circ$। অর্থাৎ $BC$ এর দুই প্রান্তে $45^\circ$ করে কোণ আঁকলেই হবে।
 
 ::: fig চিত্র: অতিভুজ $BC$ এর উপর সমকোণী সমদ্বিবাহু ত্রিভুজ $EBC$
-<svg viewBox="0 0 312 182" width="312" class="anim">
-<polygon points="155.9,36.6 34.9,157.6 276.9,157.6" class="fillA s8"/>
-<line x1="34.9" y1="157.6" x2="276.9" y2="157.6" class="s1 draw" pathLength="1"/>
-<text x="22.9" y="169.6" text-anchor="middle" class="lbl s1">B</text>
-<text x="288.9" y="169.6" text-anchor="middle" class="lbl s1">C</text>
-<path d="M 76.7 157.6 A 41.8 41.8 0 0 0 8 125.6" class="arc s2 draw" pathLength="1"/>
-<path d="M 61.7 118.6 A 41.8 41.8 0 0 0 50.4 125.1" class="arc s3 draw" pathLength="1"/>
-<path d="M 14.5 114.9 A 41.8 41.8 0 0 0 14.5 127.9" class="arc s3 draw" pathLength="1"/>
-<path d="M 40.8 82.4 A 41.8 41.8 0 0 0 29.5 88.9" class="arc s4 draw" pathLength="1"/>
-<path d="M 40.3 88.9 A 41.8 41.8 0 0 0 28.9 82.4" class="arc s4 draw" pathLength="1"/>
-<line x1="34.9" y1="157.6" x2="34.9" y2="52" class="dash aux s3"/>
-<text x="22.9" y="56" text-anchor="middle" class="lbl s3">X</text>
-<path d="M 83.2 116.3 A 41.8 41.8 0 0 0 70.1 116.3" class="arc s4 draw" pathLength="1"/>
-<path d="M 76.2 122.3 A 41.8 41.8 0 0 0 76.2 109.3" class="arc s4 draw" pathLength="1"/>
-<line x1="34.9" y1="157.6" x2="184.5" y2="8" class="aux s4 draw" pathLength="1"/>
-<path d="M 303.7 125.6 A 41.8 41.8 0 0 0 235.1 157.6" class="arc s5 draw" pathLength="1"/>
-<path d="M 261.4 125.1 A 41.8 41.8 0 0 0 250 118.6" class="arc s6 draw" pathLength="1"/>
-<path d="M 297.3 127.9 A 41.8 41.8 0 0 0 297.3 114.9" class="arc s6 draw" pathLength="1"/>
-<path d="M 282.3 88.9 A 41.8 41.8 0 0 0 270.9 82.4" class="arc s7 draw" pathLength="1"/>
-<path d="M 282.8 82.4 A 41.8 41.8 0 0 0 271.5 88.9" class="arc s7 draw" pathLength="1"/>
-<line x1="276.9" y1="157.6" x2="276.9" y2="52" class="dash aux s6"/>
-<text x="288.9" y="56" text-anchor="middle" class="lbl s6">Y</text>
-<path d="M 241.6 116.3 A 41.8 41.8 0 0 0 228.5 116.3" class="arc s7 draw" pathLength="1"/>
-<path d="M 235.6 109.3 A 41.8 41.8 0 0 0 235.6 122.3" class="arc s7 draw" pathLength="1"/>
-<line x1="276.9" y1="157.6" x2="127.3" y2="8" class="aux s7 draw" pathLength="1"/>
-<path d="M 56.9 157.6 A 22 22 0 0 0 50.4 142" class="arc s8 draw" pathLength="1"/>
-<path d="M 261.3 142 A 22 22 0 0 0 254.9 157.6" class="arc s8 draw" pathLength="1"/>
-<text x="77.9" y="150.6" text-anchor="middle" class="num s8">45°</text>
-<text x="233.9" y="150.6" text-anchor="middle" class="num s8">45°</text>
-<circle cx="155.9" cy="36.6" r="2.5" class="dot s8"/>
-<text x="155.9" y="22.6" text-anchor="middle" class="lbl s8">E</text>
-<path d="M 148.1 44.4 L 155.9 52.2 L 163.6 44.4" class="thin s8"/>
+<svg viewBox="0 0 329 182" width="329" class="anim">
+<polygon points="164.4,36.6 43.4,157.6 285.4,157.6" class="fillA s8"/>
+<line x1="43.4" y1="157.6" x2="285.4" y2="157.6" class="s1 draw" pathLength="1"/>
+<text x="31.4" y="169.6" text-anchor="middle" class="lbl s1">B</text>
+<text x="297.4" y="169.6" text-anchor="middle" class="lbl s1">C</text>
+<path d="M 98.4 157.6 A 55 55 0 0 0 8 115.5" class="arc s2 draw" pathLength="1"/>
+<path d="M 78.6 106.3 A 55 55 0 0 0 63.7 114.9" class="arc s3 draw" pathLength="1"/>
+<path d="M 16.5 101.4 A 55 55 0 0 0 16.5 118.6" class="arc s3 draw" pathLength="1"/>
+<path d="M 51.1 58.6 A 55 55 0 0 0 36.2 67.2" class="arc s4 draw" pathLength="1"/>
+<path d="M 50.5 67.2 A 55 55 0 0 0 35.6 58.6" class="arc s4 draw" pathLength="1"/>
+<line x1="43.4" y1="157.6" x2="43.4" y2="52" class="dash aux s3"/>
+<text x="31.4" y="56" text-anchor="middle" class="lbl s3">X</text>
+<path d="M 107 103.3 A 55 55 0 0 0 89.7 103.3" class="arc s4 draw" pathLength="1"/>
+<path d="M 97.7 111.2 A 55 55 0 0 0 97.7 94" class="arc s4 draw" pathLength="1"/>
+<line x1="43.4" y1="157.6" x2="193" y2="8" class="aux s4 draw" pathLength="1"/>
+<path d="M 320.7 115.5 A 55 55 0 0 0 230.4 157.6" class="arc s5 draw" pathLength="1"/>
+<path d="M 265 114.9 A 55 55 0 0 0 250.1 106.3" class="arc s6 draw" pathLength="1"/>
+<path d="M 312.2 118.6 A 55 55 0 0 0 312.2 101.4" class="arc s6 draw" pathLength="1"/>
+<path d="M 292.5 67.2 A 55 55 0 0 0 277.6 58.6" class="arc s7 draw" pathLength="1"/>
+<path d="M 293.1 58.6 A 55 55 0 0 0 278.2 67.2" class="arc s7 draw" pathLength="1"/>
+<line x1="285.4" y1="157.6" x2="285.4" y2="52" class="dash aux s6"/>
+<text x="297.4" y="56" text-anchor="middle" class="lbl s6">Y</text>
+<path d="M 239 103.3 A 55 55 0 0 0 221.7 103.3" class="arc s7 draw" pathLength="1"/>
+<path d="M 231 94 A 55 55 0 0 0 231 111.2" class="arc s7 draw" pathLength="1"/>
+<line x1="285.4" y1="157.6" x2="135.8" y2="8" class="aux s7 draw" pathLength="1"/>
+<path d="M 65.4 157.6 A 22 22 0 0 0 58.9 142" class="arc s8 draw" pathLength="1"/>
+<path d="M 269.8 142 A 22 22 0 0 0 263.4 157.6" class="arc s8 draw" pathLength="1"/>
+<text x="80.4" y="151.6" text-anchor="middle" class="num s8">45°</text>
+<text x="248.4" y="151.6" text-anchor="middle" class="num s8">45°</text>
+<circle cx="164.4" cy="36.6" r="2.5" class="dot s8"/>
+<text x="164.4" y="22.6" text-anchor="middle" class="lbl s8">E</text>
+<path d="M 156.6 44.4 L 164.4 52.2 L 172.1 44.4" class="thin s8"/>
 </svg>
 :::
 
 **অঙ্কনের বিবরণ:**
 
-১. (ক) এর ত্রিভুজের ভূমির সমান করে $BC$ নিই।
-
-২. $B$ বিন্দুতে $BC$ এর উপর লম্ব $BX$ আঁকি এবং $\angle CBX$ কে সমান দুই ভাগ করি। এতে $B$ বিন্দুতে $45^\circ$ কোণ পাওয়া যায়।
-
-৩. একইভাবে $C$ বিন্দুতে লম্ব $CY$ আঁকি এবং $\angle BCY$ কে সমান দুই ভাগ করি। এতে $C$ বিন্দুতে $45^\circ$ কোণ পাওয়া যায়।
-
-৪. সমদ্বিখণ্ডক রেখা দুটি $E$ বিন্দুতে ছেদ করে। তাহলে $\triangle EBC$-ই উদ্দিষ্ট ত্রিভুজ।
+1. (ক) এর ত্রিভুজের ভূমির সমান করে $BC$ নিই।
+2. $B$ বিন্দুতে $BC$ এর উপর লম্ব $BX$ আঁকি এবং $\angle CBX$ কে সমান দুই ভাগ করি। এতে $B$ বিন্দুতে $45^\circ$ কোণ পাওয়া যায়।
+3. একইভাবে $C$ বিন্দুতে লম্ব $CY$ আঁকি এবং $\angle BCY$ কে সমান দুই ভাগ করি। এতে $C$ বিন্দুতে $45^\circ$ কোণ পাওয়া যায়।
+4. সমদ্বিখণ্ডক রেখা দুটি $E$ বিন্দুতে ছেদ করে। তাহলে $\triangle EBC$-ই উদ্দিষ্ট ত্রিভুজ।
 
 **প্রমাণ:**
 
 | ধাপ | যথার্থতা |
 |:---|:---|
 | ১. $\angle EBC=\angle ECB=45^\circ$ | অঙ্কন অনুসারে, সমকোণের অর্ধেক |
-| ২. $\angle BEC=180^\circ-(45^\circ+45^\circ)=90^\circ$ | ত্রিভুজের তিন কোণের সমষ্টি $180^\circ$ |
+| ২. $\angle BEC=180^\circ-90^\circ=90^\circ$ | তিন কোণের সমষ্টি $180^\circ$; বাকি দুটি মিলে $45^\circ+45^\circ=90^\circ$ |
 | ৩. $BC$ অতিভুজ | সমকোণ $\angle BEC$ এর বিপরীত বাহু |
-| ৪. $EB=EC$ | অসমান হলে বৃহত্তর বাহুর বিপরীত কোণটি বড় হতো (উপপাদ্য ২); কিন্তু কোণ দুটি সমান |
+| ৪. $EB=EC$ | অসমান হলে বিপরীত কোণ দুটিও অসমান হতো (উপপাদ্য ২); কিন্তু ওরা সমান |
 
 $\therefore \triangle EBC$ একটি সমকোণী সমদ্বিবাহু ত্রিভুজ, যার অতিভুজ $BC$। **(প্রমাণিত)**
 

@@ -2,7 +2,7 @@
 
 ::: q সৃজনশীল
 ::: fig চিত্র: প্রশ্নের চিত্র
-<svg viewBox="0 0 410 235" width="375">
+<svg viewBox="0 8 410 210" width="375">
 <line x1="40" y1="195" x2="385" y2="195" class=""/>
 <line x1="180" y1="195" x2="165.6" y2="30.6" class=""/>
 <line x1="340" y1="195" x2="91.6" y2="79.2" class=""/>
@@ -32,7 +32,7 @@
 **(ক)** একটি রেখার কোনো বিন্দুতে লম্ব আঁকলেই $90^\circ$ কোণ পাওয়া যায়।
 
 ::: fig চিত্র: রুলার ও কম্পাসে $\angle QPY=90^\circ$
-<svg viewBox="0 0 340 235" width="320" class="anim">
+<svg viewBox="0 43 340 181" width="320" class="anim">
 <line x1="20" y1="200" x2="320" y2="200" pathLength="1" class="draw  s1"/>
 <circle cx="160" cy="200" r="2.8" class="dot s1"/>
 <text x="160" y="220" class="lbl s1" text-anchor="middle">P</text>
@@ -66,7 +66,7 @@
 **(খ)** আগে $\triangle ABC$-এর তৃতীয় কোণ $\angle BAC$ বের করি, তারপর $\angle EAG$।
 
 ::: fig চিত্র: ধাপে ধাপে $\angle ACB$, $\angle BAC$ ও $\angle EAG$
-<svg viewBox="0 0 410 235" width="375" class="anim">
+<svg viewBox="0 8 410 210" width="375" class="anim">
 <line x1="40" y1="195" x2="385" y2="195" class=""/>
 <line x1="180" y1="195" x2="165.6" y2="30.6" class=""/>
 <line x1="340" y1="195" x2="91.6" y2="79.2" class=""/>
@@ -122,7 +122,7 @@ $$\begin{aligned}
 অর্থাৎ $47.5^\circ$ কোণ আঁকতে হবে। চাঁদা লাগবে না: দেওয়া $\angle EAG$-এর সমান একটি কোণ একটি রেখার উপর আঁকব। তার পাশের কোণটিই হবে সম্পূরক কোণ। শেষে সেটিকে সমদ্বিখণ্ডিত করব।
 
 ::: fig চিত্র: বামে দেওয়া $\angle EAG$, ডানে অঙ্কন; $\angle KOY$ নির্ণেয় কোণ
-<svg viewBox="0 0 560 235" width="540" class="anim">
+<svg viewBox="0 19 560 195" width="540" class="anim">
 <line x1="25" y1="190" x2="215" y2="190" pathLength="1" class="draw  s1"/>
 <line x1="125" y1="190" x2="111.9" y2="40.6" pathLength="1" class="draw  s1"/>
 <text x="125" y="210" class="lbl s1" text-anchor="middle">A</text>
@@ -191,7 +191,7 @@ $$\begin{aligned}
 **কৌশল:** অর্ধেকের অর্ধেক মানে চার ভাগের এক ভাগ। তাই আগে পুরো রেখাংশকে, পরে প্রতিটি অর্ধেককে সমদ্বিখণ্ডিত করব। প্রতি ভাগ হবে $12\div 4=3$ সেমি।
 
 ::: fig চিত্র: $12$ সেমি রেখাংশকে সমান চার ভাগ (ছোট করে আঁকা)
-<svg viewBox="0 0 430 264" width="410" class="anim">
+<svg viewBox="0 9 430 242" width="410" class="anim">
 <line x1="23" y1="130" x2="407" y2="130" pathLength="1" class="draw  s1"/>
 <circle cx="23" cy="130" r="2.8" class="dot s1"/>
 <circle cx="407" cy="130" r="2.8" class="dot s1"/>
@@ -275,7 +275,7 @@ OQ=QB&=6\div 2=3\text{ সেমি}
 <text x="138" y="142" class="lbl s5" text-anchor="middle">O</text>
 <path d="M161 125 v-11 h-11 v11" class="thin s5"/>
 <text x="93" y="116" class="bn small s5" text-anchor="middle">3 সেমি</text>
-<text x="207" y="145" class="bn small s5" text-anchor="middle">3 সেমি</text>
+<text x="207" y="116" class="bn small s5" text-anchor="middle">3 সেমি</text>
 </svg>
 :::
 
@@ -301,7 +301,7 @@ OQ=QB&=6\div 2=3\text{ সেমি}
 **কৌশল:** $45^\circ=90^\circ\div 2$। তাই আগে $90^\circ$ আঁকব, তারপর সেটিকে সমদ্বিখণ্ডিত করব।
 
 ::: fig চিত্র: $90^\circ$-কে সমদ্বিখণ্ডিত করে $\angle SPY=45^\circ$
-<svg viewBox="0 0 340 235" width="320" class="anim">
+<svg viewBox="0 41 340 183" width="320" class="anim">
 <line x1="20" y1="200" x2="320" y2="200" pathLength="1" class="draw  s1"/>
 <circle cx="160" cy="200" r="2.8" class="dot s1"/>
 <text x="160" y="220" class="lbl s1" text-anchor="middle">P</text>

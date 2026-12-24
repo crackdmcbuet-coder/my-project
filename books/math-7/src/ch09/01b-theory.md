@@ -56,10 +56,10 @@
 <text x="205.4" y="131.3" class="num s1" text-anchor="middle">1</text>
 <path d="M 218.8 152.1 A 26 26 0 0 1 226 170" class="arc s2"/>
 <text x="237.1" y="160.2" class="num s2" text-anchor="middle">2</text>
-<text x="26" y="176" class="lbl" text-anchor="middle">B</text>
+<text x="27" y="176" class="lbl" text-anchor="middle">B</text>
 <text x="140" y="64" class="lbl" text-anchor="middle">A</text>
 <text x="200" y="192" class="lbl" text-anchor="middle">C</text>
-<line x1="30" y1="170" x2="375" y2="170" class="dash aux s3"/>
+<line x1="40" y1="170" x2="375" y2="170" class="dash aux s3"/>
 <circle cx="200" cy="170" r="2.5" class="dot s3"/>
 </svg>
 :::
@@ -80,36 +80,36 @@
 
 ::: fig চিত্র: সারণির তিনটি ত্রিভুজ
 <svg viewBox="0 0 560 180" width="540">
-<polygon points="27.5,150 84,52.2 152.5,150" class="fillA"/>
-<path d="M 76.5 65.1 A 15 15 0 0 0 92.6 64.4" class="arc"/>
-<path d="M 36.5 134.4 A 18 18 0 0 1 45.5 150" class="arc"/>
-<path d="M 141 133.6 A 20 20 0 0 0 132.5 150" class="arc"/>
-<text x="56.1" y="138.5" class="num small" text-anchor="middle">60°</text>
-<text x="120.6" y="138.4" class="num small" text-anchor="middle">55°</text>
-<text x="85.2" y="85.1" class="num small" text-anchor="middle">65°</text>
-<text x="17.5" y="166" class="lbl" text-anchor="middle">A</text>
-<text x="162.5" y="166" class="lbl" text-anchor="middle">C</text>
-<text x="84" y="43.2" class="lbl" text-anchor="middle">B</text>
-<polygon points="215,150 247.5,93.7 345,150" class="fillB"/>
-<path d="M 242.5 102.4 L 251.2 107.4 L 256.2 98.7" class="arc"/>
-<path d="M 224 134.4 A 18 18 0 0 1 233 150" class="arc"/>
-<path d="M 327.7 140 A 20 20 0 0 0 325 150" class="arc"/>
-<text x="243.6" y="138.5" class="num small" text-anchor="middle">60°</text>
-<text x="310.2" y="145.7" class="num small" text-anchor="middle">30°</text>
-<text x="254.7" y="125.8" class="num small" text-anchor="middle">90°</text>
-<text x="205" y="166" class="lbl" text-anchor="middle">E</text>
-<text x="355" y="166" class="lbl" text-anchor="middle">F</text>
-<text x="247.5" y="84.7" class="lbl" text-anchor="middle">D</text>
-<polygon points="405,150 458,105.5 535,150" class="fillC"/>
-<path d="M 446.5 115.2 A 15 15 0 0 0 471 113" class="arc"/>
-<path d="M 418.8 138.4 A 18 18 0 0 1 423 150" class="arc"/>
-<path d="M 517.7 140 A 20 20 0 0 0 515 150" class="arc"/>
-<text x="436" y="143.7" class="num small" text-anchor="middle">40°</text>
-<text x="500.2" y="145.7" class="num small" text-anchor="middle">30°</text>
-<text x="460.4" y="138.4" class="num small" text-anchor="middle">110°</text>
-<text x="395" y="166" class="lbl" text-anchor="middle">Q</text>
-<text x="545" y="166" class="lbl" text-anchor="middle">R</text>
-<text x="458" y="96.5" class="lbl" text-anchor="middle">P</text>
+<polygon points="20,150 67,68.6 124,150" class="fillA"/>
+<path d="M 59.5 81.6 A 15 15 0 0 0 75.6 80.9" class="arc"/>
+<path d="M 29 134.4 A 18 18 0 0 1 38 150" class="arc"/>
+<path d="M 112.5 133.6 A 20 20 0 0 0 104 150" class="arc"/>
+<text x="48.6" y="138.5" class="num small" text-anchor="middle">60°</text>
+<text x="92.1" y="138.4" class="num small" text-anchor="middle">55°</text>
+<text x="68.2" y="101.6" class="num small" text-anchor="middle">65°</text>
+<text x="10" y="166" class="lbl" text-anchor="middle">A</text>
+<text x="134" y="166" class="lbl" text-anchor="middle">C</text>
+<text x="67" y="59.6" class="lbl" text-anchor="middle">B</text>
+<polygon points="172.5,150 211.2,82.9 327.5,150" class="fillB"/>
+<path d="M 206.2 91.5 L 214.9 96.5 L 219.9 87.9" class="arc"/>
+<path d="M 181.5 134.4 A 18 18 0 0 1 190.5 150" class="arc"/>
+<path d="M 310.2 140 A 20 20 0 0 0 307.5 150" class="arc"/>
+<text x="201.1" y="138.5" class="num small" text-anchor="middle">60°</text>
+<text x="292.7" y="145.7" class="num small" text-anchor="middle">30°</text>
+<text x="218.5" y="114.9" class="num small" text-anchor="middle">90°</text>
+<text x="162.5" y="166" class="lbl" text-anchor="middle">E</text>
+<text x="337.5" y="166" class="lbl" text-anchor="middle">F</text>
+<text x="211.2" y="73.9" class="lbl" text-anchor="middle">D</text>
+<polygon points="382,150 446.4,96 540,150" class="fillC"/>
+<path d="M 434.9 105.6 A 15 15 0 0 0 459.4 103.5" class="arc"/>
+<path d="M 395.8 138.4 A 18 18 0 0 1 400 150" class="arc"/>
+<path d="M 522.7 140 A 20 20 0 0 0 520 150" class="arc"/>
+<text x="413" y="143.7" class="num small" text-anchor="middle">40°</text>
+<text x="505.2" y="145.7" class="num small" text-anchor="middle">30°</text>
+<text x="448.8" y="128.9" class="num small" text-anchor="middle">110°</text>
+<text x="372" y="166" class="lbl" text-anchor="middle">Q</text>
+<text x="550" y="166" class="lbl" text-anchor="middle">R</text>
+<text x="446.4" y="87" class="lbl" text-anchor="middle">P</text>
 </svg>
 :::
 
@@ -173,7 +173,7 @@ $$\angle A+\angle B+\angle C = 2\times 90^\circ = 180^\circ$$
 | ৫. $\angle ACD+\angle ACB=$ দুই সমকোণ | $BCD$ সরলরেখা, তাই কোণ দুটি মিলে সরল কোণ |
 | $\therefore \angle BAC+\angle ABC+\angle ACB=$ দুই সমকোণ | ধাপ ৪ ও ৫ থেকে **(প্রমাণিত)** |
 
-::: example নিজের উদাহরণ ৩ — তৃতীয় কোণ বের করা
+::: example উদাহরণ ৩ — তৃতীয় কোণ বের করা
 একটি ত্রিভুজের দুটি কোণ $50^\circ$ ও $70^\circ$। তৃতীয় কোণটি কত? ত্রিভুজটি কোণভেদে কোন ধরনের?
 
 ::: sol
@@ -188,7 +188,7 @@ $$\begin{aligned}
 :::
 :::
 
-::: example নিজের উদাহরণ ৪ — অজানা $x$ দিয়ে কোণ
+::: example উদাহরণ ৪ — অজানা $x$ দিয়ে কোণ
 একটি ত্রিভুজের কোণ তিনটি $x$, $2x$ ও $3x$ ডিগ্রি। কোণগুলো বের করো।
 
 ::: sol
@@ -209,7 +209,7 @@ x &= 180\div 6 = 30
 :::
 
 ::: warn
-একটি ত্রিভুজে দুটি সমকোণ বা দুটি স্থূলকোণ থাকতে পারে না। দুটি কোণ $90^\circ$ হলেই যোগফল $180^\circ$ হয়ে যায়, তৃতীয় কোণের জন্য কিছুই থাকে না।
+একটি ত্রিভুজে দুটি সমকোণ, দুটি স্থূলকোণ, কিংবা একটি সমকোণ ও একটি স্থূলকোণ একসাথে থাকতে পারে না। দুটি কোণ $90^\circ$ হলেই যোগফল $180^\circ$ হয়ে যায়, তৃতীয় কোণের জন্য কিছুই থাকে না; স্থূলকোণ থাকলে যোগফল $180^\circ$ ছাড়িয়েই যায়।
 :::
 
 ### উপপাদ্য ১ থেকে পাওয়া চারটি অনুসিদ্ধান্ত
@@ -243,7 +243,7 @@ $$\begin{aligned}
 <svg viewBox="0 0 360 205" width="340" class="anim">
 <path d="M 167.3 52.7 L 147.5 72.5 A 28 28 0 0 0 176.9 79 Z" class="fillA s2"/>
 <path d="M 50 170 L 72.6 147.4 A 32 32 0 0 1 82 170 Z" class="fillB s2"/>
-<path d="M 210 170 L 201.1 145.6 A 26 26 0 0 1 236 170 Z" class="fillA s3"/>
+<path d="M 210 170 L 201.1 145.6 A 26 26 0 0 1 236 170 Z" class="fillC s3"/>
 <polygon points="167.3,52.7 50,170 210,170" class=""/>
 <line x1="210" y1="170" x2="330" y2="170" pathLength="1" class="aux arrow draw s1"/>
 <text x="167.3" y="42.7" class="lbl" text-anchor="middle">A</text>
@@ -257,7 +257,7 @@ $$\begin{aligned}
 </svg>
 :::
 
-::: example নিজের উদাহরণ ৫ — বহিঃস্থ কোণের দুই রকম অঙ্ক
+::: example উদাহরণ ৫ — বহিঃস্থ কোণের দুই রকম অঙ্ক
 $\triangle ABC$ এর $BC$ বাহু $D$ পর্যন্ত বর্ধিত।
 
 (ক) $\angle A=65^\circ$, $\angle B=45^\circ$ হলে $\angle ACD$ কত?
@@ -295,7 +295,7 @@ $$\angle ACD>\angle BAC \quad\text{এবং}\quad \angle ACD>\angle ABC$$
 তুলনাটি শুধু *বিপরীত* অন্তঃস্থ কোণের সাথে। সন্নিহিত কোণ $\angle ACB$ বহিঃস্থ কোণের চেয়ে বড়, ছোট বা সমান — সবই হতে পারে। যেমন, $\angle ACB=120^\circ$ হলে বহিঃস্থ কোণ মাত্র $60^\circ$।
 :::
 
-::: example নিজের উদাহরণ ৬ — সম্ভব কি না
+::: example উদাহরণ ৬ — সম্ভব কি না
 একটি ত্রিভুজের বহিঃস্থ কোণ $75^\circ$। তার একটি বিপরীত অন্তঃস্থ কোণ কি $80^\circ$ হতে পারে?
 
 ::: sol
@@ -316,25 +316,25 @@ $$\begin{aligned}
 \therefore\ \angle A+\angle C &= 180^\circ-90^\circ=90^\circ
 \end{aligned}$$
 
-::: example নিজের উদাহরণ ৭ — দেয়ালে হেলানো মই
+::: example উদাহরণ ৭ — দেয়ালে হেলানো মই
 একটি মই মেঝের সাথে $35^\circ$ কোণ করে খাড়া দেয়ালে হেলানো আছে। দেয়ালের সাথে মইয়ের কোণ কত?
 
 ::: sol
+চিত্রে $AB$ দেয়াল, $BC$ মেঝে ও $AC$ মই। দেয়াল মেঝের উপর লম্ব, তাই $\angle B=90^\circ$ এবং $\angle A$ ও $\angle C$ পরস্পর পূরক।
+
 ::: fig চিত্র: $AB$ দেয়াল, $BC$ মেঝে, $AC$ মই
-<svg viewBox="0 0 280 205" width="260">
-<polygon points="50,45 50,175 235.7,175" class="fillB"/>
-<path d="M 62 175 L 62 163 L 50 163" class="thin"/>
-<path d="M 50 69 A 24 24 0 0 0 69.7 58.8" class="arc"/>
-<path d="M 211.1 157.8 A 30 30 0 0 0 205.7 175" class="arc"/>
-<text x="69.4" y="87.3" class="num" text-anchor="middle">55°</text>
-<text x="188" y="165" class="num" text-anchor="middle">35°</text>
-<text x="42" y="36" class="lbl" text-anchor="middle">A</text>
-<text x="36" y="186" class="lbl" text-anchor="middle">B</text>
-<text x="248.7" y="186" class="lbl" text-anchor="middle">C</text>
+<svg viewBox="0 0 225 150" width="215">
+<polygon points="50,30 50,130 192.8,130" class="fillB"/>
+<path d="M 62 130 L 62 118 L 50 118" class="thin"/>
+<path d="M 50 54 A 24 24 0 0 0 69.7 43.8" class="arc"/>
+<path d="M 168.2 112.8 A 30 30 0 0 0 162.8 130" class="arc"/>
+<text x="68.5" y="70.5" class="num" text-anchor="middle">?</text>
+<text x="145.1" y="120" class="num" text-anchor="middle">35°</text>
+<text x="42" y="24" class="lbl" text-anchor="middle">A</text>
+<text x="36" y="140" class="lbl" text-anchor="middle">B</text>
+<text x="205.8" y="140" class="lbl" text-anchor="middle">C</text>
 </svg>
 :::
-
-দেয়াল মেঝের উপর লম্ব, তাই $\angle B=90^\circ$ এবং $\angle A$ ও $\angle C$ পরস্পর পূরক।
 
 $$\angle A=90^\circ-35^\circ=55^\circ$$
 
@@ -354,12 +354,12 @@ x+x+x &= 180^\circ \\
 x &= 60^\circ
 \end{aligned}$$
 
-::: example নিজের উদাহরণ ৮ — সমবাহু ত্রিভুজ ও উচ্চতা
+::: example উদাহরণ ৮ — সমবাহু ত্রিভুজ ও উচ্চতা
 সমবাহু $\triangle ABC$-এ $AM\perp BC$। $\angle BAM$ কত?
 
 ::: sol
-::: fig চিত্র: সমবাহু ত্রিভুজে উচ্চতা $AM$
-<svg viewBox="0 0 260 215" width="250" class="anim">
+::: fig চিত্র: সমবাহু ত্রিভুজে ($AB=BC=CA$) উচ্চতা $AM$
+<svg viewBox="0 0 260 215" width="190" class="anim">
 <polygon points="130,41.4 50,180 210,180" class="fillA"/>
 <line x1="95.2" y1="113.7" x2="84.8" y2="107.7" class=""/>
 <line x1="175.2" y1="107.7" x2="164.8" y2="113.7" class=""/>

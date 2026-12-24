@@ -34,7 +34,7 @@ $$1\text{ মোল }\mathrm{CuSO_4\cdot 5H_2O} = 249.5\,\mathrm{g}$$
 :::
 :::
 
-::: fig তুঁতের আণবিক ভর: চার মৌলের ভর একটির পর একটি জুড়ে (দৈর্ঘ্য ভরের সমানুপাতে)
+::: fig চিত্র: তুঁতের আণবিক ভর: চার মৌলের ভর একটির পর একটি জুড়ে (দৈর্ঘ্য ভরের সমানুপাতে)
 <svg viewBox="0 0 540 186" width="520" class="anim">
 <text x="270" y="20" class="bn b" text-anchor="middle">CuSO<tspan dy="4" font-size="72%">4</tspan><tspan dy="-4">·5H</tspan><tspan dy="4" font-size="72%">2</tspan><tspan dy="-4">O এর আণবিক ভর</tspan></text>
 <rect x="20" y="40" width="127.0" height="46" rx="0" class="s1" style="fill:#8fc3ee;stroke:#2b6cb0"/>
@@ -76,7 +76,7 @@ $\mathrm{Al_2(SO_4)_3}$: $2\times27 + 3\times(32+4\times16) = 54 + 3\times96 = 3
 $\mathrm{CuSO_4\cdot 5H_2O}$ এ ডট চিহ্নটি গুণ নয়; এর মানে $\mathrm{CuSO_4}$ এর সাথে $5$টি পানির অণু **যুক্ত** আছে। তাই $5\times18=90$ **যোগ** হবে: $159.5+90=249.5$।
 :::
 
-::: fig এক মোলের তুলনা: ভর আলাদা, কণার সংখ্যা সমান
+::: fig চিত্র: এক মোলের তুলনা: ভর আলাদা, কণার সংখ্যা সমান
 <svg viewBox="0 0 540 264" width="520" class="anim">
 <rect x="4" y="4" width="104" height="212" rx="8" class="fillA nostroke s1" style="fill-opacity:.35"/>
 <path d="M36 118 Q48 95 56 92 Q64 95 76 118 Z" class="s1" style="fill:#4b5563;stroke:#555"/>

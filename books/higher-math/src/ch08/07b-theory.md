@@ -1,63 +1,29 @@
-### যেকোনো কোণের ত্রিকোণমিতিক অনুপাত
+### সংজ্ঞা থেকে সরাসরি মান
 
-সমকোণী ত্রিভুজের কোনো কোণ $90^\circ$ এর বেশি হতে পারে না, তাই ত্রিভুজ দিয়ে $120^\circ$ বা $-300^\circ$ কোণের অনুপাত লেখা যায় না। স্থানাঙ্ক দিয়ে সংজ্ঞা দিলে এই বাধা থাকে না।
-
-::: formula কোণের প্রমিত অবস্থান (Standard Position)
-কার্তেসীয় তলে কোণের শীর্ষ মূলবিন্দু $O$ তে এবং আদি রশ্মি ধনাত্মক $x$-অক্ষ বরাবর রেখে কোণটি আঁকলে তাকে কোণটির **প্রমিত অবস্থান** বলে।
-:::
-
-::: formula অনুপাতসমূহের সংজ্ঞা
-প্রমিত অবস্থানে $\theta$ কোণের ঘূর্ণায়মান (প্রান্তিক) রশ্মি $OZ$ এর ওপর $P(x,y)$ যেকোনো বিন্দু এবং $OP=r>0$ হলে,
-
-$$\begin{aligned}
-\sin\theta&=\frac yr & \operatorname{cosec}\theta&=\frac ry\quad[y\neq0]\\[4pt]
-\cos\theta&=\frac xr & \sec\theta&=\frac rx\quad[x\neq0]\\[4pt]
-\tan\theta&=\frac yx\quad[x\neq0] & \cot\theta&=\frac xy\quad[y\neq0]
-\end{aligned}$$
-:::
-
-::: fig চিত্র: প্রমিত অবস্থানে $\theta$ কোণ ও তার প্রান্তিক রশ্মি $OZ$
-<svg viewBox="0 0 330 225" width="320" class="anim">
-<line x1="40" y1="185" x2="300" y2="185" class="axis arrow"/>
-<line x1="170" y1="215" x2="170" y2="20" class="axis arrow"/>
-<text x="312" y="190" class="lbl" text-anchor="middle">X</text>
-<text x="182" y="28" class="lbl" text-anchor="middle">Y</text>
-<text x="159" y="201" class="lbl" text-anchor="middle">O</text>
-<line x1="170" y1="185" x2="63.9" y2="33.5" class="arrow sA s1"/>
-<text x="53.9" y="35.5" class="lbl s1" text-anchor="middle">Z</text>
-<path d="M 196 185 A 26 26 0 0 0 155.1 163.7" pathLength="1" class="arc draw s2"/>
-<text x="194" y="161" class="lbl s2" text-anchor="middle">θ</text>
-<circle cx="89.7" cy="70.3" r="3" class="dot s3"/>
-<text x="80.7" y="67.3" class="lbl s3" text-anchor="end">P(x, y)</text>
-<text x="143.8" y="121.7" class="lbl s3" text-anchor="middle">r</text>
-<line x1="89.7" y1="70.3" x2="89.7" y2="185" class="dash hl s4"/>
-<text x="89.7" y="202" class="lbl s4" text-anchor="middle">M</text>
-<path d="M 98.7 185 v -9 h -9" class="thin s4"/>
-<text x="81.7" y="127.7" class="lbl tB s4" text-anchor="end">y</text>
-<text x="133.8" y="202" class="lbl tB s4" text-anchor="middle">x</text>
-</svg>
-:::
+৮.৪ এর (খ) অংশে প্রমিত অবস্থানে $\theta$ কোণের প্রান্তিক রশ্মির ওপর $P(x,y)$ ও $OP=r>0$ নিয়ে ছয়টি অনুপাতের সংজ্ঞা দেওয়া হয়েছে, আর দেখানো হয়েছে যে মানগুলো $P$ এর অবস্থানের ওপর নির্ভর করে না। (পাঠ্যবই এখানে সেই সংজ্ঞাই আরেকবার লেখে, রশ্মিটির নাম দেয় $OZ$।) এই অংশের বাকি সব ফল ওই এক সংজ্ঞা থেকেই আসবে। আগে একটি উদাহরণে চিহ্নসহ হিসাবটি ঝালিয়ে নাও।
 
 ::: example অতিরিক্ত উদাহরণ: বিন্দু থেকে ছয়টি অনুপাত
 প্রমিত অবস্থানে $\theta$ কোণের প্রান্তিক রশ্মির ওপর একটি বিন্দু $P(-8,-15)$। $\theta$ এর সব ত্রিকোণমিতিক অনুপাত নির্ণয় করো।
 
 ::: sol
 ::: fig চিত্র: $P(-8,-15)$ তৃতীয় চতুর্ভাগে
-<svg viewBox="0 0 230 218" width="230" class="anim">
-<line x1="30" y1="60" x2="210" y2="60" class="axis arrow"/>
-<line x1="140" y1="210" x2="140" y2="15" class="axis arrow"/>
-<text x="222" y="65" class="lbl" text-anchor="middle">X</text>
-<text x="152" y="23" class="lbl" text-anchor="middle">Y</text>
-<text x="129" y="76" class="lbl" text-anchor="middle">O</text>
-<line x1="140" y1="60" x2="67" y2="197" class="arrow sA s1"/>
-<circle cx="76" cy="180" r="3" class="dot s1"/>
-<text x="67" y="182" class="num s1" text-anchor="end">P(−8, −15)</text>
-<line x1="76" y1="180" x2="76" y2="60" class="dash hl s2"/>
-<path d="M 85 60 v 9 h -9" class="thin s2"/>
-<text x="69" y="122" class="num tB s2" text-anchor="end">15</text>
-<text x="108" y="53" class="num tB s2" text-anchor="middle">8</text>
-<text x="121" y="130" class="num tA s3" text-anchor="start">17</text>
-<text x="74" y="53" class="lbl s2" text-anchor="middle">M</text>
+<svg viewBox="0 0 275 218" width="265" class="anim">
+<line x1="75" y1="60" x2="255" y2="60" class="axis arrow"/>
+<line x1="185" y1="210" x2="185" y2="15" class="axis arrow"/>
+<text x="267" y="65" class="lbl" text-anchor="middle">X</text>
+<text x="197" y="23" class="lbl" text-anchor="middle">Y</text>
+<text x="197" y="77" class="lbl" text-anchor="middle">O</text>
+<line x1="185" y1="60" x2="112" y2="197" class="arrow sA s1"/>
+<circle cx="121" cy="180" r="3" class="dot s1"/>
+<text x="112" y="182" class="num s1" text-anchor="end">P(−8, −15)</text>
+<path d="M 205 60 A 20 20 0 1 0 175.6 77.7" pathLength="1" class="arc draw s3"/>
+<text x="210" y="42" class="lbl s3" text-anchor="middle">θ</text>
+<line x1="121" y1="180" x2="121" y2="60" class="dash hl s2"/>
+<path d="M 130 60 v 9 h -9" class="thin s2"/>
+<text x="114" y="122" class="num tB s2" text-anchor="end">15</text>
+<text x="153" y="53" class="num tB s2" text-anchor="middle">8</text>
+<text x="152" y="148" class="num tA s3" text-anchor="start">17</text>
+<text x="119" y="53" class="lbl s2" text-anchor="middle">M</text>
 </svg>
 :::
 
@@ -68,89 +34,16 @@ $$r=\sqrt{(-8)^2+(-15)^2}=\sqrt{64+225}=\sqrt{289}=17$$
 সংজ্ঞায় মান বসিয়ে,
 
 $$\begin{aligned}
-\sin\theta&=\frac yr=-\frac{15}{17} & \operatorname{cosec}\theta&=\frac ry=-\frac{17}{15}\\[4pt]
-\cos\theta&=\frac xr=-\frac{8}{17} & \sec\theta&=\frac rx=-\frac{17}{8}\\[4pt]
+\sin\theta&=\frac yr=-\frac{15}{17} & \operatorname{cosec}\theta&=\frac ry=-\frac{17}{15}\\[9pt]
+\cos\theta&=\frac xr=-\frac{8}{17} & \sec\theta&=\frac rx=-\frac{17}{8}\\[9pt]
 \tan\theta&=\frac yx=\frac{-15}{-8}=\frac{15}{8} & \cot\theta&=\frac xy=\frac{-8}{-15}=\frac{8}{15}
 \end{aligned}$$
 
 **যাচাই:** $P$ তৃতীয় চতুর্ভাগে, সেখানে শুধু $\tan$ ও $\cot$ ধনাত্মক — মিলে গেছে।
+
+**উত্তর:** $\sin\theta=-\dfrac{15}{17},\ \cos\theta=-\dfrac8{17},\ \tan\theta=\dfrac{15}8,\ \cot\theta=\dfrac8{15},\ \sec\theta=-\dfrac{17}8,\ \operatorname{cosec}\theta=-\dfrac{17}{15}$
 :::
 :::
-
-### রশ্মির যেকোনো বিন্দু নিলেই একই মান
-
-সংজ্ঞায় $P$ কে ‘যেকোনো’ বিন্দু বলা হয়েছে। অন্য বিন্দু নিলে কি মান বদলে যাবে? না। মানচিত্র বড়ো করলে দৈর্ঘ্য বাড়ে কিন্তু অনুপাত একই থাকে, এখানেও ঠিক তা-ই ঘটে।
-
-::: fig চিত্র: $OZ$ রশ্মির দুই বিন্দু $P$ ও $P'$ থেকে সদৃশ ত্রিভুজ
-<svg viewBox="0 0 365 250" width="350" class="anim">
-<line x1="25" y1="215" x2="335" y2="215" class="axis arrow"/>
-<line x1="235" y1="245" x2="235" y2="20" class="axis arrow"/>
-<text x="347" y="220" class="lbl" text-anchor="middle">X</text>
-<text x="247" y="28" class="lbl" text-anchor="middle">Y</text>
-<text x="224" y="231" class="lbl" text-anchor="middle">O</text>
-<polygon points="235,215 83,63 83,215" class="fillB sB s3"/>
-<polygon points="235,215 153.7,133.7 153.7,215" class="fillA sA s2"/>
-<line x1="235" y1="215" x2="44.1" y2="24.1" class="arrow s1"/>
-<text x="42.1" y="43.1" class="lbl s1" text-anchor="middle">Z</text>
-<path d="M 259 215 A 24 24 0 0 0 218 198" pathLength="1" class="arc draw s1"/>
-<text x="258" y="193" class="lbl s1" text-anchor="middle">θ</text>
-<circle cx="153.7" cy="133.7" r="3" class="dot s2"/>
-<text x="165.7" y="126.7" class="lbl tA s2" text-anchor="start">P(x, y)</text>
-<circle cx="83" cy="63" r="3" class="dot s3"/>
-<text x="95" y="58" class="lbl tB s3" text-anchor="start">P′(x′, y′)</text>
-<text x="153.7" y="232" class="lbl tA s2" text-anchor="middle">M</text>
-<text x="83" y="232" class="lbl tB s3" text-anchor="middle">M′</text>
-<path d="M 162.7 215 v -9 h -9" class="thin s2"/>
-<path d="M 92 215 v -9 h -9" class="thin s3"/>
-</svg>
-:::
-
-ধরো, $OZ$ এর ওপর দুটি বিন্দু $P(x,y)$ ও $P'(x',y')$, যেখানে $OP=r>0$ ও $OP'=r'>0$। $P$ ও $P'$ থেকে $x$-অক্ষের ওপর লম্ব $PM$ ও $P'M'$ টানি।
-
-| ধাপ | যথার্থতা |
-|:---|:---|
-| ১. $\triangle OPM$ ও $\triangle OP'M'$ এ $\angle OMP=\angle OM'P'=90^\circ$ | অঙ্কন অনুসারে |
-| ২. $\angle POM=\angle P'OM'$ | একই কোণ, কারণ $P$ ও $P'$ একই রশ্মিতে |
-| ৩. $\triangle OPM\sim\triangle OP'M'$ | দুই কোণ সমান, তাই ত্রিভুজ দুটি সদৃশকোণী |
-| ৪. $\dfrac{OM}{OP}=\dfrac{OM'}{OP'}$ ও $\dfrac{PM}{OP}=\dfrac{P'M'}{OP'}$ | সদৃশ ত্রিভুজের অনুরূপ বাহু সমানুপাতিক |
-| ৫. $\dfrac xr=\dfrac{x'}{r'}$ ও $\dfrac yr=\dfrac{y'}{r'}$ | $x,x'$ একই চিহ্নযুক্ত এবং $y,y'$ একই চিহ্নযুক্ত |
-
-অন্য চারটি অনুপাতও একইভাবে সমান। রশ্মিটি অক্ষের ওপর থাকলে ত্রিভুজ হয় না, তবে তখন $x$ বা $y$ এর একটি $0$ আর অন্যটির মান $\pm r$, তাই অনুপাত তখনও একই থাকে। সুতরাং **$\theta$ কোণের অনুপাতের মান $OZ$ রশ্মিতে $P$ বিন্দুর অবস্থানের ওপর নির্ভর করে না।**
-
-যেমন আগের উদাহরণে $P(-8,-15)$ এর বদলে $P'(-16,-30)$ নিলে $r'=34$ এবং $\sin\theta=\dfrac{-30}{34}=-\dfrac{15}{17}$ — একই মান।
-
-### সূক্ষ্মকোণে পুরোনো সংজ্ঞার সঙ্গে মিল
-
-$\theta$ সূক্ষ্মকোণ হলে $P(x,y)$ প্রথম চতুর্ভাগে থাকে। $PM\perp OX$ টানলে $\triangle OPM$ একটি সমকোণী ত্রিভুজ।
-
-::: fig চিত্র: সূক্ষ্মকোণে $x,\ y,\ r$ হলো ত্রিভুজের তিন বাহু
-<svg viewBox="0 0 350 225" width="340" class="anim">
-<line x1="30" y1="190" x2="295" y2="190" class="axis arrow"/>
-<line x1="60" y1="215" x2="60" y2="30" class="axis arrow"/>
-<text x="307" y="195" class="lbl" text-anchor="middle">X</text>
-<text x="72" y="38" class="lbl" text-anchor="middle">Y</text>
-<text x="49" y="206" class="lbl" text-anchor="middle">O</text>
-<polygon points="60,190 225.8,69.5 225.8,190" class="fillA sA s2"/>
-<line x1="60" y1="190" x2="262.3" y2="43.1" class="arrow s1"/>
-<path d="M 94 190 A 34 34 0 0 0 87.5 170" pathLength="1" class="arc draw s1"/>
-<text x="108" y="177" class="lbl s1" text-anchor="middle">θ</text>
-<circle cx="225.8" cy="69.5" r="3" class="dot s2"/>
-<text x="219.8" y="57.5" class="lbl s2" text-anchor="end">P(x, y)</text>
-<text x="225.8" y="207" class="lbl s2" text-anchor="middle">M</text>
-<path d="M 216.8 190 v -9 h 9" class="thin s2"/>
-<text x="234.8" y="137.8" class="bn tB s3" text-anchor="start">বিপরীত বাহু = y</text>
-<text x="142.9" y="209" class="bn tC s3" text-anchor="middle">সন্নিহিত বাহু = x</text>
-<text x="142.9" y="119.8" transform="rotate(-36 142.9 119.8)" class="bn tA s3" text-anchor="middle">অতিভুজ = r</text>
-</svg>
-:::
-
-$$\begin{aligned}
-\sin\theta&=\frac yr=\frac{\text{বিপরীত বাহু}}{\text{অতিভুজ}}\\[4pt]
-\cos\theta&=\frac xr=\frac{\text{সন্নিহিত বাহু}}{\text{অতিভুজ}}\\[4pt]
-\tan\theta&=\frac yx=\frac{\text{বিপরীত বাহু}}{\text{সন্নিহিত বাহু}}
-\end{aligned}$$
-
-অর্থাৎ নতুন সংজ্ঞা পুরোনোটিকে বাতিল করে না; সূক্ষ্মকোণে দুটি হুবহু একই, আর অন্য কোণে শুধু নতুনটি কাজ করে।
 
 ### $0^\circ$ ও $90^\circ$ কোণের অনুপাত
 
@@ -163,7 +56,7 @@ $$\begin{aligned}
 <text x="44" y="186" class="lbl" text-anchor="middle">O</text>
 <line x1="55" y1="170" x2="165" y2="170" class="hl thick s1"/>
 <circle cx="145" cy="170" r="3" class="dot s1"/>
-<text x="145" y="156" class="lbl s1" text-anchor="middle">P(x, 0)</text>
+<text x="145" y="156" class="num s1" text-anchor="middle">P(x, 0)</text>
 <text x="100" y="190" class="lbl tB s1" text-anchor="middle">r = x</text>
 <text x="125" y="60" class="num b tA s1" text-anchor="middle">θ = 0°</text>
 <line x1="290" y1="170" x2="440" y2="170" class="axis arrow"/>
@@ -173,7 +66,7 @@ $$\begin{aligned}
 <text x="304" y="186" class="lbl" text-anchor="middle">O</text>
 <line x1="315" y1="170" x2="315" y2="60" class="hl thick s2"/>
 <circle cx="315" cy="80" r="3" class="dot s2"/>
-<text x="326" y="84" class="lbl s2" text-anchor="start">P(0, y)</text>
+<text x="326" y="84" class="num s2" text-anchor="start">P(0, y)</text>
 <text x="306" y="125" class="lbl tB s2" text-anchor="end">r = y</text>
 <path d="M 345 170 A 30 30 0 0 0 315 140" pathLength="1" class="arc draw s2"/>
 <text x="385" y="140" class="num b tA s2" text-anchor="middle">θ = 90°</text>
@@ -195,13 +88,15 @@ $$\sin90^\circ=\frac yr=\frac yy=1,\qquad \cos90^\circ=\frac xr=\frac0r=0$$
 $180^\circ$ কোণের প্রান্তিক রশ্মি $OX'$ বরাবর। মান $P$ এর অবস্থানের ওপর নির্ভর করে না, তাই সুবিধার জন্য $P(-1,0)$ নিই। তখন $x=-1,\ y=0,\ r=1$।
 
 $$\begin{aligned}
-\sin180^\circ&=\frac01=0\\[4pt]
-\cos180^\circ&=\frac{-1}{1}=-1\\[4pt]
-\tan180^\circ&=\frac{0}{-1}=0\\[4pt]
+\sin180^\circ&=\frac01=0\\[9pt]
+\cos180^\circ&=\frac{-1}{1}=-1\\[9pt]
+\tan180^\circ&=\frac{0}{-1}=0\\[9pt]
 \sec180^\circ&=\frac{1}{-1}=-1
 \end{aligned}$$
 
 $\operatorname{cosec}180^\circ$ ও $\cot180^\circ$ এ হর $y=0$, তাই এ দুটি সংজ্ঞায়িত নয়।
+
+**উত্তর:** $\sin180^\circ=0,\ \cos180^\circ=-1,\ \tan180^\circ=0,\ \sec180^\circ=-1$; $\operatorname{cosec}180^\circ$ ও $\cot180^\circ$ অসংজ্ঞায়িত
 :::
 :::
 
@@ -213,15 +108,7 @@ $\operatorname{cosec}180^\circ$ ও $\cot180^\circ$ এ হর $y=0$, তাই 
 $$\sin^2\theta+\cos^2\theta=1$$
 :::
 
-**প্রমাণ:** $\sin\theta=\dfrac yr,\ \cos\theta=\dfrac xr$ এবং $r^2=x^2+y^2$।
-
-$$\begin{aligned}
-\sin^2\theta+\cos^2\theta&=\frac{y^2}{r^2}+\frac{x^2}{r^2}\\
-&=\frac{x^2+y^2}{r^2}\\
-&=\frac{r^2}{r^2}=1\qquad\textbf{(প্রমাণিত)}
-\end{aligned}$$
-
-$x$ বা $y$ ঋণাত্মক হলেও বর্গ ধনাত্মক, তাই ধর্মটি সব চতুর্ভাগেই খাটে।
+এটি ৮.৪ এর অভেদ (i); সেখানে $x^2+y^2=r^2$ থেকে প্রমাণ করা হয়েছে। $x$ বা $y$ ঋণাত্মক হলেও বর্গ ঋণাত্মক হয় না, তাই ধর্মটি সব চতুর্ভাগেই খাটে।
 
 ::: formula ধর্ম ২
 $$\tan\theta=\frac{\sin\theta}{\cos\theta},\quad \cot\theta=\frac{\cos\theta}{\sin\theta},\quad \sec\theta=\frac1{\cos\theta},\quad \operatorname{cosec}\theta=\frac1{\sin\theta}$$
@@ -243,9 +130,9 @@ $\sin\theta=-\dfrac{5}{13}$ এবং $\cos\theta=\dfrac{12}{13}$ হলে ব�
 প্রথমে দেখি মান দুটি একসঙ্গে সম্ভব কি না: $\dfrac{25}{169}+\dfrac{144}{169}=\dfrac{169}{169}=1$, অর্থাৎ ধর্ম ১ মানে।
 
 $$\begin{aligned}
-\tan\theta&=\frac{\sin\theta}{\cos\theta}=-\frac5{13}\times\frac{13}{12}=-\frac5{12}\\[4pt]
-\cot\theta&=\frac{\cos\theta}{\sin\theta}=\frac{12}{13}\times\left(-\frac{13}{5}\right)=-\frac{12}5\\[4pt]
-\sec\theta&=\frac1{\cos\theta}=\frac{13}{12}\\[4pt]
+\tan\theta&=\frac{\sin\theta}{\cos\theta}=-\frac5{13}\times\frac{13}{12}=-\frac5{12}\\[9pt]
+\cot\theta&=\frac{\cos\theta}{\sin\theta}=\frac{12}{13}\times\left(-\frac{13}{5}\right)=-\frac{12}5\\[9pt]
+\sec\theta&=\frac1{\cos\theta}=\frac{13}{12}\\[9pt]
 \operatorname{cosec}\theta&=\frac1{\sin\theta}=-\frac{13}5
 \end{aligned}$$
 
@@ -290,6 +177,7 @@ $$\begin{aligned}
 <line x1="220.2" y1="150" x2="220.2" y2="64" class="hl thick"><animate attributeName="x1" dur="9s" repeatCount="indefinite" values="220.2;204.4;187.2;169.2;150.8;132.8;115.6;99.8;85.8;74;64.8;58.6;55.4;55.4;58.6;64.8;74;85.8;99.8;115.6;132.8;150.8;169.2;187.2;204.4;220.2;234.2;246;255.2;261.4;264.6;264.6;261.4;255.2;246;234.2;220.2"/><animate attributeName="x2" dur="9s" repeatCount="indefinite" values="220.2;204.4;187.2;169.2;150.8;132.8;115.6;99.8;85.8;74;64.8;58.6;55.4;55.4;58.6;64.8;74;85.8;99.8;115.6;132.8;150.8;169.2;187.2;204.4;220.2;234.2;246;255.2;261.4;264.6;264.6;261.4;255.2;246;234.2;220.2"/><animate attributeName="y2" dur="9s" repeatCount="indefinite" values="64;54.8;48.6;45.4;45.4;48.6;54.8;64;75.8;89.8;105.6;122.8;140.8;159.2;177.2;194.4;210.2;224.2;236;245.2;251.4;254.6;254.6;251.4;245.2;236;224.2;210.2;194.4;177.2;159.2;140.8;122.8;105.6;89.8;75.8;64"/></line>
 <line x1="160" y1="150" x2="220.2" y2="150" class="sC thick"><animate attributeName="x2" dur="9s" repeatCount="indefinite" values="220.2;204.4;187.2;169.2;150.8;132.8;115.6;99.8;85.8;74;64.8;58.6;55.4;55.4;58.6;64.8;74;85.8;99.8;115.6;132.8;150.8;169.2;187.2;204.4;220.2;234.2;246;255.2;261.4;264.6;264.6;261.4;255.2;246;234.2;220.2"/></line>
 <circle cx="220.2" cy="64" r="4" class="dot"><animate attributeName="cx" dur="9s" repeatCount="indefinite" values="220.2;204.4;187.2;169.2;150.8;132.8;115.6;99.8;85.8;74;64.8;58.6;55.4;55.4;58.6;64.8;74;85.8;99.8;115.6;132.8;150.8;169.2;187.2;204.4;220.2;234.2;246;255.2;261.4;264.6;264.6;261.4;255.2;246;234.2;220.2"/><animate attributeName="cy" dur="9s" repeatCount="indefinite" values="64;54.8;48.6;45.4;45.4;48.6;54.8;64;75.8;89.8;105.6;122.8;140.8;159.2;177.2;194.4;210.2;224.2;236;245.2;251.4;254.6;254.6;251.4;245.2;236;224.2;210.2;194.4;177.2;159.2;140.8;122.8;105.6;89.8;75.8;64"/></circle>
+<text x="234.2" y="58" class="lbl" text-anchor="middle">P<animate attributeName="x" dur="9s" repeatCount="indefinite" values="228.8;210.7;191.1;170.5;149.5;128.9;109.3;91.2;75.1;61.7;51.2;44.1;40.5;40.5;44.1;51.2;61.7;75.1;91.2;109.3;128.9;149.5;170.5;191.1;210.7;228.8;244.9;258.3;268.8;275.9;279.5;279.5;275.9;268.8;258.3;244.9;228.8"/><animate attributeName="y" dur="9s" repeatCount="indefinite" values="56.7;46.2;39.1;35.5;35.5;39.1;46.2;56.7;70.1;86.2;104.3;123.9;144.5;165.5;186.1;205.7;223.8;239.9;253.3;263.8;270.9;274.5;274.5;270.9;263.8;253.3;239.9;223.8;205.7;186.1;165.5;144.5;123.9;104.3;86.2;70.1;56.7"/></text>
 <text x="270" y="167" class="num small" text-anchor="start">(r, 0)</text>
 <text x="50" y="167" class="num small" text-anchor="end">(−r, 0)</text>
 <text x="167" y="39" class="num small" text-anchor="start">(0, r)</text>
@@ -320,7 +208,7 @@ $$\begin{aligned}
 :::
 
 ::: warn
-ধর্ম ৪ শুধু $\sin$ ও $\cos$ এর জন্য। $\sec\theta$ ও $\operatorname{cosec}\theta$ তে ঘটে উল্টোটা: যেখানে সংজ্ঞায়িত, সেখানে $\lvert\sec\theta\rvert\geq1$ ও $\lvert \operatorname{cosec}\theta\rvert\geq1$, কারণ এরা $\cos\theta$ ও $\sin\theta$ এর বিপরীত ভগ্নাংশ।
+ধর্ম ৪ শুধু $\sin$ ও $\cos$ এর জন্য। $\sec\theta$ ও $\operatorname{cosec}\theta$ তে ঘটে উল্টোটা: যেখানে সংজ্ঞায়িত, সেখানে $\lvert\sec\theta\rvert\geq1$ ও $\lvert \operatorname{cosec}\theta\rvert\geq1$, কারণ এরা $\cos\theta$ ও $\sin\theta$ এর গুণাত্মক বিপরীত।
 :::
 
 ### ধর্ম ৫: আদর্শ কোণের মান
@@ -332,12 +220,12 @@ $0^\circ$ ও $90^\circ$ এর মান পেয়েছ। $30^\circ,45^\ci
 <polygon points="30,170 140,170 140,60" class="fillA sA s1"/>
 <path d="M 131 170 v -9 h 9" class="thin s1"/>
 <path d="M 58 170 A 28 28 0 0 0 49.8 150.2" pathLength="1" class="arc draw s2"/>
-<text x="68" y="161" class="num s2" text-anchor="middle">45°</text>
+<text x="75" y="163" class="num s2" text-anchor="middle">45°</text>
 <path d="M 123 77 A 24 24 0 0 0 140 84" pathLength="1" class="arc draw s2"/>
 <text x="127" y="102" class="num s2" text-anchor="middle">45°</text>
 <text x="85" y="188" class="lbl s1" text-anchor="middle">a</text>
 <text x="152" y="120" class="lbl s1" text-anchor="middle">a</text>
-<text x="72" y="108" class="lbl tB s3" text-anchor="middle">√2 a</text>
+<text x="72" y="108" class="num tB s3" text-anchor="middle">√2 a</text>
 <polygon points="230,170 380,170 305,40.1" class="fillC sC s4"/>
 <line x1="305" y1="40.1" x2="305" y2="170" class="dash hl s5"/>
 <path d="M 314 170 v -9 h -9" class="thin s5"/>
@@ -347,9 +235,9 @@ $0^\circ$ ও $90^\circ$ এর মান পেয়েছ। $30^\circ,45^\ci
 <text x="291" y="97.1" class="num s6" text-anchor="middle">30°</text>
 <text x="267" y="188" class="lbl s5" text-anchor="middle">a</text>
 <text x="342" y="188" class="lbl s5" text-anchor="middle">a</text>
-<text x="256" y="100.1" class="lbl s4" text-anchor="middle">2a</text>
-<text x="356" y="100.1" class="lbl s4" text-anchor="middle">2a</text>
-<text x="312" y="132" class="lbl tB s7" text-anchor="start">√3 a</text>
+<text x="256" y="100.1" class="num s4" text-anchor="middle">2a</text>
+<text x="356" y="100.1" class="num s4" text-anchor="middle">2a</text>
+<text x="312" y="132" class="num tB s7" text-anchor="start">√3 a</text>
 <text x="305" y="31.1" class="lbl s4" text-anchor="middle">P</text>
 <text x="218" y="176" class="lbl s4" text-anchor="middle">O</text>
 <text x="392" y="176" class="lbl s4" text-anchor="middle">R</text>
@@ -364,7 +252,7 @@ $$\sin45^\circ=\frac{a}{\sqrt2\,a}=\frac1{\sqrt2},\qquad \cos45^\circ=\frac{a}{\
 **$60^\circ$ ও $30^\circ$:** $2a$ বাহুর সমবাহু $\triangle POR$ এ $PM\perp OR$ টানলে $OM=a$, $\angle POM=60^\circ$, $\angle OPM=30^\circ$ এবং $PM=\sqrt{(2a)^2-a^2}=\sqrt3\,a$।
 
 $$\begin{aligned}
-\sin60^\circ&=\frac{\sqrt3\,a}{2a}=\frac{\sqrt3}2 & \cos60^\circ&=\frac{a}{2a}=\frac12 & \tan60^\circ&=\frac{\sqrt3\,a}{a}=\sqrt3\\[4pt]
+\sin60^\circ&=\frac{\sqrt3\,a}{2a}=\frac{\sqrt3}2 & \cos60^\circ&=\frac{a}{2a}=\frac12 & \tan60^\circ&=\frac{\sqrt3\,a}{a}=\sqrt3\\[9pt]
 \sin30^\circ&=\frac{a}{2a}=\frac12 & \cos30^\circ&=\frac{\sqrt3\,a}{2a}=\frac{\sqrt3}2 & \tan30^\circ&=\frac{a}{\sqrt3\,a}=\frac1{\sqrt3}
 \end{aligned}$$
 
@@ -389,8 +277,8 @@ $\cos$ এর সারি হলো $\sin$ এর সারি উল্টো 
 ছক থেকে $\sin\dfrac\pi6=\dfrac12,\ \tan\dfrac\pi3=\sqrt3,\ \cos\dfrac\pi4=\dfrac1{\sqrt2}$ এবং $\sec\dfrac\pi3=\dfrac1{\cos\frac\pi3}=2$।
 
 $$\begin{aligned}
-\text{প্রদত্ত রাশি}&=2\cdot\frac12+\left(\sqrt3\right)^2-2\left(\frac1{\sqrt2}\right)^2+2\\
-&=1+3-2\cdot\frac12+2\\
+\text{প্রদত্ত রাশি}&=2\cdot\frac12+\left(\sqrt3\right)^2-2\left(\frac1{\sqrt2}\right)^2+2\\[9pt]
+&=1+3-2\cdot\frac12+2\\[6pt]
 &=1+3-1+2\\
 &=5
 \end{aligned}$$
