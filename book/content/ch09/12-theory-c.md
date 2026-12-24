@@ -41,7 +41,7 @@
 
 **প্রমাণ:**
 
-<table style="break-inside:auto;width:100%"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
+<table style="break-inside:auto;width:calc(100% - 2px)"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $DE^{২} = EF^{২} + DF^{২}$</td><td style="text-align:left">[কারণ $\triangle DEF$-এ $\angle F$ এক সমকোণ; পিথাগোরাসের উপপাদ্য]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">$= BC^{২} + AC^{২}$</td><td style="text-align:left">[$EF = BC$ ও $DF = AC$, অঙ্কন অনুসারে]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">$= AB^{২}$</td><td style="text-align:left">[কল্পনা, অর্থাৎ প্রশ্নে দেওয়া শর্ত]</td></tr>

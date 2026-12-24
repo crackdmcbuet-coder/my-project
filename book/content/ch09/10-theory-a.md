@@ -180,7 +180,7 @@ $$\text{অতিভুজ}^{২} = \text{ভূমি}^{২} + \text{উন্�
 
 **প্রমাণ:**
 
-<table style="break-inside:auto;width:100%"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
+<table style="break-inside:auto;width:calc(100% - 2px)"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $\triangle ABC$ ও $\triangle CDE$-এ $AB = CD = c$, $BC = DE = a$ এবং অন্তর্ভুক্ত $\angle ABC =$ অন্তর্ভুক্ত $\angle CDE$</td><td style="text-align:left">[অঙ্কন অনুসারে; কোণ দুইটির প্রত্যেকে সমকোণ]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">সুতরাং $\triangle ABC \cong \triangle CDE$</td><td style="text-align:left">[বাহু-কোণ-বাহু উপপাদ্য]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">$\therefore AC = CE = b$ এবং $\angle BAC = \angle ECD$</td><td style="text-align:left">[সর্বসম ত্রিভুজের অনুরূপ বাহু ও অনুরূপ কোণ সমান]</td></tr>

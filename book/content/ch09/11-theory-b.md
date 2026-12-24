@@ -34,7 +34,7 @@
 
 **প্রমাণ:**
 
-<table style="break-inside:auto;width:100%"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
+<table style="break-inside:auto;width:calc(100% - 2px)"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $\triangle CBH$ ও $\triangle ABC$-এ $\angle BHC = \angle ACB$</td><td style="text-align:left">[প্রত্যেকেই সমকোণ]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">এবং $\angle CBH = \angle ABC$</td><td style="text-align:left">[সাধারণ কোণ]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">$\therefore \triangle CBH$ ও $\triangle ABC$ সদৃশ।</td><td style="text-align:left">[দুইটি কোণ সমান]</td></tr>
@@ -133,7 +133,7 @@ $$\therefore\ c^{২} = a^{২} + b^{২} \qquad \text{(প্রমাণিত
 
 **প্রমাণ:**
 
-<table style="break-inside:auto;width:100%"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
+<table style="break-inside:auto;width:calc(100% - 2px)"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) অঙ্কিত বড় ক্ষেত্রটি বর্গক্ষেত্র। এর ক্ষেত্রফল $(a + b)^{২}$</td><td style="text-align:left">[বাহুগুলোর প্রত্যেকটির দৈর্ঘ্য $a + b$ এবং কোণগুলো সমকোণ]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(২) ভেতরের ছোট চতুর্ভুজ ক্ষেত্রটি বর্গক্ষেত্র। এর ক্ষেত্রফল $c^{২}$</td><td style="text-align:left">[বাহুগুলোর প্রত্যেকটির দৈর্ঘ্য $c$ এবং কোণগুলো সমকোণ]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) অঙ্কনানুসারে, বড় বর্গক্ষেত্রের ক্ষেত্রফল চারটি ত্রিভুজক্ষেত্র ও ছোট বর্গক্ষেত্রের ক্ষেত্রফলের সমষ্টির সমান।</td><td style="text-align:left">[পুরো ক্ষেত্র তার অংশগুলোর যোগফল]</td></tr>
@@ -195,7 +195,7 @@ $(a - b)^{২}$ এর বিস্তৃতির সাহায্যে প�
 
 **প্রমাণ:**
 
-<table style="break-inside:auto;width:100%"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
+<table style="break-inside:auto;width:calc(100% - 2px)"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) বড় ক্ষেত্রটি বর্গক্ষেত্র; এর ক্ষেত্রফল $c^{২}$</td><td style="text-align:left">[প্রত্যেক বাহুর দৈর্ঘ্য $c$]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(২) মাঝের ছোট চতুর্ভুজটি বর্গক্ষেত্র, যার প্রত্যেক বাহু $(a - b)$; এর ক্ষেত্রফল $(a - b)^{২}$</td><td style="text-align:left">[একটি ত্রিভুজের $a$ বাহু বরাবর পাশের ত্রিভুজের $b$ বাহু বসেছে, তাই বাকি অংশ $a - b$ একক; আর কোণগুলো সমকোণ]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) চারটি ত্রিভুজক্ষেত্রের প্রত্যেকটির ক্ষেত্রফল $\dfrac{১}{২}ab$</td><td style="text-align:left">[সমকোণ-সংলগ্ন বাহু $a$ ও $b$]</td></tr>
