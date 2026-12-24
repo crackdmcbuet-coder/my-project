@@ -51,6 +51,7 @@ const CHAPTERS = [
 ];
 
 // অন্য বই:  node build.js --book <slug> …  →  books/<slug>/book.json (book, out, chapters) ও books/<slug>/content/
+const BOOK_EXTRA = {};
 const BOOK_SLUG = (() => { const i = process.argv.indexOf('--book'); return i > -1 ? process.argv[i + 1] : null; })();
 if (BOOK_SLUG) {
   const base = path.join(ROOT, 'books', BOOK_SLUG);
@@ -59,6 +60,8 @@ if (BOOK_SLUG) {
   Object.assign(OUT, cfg.out || {});
   CHAPTERS.length = 0; CHAPTERS.push(...cfg.chapters);
   CONTENT = path.join(base, 'content');
+  if (cfg.coverArt) BOOK_EXTRA.coverArt = cfg.coverArt;
+  if (cfg.css) BOOK_EXTRA.css = cfg.css;
   DIST = path.join(ROOT, 'dist', BOOK_SLUG);
 }
 
@@ -75,6 +78,7 @@ const match = opt('--match') ? new RegExp(opt('--match')) : null; // ফাই�
 const tag = opt('--tag'); // প্রিভিউ ফাইলের নামে বাড়তি অংশ
 const editions = args.includes('--all') ? ['screen', 'print', 'cover'] : [opt('--edition') || 'screen'];
 
+const DOCX = args.includes('--docx'); // Word রপ্তানি: গণিত TeX রেখে শুধু HTML লেখে (docx.js দেখো)
 let problems = [];
 
 /* ---------- Markdown ---------- */
@@ -132,6 +136,7 @@ md.use(mdContainer, 'sol', {
 });
 
 function renderMath(tex, display, file) {
+  if (DOCX) return display ? `<span class="math display">\\[${esc(tex)}\\]</span>` : `<span class="math inline">\\(${esc(tex)}\\)</span>`;
   try {
     return katex.renderToString(tex, { displayMode: display, throwOnError: true, strict: false, output: 'html', trust: false });
   } catch (e) {
@@ -228,7 +233,7 @@ function buildChapter(ch) {
 }
 
 /* প্রচ্ছদের নকশা: হালকা জ্যামিতিক চিত্র */
-const COVER_ART = `
+let COVER_ART = `
 <svg class="cover-art" viewBox="0 0 400 400" aria-hidden="true">
   <g fill="none" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1.6">
     <circle cx="255" cy="150" r="105"/>
@@ -251,6 +256,7 @@ const COVER_ART = `
 </svg>`;
 
 function frontCover() {
+  if (BOOK_EXTRA.coverArt) COVER_ART = BOOK_EXTRA.coverArt;
   return `
 <section class="cover cover-front">
   ${COVER_ART}
@@ -266,17 +272,15 @@ function frontCover() {
 </section>`;
 }
 
+const DEFAULT_FEATURES = [["সহজ ব্যাখ্যা", "প্রতিটি ধারণা চেনা উদাহরণ দিয়ে, নিজে পড়ে বোঝার মতো করে"], ["সূত্র ও নিয়ম", "আলাদা রঙের বাক্সে, কোথা থেকে এলো তা-সহ"], ["পাঠ্যবইয়ের সব উদাহরণ ও কাজ", "প্রতিটি ধাপের কারণসহ"], ["সব অনুশীলনীর পূর্ণ সমাধান", "বহুনির্বাচনি, সংক্ষিপ্ত-উত্তর ও সৃজনশীল প্রশ্নসহ"], ["এক নজরে", "অধ্যায় শেষে সব সূত্র এক জায়গায় ও বাড়তি অনুশীলন"]];
+
 function backCover() {
   const chs = CHAPTERS.map((c) => `<li><span>${bn(c.n)}</span>${c.title}</li>`).join('');
   return `
 <section class="cover cover-back">
   <div class="back-h">এই বইয়ে যা আছে</div>
   <ul class="back-feat">
-    <li><b>সহজ ব্যাখ্যা:</b> প্রতিটি ধারণা চেনা উদাহরণ দিয়ে, নিজে পড়ে বোঝার মতো করে</li>
-    <li><b>সূত্র ও নিয়ম:</b> আলাদা রঙের বাক্সে, কোথা থেকে এলো তা-সহ</li>
-    <li><b>পাঠ্যবইয়ের সব উদাহরণ ও কাজ:</b> প্রতিটি ধাপের কারণসহ</li>
-    <li><b>সব অনুশীলনীর পূর্ণ সমাধান:</b> বহুনির্বাচনি, সংক্ষিপ্ত-উত্তর ও সৃজনশীল প্রশ্নসহ</li>
-    <li><b>এক নজরে:</b> অধ্যায় শেষে সব সূত্র এক জায়গায় ও বাড়তি অনুশীলন</li>
+    ${(BOOK.features || DEFAULT_FEATURES).map((f) => `<li><b>${f[0]}:</b> ${f[1]}</li>`).join('\n    ')}
   </ul>
   <div class="back-h2">অধ্যায়সমূহ</div>
   <ol class="back-ch">${chs}</ol>
@@ -302,7 +306,7 @@ function titlePages() {
     ${BOOK.publisher ? `<p>প্রকাশক: ${esc(BOOK.publisher)}</p>` : ''}
     <p>${BOOK.published}</p>
     ${BOOK.price ? `<p>মূল্য: ${esc(BOOK.price)}</p>` : ''}
-    <p>জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি) প্রকাশিত ২০২৬ শিক্ষাবর্ষের অষ্টম শ্রেণির "গণিত" পাঠ্যবইয়ের অধ্যায়, অনুচ্ছেদ ও অনুশীলনীর ক্রম অনুসরণে রচিত।</p>
+    <p>জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি) প্রকাশিত ২০২৬ শিক্ষাবর্ষের ${BOOK.source || 'অষ্টম শ্রেণির "গণিত"'} পাঠ্যবইয়ের অধ্যায়, অনুচ্ছেদ ও অনুশীলনীর ক্রম অনুসরণে রচিত।</p>
     <p>এটি একটি স্বতন্ত্র সহায়ক বই। জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড এই বইয়ের প্রকাশক বা অনুমোদনকারী নয়। পাঠ্যবইয়ের প্রশ্ন ও উদাহরণের স্বত্ব সংশ্লিষ্ট কর্তৃপক্ষের; ব্যাখ্যা ও সমাধান এই বইয়ের নিজস্ব।</p>
   </div>
 </section>`;
@@ -387,7 +391,7 @@ function assemble(chapters, { edition, pageOf = null, preview = false, pad = 0 }
 <html lang="bn"><head><meta charset="utf-8">
 <title>${BOOK.klass}র ${BOOK.title} — ${BOOK.subtitle}</title>
 ${fontLinks()}
-<style>${pageCss(edition)}\n${css}</style>
+<style>${pageCss(edition)}\n${css}\n${BOOK_EXTRA.css || ''}</style>
 </head><body class="ed-${edition}">
 ${body}
 </body></html>`;
@@ -430,6 +434,7 @@ async function buildEdition(edition) {
     else console.log('✓ মার্কআপ/গণিতে কোনো ভুল পাওয়া যায়নি');
   };
   if (checkOnly) return report();
+  if (DOCX) return console.log('HTML: ' + htmlPath);
 
   await toPdf(htmlPath, pdfPath);
   if (!preview && edition !== 'cover') {
