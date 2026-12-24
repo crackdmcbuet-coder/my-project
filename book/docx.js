@@ -51,9 +51,10 @@ const { chromium } = require('playwright');
   });
   await browser.close();
   const clean = path.join(work, 'book.html');
-  fs.writeFileSync(clean, html);
+  // Word-এর সমীকরণে যা চলে না: কাটা-চিহ্ন (\cancel) ও সারির বাড়তি ফাঁক (\\[4pt])
+  fs.writeFileSync(clean, html.replace(/\\b?cancel(?=\{)/g, '').replace(/\\def\\arraystretch\{[^}]*\}/g, '').replace(/\\hline/g, '').replace(/\\\\\[[^\]<]{1,8}\]/g, '\\\\'));
   const docx = htmlPath.replace(/\.html$/, '.docx');
-  execFileSync('pandoc', ['-f', 'html', '-t', 'docx', '--resource-path', work, '--toc', '--toc-depth=2', '-o', docx, clean], { stdio: 'inherit' });
+  execFileSync('pandoc', ['-f', 'html+tex_math_single_backslash', '-t', 'docx', '--resource-path', work, '--toc', '--toc-depth=2', '-o', docx, clean], { stdio: 'inherit' });
   console.log(`${docx}  (${figs.length}টি চিত্র, ${(fs.statSync(docx).size / 1e6).toFixed(1)} MB)`);
 })().catch((e) => {
   console.error(e);

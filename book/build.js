@@ -209,6 +209,7 @@ function mark(level, text) {
 function buildChapter(ch) {
   const dir = path.join(CONTENT, ch.dir);
   const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.md') && (!match || match.test(f))).sort() : [];
+  const chMark = mark(1, `${ORD[ch.n]} অধ্যায়: ${ch.title}`); // অনুচ্ছেদগুলোর আগে, যাতে সূচিপত্রে অধ্যায়ের নাম ওপরে থাকে
   let body = '';
   for (const f of files) {
     let html = renderMarkdown(fs.readFileSync(path.join(dir, f), 'utf8'), `${ch.dir}/${f}`);
@@ -223,7 +224,7 @@ function buildChapter(ch) {
   if (!files.length) problems.push(`${ch.dir}: কোনো .md ফাইল নেই`);
   const opener = `
 <header class="ch-open">
-  ${mark(1, `${ORD[ch.n]} অধ্যায়: ${ch.title}`)}
+  ${chMark}
   <div class="ch-big">${bn(ch.n)}</div>
   <div class="ch-num">${ORD[ch.n]} অধ্যায়</div>
   <h1>${ch.title}</h1>
