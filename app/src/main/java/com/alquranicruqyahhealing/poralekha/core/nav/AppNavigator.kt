@@ -5,17 +5,33 @@ import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
 import com.alquranicruqyahhealing.poralekha.core.catalog.SiteUrls
 import com.alquranicruqyahhealing.poralekha.core.model.CatalogPage
+import kotlin.random.Random
 
 /**
  * The only way screens move around the app. Get it with `LocalAppNavigator.current`.
  * Previews and tests can provide [NoOpAppNavigator] (or a subclass that records calls).
  */
 interface AppNavigator {
-    /** Switches to a bottom-navigation tab, keeping each tab's own back stack. */
+    /**
+     * Switches to a bottom-navigation tab, keeping each tab's own back stack. For the tab the
+     * student is already in, goes back to its first screen.
+     */
     fun openTab(tab: TopLevelTab)
+
+    /**
+     * Shows the first screen of [tab], whatever was open there before. For buttons that promise
+     * that screen ("পড়ার তালিকায় যাও"), as opposed to the bottom bar.
+     */
+    fun openTabRoot(tab: TopLevelTab) = openTab(tab)
 
     /** Opens a site page in the in-app reader. PDF URLs are sent to the PDF viewer. */
     fun openReader(url: String, title: String = "")
+
+    /**
+     * Opens a site URL that arrived from outside the app. Unlike [openReader] it is always a new
+     * wish: a reader already on screen goes to [url] even if that is where it once started.
+     */
+    fun openLink(url: String) = openReader(url)
 
     fun openPdf(url: String, title: String = "")
 
@@ -77,11 +93,41 @@ open class NoOpAppNavigator : AppNavigator {
 class NavControllerAppNavigator(private val nav: NavHostController) : AppNavigator {
 
     override fun openTab(tab: TopLevelTab) {
+        // Saving and restoring the stack of the tab we are in would change nothing on screen.
+        if (tab == currentTab()) nav.popBackStack(tab.route, inclusive = false) else switchTo(tab, restore = true)
+    }
+
+    override fun openTabRoot(tab: TopLevelTab) {
+        if (tab == currentTab()) {
+            nav.popBackStack(tab.route, inclusive = false)
+        } else {
+            nav.clearBackStack(tab.route)
+            switchTo(tab, restore = false)
+        }
+    }
+
+    private fun switchTo(tab: TopLevelTab, restore: Boolean) {
         nav.navigate(tab.route) {
             popUpTo(nav.graph.findStartDestination().id) { saveState = true }
             launchSingleTop = true
-            restoreState = true
+            restoreState = restore
         }
+    }
+
+    /** Home is the start destination and so always at the bottom; at most one other tab sits on it. */
+    private fun currentTab(): TopLevelTab =
+        TopLevelTab.entries.firstOrNull { it != TopLevelTab.HOME && isOnStack(it) } ?: TopLevelTab.HOME
+
+    private fun isOnStack(tab: TopLevelTab): Boolean = try {
+        nav.getBackStackEntry(tab.route)
+        true
+    } catch (_: IllegalArgumentException) {
+        false
+    }
+
+    override fun openLink(url: String) {
+        // Random, so it also differs from a number restored after the process was killed.
+        if (SiteUrls.isPdf(url)) openPdf(url) else go(Routes.Reader(url = url, request = Random.nextLong()))
     }
 
     override fun openReader(url: String, title: String) {

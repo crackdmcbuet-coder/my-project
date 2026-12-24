@@ -6,6 +6,11 @@ import com.alquranicruqyahhealing.poralekha.core.net.SiteHttpException
 import com.alquranicruqyahhealing.poralekha.core.net.SiteIdentity
 import java.io.File
 import java.io.IOException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.cancelAndJoin
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import okhttp3.OkHttpClient
 import okhttp3.mockwebserver.MockResponse
@@ -163,5 +168,41 @@ class PdfDownloaderTest {
         assertFalse(PdfDownloader.isPdfHeader(ByteArray(0)))
         assertFalse(PdfDownloader.isPdfHeader("%PDF".toByteArray()))
         assertFalse(PdfDownloader.isPdfHeader((" ".repeat(2000) + "%PDF-1.7").toByteArray()))
+    }
+
+    @Test
+    fun `a saved copy is taken over only when it is a pdf`() {
+        assertNull(downloader.store(url(), "<html>".byteInputStream()))
+        assertNull(downloader.cached(url()))
+        val file = downloader.store(url(), pdf.inputStream())
+        assertArrayEquals(pdf, file!!.readBytes())
+        assertEquals(file, downloader.cached(url()))
+        assertEquals(listOf(file.name), leftovers())
+    }
+
+    @Test
+    fun `cancelling ends a stalled download at once`() = runBlocking {
+        server.enqueue(MockResponse().setSocketPolicy(SocketPolicy.NO_RESPONSE))
+        val job = launch(Dispatchers.Default) { downloader.download(url()) }
+        server.takeRequest()
+        val started = System.nanoTime()
+        job.cancelAndJoin()
+        assertTrue("took ${(System.nanoTime() - started) / 1_000_000} ms", System.nanoTime() - started < 4_000_000_000L)
+        assertTrue(leftovers().isEmpty())
+    }
+
+    @Test
+    fun `two downloads of one pdf do not write into each other`() = runBlocking {
+        repeat(2) { server.enqueue(pdfResponse().throttleBody(64 * 1024L, 20, java.util.concurrent.TimeUnit.MILLISECONDS)) }
+        List(2) { async(Dispatchers.IO) { downloader.download(url()) } }.awaitAll()
+        assertArrayEquals(pdf, downloader.cached(url())!!.readBytes())
+    }
+
+    @Test
+    fun `a very long page is rendered narrower than the bitmap limit`() {
+        assertEquals(2160, PdfDocument.cappedWidth(2160, 1.41f))
+        val width = PdfDocument.cappedWidth(2160, 20f)
+        assertTrue(width in 1 until 2160)
+        assertTrue(width.toLong() * (width * 20L) * 4 <= PdfDocument.MAX_BITMAP_BYTES)
     }
 }

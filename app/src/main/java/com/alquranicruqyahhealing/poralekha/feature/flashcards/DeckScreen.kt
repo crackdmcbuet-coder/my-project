@@ -51,6 +51,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -76,6 +77,16 @@ import com.alquranicruqyahhealing.poralekha.core.util.Bn
 import java.util.TimeZone
 import kotlinx.coroutines.launch
 
+/**
+ * Keeps the pasted cards through rotation and process death. A saved state may not grow beyond
+ * about a megabyte (the app would crash when leaving it), so a huge paste is not kept.
+ */
+internal val BulkTextSaver: Saver<String, String> = Saver(
+    save = { it.takeIf { text -> text.length <= MAX_SAVED_BULK_TEXT } },
+    restore = { it },
+)
+internal const val MAX_SAVED_BULK_TEXT = 100_000
+
 /** One deck: its statistics, its cards (search, add, edit, delete) and bulk import. */
 @Composable
 fun DeckScreen(deckId: Long) {
@@ -87,7 +98,7 @@ fun DeckScreen(deckId: Long) {
     val scope = rememberCoroutineScope()
 
     var bulkOpen by rememberSaveable { mutableStateOf(false) }
-    var bulkText by remember { mutableStateOf("") }
+    var bulkText by rememberSaveable(stateSaver = BulkTextSaver) { mutableStateOf("") }
     var adding by rememberSaveable { mutableStateOf(false) }
     var editingId by rememberSaveable { mutableStateOf<Long?>(null) }
     var renaming by rememberSaveable { mutableStateOf(false) }
@@ -210,9 +221,9 @@ fun DeckScreen(deckId: Long) {
                             Spacer(Modifier.width(8.dp))
                             Text(
                                 when {
-                                    state.stats.due > 0 -> "রিভিউ শুরু করো · ${Bn.num(state.stats.due)}টি due"
+                                    state.stats.due > 0 -> "রিভিউ শুরু করো · ${Bn.num(state.stats.due)}টি বাকি"
                                     state.stats.total == 0 -> "রিভিউ করতে আগে কার্ড যোগ করো"
-                                    else -> "এখন কোনো কার্ড due নেই"
+                                    else -> "এখন রিভিউয়ের কোনো কার্ড নেই"
                                 },
                             )
                         }
@@ -340,7 +351,7 @@ private fun StatsCard(stats: DeckStats) {
             StatCell(CardStage.NEW.label, stats.new, Modifier.weight(1f))
             StatCell(CardStage.LEARNING.label, stats.learning, Modifier.weight(1f))
             StatCell(CardStage.MATURE.label, stats.mature, Modifier.weight(1f))
-            StatCell("due", stats.due, Modifier.weight(1f), highlight = stats.due > 0)
+            StatCell("বাকি", stats.due, Modifier.weight(1f), highlight = stats.due > 0)
         }
     }
 }
@@ -395,7 +406,7 @@ private fun CardRow(card: CardEntity, now: Long, zone: TimeZone, onEdit: () -> U
                 val due = card.dueAt <= now
                 Text(
                     text = if (card.lastReviewedAt == null) "নতুন কার্ড"
-                    else "${CardStage.of(card).label} · ${if (due) "এখন due" else "আবার আসবে ${dueLabel(card, now, zone)}"}",
+                    else "${CardStage.of(card).label} · ${if (due) "এখন রিভিউ বাকি" else "আবার আসবে ${dueLabel(card, now, zone)}"}",
                     style = MaterialTheme.typography.labelMedium,
                     color = if (due) PoralekhaTheme.brand.warning else MaterialTheme.colorScheme.onSurfaceVariant,
                 )

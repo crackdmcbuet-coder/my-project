@@ -126,13 +126,13 @@ class FlashcardsScreensTest {
         show(dark = true) { DecksScreen() }
 
         waitForText("জীববিজ্ঞান")
-        compose.onNodeWithText("এখন ২টি কার্ড due").assertExists()
+        compose.onNodeWithText("এখন ২টি কার্ড রিভিউ বাকি").assertExists()
         compose.onNodeWithText("৩টি কার্ড").assertExists()
-        compose.onNodeWithText("  ·  ২টি due").assertExists()
+        compose.onNodeWithText("  ·  ২টি বাকি").assertExists()
         compose.onNodeWithText("কোনো কার্ড নেই").assertExists()
         compose.onNodeWithText("২টি ডেক · ৩টি কার্ড").assertExists()
 
-        compose.onNodeWithText("সব due কার্ড রিভিউ").assertIsEnabled().performClick()
+        compose.onNodeWithText("সব বাকি কার্ড রিভিউ").assertIsEnabled().performClick()
         compose.onNodeWithText("জীববিজ্ঞান").performClick()
         assertEquals(listOf("review:null", "deck:$bio"), navigator.calls)
     }
@@ -167,11 +167,11 @@ class FlashcardsScreensTest {
         show { DeckScreen(bio) }
 
         waitForText("মাইটোসিস কী?")
-        compose.onNodeWithText("রিভিউ শুরু করো · ১টি due").assertIsEnabled().performClick()
+        compose.onNodeWithText("রিভিউ শুরু করো · ১টি বাকি").assertIsEnabled().performClick()
         assertEquals(listOf("review:$bio"), navigator.calls)
         compose.onNodeWithContentDescription("নতুন: ১").assertExists()
         compose.onNodeWithContentDescription("শিখছ: ১").assertExists()
-        compose.onNodeWithContentDescription("due: ১").assertExists()
+        compose.onNodeWithContentDescription("বাকি: ১").assertExists()
 
         compose.onNode(hasSetTextAction() and hasText("কার্ড খুঁজো")).performTextInput("মিয়োসিস")
         compose.waitUntil(TIMEOUT) { compose.onAllNodes(hasText("মাইটোসিস কী?")).fetchSemanticsNodes().isEmpty() }
@@ -259,7 +259,7 @@ class FlashcardsScreensTest {
     fun `review with nothing due says so`() {
         val bio = seedDeck("জীববিজ্ঞান", laterFronts = listOf("পরে"))
         show { ReviewScreen(bio) }
-        waitForText("এখন কোনো কার্ড due নেই")
+        waitForText("এখন রিভিউয়ের কোনো কার্ড নেই")
         compose.onNodeWithText("ফিরে যাও").performClick()
         assertEquals(listOf("back"), navigator.calls)
     }

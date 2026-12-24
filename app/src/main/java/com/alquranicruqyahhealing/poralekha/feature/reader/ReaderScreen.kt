@@ -130,6 +130,7 @@ import com.alquranicruqyahhealing.poralekha.core.ui.components.LoadingState
 import com.alquranicruqyahhealing.poralekha.core.ui.components.brandGradient
 import com.alquranicruqyahhealing.poralekha.core.ui.theme.PoralekhaTheme
 import com.alquranicruqyahhealing.poralekha.core.util.Bn
+import java.util.WeakHashMap
 import kotlin.math.roundToInt
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch
@@ -137,10 +138,11 @@ import kotlinx.coroutines.launch
 /**
  * The in-app reader: shows a page of the study site (or, for links that leave the site, a plain
  * in-app browser on top of it). [title] may be blank; it is only shown until the page reports
- * its own title. PDF URLs are handed to [PdfViewerScreen].
+ * its own title. PDF URLs are handed to [PdfViewerScreen]. A new [request] number asks for [url]
+ * again although this reader may already have been opened with it (a link tapped in another app).
  */
 @Composable
-fun ReaderScreen(url: String, title: String) {
+fun ReaderScreen(url: String, title: String, request: Long = 0L) {
     if (remember(url) { LinkPolicy.classify(url) is LinkTarget.Pdf }) {
         PdfViewerScreen(url = url, title = title)
         return
@@ -173,7 +175,7 @@ fun ReaderScreen(url: String, title: String) {
     var textSizeOpen by remember { mutableStateOf(false) }
     var focusMode by rememberSaveable { mutableStateOf(false) }
     // The site page on screen, kept across process death so the reader reopens where it was.
-    var lastPageUrl by rememberSaveable(url) { mutableStateOf("") }
+    var lastPageUrl by rememberSaveable(url, request) { mutableStateOf("") }
     val snackbar = remember { SnackbarHostState() }
     val scope = rememberCoroutineScope()
 
@@ -184,8 +186,8 @@ fun ReaderScreen(url: String, title: String) {
     LaunchedEffect(themeMode, dark, background) {
         themeMode?.let { vm.setTheme(PageTheme.of(it, dark), background.toArgb()) }
     }
-    LaunchedEffect(url, themeMode != null) {
-        if (themeMode != null) vm.open(url, title, resumeUrl = lastPageUrl.ifEmpty { null })
+    LaunchedEffect(url, request, themeMode != null) {
+        if (themeMode != null) vm.open(url, title, resumeUrl = lastPageUrl.ifEmpty { null }, request = request)
     }
     LaunchedEffect(page.url) { if (page.isPage) lastPageUrl = page.url }
 
@@ -226,7 +228,7 @@ fun ReaderScreen(url: String, title: String) {
                     if (!ReaderIntents.openInBrowser(context, event.url)) {
                         launch { snackbar.showSnackbar("লিংকটা খোলার মতো ব্রাউজার পাওয়া যায়নি") }
                     }
-                ReaderEvent.ExitToLibrary -> navigator.openTab(TopLevelTab.LIBRARY)
+                ReaderEvent.ExitToLibrary -> navigator.openTabRoot(TopLevelTab.LIBRARY)
                 is ReaderEvent.Message -> launch {
                     snackbar.currentSnackbarData?.dismiss()
                     val result = snackbar.showSnackbar(event.text, event.action?.label, duration = SnackbarDuration.Short)
@@ -806,8 +808,32 @@ private const val MAX_ZOOM = 200
 internal fun KeepScreenOn(enabled: Boolean) {
     val view = LocalView.current
     DisposableEffect(view, enabled) {
-        view.keepScreenOn = enabled
-        onDispose { view.keepScreenOn = false }
+        if (enabled) ScreenOnRequests.acquire(view)
+        onDispose { if (enabled) ScreenOnRequests.release(view) }
+    }
+}
+
+/**
+ * Counts who wants the screen to stay on. All screens share the activity's one compose view, and
+ * during a transition the new screen asks before the old one is disposed: a plain flag would be
+ * cleared by the screen that leaves. Main thread only.
+ */
+internal object ScreenOnRequests {
+    private val counts = WeakHashMap<View, Int>()
+
+    fun acquire(view: View) {
+        counts[view] = (counts[view] ?: 0) + 1
+        view.keepScreenOn = true
+    }
+
+    fun release(view: View) {
+        val left = (counts[view] ?: 0) - 1
+        if (left > 0) {
+            counts[view] = left
+        } else {
+            counts.remove(view)
+            view.keepScreenOn = false
+        }
     }
 }
 

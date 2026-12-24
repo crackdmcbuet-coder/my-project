@@ -98,6 +98,7 @@ class ReminderSchedulerTest {
         scheduler.schedule()
         val today = clock.today()
         clock.millis = at(today, 20, 0) + 400 // the alarm was delivered 0.4 s after eight
+        assertTrue(scheduler.takeDue())
         scheduler.schedule()
         assertEquals(at(today + 1, 20, 0), reminderAlarms().single().triggerAtMs)
     }
@@ -125,9 +126,8 @@ class ReminderSchedulerTest {
     }
 
     @Test
-    fun `a clock or time zone change re-arms the reminder while the app is alive`() = runBlocking {
-        // The application's own scheduler (real clock) is the only one listening here; a second
-        // scheduler with reminders off would cancel the shared alarm when it hears the broadcast.
+    fun `a clock or time zone change re-arms the reminder`() = runBlocking {
+        // The receiver works on the application's own scheduler (real clock).
         val app = (context.applicationContext as PoralekhaApp).container
         val zone = java.util.TimeZone.getDefault()
         val calendar = java.util.Calendar.getInstance(zone)
@@ -142,13 +142,55 @@ class ReminderSchedulerTest {
         // The setting changes without anybody calling schedule(): only the broadcast can move the alarm.
         val laterHour = (hour + 1) % 24
         app.settings.setReminderTime(laterHour, minute)
-        context.sendBroadcast(Intent(Intent.ACTION_TIMEZONE_CHANGED))
+        BootReceiver().onReceive(context, Intent(Intent.ACTION_TIMEZONE_CHANGED))
         shadowOf(android.os.Looper.getMainLooper()).idle()
 
         val expected = ReminderTime.nextTrigger(System.currentTimeMillis(), zone, laterHour, minute)
         val deadline = System.currentTimeMillis() + 10_000
         while (reminderAlarms().singleOrNull()?.triggerAtMs != expected && System.currentTimeMillis() < deadline) Thread.sleep(20)
         assertEquals(expected, reminderAlarms().single().triggerAtMs)
+    }
+
+    @Test
+    fun `an app start between the reminder time and a late alarm still brings today's reminder`() = runBlocking {
+        container.settings.setReminderEnabled(true)
+        scheduler.schedule()
+        val today = clock.today()
+        clock.millis = at(today, 20, 25)
+        scheduler.schedule()
+        assertEquals(clock.now() + ReminderScheduler.CATCH_UP_DELAY_MILLIS, reminderAlarms().single().triggerAtMs)
+
+        assertTrue(scheduler.takeDue())
+        assertFalse("only once a day", scheduler.takeDue())
+        scheduler.schedule()
+        assertEquals(at(today + 1, 20, 0), reminderAlarms().single().triggerAtMs)
+    }
+
+    @Test
+    fun `a reminder missed by many hours is not brought at night`() = runBlocking {
+        container.settings.setReminderEnabled(true)
+        scheduler.schedule()
+        val today = clock.today()
+        clock.millis = at(today + 1, 1, 0)
+        assertFalse(scheduler.takeDue())
+        scheduler.schedule()
+        assertEquals(at(today + 1, 20, 0), reminderAlarms().single().triggerAtMs)
+    }
+
+    @Test
+    fun `an alarm at the wrong local time shows nothing`() = runBlocking {
+        container.settings.setReminderEnabled(true)
+        scheduler.schedule()
+        clock.millis = at(clock.today(), 15, 0) // the zone changed under the alarm
+        assertFalse(scheduler.takeDue())
+    }
+
+    @Test
+    fun `the boot receiver is registered for clock and zone changes`() {
+        for (action in listOf(Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED)) {
+            val receivers = context.packageManager.queryBroadcastReceivers(Intent(action).setPackage(context.packageName), 0)
+            assertTrue(action, receivers.any { it.activityInfo.name == BootReceiver::class.java.name })
+        }
     }
 
     // ---- the notification ------------------------------------------------------------------------

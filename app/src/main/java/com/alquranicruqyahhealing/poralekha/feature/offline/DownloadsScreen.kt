@@ -81,7 +81,7 @@ import com.alquranicruqyahhealing.poralekha.core.util.Bn
 fun DownloadsScreen() {
     val navigator = LocalAppNavigator.current
     val context = LocalContext.current
-    val viewModel = appViewModel { c -> DownloadsViewModel(c.offlineManager, c.catalogRepository, c.settings, c.clock) }
+    val viewModel = appViewModel { c -> DownloadsViewModel(c.offlineManager, c.catalogRepository, c.settings, c.clock, c.appScope) }
     val state by viewModel.state.collectAsStateWithLifecycle()
     val askedForNotifications by viewModel.askedForNotifications.collectAsStateWithLifecycle(initialValue = true)
     val snackbar = remember { SnackbarHostState() }

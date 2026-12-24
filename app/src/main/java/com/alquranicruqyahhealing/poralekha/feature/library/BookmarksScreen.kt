@@ -65,7 +65,7 @@ fun BookmarksScreen() {
                     message = "যে পেজে বারবার ফিরতে চাও, তালিকায় সেটা চেপে ধরে “বুকমার্কে রাখো” বেছে নাও।",
                     icon = Icons.Outlined.BookmarkBorder,
                     actionLabel = "পড়ার তালিকায় যাও",
-                    onAction = { navigator.openTab(TopLevelTab.LIBRARY) },
+                    onAction = { navigator.openTabRoot(TopLevelTab.LIBRARY) },
                 )
                 else -> LazyColumn(modifier = Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 24.dp)) {
                     item(key = "hint") {

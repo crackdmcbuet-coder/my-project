@@ -94,6 +94,13 @@ interface StudySessionDao {
     @Insert
     suspend fun insert(session: StudySessionEntity): Long
 
+    /** Sessions sharing some time with the period [from]..[to] (epoch millis). */
+    @Query("SELECT * FROM study_sessions WHERE startedAt < :to AND startedAt + seconds * 1000 > :from ORDER BY startedAt")
+    suspend fun overlapping(from: Long, to: Long): List<StudySessionEntity>
+
+    @Query("DELETE FROM study_sessions WHERE id = :id")
+    suspend fun delete(id: Long)
+
     @Query("SELECT COALESCE(SUM(seconds), 0) FROM study_sessions WHERE date = :date")
     fun observeSecondsOn(date: String): Flow<Long>
 

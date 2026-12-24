@@ -13,6 +13,7 @@ import com.alquranicruqyahhealing.poralekha.core.data.StudyRepository
 import com.alquranicruqyahhealing.poralekha.core.net.SiteBlockedException
 import com.alquranicruqyahhealing.poralekha.core.net.SiteHttp
 import com.alquranicruqyahhealing.poralekha.core.net.SiteHttpException
+import com.alquranicruqyahhealing.poralekha.core.offline.OfflineManager
 import java.io.File
 import java.io.IOException
 import kotlinx.coroutines.CancellationException
@@ -20,16 +21,20 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.OkHttpClient
 
 sealed interface PdfState {
@@ -57,6 +62,7 @@ class PdfViewModel(
     private val title: String,
     client: OkHttpClient,
     siteHttp: SiteHttp,
+    private val offline: OfflineManager,
     private val study: StudyRepository,
     catalog: CatalogRepository,
     settings: SettingsRepository,
@@ -94,21 +100,30 @@ class PdfViewModel(
         load(forceDownload = false)
     }
 
-    /** (Re)loads the document. [forceDownload] throws the cached copy away first. */
+    private val _messages = Channel<String>(Channel.BUFFERED)
+
+    /** One-off notes for the snackbar. */
+    val messages: Flow<String> = _messages.receiveAsFlow()
+
+    /**
+     * (Re)loads the document. A copy on the phone (this viewer's cache, else one saved with an
+     * offline page) is used without asking the network; [forceDownload] fetches the file again
+     * first and only falls back to that copy when the download fails.
+     */
     fun load(forceDownload: Boolean) {
         loadJob?.cancel()
         loadJob = viewModelScope.launch {
             _state.value = PdfState.Loading()
             closeDocument()
             val scheme = LinkPolicy.schemeOf(url)
-            if (scheme != "http" && scheme != "https") {
+            val source = LinkPolicy.toHttps(url)
+            // Links come from other apps too: OkHttp throws on an address it cannot parse.
+            if ((scheme != "http" && scheme != "https") || source.toHttpUrlOrNull() == null) {
                 _state.value = PdfState.Failed(PdfState.Reason.UNSUPPORTED)
                 return@launch
             }
-            val source = LinkPolicy.toHttps(url)
             try {
-                if (forceDownload) withContext(Dispatchers.IO) { downloader.delete(source) }
-                val file = withContext(Dispatchers.IO) { downloader.cached(source) } ?: fetch(source)
+                val file = if (forceDownload) downloadAgain(source) else localCopy(source) ?: fetch(source)
                 val opened = try {
                     withContext(renderDispatcher) { PdfDocument.open(file) }
                 } catch (e: IOException) {
@@ -140,6 +155,27 @@ class PdfViewModel(
                 _state.value = PdfState.Failed(PdfState.Reason.NETWORK)
             }
         }
+    }
+
+    private suspend fun localCopy(source: String): File? =
+        withContext(Dispatchers.IO) { downloader.cached(source) } ?: savedOffline(source)
+
+    /** The copy the offline feature saved with a page, brought into this viewer's cache; else null. */
+    private suspend fun savedOffline(source: String): File? = withContext(Dispatchers.IO) {
+        val saved = offline.intercept(source) ?: return@withContext null
+        try {
+            downloader.store(source, saved.open())
+        } catch (_: IOException) {
+            null
+        }
+    }
+
+    private suspend fun downloadAgain(source: String): File = try {
+        fetch(source)
+    } catch (e: IOException) {
+        val old = localCopy(source) ?: throw e
+        _messages.trySend("নতুন করে নামানো গেল না, আগের কপিটাই দেখানো হচ্ছে")
+        old
     }
 
     /** Downloads; when Vercel's checkpoint answers, lets a WebView pass it and tries once more. */

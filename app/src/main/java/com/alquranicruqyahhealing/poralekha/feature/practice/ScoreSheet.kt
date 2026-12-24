@@ -32,6 +32,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.Saver
+import androidx.compose.runtime.saveable.listSaver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -49,6 +51,7 @@ import com.alquranicruqyahhealing.poralekha.core.model.CatalogPage
 import com.alquranicruqyahhealing.poralekha.core.util.Bn
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlinx.serialization.json.Json
 
 /**
  * What the "ফলাফল লিখে রাখো" sheet records a result for.
@@ -62,7 +65,31 @@ data class ScoreSheetRequest(
     val title: String,
     val attempt: ExamAttemptEntity? = null,
     val suggestedTotal: Int? = null,
-)
+) {
+    companion object {
+        /** Keeps the open sheet, and with it what was typed, through rotation and process death. */
+        val Saver: Saver<ScoreSheetRequest?, Any> = listSaver(
+            save = { request ->
+                if (request == null) emptyList()
+                else listOf(
+                    request.url,
+                    request.title,
+                    request.attempt?.let { Json.encodeToString(ExamAttemptEntity.serializer(), it) },
+                    request.suggestedTotal,
+                )
+            },
+            restore = { saved ->
+                if (saved.isEmpty()) null
+                else ScoreSheetRequest(
+                    url = saved[0] as String?,
+                    title = saved[1] as String,
+                    attempt = (saved[2] as String?)?.let { Json.decodeFromString(ExamAttemptEntity.serializer(), it) },
+                    suggestedTotal = saved[3] as Int?,
+                )
+            },
+        )
+    }
+}
 
 /**
  * Bottom sheet for writing down a test result by hand: marks, full marks, optional

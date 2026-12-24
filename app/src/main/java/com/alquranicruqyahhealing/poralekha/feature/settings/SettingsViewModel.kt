@@ -11,6 +11,7 @@ import com.alquranicruqyahhealing.poralekha.core.offline.OfflineManager
 import com.alquranicruqyahhealing.poralekha.core.util.Bn
 import com.alquranicruqyahhealing.poralekha.core.util.Clock
 import com.alquranicruqyahhealing.poralekha.core.util.today
+import java.io.IOException
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.Flow
@@ -120,14 +121,14 @@ class SettingsViewModel(
     fun setWifiOnlyDownloads(enabled: Boolean) = save { setWifiOnlyDownloads(enabled) }
 
     fun setReminderEnabled(enabled: Boolean) {
-        viewModelScope.launch {
+        store {
             settings.setReminderEnabled(enabled)
             rescheduleReminder()
         }
     }
 
     fun setReminderTime(hour: Int, minute: Int) {
-        viewModelScope.launch {
+        store {
             settings.setReminderTime(hour, minute)
             rescheduleReminder()
             messageChannel.send("রিমাইন্ডার ${Bn.timeOfDay(hour.coerceIn(0, 23), minute.coerceIn(0, 59))}-এ বাজবে")
@@ -155,12 +156,23 @@ class SettingsViewModel(
     fun resetEverything() = destructive(doneMessage = null) { wipeEverything() }
 
     private fun save(write: suspend SettingsRepository.() -> Unit) {
-        viewModelScope.launch { settings.write() }
+        store { settings.write() }
+    }
+
+    /** Runs a settings write; full or failing storage is reported instead of crashing the app. */
+    private fun store(block: suspend () -> Unit) {
+        viewModelScope.launch {
+            try {
+                block()
+            } catch (_: IOException) {
+                messageChannel.send("সেভ করা গেল না। আবার চেষ্টা করো।")
+            }
+        }
     }
 
     /** Read-then-write, one at a time: two quick taps must move two steps, not read the same value twice. */
     private fun step(steps: Steps, up: Boolean, read: AppSettings.() -> Int, write: suspend SettingsRepository.(Int) -> Unit) {
-        viewModelScope.launch {
+        store {
             stepLock.withLock {
                 val current = settings.current().read()
                 settings.write(if (up) steps.up(current) else steps.down(current))

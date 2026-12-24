@@ -77,7 +77,7 @@ class DownloadWorker(context: Context, params: WorkerParameters) : CoroutineWork
         val url = inputData.getString(KEY_URL) ?: return Result.failure()
         val manager = runCatching { applicationContext.appContainer.offlineManager as? OfflineManagerImpl }.getOrNull()
             ?: return Result.failure()
-        return when (manager.runDownload(url, finalAttempt = runAttemptCount >= MAX_RETRIES)) {
+        return when (manager.runQueued(url)) {
             RunOutcome.RETRY -> Result.retry()
             RunOutcome.FAILED -> Result.failure()
             RunOutcome.DONE, RunOutcome.GONE -> Result.success()
@@ -86,8 +86,5 @@ class DownloadWorker(context: Context, params: WorkerParameters) : CoroutineWork
 
     companion object {
         const val KEY_URL = "url"
-
-        /** WorkManager retries after a connection failure (30 s, 60 s) before the page is marked failed. */
-        const val MAX_RETRIES = 2
     }
 }

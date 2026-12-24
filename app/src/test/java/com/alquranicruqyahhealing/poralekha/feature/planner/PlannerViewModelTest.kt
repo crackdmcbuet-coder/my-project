@@ -288,4 +288,19 @@ class PlannerViewModelTest {
         assertNotNull(vm.searchPages(page.name).firstOrNull { it.href == page.href })
         assertTrue(vm.searchPages("zzzzqqqq-নেই").isEmpty())
     }
+
+    @Test
+    fun `the auto plan is usable without being opened first`() {
+        val form = runBlocking { vm.autoPlan.first() }
+        assertEquals(clock.today(), form.today)
+        assertEquals(clock.today() + 6, form.endDay)
+    }
+
+    @Test
+    fun `a task added just after midnight goes to the new day`() = runBlocking {
+        ui { true }
+        clock.advanceSeconds(14 * 3600L + 60)
+        vm.addTask("নতুন দিনের কাজ").join()
+        assertEquals(listOf("নতুন দিনের কাজ"), dao.getAll().filter { it.date == todayKey }.map { it.title })
+    }
 }

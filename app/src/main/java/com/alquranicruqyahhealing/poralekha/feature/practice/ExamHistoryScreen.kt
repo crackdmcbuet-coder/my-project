@@ -46,6 +46,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -87,7 +88,7 @@ fun ExamHistoryScreen() {
     val nav = LocalAppNavigator.current
     val zone = LocalAppContainer.current.clock.zone()
     val snackbar = remember { SnackbarHostState() }
-    var sheet by remember { mutableStateOf<ScoreSheetRequest?>(null) }
+    var sheet by rememberSaveable(stateSaver = ScoreSheetRequest.Saver) { mutableStateOf<ScoreSheetRequest?>(null) }
     var deleting by remember { mutableStateOf<ExamAttemptEntity?>(null) }
 
     LaunchedEffect(message) {
@@ -136,7 +137,7 @@ fun ExamHistoryScreen() {
                 modifier = Modifier.padding(padding),
                 icon = Icons.Outlined.Leaderboard,
                 actionLabel = "অনুশীলনে যাও",
-                onAction = { nav.openTab(TopLevelTab.PRACTICE) },
+                onAction = { nav.openTabRoot(TopLevelTab.PRACTICE) },
             )
             else -> LazyColumn(
                 modifier = Modifier.fillMaxSize(),

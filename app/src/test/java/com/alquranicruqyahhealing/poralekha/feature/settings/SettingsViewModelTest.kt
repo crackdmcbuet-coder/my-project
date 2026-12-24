@@ -1,7 +1,9 @@
 package com.alquranicruqyahhealing.poralekha.feature.settings
 
 import android.content.Context
+import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.datastore.preferences.core.Preferences
 import androidx.test.core.app.ApplicationProvider
 import com.alquranicruqyahhealing.poralekha.core.catalog.CatalogRefresher
 import com.alquranicruqyahhealing.poralekha.core.data.SettingsRepository
@@ -17,6 +19,7 @@ import com.alquranicruqyahhealing.poralekha.core.offline.DownloadInfo
 import com.alquranicruqyahhealing.poralekha.core.offline.OfflineManager
 import com.alquranicruqyahhealing.poralekha.core.offline.OfflineResource
 import com.alquranicruqyahhealing.poralekha.core.util.today
+import java.io.IOException
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -283,5 +286,22 @@ class SettingsViewModelTest {
         wipes.first { it == 2 }
         assertEquals(listOf("কাজটা করা যায়নি। আবার চেষ্টা করো।"), messages.first { it.isNotEmpty() })
         assertFalse(vm.uiState.first { !it.working }.working)
+    }
+
+    @Test
+    fun `a setting that cannot be written is reported instead of crashing`() = scope.runTest {
+        val real = settings.store
+        settings = SettingsRepository(
+            object : DataStore<Preferences> by real {
+                override suspend fun updateData(transform: suspend (Preferences) -> Preferences): Preferences =
+                    throw IOException("disk full")
+            },
+        )
+        val vm = viewModel()
+        vm.setReminderEnabled(true)
+        vm.setReminderTime(7, 0)
+        val shown = messages.first { it.size >= 2 }
+        assertEquals(setOf("সেভ করা গেল না। আবার চেষ্টা করো।"), shown.toSet())
+        assertEquals(0, reminderReschedules.value)
     }
 }

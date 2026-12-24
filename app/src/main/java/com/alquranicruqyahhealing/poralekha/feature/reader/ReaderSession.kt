@@ -387,7 +387,15 @@ class ReaderSession(
     // endregion
     // region page state
 
-    private fun isCheckpoint(): Boolean = checkpointTitle || mainHttpStatus?.let(SiteHttp::isBlockedStatus) == true
+    private fun isCheckpoint(): Boolean =
+        checkpointTitle || (isSite && mainHttpStatus?.let(SiteHttp::isBlockedStatus) == true)
+
+    /** [title], or "" for the URL that WebView reports as a stand-in while a page is loading. */
+    private fun realTitle(title: String?, address: String?): String {
+        val text = title.orEmpty().trim()
+        val standIn = text.startsWith("http", ignoreCase = true) || text == address.orEmpty().substringAfter("://") || text == BLANK
+        return if (standIn) "" else text
+    }
 
     /** A new main-frame request went out: forget the status of the previous one. */
     private fun onMainRequest(url: String) {
@@ -451,7 +459,7 @@ class ReaderSession(
             reported = false
             checkpointTitle = false
             awaitingSince = SystemClock.uptimeMillis()
-            state.update { it.copy(url = url, loading = true, progress = maxOf(5, view.progress), find = null) }
+            state.update { it.copy(url = url, title = "", loading = true, progress = maxOf(5, view.progress), find = null) }
         }
 
         override fun onPageCommitVisible(view: WebView, url: String) {
@@ -470,7 +478,15 @@ class ReaderSession(
             awaitingSince = 0L
             inject()
             state.update {
-                it.copy(loading = false, progress = 100, painted = true, checkpoint = !failed && isCheckpoint(), canGoBack = view.canGoBack())
+                it.copy(
+                    // The title callback is not repeated for a page whose title is known (reload, back).
+                    title = it.title.ifBlank { if (failed || isCheckpoint()) "" else realTitle(view.title, view.url) },
+                    loading = false,
+                    progress = 100,
+                    painted = true,
+                    checkpoint = !failed && isCheckpoint(),
+                    canGoBack = view.canGoBack(),
+                )
             }
             maybeReport(finished = true)
             if (!failed && !isCheckpoint()) host.onPageFinished(this@ReaderSession, url)
@@ -527,12 +543,7 @@ class ReaderSession(
                 state.update { it.copy(checkpoint = true) }
                 return
             }
-            // While loading, WebView reports the URL as a stand-in title: not a title.
-            val address = view.url.orEmpty()
-            val real = text.takeUnless {
-                it.isEmpty() || it.startsWith("http", ignoreCase = true) || it == address.substringAfter("://") || it == BLANK
-            }
-            state.update { it.copy(title = real.orEmpty()) }
+            state.update { it.copy(title = realTitle(text, view.url)) }
             maybeReport(finished = false)
         }
 

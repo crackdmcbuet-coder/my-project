@@ -116,4 +116,13 @@ class LinkPolicyTest {
         assertEquals(agent, ReaderUserAgent.of(agent))
         assertEquals(ReaderUserAgent.SUFFIX, ReaderUserAgent.of(null))
     }
+
+    @Test
+    fun `the app opens only well-formed https links of the site`() {
+        val site = "https://poralekha.alquranicruqyahhealing.com"
+        assertTrue(com.alquranicruqyahhealing.poralekha.isOpenableSiteUrl("$site/gk/GK-OneLine.html"))
+        for (bad in listOf("$site:8443/gk/", "$site:99999/", "https://example.com/", "javascript:alert(1)", "")) {
+            assertFalse(bad, com.alquranicruqyahhealing.poralekha.isOpenableSiteUrl(bad))
+        }
+    }
 }

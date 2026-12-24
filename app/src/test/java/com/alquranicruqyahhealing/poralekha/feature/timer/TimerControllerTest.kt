@@ -8,6 +8,7 @@ import com.alquranicruqyahhealing.poralekha.core.data.TestClock
 import com.alquranicruqyahhealing.poralekha.core.data.db.StudySessionEntity
 import com.alquranicruqyahhealing.poralekha.core.data.db.StudySource
 import com.alquranicruqyahhealing.poralekha.core.di.AppContainer
+import com.alquranicruqyahhealing.poralekha.core.util.todayKey
 import java.io.IOException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -256,5 +257,33 @@ class TimerControllerTest {
         assertEquals(25 * 60, sessions().single().seconds)
         withTimeout(10_000) { while (feedback.finished.isEmpty()) delay(25) }
         assertEquals(TimerPhase.SHORT_BREAK, timer.snapshot.first().state.phase)
+    }
+
+    @Test
+    fun `a focus found hours later is logged on its own day and gives no signal`() = runBlocking {
+        clock.advanceSeconds(13 * 3600L + 1800) // 23:30
+        val day = clock.todayKey()
+        controller().dispatch(TimerAction.Start)
+        clock.advanceSeconds(8 * 3600L)
+        controller().dispatch(TimerAction.Tick)
+        assertEquals(day, sessions().single().date)
+        assertTrue(feedback.finished.isEmpty())
+    }
+
+    @Test
+    fun `reading during a focus with a pause is counted once and the pause not at all`() = runBlocking {
+        val timer = controller()
+        timer.dispatch(TimerAction.Start)
+        clock.advanceSeconds(600)
+        study.logSession(StudySource.READING, 300, url = "https://poralekha.alquranicruqyahhealing.com/a.html")
+        timer.dispatch(TimerAction.Pause)
+        clock.advanceSeconds(1200)
+        study.logSession(StudySource.READING, 600, url = "https://poralekha.alquranicruqyahhealing.com/a.html")
+        timer.dispatch(TimerAction.Start)
+        clock.advanceSeconds(900)
+        timer.dispatch(TimerAction.Tick)
+        // 25 minutes of focus (5 of them reading) and 10 minutes of reading during the pause.
+        assertEquals(35 * 60, sessions().sumOf { it.seconds })
+        assertEquals(20 * 60, sessions().filter { it.source == StudySource.TIMER }.sumOf { it.seconds })
     }
 }

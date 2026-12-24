@@ -88,6 +88,11 @@ internal enum class RunOutcome {
  *   in the background. If the server does not answer within a few seconds (patchy data, the
  *   Vercel checkpoint, any error) the saved copy is served, so a saved page always opens.
  *   The check is repeated at most every ten minutes per page.
+ * - A page whose download was stopped by the Vercel checkpoint is the exception: while online its
+ *   HTML is not served from disk but loaded live, because only a real page load in the WebView can
+ *   pass the checkpoint. Offline, whatever was saved of it still opens.
+ * - The files of a changed page are fetched in the background only when the Wi-Fi-only rule allows
+ *   it; until they are all there the page is marked incomplete and every later check tries again.
  * - URLs are compared in the canonical form of [OfflineUrls.key], so `#fragments`, host case and
  *   `http://` versus `https://` make no difference.
  *
@@ -155,6 +160,12 @@ class OfflineManagerImpl internal constructor(
 
     /** Document key → time before which the server is not asked again. */
     private val nextCheckAt = ConcurrentHashMap<String, Long>()
+
+    /** Document keys of unfinished downloads the checkpoint stopped: open these live when online. */
+    private val needsLiveVisit: MutableSet<String> = ConcurrentHashMap.newKeySet()
+
+    /** Connection failures per page key since it was queued. In memory: a new process starts afresh. */
+    private val connectionFailures = ConcurrentHashMap<String, Int>()
     private val batchDone = AtomicInteger()
     private val batchFailed = AtomicInteger()
 
@@ -192,9 +203,13 @@ class OfflineManagerImpl internal constructor(
                     if (row.status == DownloadStatus.RUNNING) dao.updateStatus(row.url, DownloadStatus.QUEUED, row.updatedAt, null)
                     schedule(row.url, replace = false)
                 }
-                DownloadStatus.FAILED -> Unit
+                DownloadStatus.FAILED -> if (row.error == MESSAGE_CHECKPOINT) requireLiveVisit(row.url)
             }
         }
+    }
+
+    private fun requireLiveVisit(pageKey: String) {
+        OfflineUrls.key(pageKey)?.let { needsLiveVisit += it }
     }
 
     private fun documentOf(pageKey: String): StoredEntry? = OfflineUrls.key(pageKey)?.let(store::lookup)
@@ -208,10 +223,13 @@ class OfflineManagerImpl internal constructor(
             loaded.await(LOAD_WAIT_MILLIS, TimeUnit.MILLISECONDS)
         }
         val entry = if (store.isEmpty) null else OfflineUrls.key(url)?.let(store::lookup)
-        entry?.let { OfflineResource(it.mimeType, it.charset) { open(it) } }
+        entry?.takeUnless(::mustLoadLive)?.let { OfflineResource(it.mimeType, it.charset) { open(it) } }
     } catch (_: Throwable) {
         null
     }
+
+    private fun mustLoadLive(entry: StoredEntry): Boolean =
+        entry.key in needsLiveVisit && isPageDocument(entry) && network.state.value.online
 
     /** Never throws: the caller is the WebView's request thread. */
     private fun open(entry: StoredEntry): InputStream {
@@ -244,6 +262,11 @@ class OfflineManagerImpl internal constructor(
         quickClient.newCall(request).execute().use { response ->
             if (response.code == 304) {
                 nextCheckAt[entry.key] = now + config.revalidateIntervalMillis
+                if (store.isIncomplete(entry.key)) refreshInBackground(entry.owner, refetchDocument = false)
+                return null
+            }
+            if (SiteHttp.isBlockedStatus(response.code)) {
+                noteBlocked(entry.owner)
                 return null
             }
             val body = response.body
@@ -254,6 +277,7 @@ class OfflineManagerImpl internal constructor(
             val complete = try {
                 copyLimited(body.byteStream(), temp, config.maxFileBytes, sniffCode = response.code)
             } catch (e: SiteBlockedException) {
+                noteBlocked(entry.owner)
                 return null
             } catch (e: IOException) {
                 // The page changed but is too slow to fetch while the student waits.
@@ -275,11 +299,22 @@ class OfflineManagerImpl internal constructor(
         }
     }
 
+    /** The checkpoint answered for a page being opened. A fully saved page just keeps working. */
+    private fun noteBlocked(pageKey: String) {
+        appScope.launch {
+            val row = runCatching { dao.get(pageKey) }.getOrNull() ?: return@launch
+            if (row.status != DownloadStatus.DONE) requireLiveVisit(pageKey)
+        }
+    }
+
     /**
      * Brings a saved page up to date outside the download queue: fetches what its (new) HTML
      * needs and is not stored yet. The page stays readable throughout and keeps its status.
+     * Does nothing when the student allowed Wi-Fi alone and there is none: the page is then still
+     * marked incomplete, or still has its old validators, and a later check comes back here.
      */
     private fun refreshInBackground(pageKey: String, refetchDocument: Boolean): Job = appScope.launch {
+        if (!network.state.value.unmetered && settings.current().wifiOnlyDownloads) return@launch
         supervisorScope {
             val task = async(start = CoroutineStart.LAZY) { downloader.download(pageKey, refetchDocument) }
             if (!admit(pageKey, task) { true }) {
@@ -317,6 +352,11 @@ class OfflineManagerImpl internal constructor(
     override suspend fun enqueue(url: String, title: String) {
         val key = OfflineUrls.pageKey(url)
         if (OfflineUrls.parse(key) == null || !config.acceptsPage(key)) return
+        // The row and its job belong together: leaving the screen must not drop the job.
+        withContext(NonCancellable) { queue(key, title) }
+    }
+
+    private suspend fun queue(key: String, title: String) {
         awaitLoaded()
         val wanted = stateMutex.withLock {
             val existing = dao.get(key)
@@ -324,6 +364,7 @@ class OfflineManagerImpl internal constructor(
                 DownloadStatus.DONE -> false
                 DownloadStatus.QUEUED, DownloadStatus.RUNNING -> true // only make sure its job still exists
                 DownloadStatus.FAILED, null -> {
+                    connectionFailures.remove(key)
                     val now = clock.now()
                     dao.upsert(
                         DownloadEntity(
@@ -393,6 +434,8 @@ class OfflineManagerImpl internal constructor(
                 stateMutex.withLock { removingAll = false }
                 _progress.value = emptyMap()
                 nextCheckAt.clear()
+                needsLiveVisit.clear()
+                connectionFailures.clear()
                 batchDone.set(0)
                 batchFailed.set(0)
                 notifier?.cancel()
@@ -402,7 +445,11 @@ class OfflineManagerImpl internal constructor(
 
     private fun forget(pageKey: String) {
         _progress.update { it - pageKey }
-        OfflineUrls.key(pageKey)?.let { nextCheckAt.remove(it) }
+        connectionFailures.remove(pageKey)
+        OfflineUrls.key(pageKey)?.let {
+            nextCheckAt.remove(it)
+            needsLiveVisit.remove(it)
+        }
     }
 
     // --- Downloading -------------------------------------------------------------------------
@@ -423,11 +470,22 @@ class OfflineManagerImpl internal constructor(
     }
 
     /**
-     * Downloads the queued page [url] now and records the result. Called by [DownloadWorker].
+     * One run of the queued page [url] for [DownloadWorker]. The first [MAX_RETRIES] connection
+     * failures end as [RunOutcome.RETRY]. They are counted here and not taken from WorkManager's
+     * attempt count, which also grows when the system stops a job that lost its Wi-Fi, ran into
+     * the time limit or was only waiting for its turn.
+     */
+    internal suspend fun runQueued(url: String): RunOutcome = run(url) { failures -> failures > MAX_RETRIES }
+
+    /**
+     * Downloads the queued page [url] now and records the result.
      * @param finalAttempt false lets a connection failure end as [RunOutcome.RETRY] (the page
      * stays queued) instead of marking the page failed
      */
-    internal suspend fun runDownload(url: String, finalAttempt: Boolean = true): RunOutcome {
+    internal suspend fun runDownload(url: String, finalAttempt: Boolean = true): RunOutcome = run(url) { finalAttempt }
+
+    /** @param giveUp decides, from the connection failures so far, whether the page is marked failed */
+    private suspend fun run(url: String, giveUp: (failures: Int) -> Boolean): RunOutcome {
         val key = OfflineUrls.pageKey(url)
         awaitLoaded()
         return pageSlots.withPermit {
@@ -463,7 +521,7 @@ class OfflineManagerImpl internal constructor(
                     }
                     if (currentCoroutineContext().isActive) RunOutcome.GONE else throw e
                 } catch (e: Throwable) {
-                    fail(key, e, finalAttempt)
+                    fail(key, e, giveUp)
                 } finally {
                     ticker.cancel()
                     withContext(NonCancellable) {
@@ -500,11 +558,13 @@ class OfflineManagerImpl internal constructor(
             true
         }
         if (!saved) return RunOutcome.GONE
+        connectionFailures.remove(pageKey)
+        OfflineUrls.key(pageKey)?.let { needsLiveVisit.remove(it) }
         batchDone.incrementAndGet()
         return RunOutcome.DONE
     }
 
-    private suspend fun fail(pageKey: String, error: Throwable, finalAttempt: Boolean): RunOutcome {
+    private suspend fun fail(pageKey: String, error: Throwable, giveUp: (failures: Int) -> Boolean): RunOutcome {
         val message = when (error) {
             is SiteBlockedException -> MESSAGE_CHECKPOINT
             is PageTooLargeException -> MESSAGE_TOO_LARGE
@@ -516,11 +576,13 @@ class OfflineManagerImpl internal constructor(
         }
         val (bytes, files) = store.footprint(pageKey)
         dao.updateProgress(pageKey, bytes, files, clock.now())
-        if (message == null && !finalAttempt) {
+        if (message == null && !giveUp(connectionFailures.merge(pageKey, 1, Int::plus) ?: 1)) {
             dao.updateStatus(pageKey, DownloadStatus.QUEUED, clock.now(), null)
             return RunOutcome.RETRY
         }
         if (dao.updateStatus(pageKey, DownloadStatus.FAILED, clock.now(), message ?: MESSAGE_NETWORK) == 0) return RunOutcome.GONE
+        connectionFailures.remove(pageKey)
+        if (error is SiteBlockedException) requireLiveVisit(pageKey)
         batchFailed.incrementAndGet()
         return RunOutcome.FAILED
     }
@@ -540,6 +602,9 @@ class OfflineManagerImpl internal constructor(
     companion object {
         internal const val ROOT_DIR = "offline"
         private const val PAGES_AT_ONCE = 2
+
+        /** Runs repeated after a connection failure (WorkManager waits 30 s, then 60 s) before giving up. */
+        internal const val MAX_RETRIES = 2
         private const val LOAD_WAIT_MILLIS = 1_500L
         private const val PROGRESS_SAVE_MILLIS = 1_000L
 

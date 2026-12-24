@@ -114,7 +114,7 @@ fun SectionScreen(sectionId: String) {
                     message = "সাইটে হয়তো নাম বদলেছে। সব বিষয়ের তালিকা থেকে খুঁজে নাও।",
                     icon = Icons.Outlined.SearchOff,
                     actionLabel = "সব বিষয় দেখো",
-                    onAction = { navigator.openTab(TopLevelTab.LIBRARY) },
+                    onAction = { navigator.openTabRoot(TopLevelTab.LIBRARY) },
                 )
                 else -> SectionList(
                     state = state,

@@ -59,10 +59,10 @@ internal fun filterCards(cards: List<CardEntity>, query: String): List<CardEntit
     }
 }
 
-/** "নতুন", "এখন due", "আজ", "আগামীকাল", "৫ দিন পর"… for a card in a list. */
+/** "নতুন", "এখন রিভিউ বাকি", "আজ", "আগামীকাল", "৫ দিন পর"… for a card in a list. */
 internal fun dueLabel(card: CardEntity, now: Long, zone: TimeZone): String {
     if (card.lastReviewedAt == null) return "নতুন"
-    if (card.dueAt <= now) return "এখন due"
+    if (card.dueAt <= now) return "এখন রিভিউ বাকি"
     return whenLabel(card.dueAt, now, zone)
 }
 

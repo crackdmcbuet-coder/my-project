@@ -19,6 +19,7 @@ import com.alquranicruqyahhealing.poralekha.core.data.db.DownloadStatus
 import com.alquranicruqyahhealing.poralekha.core.offline.DownloadInfo
 import com.alquranicruqyahhealing.poralekha.core.offline.OfflineManager
 import com.alquranicruqyahhealing.poralekha.core.util.Bn
+import java.io.IOException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.Job
@@ -176,6 +177,7 @@ class ReaderViewModel(
     private val pullThresholdPx = PULL_THRESHOLD_DP * density
     private val recordedSubmissions = HashSet<String>()
     private var openedUrl: String? = null
+    private var openedRequest = 0L
     private var theme: PageTheme? = null
     private var backgroundArgb: Int? = null
     private var resumed = false
@@ -196,19 +198,22 @@ class ReaderViewModel(
     // region opening pages
 
     /**
-     * Shows [url]. A no-op when it is what this reader was already asked for (recomposition).
-     * [resumeUrl] is the site page that was on screen before the process was killed.
+     * Shows [url]. A no-op when it is what this reader was already asked for (recomposition);
+     * a new [request] number is a new wish for it, made after the student may have moved on to
+     * other pages. [resumeUrl] is the site page on screen before the process was killed.
      */
-    fun open(url: String, title: String, resumeUrl: String? = null) {
-        if (url == openedUrl) return
+    fun open(url: String, title: String, resumeUrl: String? = null, request: Long = 0L) {
+        if (url == openedUrl && request == openedRequest) return
         openedUrl = url
+        openedRequest = request
         initialTitle = title
         _problem.value = null
         when (val target = LinkPolicy.classify(url)) {
             is LinkTarget.Site -> {
                 closeExternal()
                 val resume = resumeUrl?.let(LinkPolicy::classify) as? LinkTarget.Site
-                loadSite(resume?.url ?: target.url)
+                // Loading the page on screen again would throw away a test in progress.
+                if (resume != null || !isShowing(target.url)) loadSite(resume?.url ?: target.url) else showChrome()
             }
             is LinkTarget.SiteHome -> {
                 closeExternal()
@@ -217,6 +222,12 @@ class ReaderViewModel(
             is LinkTarget.External -> openExternal(target.url)
             else -> _problem.value = ReaderProblem.Unsupported(url)
         }
+    }
+
+    /** True when [url] is the healthy site page on screen, at no other place than asked for. */
+    private fun isShowing(url: String): Boolean {
+        val shown = _site.value?.state?.value ?: return false
+        return shown.error == null && !LinkPolicy.hasFragment(url) && LinkPolicy.sameDocument(shown.url, url)
     }
 
     private fun newSession(isSite: Boolean): ReaderSession? {
@@ -265,7 +276,7 @@ class ReaderViewModel(
         when (val target = LinkPolicy.classify(crashed.url)) {
             is LinkTarget.Site -> loadSite(target.url)
             is LinkTarget.SiteHome -> loadSite(target.url)
-            else -> openedUrl?.let { url -> openedUrl = null; open(url, initialTitle) }
+            else -> openedUrl?.let { url -> openedUrl = null; open(url, initialTitle, request = openedRequest) }
         }
     }
 
@@ -306,11 +317,22 @@ class ReaderViewModel(
     fun previewTextZoom(percent: Int) = sessions().forEach { it.setTextZoom(percent) }
 
     fun saveTextZoom(percent: Int) {
-        viewModelScope.launch { settings.setReaderTextZoom(percent) }
+        saveSetting { settings.setReaderTextZoom(percent) }
     }
 
     fun setKeepScreenOn(enabled: Boolean) {
-        viewModelScope.launch { settings.setKeepScreenOn(enabled) }
+        saveSetting { settings.setKeepScreenOn(enabled) }
+    }
+
+    /** A full or failing disk must not crash the reader over a preference. */
+    private fun saveSetting(write: suspend () -> Unit) {
+        viewModelScope.launch {
+            try {
+                write()
+            } catch (_: IOException) {
+                message("সেভ করা গেল না। আবার চেষ্টা করো।")
+            }
+        }
     }
 
     fun showChrome() {

@@ -169,7 +169,7 @@ private fun DueSummaryCard(totalDue: Int, onReviewAll: () -> Unit) {
     ) {
         Column(Modifier.padding(16.dp)) {
             Text(
-                text = if (totalDue > 0) "এখন ${Bn.count(totalDue, "কার্ড")} due" else "এখন কোনো কার্ড due নেই",
+                text = if (totalDue > 0) "এখন ${Bn.count(totalDue, "কার্ড")} রিভিউ বাকি" else "এখন রিভিউয়ের কোনো কার্ড নেই",
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.SemiBold,
             )
@@ -183,7 +183,7 @@ private fun DueSummaryCard(totalDue: Int, onReviewAll: () -> Unit) {
             Button(onClick = onReviewAll, enabled = totalDue > 0, modifier = Modifier.heightIn(min = 48.dp)) {
                 Icon(Icons.Filled.PlayArrow, contentDescription = null, modifier = Modifier.size(20.dp))
                 Spacer(Modifier.width(8.dp))
-                Text("সব due কার্ড রিভিউ")
+                Text("সব বাকি কার্ড রিভিউ")
             }
         }
     }
@@ -228,7 +228,7 @@ private fun DeckCard(item: DeckWithCounts, onOpen: () -> Unit, onRename: () -> U
                     )
                     if (item.dueCount > 0) {
                         Text(
-                            text = "  ·  ${Bn.num(item.dueCount)}টি due",
+                            text = "  ·  ${Bn.num(item.dueCount)}টি বাকি",
                             style = MaterialTheme.typography.labelLarge,
                             fontWeight = FontWeight.SemiBold,
                             color = PoralekhaTheme.brand.warning,

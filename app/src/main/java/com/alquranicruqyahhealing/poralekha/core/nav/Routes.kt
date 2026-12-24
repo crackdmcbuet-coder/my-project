@@ -29,7 +29,8 @@ object Routes {
     @Serializable data object Tools
     @Serializable data object Progress
 
-    @Serializable data class Reader(val url: String, val title: String = "")
+    /** [request] tells two wishes for the same [url] apart; see [AppNavigator.openLink]. */
+    @Serializable data class Reader(val url: String, val title: String = "", val request: Long = 0L)
     @Serializable data class Pdf(val url: String, val title: String = "")
     @Serializable data class Section(val sectionId: String)
     @Serializable data class Search(val query: String = "")

@@ -47,6 +47,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -68,6 +69,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
@@ -89,7 +91,10 @@ fun PdfViewerScreen(url: String, title: String) {
     val navigator = LocalAppNavigator.current
     val context = LocalContext.current
     val vm = appViewModel(key = "pdf:$url") { c ->
-        PdfViewModel(c.appContext, url, title, c.httpClient, c.siteHttp, c.studyRepository, c.catalogRepository, c.settings, c.appScope)
+        PdfViewModel(
+            c.appContext, url, title, c.httpClient, c.siteHttp, c.offlineManager,
+            c.studyRepository, c.catalogRepository, c.settings, c.appScope,
+        )
     }
     val state by vm.state.collectAsStateWithLifecycle()
     val keepScreenOn by vm.keepScreenOn.collectAsStateWithLifecycle()
@@ -103,6 +108,7 @@ fun PdfViewerScreen(url: String, title: String) {
         onPauseOrDispose { vm.onPaused() }
     }
     KeepScreenOn(keepScreenOn)
+    LaunchedEffect(vm) { vm.messages.collect { snackbar.showSnackbar(it) } }
 
     fun tell(message: String) {
         scope.launch { snackbar.showSnackbar(message) }
@@ -164,7 +170,17 @@ fun PdfViewerScreen(url: String, title: String) {
                     onRetry = { vm.load(forceDownload = current.reason == PdfState.Reason.DAMAGED) },
                     onBrowser = { if (!ReaderIntents.openInBrowser(context, webUrl)) tell("লিংকটা খোলার মতো ব্রাউজার পাওয়া যায়নি") },
                 )
-                is PdfState.Ready -> PdfPages(vm, current)
+                is PdfState.Ready -> key(current) {
+                    PdfPageList(
+                        pageCount = current.pageCount,
+                        startPage = current.startPage,
+                        sharpZoomAllowed = vm.sharpZoomAllowed,
+                        onPageVisible = vm::onPageVisible,
+                        onUserActivity = vm::onUserActivity,
+                    ) { index, renderWidth ->
+                        PdfPage(vm, index, current.document.aspectRatios[index], renderWidth)
+                    }
+                }
             }
         }
     }
@@ -234,6 +250,7 @@ private const val MAX_ZOOM = 4f
 private const val DOUBLE_TAP_ZOOM = 2f
 private const val MAX_BASE_WIDTH_PX = 1440
 private const val SHARP_FACTOR = 1.6f
+internal const val PDF_PAGES_TAG = "pdf-pages"
 
 /**
  * The pages, one under the other. Zoom scales the whole list around its top centre: the list
@@ -241,14 +258,20 @@ private const val SHARP_FACTOR = 1.6f
  * finger pans sideways while zoomed in.
  */
 @Composable
-private fun PdfPages(vm: PdfViewModel, ready: PdfState.Ready) {
-    val listState = rememberLazyListState(initialFirstVisibleItemIndex = ready.startPage)
+internal fun PdfPageList(
+    pageCount: Int,
+    startPage: Int,
+    sharpZoomAllowed: Boolean,
+    onPageVisible: (Int) -> Unit,
+    onUserActivity: () -> Unit,
+    page: @Composable (index: Int, renderWidth: Int) -> Unit,
+) {
+    val listState = rememberLazyListState(initialFirstVisibleItemIndex = startPage)
     var zoom by remember { mutableFloatStateOf(1f) }
     var offsetX by remember { mutableFloatStateOf(0f) }
-    val scope = rememberCoroutineScope()
 
-    LaunchedEffect(listState, ready) {
-        snapshotFlow { listState.firstVisibleItemIndex }.collect { vm.onPageVisible(it) }
+    LaunchedEffect(listState) {
+        snapshotFlow { listState.firstVisibleItemIndex }.collect { onPageVisible(it) }
     }
 
     BoxWithConstraints(
@@ -261,7 +284,7 @@ private fun PdfPages(vm: PdfViewModel, ready: PdfState.Ready) {
         val widthPx = constraints.maxWidth.toFloat()
         val heightPx = constraints.maxHeight.toFloat()
         val baseWidth = constraints.maxWidth.coerceIn(1, MAX_BASE_WIDTH_PX)
-        val sharp by remember { derivedStateOf { vm.sharpZoomAllowed && zoom > 1.4f } }
+        val sharp by remember { derivedStateOf { sharpZoomAllowed && zoom > 1.4f } }
         val renderWidth = if (sharp) (baseWidth * SHARP_FACTOR).roundToInt() else baseWidth
 
         /** Applies a new zoom keeping the point under ([focusX], [focusY]) where it is. */
@@ -275,47 +298,24 @@ private fun PdfPages(vm: PdfViewModel, ready: PdfState.Ready) {
             if (new != old) listState.dispatchRawDelta(focusY / old - focusY / new)
         }
 
-        LazyColumn(
-            state = listState,
-            modifier = Modifier
-                .fillMaxSize()
-                .pointerInput(Unit) {
-                    detectTapGestures(
-                        onDoubleTap = { tap ->
-                            // Positions inside the scaled list are in its own coordinates.
-                            val screenX = widthPx / 2f + (tap.x - widthPx / 2f) * zoom + offsetX
-                            val screenY = tap.y * zoom
-                            zoomTo(if (zoom > 1.05f) 1f else DOUBLE_TAP_ZOOM, screenX, screenY)
-                        },
-                    )
-                }
-                .graphicsLayer {
-                    scaleX = zoom
-                    scaleY = zoom
-                    translationX = offsetX
-                    transformOrigin = TransformOrigin(0.5f, 0f)
-                },
-            // Only the top 1/zoom of the list is on screen: let the last page scroll into it.
-            contentPadding = PaddingValues(
-                top = 8.dp,
-                bottom = with(density) { (heightPx * (1f - 1f / zoom)).toDp() } + 72.dp,
-            ),
-            verticalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            items(count = ready.pageCount, key = { it }) { index ->
-                PdfPage(vm, index, ready.document.aspectRatios[index], renderWidth)
-            }
+        // After a rotation the old sideways offset may lie outside the page.
+        LaunchedEffect(widthPx) {
+            val limit = widthPx * (zoom - 1f) / 2f
+            offsetX = offsetX.coerceIn(-limit, limit)
         }
 
-        // Two fingers are taken before the list sees them; one finger is only watched for a
-        // sideways pan while zoomed in, the list keeps the vertical scroll.
+        // The gestures live on the parent of the list, never on a sibling drawn over it: a sibling
+        // on top would receive every touch and the list below none at all. In the Initial pass the
+        // parent sees events first: two fingers are taken before the list gets them; one finger
+        // is only watched for a sideways pan while zoomed in, the list keeps the vertical scroll.
+        // Keyed on the width, which [zoomTo] captures and which changes on rotation.
         Box(
             Modifier
                 .fillMaxSize()
-                .pointerInput(Unit) {
+                .pointerInput(widthPx) {
                     awaitEachGesture {
                         awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
-                        vm.onUserActivity()
+                        onUserActivity()
                         do {
                             val event = awaitPointerEvent(PointerEventPass.Initial)
                             val fingers = event.changes.count { it.pressed }
@@ -333,10 +333,36 @@ private fun PdfPages(vm: PdfViewModel, ready: PdfState.Ready) {
                             }
                         } while (event.changes.any { it.pressed })
                     }
+                }
+                .pointerInput(widthPx) {
+                    detectTapGestures(
+                        onDoubleTap = { tap -> zoomTo(if (zoom > 1.05f) 1f else DOUBLE_TAP_ZOOM, tap.x, tap.y) },
+                    )
                 },
-        )
+        ) {
+            LazyColumn(
+                state = listState,
+                modifier = Modifier
+                    .fillMaxSize()
+                    .testTag(PDF_PAGES_TAG)
+                    .graphicsLayer {
+                        scaleX = zoom
+                        scaleY = zoom
+                        translationX = offsetX
+                        transformOrigin = TransformOrigin(0.5f, 0f)
+                    },
+                // Only the top 1/zoom of the list is on screen: let the last page scroll into it.
+                contentPadding = PaddingValues(
+                    top = 8.dp,
+                    bottom = with(density) { (heightPx * (1f - 1f / zoom)).toDp() } + 72.dp,
+                ),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                items(count = pageCount, key = { it }) { index -> page(index, renderWidth) }
+            }
+        }
 
-        PageIndicator(listState, ready.pageCount, Modifier.align(Alignment.BottomCenter))
+        PageIndicator(listState, pageCount, Modifier.align(Alignment.BottomCenter))
     }
 }
 

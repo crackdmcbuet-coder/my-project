@@ -29,6 +29,10 @@ data class TimerConfig(
     }.coerceAtLeast(1)
 }
 
+/** A stretch during which a period really ran, between start / resume and pause / end. */
+@Serializable
+data class TimerSpan(val startedAt: Long, val endedAt: Long)
+
 /**
  * The whole timer, as stored. A running period is an absolute end time ([endAt], epoch millis),
  * so nothing has to tick for it to stay correct across rotation, leaving the screen or process
@@ -46,6 +50,10 @@ data class TimerState(
     val remainingMillis: Long = 0L,
     /** When the current period was first started. */
     val startedAt: Long = 0L,
+    /** RUNNING: when it was last started or resumed. */
+    val runningSince: Long = 0L,
+    /** The stretches of the current period before its pauses. */
+    val spans: List<TimerSpan> = emptyList(),
     /** Focus periods finished since the last long break. */
     val focusesInCycle: Int = 0,
     /** What the student says they are studying (a catalog section title); blank = not chosen. */
@@ -75,6 +83,8 @@ data class FinishedPhase(
     val startedAt: Long,
     val endedAt: Long,
     val label: String = "",
+    /** When it really ran; more than one stretch when it was paused. */
+    val spans: List<TimerSpan> = emptyList(),
 )
 
 /** Today's finished focus work, shown under the timer. */
@@ -128,8 +138,8 @@ object TimerMachine {
 
     /**
      * A period found finished this long after its end (alarm lost after a force stop, a restored
-     * backup…) is closed without logging: the study log dates sessions by the day they are
-     * written, and nobody knows any more whether that time was really spent studying.
+     * backup…) is closed without logging: nobody knows any more whether that time was really spent
+     * studying.
      */
     const val STALE_MILLIS = 12 * 3_600_000L
 
@@ -139,6 +149,7 @@ object TimerMachine {
             status = TimerStatus.RUNNING,
             endAt = now + state.remainingMillis.coerceIn(0L, state.durationMillis),
             remainingMillis = 0L,
+            runningSince = now,
         )
         TimerStatus.IDLE -> {
             val duration = config.millis(state.phase)
@@ -148,6 +159,8 @@ object TimerMachine {
                 endAt = now + duration,
                 remainingMillis = 0L,
                 startedAt = now,
+                runningSince = now,
+                spans = emptyList(),
             )
         }
     }
@@ -158,7 +171,32 @@ object TimerMachine {
             status = TimerStatus.PAUSED,
             remainingMillis = (state.endAt - now).coerceIn(0L, state.durationMillis),
             endAt = 0L,
+            runningSince = 0L,
+            spans = spansUntil(state, now),
         )
+
+    /** Every stretch of the current period up to [now]. */
+    private fun spansUntil(state: TimerState, now: Long): List<TimerSpan> {
+        val end = minOf(now, state.endAt)
+        return if (state.isRunning && state.runningSince in 1 until end) state.spans + TimerSpan(state.runningSince, end) else state.spans
+    }
+
+    /**
+     * The study-log entries of a finished focus: one per stretch it ran, so that a pause does not
+     * count as part of it. Their seconds add up to [FinishedPhase.seconds].
+     */
+    fun logEntries(finished: FinishedPhase): List<FinishedPhase> {
+        if (finished.spans.isEmpty()) return listOf(finished)
+        var millis = 0L
+        var logged = 0
+        return finished.spans.map { span ->
+            millis += span.endedAt - span.startedAt
+            val upTo = minOf(millis / 1000L, finished.seconds.toLong()).toInt()
+            val seconds = upTo - logged
+            logged = upTo
+            finished.copy(seconds = seconds, startedAt = span.startedAt, endedAt = span.endedAt, spans = emptyList())
+        }.filter { it.seconds > 0 }
+    }
 
     /** Ends a running period whose time is up; the next period waits idle for the student. */
     fun completeIfDue(state: TimerState, config: TimerConfig, now: Long): TimerTransition {
@@ -170,6 +208,7 @@ object TimerMachine {
             startedAt = state.startedAt,
             endedAt = state.endAt,
             label = state.label,
+            spans = spansUntil(state, state.endAt),
         )
         return TimerTransition(next(state, config), finished)
     }
@@ -186,6 +225,7 @@ object TimerMachine {
             startedAt = state.startedAt,
             endedAt = now,
             label = state.label,
+            spans = spansUntil(state, now),
         )
         return TimerTransition(next(state, config), finished)
     }
@@ -214,8 +254,9 @@ object TimerMachine {
      * Applies [action] to the stored snapshot. Whatever the action, a running period whose time is
      * up is closed first, so every caller (screen, alarm, boot) converges on the same result and a
      * finished focus period enters [TimerSnapshot.pending] exactly once.
+     * @param dayKey the local day of a moment; a period counts for the day it ended on
      */
-    fun reduce(snapshot: TimerSnapshot, action: TimerAction, config: TimerConfig, now: Long, todayKey: String): TimerReduction {
+    fun reduce(snapshot: TimerSnapshot, action: TimerAction, config: TimerConfig, now: Long, dayKey: (Long) -> String): TimerReduction {
         val finished = mutableListOf<FinishedPhase>()
         val due = completeIfDue(snapshot.state, config, now)
         due.finished?.let(finished::add)
@@ -234,11 +275,13 @@ object TimerMachine {
                 state = skipped.state
             }
         }
-        var stats = snapshot.stats.on(todayKey)
+        val today = dayKey(now)
+        var stats = snapshot.stats.on(today)
         var pending = snapshot.pending
         for (f in finished) {
             if (!shouldLog(f, now)) continue
-            pending = pending + f
+            pending = pending + logEntries(f)
+            if (dayKey(f.endedAt) != today) continue // found after midnight: not today's work
             stats = stats.copy(focuses = stats.focuses + if (f.completed) 1 else 0, seconds = stats.seconds + f.seconds)
         }
         return TimerReduction(TimerSnapshot(state, stats, pending), finished)

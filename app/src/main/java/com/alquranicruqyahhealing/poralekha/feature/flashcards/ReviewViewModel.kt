@@ -68,6 +68,9 @@ class ReviewViewModel(
     private var loggedSeconds = 0
     private var step = 0
 
+    /** The [ReviewUiState.step] already answered or being taken back; its card takes no grade. */
+    private var settledStep = -1
+
     init {
         load()
     }
@@ -86,13 +89,21 @@ class ReviewViewModel(
         _state.update { if (it.card != null) it.copy(flipped = !it.flipped) else it }
     }
 
-    /** Answers the current card. Ignored until the answer side has been shown. */
+    /**
+     * Answers the current card. Ignored until its answer side has been shown, and while an earlier
+     * tap is still being saved: a double tap would otherwise grade the next card unseen.
+     */
     fun grade(grade: Grade): Job {
-        if (!_state.value.flipped) return Job().apply { complete() }
+        val shown = _state.value
+        if (!shown.flipped || shown.step == settledStep) return Job().apply { complete() }
+        settledStep = shown.step
         return serial { session.grade(grade) }
     }
 
-    fun undo(): Job = serial { session.undo() }
+    fun undo(): Job {
+        settledStep = _state.value.step
+        return serial { session.undo() }
+    }
 
     /** The screen is in front again: time away is not study time. */
     fun onResume() = session.resume()

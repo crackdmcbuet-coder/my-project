@@ -175,4 +175,10 @@ class BackupSettingsTest {
         assertFalse(stored.contains(Keys.THEME_MODE))
         assertTrue(BackupSettings.isDeviceOnly("offline.anything"))
     }
+
+    @Test
+    fun `what belongs to one phone is not exported`() {
+        val names = listOf("timer.snapshot", "timer.permission_asked", "planner.reminder_time", "planner.reminder_day", "notes.last_deck")
+        for (name in names) assertTrue(name, BackupSettings.isDeviceOnly(name))
+    }
 }

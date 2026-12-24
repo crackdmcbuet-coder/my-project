@@ -15,6 +15,8 @@ import com.alquranicruqyahhealing.poralekha.core.offline.DownloadInfo
 import com.alquranicruqyahhealing.poralekha.core.offline.OfflineManager
 import com.alquranicruqyahhealing.poralekha.core.util.Bn
 import com.alquranicruqyahhealing.poralekha.core.util.Clock
+import java.io.IOException
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.Flow
@@ -82,6 +84,7 @@ internal class DownloadsViewModel(
     private val catalog: CatalogRepository,
     private val settings: SettingsRepository,
     private val clock: Clock,
+    private val appScope: CoroutineScope,
 ) : ViewModel() {
     private val retries = MutableStateFlow(0)
     private val messages = Channel<String>(Channel.BUFFERED)
@@ -126,11 +129,23 @@ internal class DownloadsViewModel(
     }
 
     fun setWifiOnly(enabled: Boolean) {
-        viewModelScope.launch { settings.setWifiOnlyDownloads(enabled) }
+        viewModelScope.launch {
+            try {
+                settings.setWifiOnlyDownloads(enabled)
+            } catch (_: IOException) {
+                messages.send("সেভ করা গেল না। আবার চেষ্টা করো।")
+            }
+        }
     }
 
     fun markAskedForNotifications() {
-        viewModelScope.launch { settings.set(ASKED_NOTIFICATIONS, true) }
+        viewModelScope.launch {
+            try {
+                settings.set(ASKED_NOTIFICATIONS, true)
+            } catch (_: IOException) {
+                // Only means the question may come once more.
+            }
+        }
     }
 
     fun retry(row: DownloadRow) {
@@ -151,9 +166,13 @@ internal class DownloadsViewModel(
         }
     }
 
-    /** Queues every page of the section that is not saved yet, in catalog order. */
+    /**
+     * Queues every page of the section that is not saved yet, in catalog order. On the application
+     * scope: a large section takes a while and must be queued completely even when the student
+     * leaves this screen right after confirming.
+     */
     fun saveSection(choice: SectionChoice) {
-        viewModelScope.launch {
+        appScope.launch {
             choice.pending.forEach { offline.enqueue(it.url, it.name) }
             messages.send("${Bn.count(choice.pending.size, "পেজ")} সেভ করার সারিতে যোগ হয়েছে")
         }

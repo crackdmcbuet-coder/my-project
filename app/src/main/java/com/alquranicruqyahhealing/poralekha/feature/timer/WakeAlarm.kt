@@ -19,6 +19,10 @@ object WakeAlarm {
     fun canUseExact(alarms: AlarmManager): Boolean =
         Build.VERSION.SDK_INT < Build.VERSION_CODES.S || runCatching { alarms.canScheduleExactAlarms() }.getOrDefault(false)
 
+    /** Whether alarms of this app fire on the minute (see [canUseExact]). */
+    fun isExact(context: Context): Boolean =
+        (context.getSystemService(Context.ALARM_SERVICE) as? AlarmManager)?.let(::canUseExact) == true
+
     /** Arms (or re-arms: the same [operation] replaces the earlier alarm) a wake-up at [triggerAtMillis]. */
     // Exact alarms are only attempted when canUseExact says the platform allows them without the
     // permission, and a SecurityException is handled below.
@@ -42,6 +46,15 @@ object WakeAlarm {
             Mode.NONE
         }
     }
+
+    /** An alarm at most [WINDOW_MILLIS] late, but held back while the phone is in Doze. */
+    fun setWindow(context: Context, triggerAtMillis: Long, operation: PendingIntent) {
+        val alarms = context.getSystemService(Context.ALARM_SERVICE) as? AlarmManager ?: return
+        runCatching { alarms.setWindow(AlarmManager.RTC_WAKEUP, triggerAtMillis, WINDOW_MILLIS, operation) }
+    }
+
+    /** Ten minutes: Android 12 and later stretch anything shorter to this. */
+    const val WINDOW_MILLIS = 10 * 60_000L
 
     fun cancel(context: Context, operation: PendingIntent) {
         val alarms = context.getSystemService(Context.ALARM_SERVICE) as? AlarmManager ?: return

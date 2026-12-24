@@ -44,6 +44,13 @@ object BackupSettings {
         Keys.ONBOARDING_DONE.name,
         Keys.LAST_CATALOG_REFRESH_AT.name,
         LAST_BACKUP_AT.name,
+        // A running timer, its unwritten time and a permission question belong to this phone; so do
+        // the reminder's bookkeeping and a deck id, which means another deck elsewhere.
+        "timer.snapshot",
+        "timer.permission_asked",
+        "planner.reminder_time",
+        "planner.reminder_day",
+        "notes.last_deck",
     )
 
     /** Key prefixes of features whose stored state belongs to files that are not in the backup. */

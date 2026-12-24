@@ -18,7 +18,7 @@ import kotlinx.coroutines.launch
 
 /**
  * Fires at the daily reminder time (declared in the manifest, not exported): shows the reminder
- * with today's progress and arms the next one.
+ * with today's progress, unless the alarm came at the wrong moment, and arms the next one.
  */
 class ReminderReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
@@ -26,7 +26,7 @@ class ReminderReceiver : BroadcastReceiver() {
         val pending: BroadcastReceiver.PendingResult? = goAsync() // null only when called directly, outside a broadcast
         container.appScope.launch {
             try {
-                StudyReminder.show(container)
+                if (container.reminderScheduler.takeDue()) StudyReminder.show(container)
                 container.reminderScheduler.schedule()
             } catch (e: CancellationException) {
                 throw e

@@ -104,7 +104,7 @@ fun ReviewScreen(deckId: Long?) {
                     ReviewCardContent(state = state, card = card, onFlip = vm::flip, onGrade = { vm.grade(it) })
                 }
                 state.reviewed == 0 -> EmptyState(
-                    title = "এখন কোনো কার্ড due নেই",
+                    title = "এখন রিভিউয়ের কোনো কার্ড নেই",
                     message = state.nextDueAt?.let { "পরের কার্ড আসবে ${whenLabel(it, state.now, zone)}।" }
                         ?: "রিভিউ করতে আগে ডেকে কিছু কার্ড যোগ করো।",
                     icon = Icons.Outlined.EventAvailable,

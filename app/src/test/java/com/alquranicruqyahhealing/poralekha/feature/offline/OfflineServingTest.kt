@@ -227,4 +227,43 @@ class OfflineServingTest {
         assertNull(rig.dao.findResource(image.resourceUrl))
         assertNotNull(restarted.intercept(page))
     }
+
+    @Test
+    fun `an unfinished page stopped by the checkpoint loads live while online`() = runBlocking {
+        val page = rig.servePage(path)
+        rig.routes["/bio/img/b.jpg"] = {
+            Thread.sleep(500) // the other files are stored by then; a 403 stops what is still loading
+            MockResponse().setResponseCode(403)
+        }
+        val manager = rig.manager()
+        rig.queued(path)
+        assertEquals(RunOutcome.FAILED, manager.runDownload(page))
+
+        rig.network.online = true
+        assertNull("only a real page load can pass the checkpoint", manager.intercept(page))
+        assertNotNull("its files are still used", manager.intercept(rig.url("/bio/img/a.jpg")))
+        rig.network.online = false
+        assertNotNull(manager.intercept(page))
+
+        rig.serveBytes("/bio/img/b.jpg", rig.image(1), "image/jpeg")
+        rig.queued(path)
+        assertEquals(RunOutcome.DONE, manager.runDownload(page))
+        rig.network.online = true
+        assertNotNull("saved completely", manager.intercept(page))
+    }
+
+    @Test
+    fun `the new files of a changed page wait for wifi and are fetched by a later check`() = runBlocking {
+        val (manager, page) = saved()
+        rig.network.state.value = NetworkState(online = true, unmetered = false) // Wi-Fi only is the default
+        rig.servePage(path, images = listOf("img/a.jpg", "img/new.jpg"), etag = "\"v2\"")
+        assertTrue(manager.text(page)!!.contains("img/new.jpg"))
+        delay(300)
+        assertEquals(0, rig.hits("/bio/img/new.jpg"))
+
+        rig.network.online = true // now unmetered; the page itself answers 304
+        rig.clock.advanceSeconds(rig.config.revalidateIntervalMillis / 1000 + 1)
+        assertTrue(manager.text(page)!!.contains("img/new.jpg"))
+        eventually("the new image is saved") { manager.intercept(rig.url("/bio/img/new.jpg")) != null }
+    }
 }

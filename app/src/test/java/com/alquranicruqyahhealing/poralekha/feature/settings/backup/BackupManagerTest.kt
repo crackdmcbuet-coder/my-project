@@ -349,4 +349,37 @@ class BackupManagerTest {
         val untouched = PageStateEntity(url = BIO, title = "জীব")
         assertEquals(untouched.copy(done = true, doneAt = 9), BackupManager.mergePageState(untouched, untouched.copy(done = true, doneAt = 9)))
     }
+
+    private fun task(id: Long, title: String, date: String, createdAt: Long, done: Boolean = false) =
+        PlannerTaskEntity(id = id, title = title, date = date, createdAt = createdAt, done = done, doneAt = if (done) createdAt else null)
+
+    @Test
+    fun `tasks renamed, moved or reordered since the backup are recognised`() {
+        val backup = listOf(task(1, "ক", "2026-12-20", 10), task(2, "খ", "2026-12-20", 20), task(3, "গ", "2026-12-20", 30), task(4, "ঘ", "2026-12-20", 40))
+        val local = listOf(
+            task(1, "ক", "2026-12-20", 20), // swapped with the next one
+            task(2, "খ", "2026-12-20", 10),
+            task(3, "গ", "2026-12-24", 99), // carried over
+            task(4, "ঘ (নতুন)", "2026-12-20", 40), // renamed
+        )
+        assertEquals(listOf(1L, 2L, 3L, 4L), BackupManager.matchTasks(local, backup).map { it?.id })
+    }
+
+    @Test
+    fun `a repeated task is not mistaken for the one of another day`() {
+        val local = listOf(task(9, "গণিত", "2026-12-24", 90))
+        val finished = task(1, "গণিত", "2026-12-23", 10, done = true)
+        assertEquals(listOf(null), BackupManager.matchTasks(local, listOf(finished)))
+        val twice = listOf(task(1, "গণিত", "2026-12-24", 10), task(2, "গণিত", "2026-12-24", 20))
+        assertEquals("each task here matches once", 1, BackupManager.matchTasks(local, twice).count { it != null })
+    }
+
+    @Test
+    fun `merging after a task was moved adds no second copy`() = scope.runTest {
+        old.db.plannerDao().upsertAll(listOf(task(1, "ক", "2026-12-20", 10)))
+        val backup = old.read(old.exportBytes())
+        old.db.plannerDao().upsertAll(listOf(task(1, "ক", "2026-12-24", 99)))
+        old.manager.restore(backup, RestoreMode.MERGE)
+        assertEquals(listOf("2026-12-24"), old.db.plannerDao().getAll().map { it.date })
+    }
 }

@@ -4,8 +4,10 @@ import android.content.Context
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.datastore.core.DataStore
+import androidx.datastore.core.handlers.ReplaceFileCorruptionHandler
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.preferencesDataStoreFile
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -57,6 +59,9 @@ class AppContainer(context: Context, private val testMode: Boolean = false) {
 
     val settingsStore: DataStore<Preferences> by lazy {
         PreferenceDataStoreFactory.create(
+            // An unreadable file (disk full or power lost mid-write) would otherwise fail every
+            // later read and write for good: start again from the defaults.
+            corruptionHandler = ReplaceFileCorruptionHandler { emptyPreferences() },
             scope = CoroutineScope(SupervisorJob() + Dispatchers.IO),
             produceFile = {
                 if (testMode) File(appContext.cacheDir, "settings-${UUID.randomUUID()}.preferences_pb")

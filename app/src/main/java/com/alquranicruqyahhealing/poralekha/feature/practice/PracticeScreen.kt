@@ -46,6 +46,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -85,7 +86,7 @@ fun PracticeScreen() {
     val message by vm.message.collectAsStateWithLifecycle()
     val nav = LocalAppNavigator.current
     val snackbar = remember { SnackbarHostState() }
-    var sheet by remember { mutableStateOf<ScoreSheetRequest?>(null) }
+    var sheet by rememberSaveable(stateSaver = ScoreSheetRequest.Saver) { mutableStateOf<ScoreSheetRequest?>(null) }
 
     LaunchedEffect(message) {
         message?.let {
@@ -126,7 +127,7 @@ fun PracticeScreen() {
                 modifier = Modifier.padding(padding),
                 icon = Icons.Outlined.Quiz,
                 actionLabel = "পড়ার তালিকায় যাও",
-                onAction = { nav.openTab(TopLevelTab.LIBRARY) },
+                onAction = { nav.openTabRoot(TopLevelTab.LIBRARY) },
             )
             else -> PracticeList(
                 state = state,

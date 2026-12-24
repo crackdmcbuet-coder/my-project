@@ -7,7 +7,9 @@ import androidx.room.withTransaction
 import com.alquranicruqyahhealing.poralekha.core.data.db.AppDatabase
 import com.alquranicruqyahhealing.poralekha.core.data.db.CardEntity
 import com.alquranicruqyahhealing.poralekha.core.data.db.PageStateEntity
+import com.alquranicruqyahhealing.poralekha.core.data.db.PlannerTaskEntity
 import com.alquranicruqyahhealing.poralekha.core.util.Clock
+import java.io.IOException
 import java.io.InputStream
 import java.io.OutputStream
 import kotlinx.coroutines.Dispatchers
@@ -46,14 +48,25 @@ class BackupManager(
     }
 
     /** Writes a fresh backup to [out] (the caller closes it) and remembers when it was made. */
-    suspend fun export(out: OutputStream): Backup {
+    suspend fun export(out: OutputStream): Backup = write(out).also { remember(it) }
+
+    /** Writes a fresh backup to [out]; call [remember] once it has safely reached its place. */
+    suspend fun write(out: OutputStream): Backup {
         val backup = snapshot()
         withContext(Dispatchers.IO) {
             BackupCodec.encode(backup, out)
             out.flush()
         }
-        store.edit { it[BackupSettings.LAST_BACKUP_AT] = backup.createdAt }
         return backup
+    }
+
+    /** Notes when [backup] was made. The file is already good, so failing here is no failure of it. */
+    suspend fun remember(backup: Backup) {
+        try {
+            store.edit { it[BackupSettings.LAST_BACKUP_AT] = backup.createdAt }
+        } catch (_: IOException) {
+            // Only the "last backup" line stays as it was.
+        }
     }
 
     /** Reads and validates a backup file; never throws. The caller closes [input]. */
@@ -190,18 +203,14 @@ class BackupManager(
         cardDao.insertCards(newCards)
 
         val plannerDao = database.plannerDao()
-        val localTasks = plannerDao.getAll().associateByTo(HashMap()) { it.createdAt to it.title }
+        val taskMatches = matchTasks(plannerDao.getAll(), backup.plannerTasks)
         var newTasks = 0
-        for (incoming in backup.plannerTasks) {
-            val key = incoming.createdAt to incoming.title
-            val local = localTasks[key]
+        for ((incoming, local) in backup.plannerTasks.zip(taskMatches)) {
             if (local == null) {
-                val id = plannerDao.insert(incoming.copy(id = 0L))
-                localTasks[key] = incoming.copy(id = id)
+                plannerDao.insert(incoming.copy(id = 0L))
                 newTasks++
             } else if (incoming.done && !local.done) {
                 plannerDao.setDone(local.id, true, incoming.doneAt)
-                localTasks[key] = local.copy(done = true, doneAt = incoming.doneAt)
                 updated++
             }
         }
@@ -225,6 +234,40 @@ class BackupManager(
     private fun cardKey(card: CardEntity) = Triple(card.deckId, card.createdAt, card.front)
 
     companion object {
+        /**
+         * For each task of a backup the task on this device that is the same one, or null. A task
+         * has no fixed identity: `createdAt` doubles as its position and changes when it is moved
+         * or reordered, the title when it is renamed. So the surest signs are tried first, over
+         * all tasks, and every local task is used at most once.
+         */
+        internal fun matchTasks(local: List<PlannerTaskEntity>, incoming: List<PlannerTaskEntity>): List<PlannerTaskEntity?> {
+            val signs = listOf<(PlannerTaskEntity, PlannerTaskEntity) -> Boolean>(
+                { mine, theirs -> mine.createdAt == theirs.createdAt && mine.title == theirs.title },
+                { mine, theirs -> mine.createdAt == theirs.createdAt && mine.id == theirs.id }, // renamed
+                { mine, theirs -> mine.id == theirs.id && sameTask(mine, theirs) }, // moved or reordered
+                { mine, theirs -> mine.date >= theirs.date && sameTask(mine, theirs) }, // the same after an earlier restore
+            )
+            val free = local.toMutableList()
+            val matches = arrayOfNulls<PlannerTaskEntity>(incoming.size)
+            for (isSame in signs) {
+                for ((index, theirs) in incoming.withIndex()) {
+                    if (matches[index] != null) continue
+                    val at = free.indexOfFirst { isSame(it, theirs) }
+                    if (at >= 0) matches[index] = free.removeAt(at)
+                }
+            }
+            return matches.toList()
+        }
+
+        /**
+         * Same content, on the same day or on another one the task may have been moved to. A task
+         * finished in the backup is not the open one of another day: "গণিত" done yesterday must not
+         * tick off today's.
+         */
+        private fun sameTask(mine: PlannerTaskEntity, theirs: PlannerTaskEntity): Boolean =
+            mine.title == theirs.title && mine.pageUrl == theirs.pageUrl &&
+                (mine.date == theirs.date || !theirs.done || mine.done)
+
         /**
          * One page read on two devices: history and position follow whichever opened it last,
          * time and open count take the larger value (adding them would double on a re-import),

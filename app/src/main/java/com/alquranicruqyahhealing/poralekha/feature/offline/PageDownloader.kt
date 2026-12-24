@@ -150,7 +150,7 @@ internal class PageDownloader(
         if (dir.usableSpace < config.minFreeBytes) throw NoSpaceException()
         val run = Run(pageKey, page, dir, onProgress)
         try {
-            run.execute(refreshDocument)
+            run.execute(refreshDocument).also { store.markComplete(pageKey) }
         } finally {
             withContext(NonCancellable) { runCatching { store.saveManifest(pageKey) } }
         }

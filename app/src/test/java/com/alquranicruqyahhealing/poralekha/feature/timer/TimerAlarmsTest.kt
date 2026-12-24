@@ -32,6 +32,10 @@ class TimerAlarmsTest {
         TimerNotifier.from(context).screenVisible = false
     }
 
+    /** The one that wakes the phone in Doze, and the one with a short window beside it. */
+    private fun dozeAlarm() = timerAlarms().single { it.isAllowWhileIdle }
+    private fun windowAlarm() = timerAlarms().single { !it.isAllowWhileIdle }
+
     private fun timerAlarms() = shadowOf(alarmManager).scheduledAlarms.filter {
         shadowOf(it.operation).savedIntent.component?.className == TimerAlarmReceiver::class.java.name
     }
@@ -41,7 +45,12 @@ class TimerAlarmsTest {
         ShadowAlarmManager.setCanScheduleExactAlarms(false)
         AndroidTimerAlarms(context).schedule(endAt)
 
-        val alarm = timerAlarms().single()
+        assertFalse(WakeAlarm.isExact(context))
+        val window = windowAlarm()
+        assertEquals(AlarmManager.RTC_WAKEUP, window.type)
+        assertEquals(endAt, window.triggerAtMs)
+        assertEquals(WakeAlarm.WINDOW_MILLIS, window.windowLengthMs)
+        val alarm = dozeAlarm()
         assertEquals(AlarmManager.RTC_WAKEUP, alarm.type)
         assertEquals(endAt, alarm.triggerAtMs)
         assertTrue(alarm.isAllowWhileIdle)
@@ -52,6 +61,9 @@ class TimerAlarmsTest {
     @Test
     fun `with the grant the alarm is exact`() {
         ShadowAlarmManager.setCanScheduleExactAlarms(true)
+        ShadowAlarmManager.setCanScheduleExactAlarms(false)
+        AndroidTimerAlarms(context).schedule(endAt - 60_000)
+        ShadowAlarmManager.setCanScheduleExactAlarms(true) // granted meanwhile: no window alarm is left over
         AndroidTimerAlarms(context).schedule(endAt)
         val alarm = timerAlarms().single()
         assertEquals(endAt, alarm.triggerAtMs)
@@ -61,10 +73,12 @@ class TimerAlarmsTest {
 
     @Test
     fun `rescheduling replaces the alarm and cancel removes it`() {
+        ShadowAlarmManager.setCanScheduleExactAlarms(false)
         val alarms = AndroidTimerAlarms(context)
         alarms.schedule(endAt)
         alarms.schedule(endAt + 60_000)
-        assertEquals(endAt + 60_000, timerAlarms().single().triggerAtMs)
+        assertEquals(endAt + 60_000, dozeAlarm().triggerAtMs)
+        assertEquals(endAt + 60_000, windowAlarm().triggerAtMs)
         alarms.cancel()
         assertTrue(timerAlarms().isEmpty())
         alarms.cancel() // cancelling nothing is fine

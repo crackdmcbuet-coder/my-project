@@ -42,7 +42,7 @@ fun AppNavHost(navController: NavHostController, modifier: Modifier = Modifier) 
 
         composable<Routes.Reader> { entry ->
             val route = entry.toRoute<Routes.Reader>()
-            ReaderScreen(url = route.url, title = route.title)
+            ReaderScreen(url = route.url, title = route.title, request = route.request)
         }
         composable<Routes.Pdf> { entry ->
             val route = entry.toRoute<Routes.Pdf>()

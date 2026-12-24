@@ -193,4 +193,21 @@ class ReviewViewModelTest {
         assertNotNull(early.nextDueAt)
         assertTrue(flashcardSessions().isEmpty())
     }
+
+    @Test
+    fun `a double tap on a grade answers one card only`() = runTest {
+        // Real dispatching: the first grade is still being saved when the second tap arrives.
+        val vm = viewModel(null)
+        vm.loaded()
+        vm.flip()
+        val first = vm.grade(Grade.GOOD)
+        val second = vm.grade(Grade.GOOD)
+        joinAll(first, second)
+        assertEquals(1, vm.state.value.reviewed)
+        assertEquals("খ", vm.state.value.card!!.front)
+
+        vm.flip()
+        vm.grade(Grade.GOOD).join()
+        assertEquals("the next answer works again", 2, vm.state.value.reviewed)
+    }
 }

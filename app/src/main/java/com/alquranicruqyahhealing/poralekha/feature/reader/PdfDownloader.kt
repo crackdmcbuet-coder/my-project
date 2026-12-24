@@ -6,12 +6,19 @@ import com.alquranicruqyahhealing.poralekha.core.net.SiteHttp
 import com.alquranicruqyahhealing.poralekha.core.net.SiteHttpException
 import java.io.File
 import java.io.IOException
+import java.io.InputStream
 import java.security.MessageDigest
 import kotlin.coroutines.coroutineContext
+import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.awaitCancellation
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import okhttp3.Call
 import okhttp3.OkHttpClient
+import okhttp3.Response
 
 /** The server answered with something that is not a PDF (an HTML page, an empty body…). */
 class NotPdfException : IOException("not a PDF")
@@ -49,59 +56,115 @@ class PdfDownloader(
      */
     suspend fun download(url: String, onProgress: (bytes: Long, total: Long?) -> Unit = { _, _ -> }): File =
         withContext(Dispatchers.IO) {
-            val target = fileFor(url)
-            val partial = File(directory, target.name + ".part")
-            directory.mkdirs()
             val base = siteHttp.request(url)
             val request = base.newBuilder()
                 .header("User-Agent", ReaderUserAgent.of(base.header("User-Agent")))
                 .header("Accept", "application/pdf,*/*;q=0.8")
                 .build()
+            val partial = newPartial(url)
             try {
-                client.newCall(request).execute().use { response ->
-                    val code = response.code
-                    if (SiteHttp.isBlockedStatus(code)) throw SiteBlockedException(code)
-                    if (!response.isSuccessful) throw SiteHttpException(code)
-                    val body = response.body ?: throw NotPdfException()
-                    val total = body.contentLength().takeIf { it > 0 }
-                    if (total != null && total > MAX_BYTES) throw PdfTooLargeException(total)
-                    val source = body.source()
-                    // Look before writing: the checkpoint can also arrive with status 200.
-                    source.request(HEAD_BYTES)
-                    val head = source.buffer.snapshot(minOf(source.buffer.size, HEAD_BYTES).toInt()).toByteArray()
-                    if (!isPdfHeader(head)) {
-                        val text = String(head, Charsets.ISO_8859_1)
-                        throw if (SiteHttp.isCheckpointBody(text)) SiteBlockedException(code) else NotPdfException()
-                    }
-                    var written = 0L
-                    var lastReport = 0L
-                    partial.outputStream().use { out ->
-                        val buffer = ByteArray(64 * 1024)
-                        while (true) {
-                            coroutineContext.ensureActive()
-                            val read = source.read(buffer)
-                            if (read < 0) break
-                            out.write(buffer, 0, read)
-                            written += read
-                            if (written > MAX_BYTES) throw PdfTooLargeException(written)
-                            val now = System.nanoTime()
-                            if (now - lastReport > REPORT_EVERY_NANOS) {
-                                lastReport = now
-                                onProgress(written, total)
-                            }
-                        }
-                    }
-                    if (total != null && written < total) throw IOException("PDF cut short: $written of $total bytes")
-                    onProgress(written, total)
-                }
-                target.delete()
-                if (!partial.renameTo(target)) throw IOException("could not store the PDF")
-                prune(keep = target)
-                target
+                cancellable(client.newCall(request)) { response -> receive(response, partial, onProgress) }
+                keep(url, partial)
             } finally {
                 partial.delete()
             }
         }
+
+    /**
+     * Keeps a copy of [input] (closed afterwards) as the PDF of [url], as if it had been
+     * downloaded. Null, keeping nothing, when it is not a PDF.
+     */
+    @Throws(IOException::class)
+    fun store(url: String, input: InputStream): File? = input.use {
+        val partial = newPartial(url)
+        try {
+            partial.outputStream().use { out -> input.copyTo(out) }
+            if (looksLikePdf(partial)) keep(url, partial) else null
+        } finally {
+            partial.delete()
+        }
+    }
+
+    /**
+     * Runs [call] and [block] on its response, blocking this thread. Cancelling the coroutine
+     * cancels the call, so a stalled read ends at once instead of after its timeout.
+     */
+    private suspend fun cancellable(call: Call, block: suspend (Response) -> Unit) = coroutineScope {
+        val watcher = launch(start = CoroutineStart.UNDISPATCHED) {
+            try {
+                awaitCancellation()
+            } finally {
+                call.cancel() // does nothing once the call has ended normally
+            }
+        }
+        try {
+            call.execute().use { block(it) }
+        } catch (e: IOException) {
+            coroutineContext.ensureActive() // cancelled: not a network problem
+            throw e
+        } finally {
+            watcher.cancel()
+        }
+    }
+
+    private suspend fun receive(response: Response, partial: File, onProgress: (Long, Long?) -> Unit) {
+        val code = response.code
+        if (SiteHttp.isBlockedStatus(code)) throw SiteBlockedException(code)
+        if (!response.isSuccessful) throw SiteHttpException(code)
+        val body = response.body ?: throw NotPdfException()
+        val total = body.contentLength().takeIf { it > 0 }
+        if (total != null && total > MAX_BYTES) throw PdfTooLargeException(total)
+        val source = body.source()
+        // Look before writing: the checkpoint can also arrive with status 200.
+        source.request(HEAD_BYTES)
+        val head = source.buffer.snapshot(minOf(source.buffer.size, HEAD_BYTES).toInt()).toByteArray()
+        if (!isPdfHeader(head)) {
+            val text = String(head, Charsets.ISO_8859_1)
+            throw if (SiteHttp.isCheckpointBody(text)) SiteBlockedException(code) else NotPdfException()
+        }
+        var written = 0L
+        var lastReport = 0L
+        partial.outputStream().use { out ->
+            val buffer = ByteArray(64 * 1024)
+            while (true) {
+                coroutineContext.ensureActive()
+                val read = source.read(buffer)
+                if (read < 0) break
+                out.write(buffer, 0, read)
+                written += read
+                if (written > MAX_BYTES) throw PdfTooLargeException(written)
+                val now = System.nanoTime()
+                if (now - lastReport > REPORT_EVERY_NANOS) {
+                    lastReport = now
+                    onProgress(written, total)
+                }
+            }
+        }
+        if (total != null && written < total) throw IOException("PDF cut short: $written of $total bytes")
+        onProgress(written, total)
+    }
+
+    /**
+     * A temporary file of its own for every attempt: a cancelled download may still be winding
+     * down while the next one for the same PDF is already writing. Files a killed process left
+     * behind are cleared on the way.
+     */
+    private fun newPartial(url: String): File {
+        directory.mkdirs()
+        val partial = File.createTempFile(fileFor(url).nameWithoutExtension, PART_SUFFIX, directory)
+        val staleBefore = partial.lastModified() - STALE_PART_MS
+        directory.listFiles { file -> file.name.endsWith(PART_SUFFIX) && file.lastModified() < staleBefore }
+            ?.forEach { it.delete() }
+        return partial
+    }
+
+    private fun keep(url: String, partial: File): File {
+        val target = fileFor(url)
+        target.delete()
+        if (!partial.renameTo(target)) throw IOException("could not store the PDF")
+        prune(keep = target)
+        return target
+    }
 
     /** The cache keeps the most recently used few PDFs; the system may clear it at any time anyway. */
     private fun prune(keep: File) {
@@ -116,6 +179,8 @@ class PdfDownloader(
         const val MAX_BYTES = 200L * 1024 * 1024
         private const val MAX_FILES = 6
         private const val HEAD_BYTES = 4096L
+        private const val PART_SUFFIX = ".part"
+        private const val STALE_PART_MS = 60 * 60_000L
         private const val REPORT_EVERY_NANOS = 150_000_000L
         private val MAGIC = "%PDF-".toByteArray(Charsets.US_ASCII)
 

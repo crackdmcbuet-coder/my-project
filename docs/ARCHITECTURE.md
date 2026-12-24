@@ -80,7 +80,8 @@ Sources: `app/src/main/java/com/alquranicruqyahhealing/poralekha/`, tests mirror
   only makes the app an optional handler. Do not rely on it.
 - **Bundled catalog sizes:** `span.size.heavy` marks pages of several MB; `CatalogPage.approxBytes`
   gives the number. Warn before downloading those on mobile data.
-- **Tab switching restores a tab's own stack** (`openTab` saves/restores state).
+- **Tab switching restores a tab's own stack** (`openTab` saves/restores state); tapping the tab that
+  is already open returns to its root, and so does `openTabRoot(tab)` from anywhere.
 
 ## 4. Catalog
 
@@ -188,7 +189,8 @@ Who logs study time (so nothing is counted twice):
 - **reader**: `recordPageOpened` on open; periodically `updatePageProgress(url, scroll, seconds)`
   *and* `logSession(PRACTICE if page.isPractice else READING, seconds, url, title)` for the same
   seconds; `recordExamAttempt` when it detects a submitted test (no time is logged by that call).
-- **timer**: `logSession(TIMER, …)` for finished focus periods. **flashcards**: `logSession(FLASHCARD, …)`.
+- **timer**: `logSession(TIMER, …)` for finished focus periods; minutes a page or card session has
+  logged as well are taken out of them, so nothing counts twice. **flashcards**: `logSession(FLASHCARD, …)`.
 
 `StreakCalculator.calculate(studyDays: Set<Long>, today: Long): Streak` is pure; a streak that
 ended yesterday is still current.
@@ -241,6 +243,8 @@ may show `observe(url)` as a badge and call `enqueue` / `remove`. The stub in
 
 ```kotlin
 fun openTab(tab: TopLevelTab)                    // HOME, LIBRARY, PRACTICE, TOOLS, PROGRESS
+fun openTabRoot(tab: TopLevelTab)                // the tab's first screen, whatever was open there
+fun openLink(url: String)                        // a link from outside the app: always loads
 fun openReader(url: String, title: String = "")  // PDF URLs are sent to the PDF viewer
 fun openPdf(url: String, title: String = "")
 fun openPage(page: CatalogPage)                  // = openReader(page.url, page.name)
@@ -312,8 +316,10 @@ Manifest (complete, do not edit): permissions INTERNET, ACCESS_NETWORK_STATE, PO
 RECEIVE_BOOT_COMPLETED, VIBRATE, WAKE_LOCK; `usesCleartextTraffic=false`; `MainActivity`
 (singleTop, handles its own config changes, VIEW/BROWSABLE https filter for the site host → the
 reader); receivers `feature.planner.ReminderReceiver`, `feature.planner.BootReceiver`
-(BOOT_COMPLETED), `feature.timer.TimerAlarmReceiver` (none exported); `FileProvider` with
-authority `${applicationId}.files` sharing `cacheDir/shared/` and `filesDir/exports/`.
+(BOOT_COMPLETED, TIME_SET, TIMEZONE_CHANGED), `feature.timer.TimerAlarmReceiver` (none exported);
+`FileProvider` with authority `${applicationId}.files` sharing `cacheDir/shared/` and
+`filesDir/exports/`. Auto Backup leaves out saved pages (`filesDir/offline`) and the refreshed
+catalog: `res/xml/backup_rules.xml` (up to Android 11) and `res/xml/data_extraction_rules.xml`.
 
 ## 9. Feature stubs (entry points = contract)
 
@@ -322,7 +328,7 @@ read `LocalAppNavigator` / `LocalAppContainer` inside.
 
 | Feature | Entry points |
 |---|---|
-| reader | `ReaderScreen(url: String, title: String)`, `PdfViewerScreen(url: String, title: String)` — title may be blank |
+| reader | `ReaderScreen(url: String, title: String, request: Long = 0L)`, `PdfViewerScreen(url: String, title: String)` — title may be blank |
 | offline | `class OfflineManagerImpl(context, database: AppDatabase, httpClient: OkHttpClient, siteHttp: SiteHttp, settings: SettingsRepository, appScope: CoroutineScope, clock: Clock) : OfflineManager`, `DownloadsScreen()`, `data/DownloadDao` |
 | home | `HomeScreen()` |
 | library | `LibraryScreen()`, `SectionScreen(sectionId: String)`, `SearchScreen(initialQuery: String)`, `BookmarksScreen()`, `HistoryScreen()`, `class CatalogRefresherImpl(context, parser: CatalogParser, repository: CatalogRepository, siteHttp: SiteHttp, settings: SettingsRepository, clock: Clock) : CatalogRefresher` |
@@ -340,7 +346,8 @@ Notes on behaviour:
 - `OnboardingScreen` is shown while `onboardingDone` is false. Save what the student enters, then
   call `onDone()`; the activity sets the flag.
 - `ReminderScheduler.schedule()` is idempotent: it reads the settings and arms or cancels the
-  alarm. It runs at every app start; `BootReceiver` should call it too.
+  alarm. It runs at every app start; `BootReceiver` calls it after a reboot and after a change of
+  the clock or the time zone. A reminder missed by less than two hours is still brought, once a day.
 - About must keep the site author credit: "ফয়সাল আহমেদ সাবিত (Faisal Ahmed Sabit)". Everything
   on the site is free and needs no login.
 - Site pages keep their own answers/progress in WebView `localStorage` (model tests use keys

@@ -1,7 +1,7 @@
 package com.alquranicruqyahhealing.poralekha.feature.reader
 
-import com.alquranicruqyahhealing.poralekha.BuildConfig
 import com.alquranicruqyahhealing.poralekha.core.catalog.SiteUrls
+import com.alquranicruqyahhealing.poralekha.core.net.AppUserAgent
 
 /** Where a URL the reader was asked to open (or a link tapped inside a page) has to go. */
 sealed interface LinkTarget {
@@ -109,10 +109,7 @@ object LinkPolicy {
  * Native downloads of the reader send exactly the same string as its WebViews.
  */
 object ReaderUserAgent {
-    const val SUFFIX = "PoralekhaApp/" + BuildConfig.VERSION_NAME
+    const val SUFFIX = AppUserAgent.SUFFIX
 
-    fun of(defaultAgent: String?): String {
-        val base = defaultAgent.orEmpty().trim()
-        return if (SUFFIX in base) base else "$base $SUFFIX".trim()
-    }
+    fun of(defaultAgent: String?): String = AppUserAgent.of(defaultAgent)
 }

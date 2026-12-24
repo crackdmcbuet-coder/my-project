@@ -13,6 +13,7 @@ import com.alquranicruqyahhealing.poralekha.feature.library.TestSupport
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.advanceUntilIdle
@@ -186,5 +187,26 @@ class HomeViewModelTest {
 
         assertEquals(0, e.refresher.calls)
         assertEquals(e.clock.now() - 3_600_000L, vm.state.first { it.lastRefreshAt != 0L }.lastRefreshAt)
+    }
+
+    @Test
+    fun `an open home screen follows the clock past midnight`() = runTest {
+        val e = env()
+        e.online = false
+        e.db.plannerDao().upsertAll(
+            listOf(
+                PlannerTaskEntity(id = 1, title = "আজ", date = "2026-12-24", createdAt = 1),
+                PlannerTaskEntity(id = 2, title = "কাল", date = "2026-12-25", createdAt = 2),
+            ),
+        )
+        val vm = e.viewModel()
+        val watcher = backgroundScope.launch { vm.state.collect { } }
+        vm.state.first { !it.loading && it.tasks.singleOrNull()?.title == "আজ" }
+
+        e.clock.advanceSeconds(15 * 3600L)
+        testScheduler.advanceTimeBy(61_000)
+        val state = vm.state.first { it.tasks.singleOrNull()?.title == "কাল" && it.hour == 1 }
+        assertEquals(Days.of(2026, 12, 25), state.today)
+        watcher.cancel()
     }
 }

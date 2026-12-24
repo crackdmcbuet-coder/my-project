@@ -1,7 +1,14 @@
 package com.alquranicruqyahhealing.poralekha.feature.settings
 
+import android.content.ContentProvider
+import android.content.ContentValues
 import android.content.Context
+import android.database.Cursor
+import android.database.MatrixCursor
 import android.net.Uri
+import android.os.Bundle
+import android.os.ParcelFileDescriptor
+import android.provider.OpenableColumns
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.test.core.app.ApplicationProvider
 import com.alquranicruqyahhealing.poralekha.core.data.SettingsRepository
@@ -16,6 +23,7 @@ import com.alquranicruqyahhealing.poralekha.feature.settings.backup.RestoreMode
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 import java.io.File
+import java.io.FileNotFoundException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -35,6 +43,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import org.junit.runner.RunWith
+import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 
@@ -109,6 +118,46 @@ class BackupViewModelTest {
         assertEquals(BackupSamples.full.counts.rows, written.backup.counts.rows)
         assertEquals(clock.now(), vm.uiState.first { it.lastBackupAt != null }.lastBackupAt)
         vm.idle()
+    }
+
+    /** A document that reports [size] and refuses to be written. */
+    class UnwritableDocument : ContentProvider() {
+        var size: Long? = null
+        override fun onCreate() = true
+        override fun query(uri: Uri, projection: Array<out String>?, selection: String?, args: Array<out String>?, order: String?): Cursor =
+            MatrixCursor(arrayOf(OpenableColumns.SIZE)).apply { addRow(arrayOf<Any?>(size)) }
+        override fun openFile(uri: Uri, mode: String): ParcelFileDescriptor = throw FileNotFoundException("disk full")
+        override fun call(method: String, arg: String?, extras: Bundle?): Bundle? {
+            calls += method
+            return null
+        }
+        override fun getType(uri: Uri): String? = null
+        override fun insert(uri: Uri, values: ContentValues?): Uri? = null
+        override fun delete(uri: Uri, selection: String?, args: Array<out String>?) = 0
+        override fun update(uri: Uri, values: ContentValues?, selection: String?, args: Array<out String>?) = 0
+        val calls = java.util.concurrent.CopyOnWriteArrayList<String>()
+    }
+
+    @Test
+    fun `a failed save removes only a document that was new`() = scope.runTest {
+        val provider = Robolectric.buildContentProvider(UnwritableDocument::class.java).create("failing.documents").get()
+        val vm = viewModel()
+        vm.idle()
+        val uri = Uri.parse("content://failing.documents/document/1")
+
+        for ((index, size) in listOf(5_000L, null).withIndex()) {
+            provider.size = size
+            vm.exportTo(uri)
+            assertEquals("ব্যাকআপ সেভ করা যায়নি। আবার চেষ্টা করো।", messages(index + 1).last())
+            vm.idle()
+            assertTrue("an earlier backup is never deleted", provider.calls.isEmpty())
+        }
+        provider.size = 0L
+        vm.exportTo(uri)
+        messages(3)
+        vm.idle()
+        assertEquals(1, provider.calls.size)
+        assertNull(vm.uiState.value.lastBackupAt)
     }
 
     @Test

@@ -14,7 +14,7 @@ class TimerMachineTest {
     private val day = "2026-12-24"
 
     private fun reduce(snapshot: TimerSnapshot, action: TimerAction, now: Long, today: String = day) =
-        TimerMachine.reduce(snapshot, action, config, now, today)
+        TimerMachine.reduce(snapshot, action, config, now) { today }
 
     @Test
     fun `an idle timer shows the configured length and follows a changed setting`() {
@@ -277,5 +277,31 @@ class TimerMachineTest {
 
         val breakDone = reduce(reduce(done.snapshot, TimerAction.Start, t0).snapshot, TimerAction.Tick, t0 + 5 * minute)
         assertEquals("বিরতি শেষ", TimerMessages.title(breakDone.finished.single()))
+    }
+
+    @Test
+    fun `a paused focus is logged as the stretches it really ran`() {
+        var snapshot = TimerSnapshot()
+        snapshot = reduce(snapshot, TimerAction.Start, t0).snapshot
+        snapshot = reduce(snapshot, TimerAction.Pause, t0 + 10 * minute + 500).snapshot
+        snapshot = reduce(snapshot, TimerAction.Start, t0 + 60 * minute).snapshot
+        val end = snapshot.state.endAt
+        snapshot = reduce(snapshot, TimerAction.Tick, end + 3_000).snapshot
+
+        assertEquals(listOf(t0, t0 + 60 * minute), snapshot.pending.map { it.startedAt })
+        assertEquals(listOf(t0 + 10 * minute + 500, end), snapshot.pending.map { it.endedAt })
+        assertEquals("nothing lost to rounding", 25 * 60, snapshot.pending.sumOf { it.seconds })
+        assertEquals(1, snapshot.stats.focuses)
+        assertEquals(TimerState(phase = TimerPhase.SHORT_BREAK, focusesInCycle = 1), snapshot.state)
+    }
+
+    @Test
+    fun `a focus found after midnight does not count for the new day`() {
+        val dayOf = { millis: Long -> if (millis < t0 + 30 * minute) "2026-12-24" else "2026-12-25" }
+        val running = TimerMachine.reduce(TimerSnapshot(), TimerAction.Start, config, t0, dayOf).snapshot
+        val found = TimerMachine.reduce(running, TimerAction.Tick, config, t0 + 40 * minute, dayOf).snapshot
+        assertEquals(1, found.pending.size)
+        assertEquals("2026-12-25", found.stats.dayKey)
+        assertEquals(0, found.stats.focuses)
     }
 }

@@ -85,7 +85,7 @@ fun HistoryScreen() {
                     message = "যে পেজ খুলবে, সেটা এখানে জমা থাকবে — পরে এক চাপে ফিরে যেতে পারবে।",
                     icon = Icons.Outlined.History,
                     actionLabel = "পড়া শুরু করো",
-                    onAction = { navigator.openTab(TopLevelTab.LIBRARY) },
+                    onAction = { navigator.openTabRoot(TopLevelTab.LIBRARY) },
                 )
                 else -> LazyColumn(modifier = Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 24.dp)) {
                     state.groups.forEach { (day, pages) ->

@@ -294,4 +294,29 @@ class ReaderViewModelTest {
         vm.toggleBookmark()
         waitFor("bookmark removed") { !container.studyRepository.isBookmarked(testPage).first() }
     }
+
+    @Test
+    fun `only a new request loads the page again, and not when it is on screen already`() {
+        vm.open(hub, "", request = 1)
+        val sub = SiteUrls.resolve("class8-admission/bangla-01.html")
+        showPage(sub)
+        site().webView.loadUrl(sub)
+        vm.open(hub, "", request = 1) // rotation, or coming back to the screen
+        assertEquals(sub, loaded(site()))
+        vm.open(sub, "", request = 2)
+        assertEquals(sub, loaded(site()))
+        vm.open(hub, "", request = 3) // the same link tapped again elsewhere
+        assertEquals(hub, loaded(site()))
+    }
+
+    @Test
+    fun `the screen stays on until the last one that asked is gone`() {
+        val view = android.view.View(container.appContext)
+        ScreenOnRequests.acquire(view)
+        ScreenOnRequests.acquire(view) // the next page, before the previous one is disposed
+        ScreenOnRequests.release(view)
+        assertTrue(view.keepScreenOn)
+        ScreenOnRequests.release(view)
+        assertFalse(view.keepScreenOn)
+    }
 }

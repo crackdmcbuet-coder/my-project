@@ -19,11 +19,13 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.channelFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
@@ -128,7 +130,7 @@ class PlannerViewModel(
         }
     }
 
-    val ui: StateFlow<PlannerUiState> = combine(dayFlow, settings.settings, catalog.catalog) { day, s, cat ->
+    private val content: Flow<PlannerUiState> = combine(dayFlow, settings.settings, catalog.catalog) { day, s, cat ->
         PlannerUiState(
             loading = false,
             today = day.today,
@@ -144,6 +146,17 @@ class PlannerViewModel(
             reminderHour = s.reminderHour,
             reminderMinute = s.reminderMinute,
         )
+    }
+
+    /** While somebody looks at the planner it also follows the date past midnight. */
+    val ui: StateFlow<PlannerUiState> = channelFlow {
+        launch {
+            while (true) {
+                refreshToday()
+                delay(DATE_CHECK_MILLIS)
+            }
+        }
+        content.collect { send(it) }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), PlannerUiState(today = clock.today(), selectedDay = clock.today()))
 
     private val _messages = Channel<PlannerMessage>(Channel.BUFFERED)
@@ -172,20 +185,31 @@ class PlannerViewModel(
 
     // ---- tasks ------------------------------------------------------------------------------
 
-    fun addTask(title: String, day: Long = selectedDay.value) = edit {
-        val text = title.trim()
-        if (text.isEmpty()) return@edit
-        val key = Days.toKey(day)
-        dao.insert(PlannerTaskEntity(title = text, date = key, createdAt = PlannerLogic.appendPosition(dao.forDate(key), clock.now())))
+    /** The key of [day], or of the day on screen, which first moves on if midnight has passed. */
+    private fun targetDay(day: Long?): String {
+        refreshToday()
+        return Days.toKey(day ?: selectedDay.value)
+    }
+
+    /** [day] null means the selected day. */
+    fun addTask(title: String, day: Long? = null): Job {
+        val key = targetDay(day)
+        return edit {
+            val text = title.trim()
+            if (text.isEmpty()) return@edit
+            dao.insert(PlannerTaskEntity(title = text, date = key, createdAt = PlannerLogic.appendPosition(dao.forDate(key), clock.now())))
+        }
     }
 
     /** Adds one task per page; a task that has a page opens it in the reader. */
-    fun addPages(pages: List<CatalogPage>, day: Long = selectedDay.value) = edit {
-        if (pages.isEmpty()) return@edit
-        val key = Days.toKey(day)
-        val base = PlannerLogic.appendPosition(dao.forDate(key), clock.now())
-        dao.insertAll(pages.mapIndexed { index, page -> pageTask(page, key, base + index) })
-        _messages.trySend(PlannerMessage("${Bn.count(pages.size, "পেজ")} প্ল্যানে যোগ হয়েছে"))
+    fun addPages(pages: List<CatalogPage>, day: Long? = null): Job {
+        val key = targetDay(day)
+        return edit {
+            if (pages.isEmpty()) return@edit
+            val base = PlannerLogic.appendPosition(dao.forDate(key), clock.now())
+            dao.insertAll(pages.mapIndexed { index, page -> pageTask(page, key, base + index) })
+            _messages.trySend(PlannerMessage("${Bn.count(pages.size, "পেজ")} প্ল্যানে যোগ হয়েছে"))
+        }
     }
 
     /**
@@ -260,7 +284,8 @@ class PlannerViewModel(
 
     // ---- auto plan --------------------------------------------------------------------------
 
-    private val autoPlanChoice = MutableStateFlow(AutoPlanUiState())
+    // A usable form from the start: after process death the pane is restored without openAutoPlan().
+    private val autoPlanChoice = MutableStateFlow(freshAutoPlan(exam = null))
     private var previewJob: Job? = null
 
     val autoPlan: StateFlow<AutoPlanUiState> = combine(autoPlanChoice, catalog.loaded, catalog.catalog) { choice, loaded, cat ->
@@ -269,12 +294,21 @@ class PlannerViewModel(
 
     /** Resets the auto-plan form: nothing chosen, ending on the exam day when there is one ahead. */
     fun openAutoPlan() {
+        autoPlanChoice.value = freshAutoPlan(ui.value.examDate)
+    }
+
+    private fun freshAutoPlan(exam: Long?): AutoPlanUiState {
         val todayDay = clock.today()
-        val exam = ui.value.examDate
-        autoPlanChoice.value = AutoPlanUiState(
+        return AutoPlanUiState(
             today = todayDay,
             endDay = if (exam != null && exam > todayDay) exam - 1 else todayDay + DEFAULT_PLAN_DAYS - 1,
         )
+    }
+
+    /** A plan never starts in the past, however long the form has been open. */
+    private fun startAutoPlanToday() {
+        val now = clock.today()
+        autoPlanChoice.update { if (it.today == now) it else it.copy(today = now, endDay = maxOf(it.endDay, now), preview = null) }
     }
 
     fun setAutoPlanSection(sectionId: String) {
@@ -283,11 +317,13 @@ class PlannerViewModel(
     }
 
     fun setAutoPlanEnd(day: Long) {
+        startAutoPlanToday()
         autoPlanChoice.update { it.copy(endDay = maxOf(day, it.today), preview = null) }
         rebuildPreview()
     }
 
     private fun rebuildPreview() {
+        startAutoPlanToday()
         previewJob?.cancel()
         previewJob = viewModelScope.launch {
             val choice = autoPlanChoice.value
@@ -323,6 +359,11 @@ class PlannerViewModel(
     /** Writes the previewed plan as tasks; [onSaved] runs on success. */
     fun saveAutoPlan(onSaved: () -> Unit): Job? {
         val preview = autoPlanChoice.value.preview ?: return null
+        if (preview.startDay != clock.today()) {
+            rebuildPreview()
+            _messages.trySend(PlannerMessage("নতুন দিন শুরু হয়েছে, তাই প্ল্যানটা আজ থেকে সাজানো হলো। দেখে নিয়ে সেভ করো।"))
+            return null
+        }
         if (preview.pageCount == 0 || autoPlanChoice.value.saving) return null
         autoPlanChoice.update { it.copy(saving = true) }
         return viewModelScope.launch {
@@ -384,6 +425,7 @@ class PlannerViewModel(
     companion object {
         const val PICKER_LIMIT = 80
         const val DEFAULT_PLAN_DAYS = 7L
+        private const val DATE_CHECK_MILLIS = 60_000L
 
         /** The Sunday on or before [day]. */
         fun weekStart(day: Long): Long = day - Days.dayOfWeek(day)

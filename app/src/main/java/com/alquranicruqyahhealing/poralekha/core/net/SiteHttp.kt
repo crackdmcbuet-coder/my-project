@@ -3,6 +3,7 @@ package com.alquranicruqyahhealing.poralekha.core.net
 import android.content.Context
 import android.webkit.CookieManager
 import android.webkit.WebSettings
+import com.alquranicruqyahhealing.poralekha.BuildConfig
 import java.io.IOException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -25,10 +26,24 @@ interface SiteIdentity {
     fun cookies(url: String): String?
 }
 
-/** The real identity: the embedded WebView's user agent and its cookie jar. */
+/**
+ * The one user agent of the app: the WebView's own plus a product token. Vercel ties a clearance
+ * cookie to the agent that earned it, so the reader's WebView and every native request must send
+ * exactly the same string.
+ */
+object AppUserAgent {
+    const val SUFFIX = "PoralekhaApp/" + BuildConfig.VERSION_NAME
+
+    fun of(defaultAgent: String?): String {
+        val base = defaultAgent.orEmpty().trim()
+        return if (SUFFIX in base) base else "$base $SUFFIX".trim()
+    }
+}
+
+/** The real identity: the user agent the reader's WebView sends, and its cookie jar. */
 class WebViewIdentity(context: Context) : SiteIdentity {
     private val appContext = context.applicationContext
-    private val agent: String? by lazy { runCatching { WebSettings.getDefaultUserAgent(appContext) }.getOrNull() }
+    private val agent: String? by lazy { runCatching { AppUserAgent.of(WebSettings.getDefaultUserAgent(appContext)) }.getOrNull() }
 
     override fun userAgent(): String? = agent
 

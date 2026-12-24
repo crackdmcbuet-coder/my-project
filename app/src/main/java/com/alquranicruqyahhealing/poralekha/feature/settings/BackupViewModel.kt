@@ -19,6 +19,7 @@ import com.alquranicruqyahhealing.poralekha.feature.settings.backup.BackupReadRe
 import com.alquranicruqyahhealing.poralekha.feature.settings.backup.BackupSettings
 import com.alquranicruqyahhealing.poralekha.feature.settings.backup.RestoreMode
 import com.alquranicruqyahhealing.poralekha.feature.settings.backup.RestoreReport
+import java.io.ByteArrayOutputStream
 import java.io.File
 import java.io.IOException
 import java.io.OutputStream
@@ -94,16 +95,23 @@ class BackupViewModel(
 
     /** Writes a backup into the document the student created with the system file picker. */
     fun exportTo(uri: Uri) = work(BackupBusy.EXPORTING, failure = "ব্যাকআপ সেভ করা যায়নি। আবার চেষ্টা করো।") {
+        // Complete before the document is touched: opening it empties a file the student may have
+        // chosen to overwrite, possibly the only earlier backup.
+        val bytes = ByteArrayOutputStream()
+        val backup = manager.write(bytes)
+        val isNew = withContext(Dispatchers.IO) { sizeOf(uri) == 0L }
         try {
-            val backup = withContext(Dispatchers.IO) {
-                (openForWriting(uri) ?: throw IOException("no output stream")).use { manager.export(it) }
+            withContext(Dispatchers.IO) {
+                (openForWriting(uri) ?: throw IOException("no output stream")).use { bytes.writeTo(it) }
             }
+            manager.remember(backup)
             eventChannel.send(BackupEvent.Message("ব্যাকআপ সেভ হয়েছে (${Bn.count(backup.counts.rows, "তথ্য")})"))
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
-            // Do not leave an empty or half-written file behind.
-            withContext(Dispatchers.IO) { runCatching { DocumentsContract.deleteDocument(resolver, uri) } }
+            // Do not leave an empty or half-written file behind, but never delete one that was
+            // there before.
+            if (isNew) withContext(Dispatchers.IO) { runCatching { DocumentsContract.deleteDocument(resolver, uri) } }
             throw e
         }
     }
@@ -203,6 +211,14 @@ class BackupViewModel(
         } catch (e: Exception) {
             resolver.openOutputStream(uri, "w")
         }
+
+    /** Bytes in the document now; null when its provider does not say. */
+    private fun sizeOf(uri: Uri): Long? =
+        runCatching {
+            resolver.query(uri, arrayOf(OpenableColumns.SIZE), null, null, null)?.use { cursor ->
+                if (cursor.moveToFirst() && !cursor.isNull(0)) cursor.getLong(0) else null
+            }
+        }.getOrNull()
 
     private fun displayName(uri: Uri): String =
         runCatching {

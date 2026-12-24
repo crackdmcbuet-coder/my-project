@@ -8,7 +8,7 @@ import com.alquranicruqyahhealing.poralekha.core.data.StudyRepository
 import com.alquranicruqyahhealing.poralekha.core.data.db.StudySource
 import com.alquranicruqyahhealing.poralekha.core.di.AppContainer
 import com.alquranicruqyahhealing.poralekha.core.util.Clock
-import com.alquranicruqyahhealing.poralekha.core.util.todayKey
+import com.alquranicruqyahhealing.poralekha.core.util.Days
 import java.util.WeakHashMap
 import kotlin.coroutines.cancellation.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -68,12 +68,12 @@ class TimerController(
         val now = clock.now()
         var finished = emptyList<FinishedPhase>()
         var snapshot = store.update { old ->
-            TimerMachine.reduce(old, action, config, now, clock.todayKey()).also { finished = it.finished }.snapshot
+            TimerMachine.reduce(old, action, config, now) { Days.toKey(Days.epochDay(it, clock.zone())) }.also { finished = it.finished }.snapshot
         }
         snapshot = flushPending(snapshot)
         syncWakeUps(snapshot.state)
         for (f in finished) {
-            if (f.completed && now - f.endedAt <= TimerMachine.STALE_MILLIS) {
+            if (f.completed && now - f.endedAt <= FEEDBACK_MILLIS) {
                 runCatching { feedback.onFinished(f, snapshot.state, config, now) }
             }
         }
@@ -122,6 +122,12 @@ class TimerController(
     }
 
     companion object {
+        /**
+         * How late "the period is over" is still news. Covers an inexact alarm in Doze, but not a
+         * phone that was off: hours later the message would only be confusing.
+         */
+        const val FEEDBACK_MILLIS = 30 * 60_000L
+
         private val instances = WeakHashMap<AppContainer, TimerController>()
 
         fun from(container: AppContainer): TimerController = synchronized(instances) {
@@ -144,21 +150,32 @@ class TimerController(
 class AndroidTimerAlarms(context: Context) : TimerAlarms {
     private val context = context.applicationContext
 
-    private fun operation(): PendingIntent = PendingIntent.getBroadcast(
+    private fun operation(requestCode: Int): PendingIntent = PendingIntent.getBroadcast(
         context,
-        REQUEST_CODE,
+        requestCode,
         Intent(context, TimerAlarmReceiver::class.java).setAction(ACTION_FINISHED),
         PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
     )
 
     override fun schedule(endAt: Long) {
-        WakeAlarm.set(context, endAt, operation())
+        // An inexact alarm may be deferred by most of the period it waits for. A second one with
+        // the shortest window the system grants is on time unless the phone is in Doze. Whichever
+        // comes first closes the period, which cancels both.
+        if (WakeAlarm.set(context, endAt, operation(REQUEST_CODE)) == WakeAlarm.Mode.EXACT) {
+            WakeAlarm.cancel(context, operation(REQUEST_CODE_WINDOW))
+        } else {
+            WakeAlarm.setWindow(context, endAt, operation(REQUEST_CODE_WINDOW))
+        }
     }
 
-    override fun cancel() = WakeAlarm.cancel(context, operation())
+    override fun cancel() {
+        WakeAlarm.cancel(context, operation(REQUEST_CODE))
+        WakeAlarm.cancel(context, operation(REQUEST_CODE_WINDOW))
+    }
 
     companion object {
         const val ACTION_FINISHED = "com.alquranicruqyahhealing.poralekha.timer.FINISHED"
         private const val REQUEST_CODE = 2001
+        private const val REQUEST_CODE_WINDOW = 2002
     }
 }

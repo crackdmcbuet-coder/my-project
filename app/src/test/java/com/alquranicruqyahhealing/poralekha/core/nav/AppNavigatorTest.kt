@@ -114,4 +114,23 @@ class AppNavigatorTest {
         assertFalse(wentBack)
         compose.onNodeWithText("home").assertIsDisplayed()
     }
+
+    @Test
+    fun `tabs keep their screens but tapping the open tab or asking for its root returns to it`() {
+        start()
+        go { openTab(TopLevelTab.LIBRARY) }
+        go { openSection("bio") }
+        go { openTab(TopLevelTab.HOME) }
+        compose.onNodeWithText("home").assertIsDisplayed()
+        go { openTab(TopLevelTab.LIBRARY) }
+        compose.onNodeWithText("section|bio").assertIsDisplayed()
+
+        go { openTab(TopLevelTab.LIBRARY) } // again, while it is open
+        compose.onNodeWithText("library").assertIsDisplayed()
+
+        go { openSection("bio") }
+        go { openTab(TopLevelTab.HOME) }
+        go { openTabRoot(TopLevelTab.LIBRARY) } // a button that promises the library itself
+        compose.onNodeWithText("library").assertIsDisplayed()
+    }
 }

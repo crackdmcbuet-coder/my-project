@@ -221,4 +221,39 @@ class StudyRepositoryTest {
         assertEquals(1, dao.observeForUrl(url).first().size)
         assertEquals(0L, repo.totalSeconds().first())
     }
+
+    private suspend fun rows(source: StudySource) =
+        db.studySessionDao().getAll().filter { it.source == source }.sortedBy { it.startedAt }
+
+    @Test
+    fun `focus time keeps only what no page or card has counted`() = runTest {
+        val t0 = clock.now()
+        repo.logSession(StudySource.READING, 300, url, startedAt = t0 + 60_000)
+        repo.logSession(StudySource.PRACTICE, 120, url, startedAt = t0 + 300_000) // overlaps the reading by a minute
+        repo.logSession(StudySource.TIMER, 1500, title = "ফোকাস", startedAt = t0)
+
+        assertEquals(listOf(t0 to 60, t0 + 420_000 to 1080), rows(StudySource.TIMER).map { it.startedAt to it.seconds })
+        assertEquals(listOf(300), rows(StudySource.READING).map { it.seconds })
+    }
+
+    @Test
+    fun `a page session logged after the focus takes its time out of it`() = runTest {
+        val t0 = clock.now()
+        repo.logSession(StudySource.TIMER, 1500, title = "ফোকাস", startedAt = t0)
+        repo.logSession(StudySource.READING, 600, url, startedAt = t0 + 300_000)
+        assertEquals(listOf(t0 to 300, t0 + 900_000 to 600), rows(StudySource.TIMER).map { it.startedAt to it.seconds })
+        assertEquals(1500L, db.studySessionDao().getAll().sumOf { it.seconds.toLong() })
+
+        repo.logSession(StudySource.FLASHCARD, 1500, startedAt = t0)
+        assertTrue(rows(StudySource.TIMER).isEmpty())
+    }
+
+    @Test
+    fun `study time belongs to the day it ended on, whenever it is written`() = runTest {
+        repo.logSession(StudySource.TIMER, 1500, startedAt = clock.now() - 24 * 3_600_000L)
+        repo.logSession(StudySource.READING, 60, url)
+        assertEquals(listOf("2026-12-23"), rows(StudySource.TIMER).map { it.date })
+        assertEquals(listOf("2026-12-24"), rows(StudySource.READING).map { it.date })
+        assertEquals(60L, repo.todaySeconds().first())
+    }
 }

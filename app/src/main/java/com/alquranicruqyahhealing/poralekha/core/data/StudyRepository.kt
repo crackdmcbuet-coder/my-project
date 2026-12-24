@@ -50,8 +50,14 @@ interface StudyRepository {
     suspend fun clearHistory()
 
     /**
-     * Adds study time for today (it feeds today's total, the charts and the streak). Ignored when
-     * [seconds] <= 0. [startedAt] defaults to now minus [seconds].
+     * Adds study time (it feeds the day's total, the charts and the streak). Ignored when
+     * [seconds] <= 0. [startedAt] defaults to now minus [seconds]; the time counts for the local
+     * day on which the period ended, whenever it is written.
+     *
+     * The same minutes never count twice: while the focus timer runs, the student usually reads or
+     * practises in the app, which logs that time as well. Such time stays with the page or cards
+     * and only the rest of the focus period is kept as [StudySource.TIMER], whichever of the two is
+     * logged first.
      */
     suspend fun logSession(
         source: StudySource,
@@ -176,17 +182,48 @@ class StudyRepositoryImpl(
 
     override suspend fun logSession(source: StudySource, seconds: Int, url: String?, title: String?, startedAt: Long?) {
         if (seconds <= 0) return
-        val now = clock.now()
-        sessionDao.insert(
-            StudySessionEntity(
-                date = clock.todayKey(),
-                startedAt = startedAt ?: (now - seconds * 1000L),
-                seconds = seconds,
-                source = source,
-                url = url?.let(SiteUrls::normalise),
-                title = title,
-            ),
+        val session = StudySessionEntity(
+            date = "",
+            startedAt = startedAt ?: (clock.now() - seconds * 1000L),
+            seconds = seconds,
+            source = source,
+            url = url?.let(SiteUrls::normalise),
+            title = title,
         )
+        db.withTransaction {
+            val overlapping = sessionDao.overlapping(session.startedAt, session.endedAt)
+            if (source == StudySource.TIMER) {
+                val counted = overlapping.filter { it.source != StudySource.TIMER }
+                remainder(session, counted).forEach { sessionDao.insert(it.dated()) }
+            } else {
+                for (focus in overlapping.filter { it.source == StudySource.TIMER }) {
+                    sessionDao.delete(focus.id)
+                    remainder(focus, listOf(session)).forEach { sessionDao.insert(it.dated()) }
+                }
+                sessionDao.insert(session.dated())
+            }
+        }
+    }
+
+    private val StudySessionEntity.endedAt: Long get() = startedAt + seconds * 1000L
+
+    private fun StudySessionEntity.dated() = copy(date = Days.toKey(Days.epochDay(endedAt, clock.zone())))
+
+    /** What is left of [session] outside [counted], as new rows; slivers of a few seconds are dropped. */
+    private fun remainder(session: StudySessionEntity, counted: List<StudySessionEntity>): List<StudySessionEntity> {
+        if (counted.isEmpty()) return listOf(session)
+        val rest = ArrayList<StudySessionEntity>()
+        fun keep(from: Long, to: Long) {
+            val seconds = ((to - from) / 1000L).toInt()
+            if (seconds >= MIN_REMAINDER_SECONDS) rest += session.copy(id = 0L, startedAt = from, seconds = seconds)
+        }
+        var from = session.startedAt
+        for (other in counted.sortedBy { it.startedAt }) {
+            keep(from, minOf(other.startedAt, session.endedAt))
+            from = maxOf(from, other.endedAt)
+        }
+        keep(from, session.endedAt)
+        return rest
     }
 
     override fun todaySeconds(): Flow<Long> = sessionDao.observeSecondsOn(clock.todayKey())
@@ -232,6 +269,10 @@ class StudyRepositoryImpl(
                 note = note,
             ),
         )
+    }
+
+    private companion object {
+        const val MIN_REMAINDER_SECONDS = 5
     }
 
     private fun newState(key: String, title: String, sectionTitle: String, kind: String): PageStateEntity {

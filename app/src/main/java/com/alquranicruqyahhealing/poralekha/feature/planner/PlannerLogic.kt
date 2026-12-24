@@ -22,6 +22,14 @@ object ReminderTime {
         if (calendar.timeInMillis <= now) calendar.add(Calendar.DAY_OF_MONTH, 1)
         return calendar.timeInMillis
     }
+
+    /** The latest moment at or before [now] at which the clock showed that time: today or yesterday. */
+    fun lastTrigger(now: Long, zone: TimeZone, hour: Int, minute: Int): Long {
+        val calendar = GregorianCalendar(zone)
+        calendar.timeInMillis = nextTrigger(now, zone, hour, minute)
+        calendar.add(Calendar.DAY_OF_MONTH, -1)
+        return calendar.timeInMillis
+    }
 }
 
 /** The words of the daily reminder. */

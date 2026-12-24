@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Bitmap
 import android.webkit.CookieManager
+import android.webkit.RenderProcessGoneDetail
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceError
 import android.webkit.WebResourceRequest
@@ -62,6 +63,12 @@ class CheckpointPass(context: Context) {
                             }
                         }
                         view.webViewClient = object : WebViewClient() {
+                            /** Unhandled, the death of the renderer would take the whole app down. */
+                            override fun onRenderProcessGone(view: WebView, detail: RenderProcessGoneDetail): Boolean {
+                                finish(false)
+                                return true
+                            }
+
                             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean =
                                 request.isForMainFrame && !SiteUrls.isSiteUrl(request.url.toString())
 

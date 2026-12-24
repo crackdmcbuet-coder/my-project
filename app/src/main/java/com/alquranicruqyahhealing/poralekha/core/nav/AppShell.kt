@@ -74,7 +74,7 @@ fun AppShell(pendingUrl: String? = null, onPendingUrlHandled: () -> Unit = {}) {
             if (pendingUrl != null) {
                 // The NavHost sets its graph during the first layout pass; wait for it.
                 navController.currentBackStackEntryFlow.first()
-                if (!SiteUrls.isHome(pendingUrl)) navigator.openReader(pendingUrl)
+                if (!SiteUrls.isHome(pendingUrl)) navigator.openLink(pendingUrl)
                 onPendingUrlHandled()
             }
         }

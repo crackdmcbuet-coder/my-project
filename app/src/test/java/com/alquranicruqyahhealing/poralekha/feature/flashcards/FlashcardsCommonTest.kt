@@ -51,7 +51,7 @@ class FlashcardsCommonTest {
         val now = clock.now()
         val fresh = card(1, "ক", "খ")
         assertEquals("নতুন", dueLabel(fresh, now, zone))
-        assertEquals("এখন due", dueLabel(fresh.copy(lastReviewedAt = now - 5, dueAt = now), now, zone))
+        assertEquals("এখন রিভিউ বাকি", dueLabel(fresh.copy(lastReviewedAt = now - 5, dueAt = now), now, zone))
         assertEquals("১০ মিনিট পর", dueLabel(fresh.copy(lastReviewedAt = now, dueAt = now + 600_000L), now, zone))
         assertEquals(
             "আগামীকাল",

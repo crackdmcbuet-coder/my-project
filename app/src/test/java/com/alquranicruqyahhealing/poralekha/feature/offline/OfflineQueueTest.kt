@@ -64,7 +64,8 @@ class OfflineQueueTest {
         rig.settings.setWifiOnlyDownloads(false)
         rig.clock.advanceSeconds(1)
         manager.enqueue(rig.url("/bio/ch2.html"), "কোষ বিভাজন")
-        assertEquals(FakeScheduler.Scheduled(rig.url("/bio/ch2.html"), wifiOnly = false, replace = false), rig.scheduler.scheduled.last())
+        // Not necessarily the last call: the changed rule re-arms the first page in the background.
+        assertTrue(FakeScheduler.Scheduled(rig.url("/bio/ch2.html"), wifiOnly = false, replace = false) in rig.scheduler.scheduled)
         // Newest first.
         assertEquals(listOf("কোষ বিভাজন", "কোষ ও এর গঠন"), manager.observeAll().first().map { it.title })
     }
@@ -317,5 +318,19 @@ class OfflineQueueTest {
         assertNotNull(restarted.intercept(dropped))
         assertEquals(setOf(dropped), rig.dao.getAllResources().map { it.pageUrl }.toSet())
         assertEquals(1, rig.root.listFiles()!!.size)
+    }
+
+    @Test
+    fun `a connection that keeps failing is retried a few times and then reported`() = runBlocking {
+        val manager = rig.manager()
+        val page = rig.url("/bio/ch1.html")
+        rig.serveStatus("/bio/ch1.html", 503)
+        manager.enqueue(page, "কোষ")
+        assertEquals(
+            listOf(RunOutcome.RETRY, RunOutcome.RETRY, RunOutcome.FAILED),
+            List(3) { manager.runQueued(page) },
+        )
+        manager.enqueue(page, "কোষ") // asking again starts counting afresh
+        assertEquals(RunOutcome.RETRY, manager.runQueued(page))
     }
 }

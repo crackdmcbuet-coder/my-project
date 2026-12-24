@@ -30,15 +30,18 @@ import com.alquranicruqyahhealing.poralekha.feature.planner.data.PlannerDao
 import java.util.TimeZone
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.emitAll
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -183,11 +186,15 @@ class HomeViewModel(
     /** One-off lines for a snackbar (what a refresh found). */
     val messages: Flow<String> = _messages.receiveAsFlow()
 
-    /**
-     * Rebuilt at every (re)subscription, i.e. whenever the screen comes back: "today", the due
-     * cards and the greeting then follow the clock instead of staying at the app's start time.
-     */
-    val state: StateFlow<HomeUiState> = flow { emitAll(observe()) }
+    /** The time, sampled once a minute while the screen is visible: due cards, greeting and "today" move with it. */
+    private val minuteTicks: Flow<Long> = flow {
+        while (true) {
+            emit(clock.now())
+            delay(TICK_MILLIS)
+        }
+    }
+
+    val state: StateFlow<HomeUiState> = observe()
         .flowOn(computation)
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), HomeUiState())
 
@@ -209,18 +216,19 @@ class HomeViewModel(
         viewModelScope.launch { updater.dismissNewPages() }
     }
 
+    @OptIn(ExperimentalCoroutinesApi::class)
     private fun observe(): Flow<HomeUiState> {
-        val now = clock.now()
-        val zone = clock.zone()
+        // Queries about "today" are started again when the date changes.
+        val today = minuteTicks.map { clock.todayKey() }.distinctUntilChanged()
         val studyPart = combine(
-            study.todaySeconds(),
-            study.streak(),
+            today.flatMapLatest { study.todaySeconds() },
+            today.flatMapLatest { study.streak() },
             study.recentPages(HomeLogic.RECENT_LIMIT),
             study.bookmarks(),
         ) { seconds, streak, recent, bookmarks -> StudyPart(seconds, streak, recent, bookmarks) }
         val toolsPart = combine(
-            flashcardDao.observeDueCount(now),
-            plannerDao.observeForDate(clock.todayKey()),
+            minuteTicks.flatMapLatest { flashcardDao.observeDueCount(it) },
+            today.flatMapLatest { plannerDao.observeForDate(it) },
         ) { due, tasks -> ToolsPart(due, tasks) }
         val catalogPart = combine(
             catalogRepository.catalog,
@@ -228,9 +236,14 @@ class HomeViewModel(
             observePageMarks(study, offline),
             updater.newPages(),
         ) { catalog, loaded, marks, newPages -> CatalogPart(catalog, loaded, marks, newPages) }
-        return combine(settings.settings, studyPart, toolsPart, catalogPart, updater.refreshing) { s, st, tools, cat, refreshing ->
-            HomeLogic.build(s, cat.catalog, cat.loaded, cat.marks, st, tools, cat.newPages, refreshing, now, zone)
+        val personal = combine(studyPart, toolsPart, ::Pair)
+        return combine(settings.settings, personal, catalogPart, updater.refreshing, minuteTicks) { s, (st, tools), cat, refreshing, now ->
+            HomeLogic.build(s, cat.catalog, cat.loaded, cat.marks, st, tools, cat.newPages, refreshing, now, clock.zone())
         }
+    }
+
+    private companion object {
+        const val TICK_MILLIS = 60_000L
     }
 
     private class CatalogPart(

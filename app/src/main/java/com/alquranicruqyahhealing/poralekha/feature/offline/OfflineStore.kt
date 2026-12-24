@@ -33,6 +33,8 @@ internal data class PageManifest(
     val etag: String? = null,
     val lastModified: String? = null,
     val resources: List<String> = emptyList(),
+    /** The HTML was replaced by a newer version whose new files may not all be stored yet. */
+    val incomplete: Boolean = false,
 )
 
 /**
@@ -52,6 +54,9 @@ internal class OfflineStore(val root: File, private val dao: DownloadDao) {
     private val index = ConcurrentHashMap<String, StoredEntry>()
     private val validators = ConcurrentHashMap<String, Validators>()
 
+    /** Document keys of refreshed pages that may still miss files; see [PageManifest.incomplete]. */
+    private val incomplete: MutableSet<String> = ConcurrentHashMap.newKeySet()
+
     /** Page key → keys of everything the page needs. Guarded by [mutex]. */
     private val references = HashMap<String, MutableSet<String>>()
     private val mutex = Mutex()
@@ -68,6 +73,13 @@ internal class OfflineStore(val root: File, private val dao: DownloadDao) {
     }
 
     fun validators(documentKey: String): Validators? = validators[documentKey]
+
+    fun isIncomplete(documentKey: String): Boolean = documentKey in incomplete
+
+    /** Everything the page needs is stored. Written to disk by the next [saveManifest]. */
+    fun markComplete(pageKey: String) {
+        OfflineUrls.key(pageKey)?.let { incomplete.remove(it) }
+    }
 
     fun pageDir(pageKey: String): File = File(root, OfflineUrls.dirName(pageKey))
 
@@ -93,6 +105,7 @@ internal class OfflineStore(val root: File, private val dao: DownloadDao) {
             references[page] = manifest.resources.toHashSet()
             val found = Validators(manifest.etag, manifest.lastModified)
             if (!found.isEmpty) OfflineUrls.key(page)?.let { validators[it] = found }
+            if (manifest.incomplete) OfflineUrls.key(page)?.let { incomplete += it }
         }
         index.values.mapTo(HashSet()) { it.owner } - pages.toSet()
     }
@@ -132,7 +145,9 @@ internal class OfflineStore(val root: File, private val dao: DownloadDao) {
 
     /**
      * Swaps the content of the stored file [key] for [temp] (a refreshed page). Returns null and
-     * leaves [temp] alone when [key] is not stored.
+     * leaves [temp] alone when [key] is not stored. The page counts as incomplete, on disk too,
+     * until [markComplete]: the validators are the new ones from here on, so the server will
+     * answer "not modified" although the files of the new version still have to be fetched.
      */
     suspend fun replace(key: String, temp: File, found: Validators): StoredEntry? = mutex.withLock {
         val old = lookup(key) ?: return@withLock null
@@ -141,6 +156,8 @@ internal class OfflineStore(val root: File, private val dao: DownloadDao) {
         old.copy(bytes = old.file.length()).also {
             dao.upsertResources(listOf(it.toRow()))
             index[key] = it
+            incomplete += key
+            writeManifest(old.owner)
         }
     }
 
@@ -150,11 +167,21 @@ internal class OfflineStore(val root: File, private val dao: DownloadDao) {
     }
 
     /** Writes the manifest of [pageKey] from what is currently known about it. */
-    suspend fun saveManifest(pageKey: String) = mutex.withLock {
+    suspend fun saveManifest(pageKey: String) = mutex.withLock { writeManifest(pageKey) }
+
+    /** Call with [mutex] held. */
+    private fun writeManifest(pageKey: String) {
         val dir = pageDir(pageKey)
-        if (!dir.isDirectory) return@withLock
-        val found = OfflineUrls.key(pageKey)?.let { validators[it] }
-        val manifest = PageManifest(pageKey, found?.etag, found?.lastModified, references[pageKey].orEmpty().sorted())
+        if (!dir.isDirectory) return
+        val document = OfflineUrls.key(pageKey)
+        val found = document?.let { validators[it] }
+        val manifest = PageManifest(
+            page = pageKey,
+            etag = found?.etag,
+            lastModified = found?.lastModified,
+            resources = references[pageKey].orEmpty().sorted(),
+            incomplete = document != null && document in incomplete,
+        )
         val temp = File(dir, "$MANIFEST.tmp")
         temp.writeText(json.encodeToString(PageManifest.serializer(), manifest), Charsets.UTF_8)
         move(temp, File(dir, MANIFEST))
@@ -178,7 +205,10 @@ internal class OfflineStore(val root: File, private val dao: DownloadDao) {
      */
     suspend fun release(pageKey: String) = mutex.withLock {
         references.remove(pageKey)
-        OfflineUrls.key(pageKey)?.let { validators.remove(it) }
+        OfflineUrls.key(pageKey)?.let {
+            validators.remove(it)
+            incomplete.remove(it)
+        }
         for (entry in index.values.filter { it.owner == pageKey }) {
             val heir = references.entries.firstOrNull { entry.key in it.value }?.key
             if (heir == null) {
@@ -200,6 +230,7 @@ internal class OfflineStore(val root: File, private val dao: DownloadDao) {
     suspend fun clear() = mutex.withLock {
         index.clear()
         validators.clear()
+        incomplete.clear()
         references.clear()
         dao.deleteAllResources()
         root.deleteRecursively()

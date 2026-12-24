@@ -99,6 +99,7 @@ fun TimerScreen() {
     var showSubjects by rememberSaveable { mutableStateOf(false) }
     var showRationale by rememberSaveable { mutableStateOf(false) }
     var canNotify by remember { mutableStateOf(true) }
+    var exactAlerts by remember { mutableStateOf(true) }
 
     // While the screen is in front the timer speaks for itself: no notification, and whatever
     // ended while the app was away is settled now.
@@ -107,6 +108,7 @@ fun TimerScreen() {
         notifier.screenVisible = true
         notifier.cancelNotification()
         canNotify = TimerNotifier.canNotify(context)
+        exactAlerts = WakeAlarm.isExact(context)
         vm.refresh()
         onPauseOrDispose { notifier.screenVisible = false }
     }
@@ -145,6 +147,7 @@ fun TimerScreen() {
             TimerContent(
                 ui = ui,
                 canNotify = canNotify,
+                exactAlerts = exactAlerts,
                 onStart = onStart,
                 onPause = vm::pause,
                 onSkip = vm::skip,
@@ -200,6 +203,7 @@ fun TimerScreen() {
 private fun TimerContent(
     ui: TimerUiState,
     canNotify: Boolean,
+    exactAlerts: Boolean,
     onStart: () -> Unit,
     onPause: () -> Unit,
     onSkip: () -> Unit,
@@ -347,7 +351,9 @@ private fun TimerContent(
         }
         Spacer(Modifier.height(8.dp))
         Text(
-            text = "টাইমার চালু রেখে অন্য পেজে গিয়ে পড়তে পারো — সময় ঠিকই গোনা হবে।",
+            text = "টাইমার চালু রেখে অন্য পেজে গিয়ে পড়তে পারো — সময় ঠিকই গোনা হবে।" +
+                // Android gives this app no exact alarms, so do not promise a punctual one.
+                if (canNotify && !exactAlerts) " অ্যাপ বন্ধ থাকলে শেষ হওয়ার নোটিফিকেশন কয়েক মিনিট দেরিতে আসতে পারে।" else "",
             style = MaterialTheme.typography.bodySmall,
             color = scheme.onSurfaceVariant,
             textAlign = TextAlign.Center,

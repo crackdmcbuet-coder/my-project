@@ -7,6 +7,7 @@ import android.os.ParcelFileDescriptor
 import java.io.Closeable
 import java.io.File
 import java.io.IOException
+import kotlin.math.sqrt
 
 /**
  * A PDF opened with the platform [PdfRenderer]. The renderer allows one open page at a time and
@@ -23,12 +24,13 @@ class PdfDocument private constructor(
 
     /**
      * Renders page [index] [width] px wide on white paper. Returns null when the document was
-     * closed meanwhile or there is not enough memory even for a smaller bitmap.
+     * closed meanwhile or there is not enough memory even for a smaller bitmap. A very long page
+     * is rendered narrower, see [cappedWidth].
      */
     @Synchronized
     fun render(index: Int, width: Int): Bitmap? {
         if (closed || index !in 0 until pageCount || width <= 0) return null
-        var target = width
+        var target = cappedWidth(width, aspectRatios[index])
         repeat(3) {
             val height = (target * aspectRatios[index]).toInt().coerceAtLeast(1)
             try {
@@ -83,5 +85,14 @@ class PdfDocument private constructor(
         }
 
         private const val A4_RATIO = 1.4142f
+
+        /** Android refuses to draw a bitmap above about 100 MB (it crashes); stay well below. */
+        internal const val MAX_BITMAP_BYTES = 64L * 1024 * 1024
+
+        /** [width], or as much of it as a page of [aspectRatio] (height / width) may have. */
+        internal fun cappedWidth(width: Int, aspectRatio: Float): Int {
+            val widest = sqrt(MAX_BITMAP_BYTES / 4.0 / aspectRatio.coerceAtLeast(0.001f))
+            return minOf(width.toDouble(), widest).toInt().coerceAtLeast(1)
+        }
     }
 }
