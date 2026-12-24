@@ -94,4 +94,37 @@ interface FlashcardDao {
     /** Removes every deck and, by cascade, every card. */
     @Query("DELETE FROM decks")
     suspend fun deleteAll()
+
+    // ---- added by the flashcards feature ----
+
+    /** Number of cards of one deck that are due at [now]. */
+    @Query("SELECT COUNT(*) FROM cards WHERE deckId = :deckId AND dueAt <= :now")
+    fun observeDueCountForDeck(deckId: Long, now: Long): Flow<Int>
+
+    @Query("SELECT COUNT(*) FROM cards WHERE deckId = :deckId AND dueAt <= :now")
+    suspend fun dueCountForDeck(deckId: Long, now: Long): Int
+
+    /** All cards in every deck. */
+    @Query("SELECT COUNT(*) FROM cards")
+    fun observeCardCount(): Flow<Int>
+
+    @Query("SELECT COUNT(*) FROM cards WHERE deckId = :deckId")
+    suspend fun cardCount(deckId: Long): Int
+
+    /** When the next card that is not yet due at [now] becomes due; null when there is none. */
+    @Query("SELECT MIN(dueAt) FROM cards WHERE dueAt > :now")
+    suspend fun nextDueAt(now: Long): Long?
+
+    @Query("SELECT MIN(dueAt) FROM cards WHERE deckId = :deckId AND dueAt > :now")
+    suspend fun nextDueAtForDeck(deckId: Long, now: Long): Long?
+
+    /** The questions already in a deck (bulk import skips repeats). */
+    @Query("SELECT front FROM cards WHERE deckId = :deckId")
+    suspend fun cardFronts(deckId: Long): List<String>
+
+    @Query("SELECT * FROM decks WHERE name = :name COLLATE NOCASE ORDER BY createdAt LIMIT 1")
+    suspend fun findDeckByName(name: String): DeckEntity?
+
+    @Query("DELETE FROM cards WHERE id IN (:ids)")
+    suspend fun deleteCards(ids: List<Long>): Int
 }

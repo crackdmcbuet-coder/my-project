@@ -46,4 +46,18 @@ interface NoteDao {
 
     @Query("DELETE FROM notes")
     suspend fun deleteAll()
+
+    // ---- added by the notes feature ----
+
+    /** How many notes are attached to a page (e.g. for a badge on the reader's note button). */
+    @Query("SELECT COUNT(*) FROM notes WHERE pageUrl = :pageUrl")
+    fun observeCountForPage(pageUrl: String): Flow<Int>
+
+    /** Deletes several notes at once; keep [ids] under SQLite's 999-variable limit. */
+    @Query("DELETE FROM notes WHERE id IN (:ids)")
+    suspend fun deleteMany(ids: List<Long>): Int
+
+    /** Pins or unpins notes without touching their "last edited" time. */
+    @Query("UPDATE notes SET pinned = :pinned WHERE id IN (:ids)")
+    suspend fun setPinned(ids: List<Long>, pinned: Boolean): Int
 }
