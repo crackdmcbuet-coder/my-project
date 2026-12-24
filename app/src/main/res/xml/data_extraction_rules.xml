@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auto Backup from Android 12 on; see backup_rules.xml for the reasons. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="offline/" />
+        <exclude domain="file" path="catalog-refreshed.json" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="offline/" />
+        <exclude domain="file" path="catalog-refreshed.json" />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Auto Backup up to Android 11. Saved pages can be downloaded again and are far larger than the
+  25 MB a backup may have; above that limit nothing at all would be backed up, notes included.
+  Keep in step with data_extraction_rules.xml.
+-->
+<full-backup-content>
+    <exclude domain="file" path="offline/" />
+    <exclude domain="file" path="catalog-refreshed.json" />
+</full-backup-content>
