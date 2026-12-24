@@ -71,7 +71,9 @@ $$\mathrm{2C_{17}H_{35}COONa + MgCl_2 \longrightarrow (C_{17}H_{35}COO)_2Mg\down
 <div style="break-inside:avoid">
 
 ::: example বাড়তি উদাহরণ ১: কত সাবান নষ্ট হলো?
-এক বালতি খর পানিতে $1.11\,\mathrm{g}$ $\mathrm{CaCl_2}$ দ্রবীভূত আছে। ফেনা ওঠার আগে কত গ্রাম সোডিয়াম স্টিয়ারেট নষ্ট হবে? ($\mathrm{Ca}=40$, $\mathrm{Cl}=35.5$, $\mathrm{Na}=23$, $\mathrm{C}=12$, $\mathrm{H}=1$, $\mathrm{O}=16$)
+এক বালতি খর পানিতে $1.11\,\mathrm{g}$ $\mathrm{CaCl_2}$ দ্রবীভূত আছে। ফেনা ওঠার আগে কত গ্রাম সোডিয়াম স্টিয়ারেট নষ্ট হবে?
+
+($\mathrm{Ca}=40$, $\mathrm{Cl}=35.5$, $\mathrm{Na}=23$, $\mathrm{C}=12$, $\mathrm{H}=1$, $\mathrm{O}=16$)
 
 ::: sol
 **দেওয়া আছে:** $\mathrm{CaCl_2}$ এর ভর $=1.11\,\mathrm{g}$

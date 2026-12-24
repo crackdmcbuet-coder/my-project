@@ -52,11 +52,11 @@ $A(-2,0)$, $B(5,0)$ এবং $C(1,4)$ যথাক্রমে $\triangle ABC$ 
 <line x1="286" y1="182" x2="182" y2="78" pathLength="1" class="draw thick sB s3"/>
 <line x1="182" y1="78" x2="104" y2="182" pathLength="1" class="draw thick sC s4"/>
 <circle cx="104" cy="182" r="3.2" class="dot s1"/>
-<text x="98" y="173" class="lbl s1" text-anchor="end">A(−2, 0)</text>
+<text x="98" y="173" class="num b s1" text-anchor="end">A(−2, 0)</text>
 <circle cx="286" cy="182" r="3.2" class="dot s1"/>
-<text x="294" y="173" class="lbl s1" text-anchor="start">B(5, 0)</text>
+<text x="294" y="173" class="num b s1" text-anchor="start">B(5, 0)</text>
 <circle cx="182" cy="78" r="3.2" class="dot s1"/>
-<text x="190" y="70" class="lbl s1" text-anchor="start">C(1, 4)</text>
+<text x="190" y="70" class="num b s1" text-anchor="start">C(1, 4)</text>
 <text x="195.0" y="201.5" class="num tA s2" text-anchor="middle">7</text>
 <text x="245.7" y="124.8" class="num tB s3" text-anchor="start">4√2</text>
 <text x="133.9" y="124.8" class="num tC s4" text-anchor="end">5</text>
@@ -152,11 +152,11 @@ $$\begin{aligned}
 <line x1="266" y1="74" x2="122" y2="122" pathLength="1" class="draw thick sB s3"/>
 <line x1="122" y1="122" x2="194" y2="146" pathLength="1" class="draw thick sC s4"/>
 <circle cx="194" cy="146" r="3.2" class="dot s1"/>
-<text x="202" y="160" class="lbl s1" text-anchor="start">A(2, 3)</text>
+<text x="202" y="160" class="num b s1" text-anchor="start">A(2, 3)</text>
 <circle cx="266" cy="74" r="3.2" class="dot s2"/>
-<text x="274" y="67" class="lbl s2" text-anchor="start">B(5, 6)</text>
+<text x="274" y="67" class="num b s2" text-anchor="start">B(5, 6)</text>
 <circle cx="122" cy="122" r="3.2" class="dot s3"/>
-<text x="114" y="115" class="lbl s3" text-anchor="end">C(−1, 4)</text>
+<text x="114" y="115" class="num b s3" text-anchor="end">C(−1, 4)</text>
 </svg>
 :::
 
@@ -216,11 +216,11 @@ $$\begin{aligned}
 <line x1="158" y1="70" x2="92" y2="268" pathLength="1" class="draw thick sB s3"/>
 <line x1="92" y1="268" x2="246" y2="158" pathLength="1" class="draw thick sC s4"/>
 <circle cx="246" cy="158" r="3.2" class="dot s1"/>
-<text x="254" y="152" class="lbl s1" text-anchor="start">A(5, 2)</text>
+<text x="254" y="152" class="num b s1" text-anchor="start">A(5, 2)</text>
 <circle cx="158" cy="70" r="3.2" class="dot s2"/>
-<text x="166" y="62" class="lbl s2" text-anchor="start">B(1, 6)</text>
+<text x="166" y="62" class="num b s2" text-anchor="start">B(1, 6)</text>
 <circle cx="92" cy="268" r="3.2" class="dot s3"/>
-<text x="84" y="273" class="lbl s3" text-anchor="end">C(−2, −3)</text>
+<text x="84" y="273" class="num b s3" text-anchor="end">C(−2, −3)</text>
 </svg>
 :::
 
@@ -281,13 +281,13 @@ $$\begin{aligned}
 <line x1="110" y1="250" x2="194" y2="54" class="dash sC s4"/>
 <line x1="194" y1="166" x2="110" y2="138" class="dash sD s5"/>
 <circle cx="110" cy="250" r="3.2" class="dot s1"/>
-<text x="118" y="264" class="lbl s1" text-anchor="start">A(1, 1)</text>
+<text x="118" y="264" class="num b s1" text-anchor="start">A(1, 1)</text>
 <circle cx="194" cy="166" r="3.2" class="dot s1"/>
-<text x="202" y="178" class="lbl s1" text-anchor="start">B(4, 4)</text>
+<text x="202" y="178" class="num b s1" text-anchor="start">B(4, 4)</text>
 <circle cx="194" cy="54" r="3.2" class="dot s1"/>
-<text x="202" y="48" class="lbl s1" text-anchor="start">C(4, 8)</text>
+<text x="202" y="48" class="num b s1" text-anchor="start">C(4, 8)</text>
 <circle cx="110" cy="138" r="3.2" class="dot s1"/>
-<text x="103" y="130" class="lbl s1" text-anchor="end">D(1, 5)</text>
+<text x="103" y="130" class="num b s1" text-anchor="end">D(1, 5)</text>
 <text x="159.0" y="216.4" class="num tA s2" text-anchor="start">3√2</text>
 <text x="201.0" y="110" class="num tB s3" text-anchor="start">4</text>
 <text x="103.0" y="198.2" class="num tB s3" text-anchor="end">4</text>

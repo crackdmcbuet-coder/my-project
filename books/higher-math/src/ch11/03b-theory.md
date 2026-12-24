@@ -51,6 +51,15 @@ $$ABCD\text{ এর ক্ষেত্রফল}=\triangle ABC+\triangle ACD$$
 একটি চতুর্ভুজের শীর্ষ চারটি যথাক্রমে $A(1,0)$, $B(0,1)$, $C(-1,0)$ ও $D(0,-1)$। চতুর্ভুজটি আঁকো এবং যেকোনো দুই বাহু ও কর্ণের দৈর্ঘ্য নির্ণয় করে তার ক্ষেত্রফল নির্ণয় করো।
 
 ::: sol
+**বাহু ও কর্ণ:**
+$$\begin{aligned}
+c&=AB=\sqrt{(1-0)^2+(0-1)^2}=\sqrt{1+1}=\sqrt2\text{ একক} \\
+a&=BC=\sqrt{\{0-(-1)\}^2+(1-0)^2}=\sqrt{1+1}=\sqrt2\text{ একক} \\
+CD&=\sqrt{(-1-0)^2+\{0-(-1)\}^2}=\sqrt2\text{ একক} \\
+DA&=\sqrt{(0-1)^2+(-1-0)^2}=\sqrt2\text{ একক} \\
+b&=AC=\sqrt{\{1-(-1)\}^2+(0-0)^2}=\sqrt4=2\text{ একক}
+\end{aligned}$$
+
 ::: fig চিত্র: চতুর্ভুজ $ABCD$
 <svg viewBox="0 0 340 348" width="350" class="anim">
 <path d="M26 26V314M98 26V314M170 26V314M242 26V314M314 26V314M26 314H314M26 242H314M26 170H314M26 98H314M26 26H314" class="grid"/>
@@ -84,15 +93,6 @@ $$ABCD\text{ এর ক্ষেত্রফল}=\triangle ABC+\triangle ACD$$
 <text x="198.8" y="164" class="num b tB s3" text-anchor="middle">AC = 2</text>
 </svg>
 :::
-
-**বাহু ও কর্ণ:**
-$$\begin{aligned}
-c&=AB=\sqrt{(1-0)^2+(0-1)^2}=\sqrt{1+1}=\sqrt2\text{ একক} \\
-a&=BC=\sqrt{\{0-(-1)\}^2+(1-0)^2}=\sqrt{1+1}=\sqrt2\text{ একক} \\
-CD&=\sqrt{(-1-0)^2+\{0-(-1)\}^2}=\sqrt2\text{ একক} \\
-DA&=\sqrt{(0-1)^2+(-1-0)^2}=\sqrt2\text{ একক} \\
-b&=AC=\sqrt{\{1-(-1)\}^2+(0-0)^2}=\sqrt4=2\text{ একক}
-\end{aligned}$$
 
 **আকৃতি:** $AB=BC=CD=DA$, তাই চতুর্ভুজটি রম্বস বা বর্গ। আবার
 $$AB^2+BC^2=2+2=4=AC^2$$

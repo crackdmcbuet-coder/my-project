@@ -38,15 +38,15 @@
 <line x1="142" y1="62" x2="102" y2="142" pathLength="1" class="draw s9 sA"/>
 <line x1="102" y1="142" x2="262" y2="222" pathLength="1" class="draw s10 sA"/>
 <circle cx="262" cy="222" r="3" class="dot s1"/>
-<text x="262" y="241" class="lbl s1" text-anchor="middle">A(2, −3)</text>
+<text x="262" y="241" class="num b s1" text-anchor="middle">A(2, −3)</text>
 <circle cx="302" cy="142" r="3" class="dot s2"/>
-<text x="312" y="147" class="lbl s2" text-anchor="start">B(3, −1)</text>
+<text x="312" y="147" class="num b s2" text-anchor="start">B(3, −1)</text>
 <circle cx="262" cy="102" r="3" class="dot s3"/>
-<text x="270" y="93" class="lbl s3" text-anchor="start">C(2, 0)</text>
+<text x="270" y="93" class="num b s3" text-anchor="start">C(2, 0)</text>
 <circle cx="142" cy="62" r="3" class="dot s4"/>
-<text x="142" y="51" class="lbl s4" text-anchor="middle">D(−1, 1)</text>
+<text x="142" y="51" class="num b s4" text-anchor="middle">D(−1, 1)</text>
 <circle cx="102" cy="142" r="3" class="dot s5"/>
-<text x="96" y="158" class="lbl s5" text-anchor="end">E(−2, −1)</text>
+<text x="96" y="158" class="num b s5" text-anchor="end">E(−2, −1)</text>
 </svg>
 :::
 
@@ -154,13 +154,13 @@ $$\begin{aligned}
 <line x1="286" y1="176" x2="413.6" y2="88" pathLength="1" class="draw s7 sA"/>
 <line x1="413.6" y1="88" x2="220" y2="66" pathLength="1" class="draw s8 sA"/>
 <circle cx="220" cy="66" r="3" class="dot s1"/>
-<text x="220" y="56" class="lbl s1" text-anchor="middle">A(3, 4)</text>
+<text x="220" y="56" class="num b s1" text-anchor="middle">A(3, 4)</text>
 <circle cx="66" cy="110" r="3" class="dot s2"/>
-<text x="50" y="100" class="lbl s2" text-anchor="middle">B(−4, 2)</text>
+<text x="50" y="100" class="num b s2" text-anchor="middle">B(−4, 2)</text>
 <circle cx="286" cy="176" r="3" class="dot s3"/>
-<text x="290" y="194" class="lbl s3" text-anchor="middle">C(6, −1)</text>
+<text x="290" y="194" class="num b s3" text-anchor="middle">C(6, −1)</text>
 <circle cx="413.6" cy="88" r="3" class="dot s4"/>
-<text x="413.6" y="78" class="lbl s4" text-anchor="middle">D(59/5, 3)</text>
+<text x="413.6" y="78" class="num b s4" text-anchor="middle">D(59/5, 3)</text>
 </svg>
 :::
 

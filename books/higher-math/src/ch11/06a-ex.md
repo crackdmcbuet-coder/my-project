@@ -97,11 +97,11 @@ $\therefore$ পিথাগোরাসের উপপাদ্যের ব�
 <line x1="70" y1="214" x2="334" y2="166" pathLength="1" class="draw s5 sA"/>
 <line x1="334" y1="166" x2="262" y2="70" pathLength="1" class="draw s6 sA"/>
 <circle cx="262" cy="70" r="3" class="dot s1"/>
-<text x="262" y="60" class="lbl s1" text-anchor="middle">A(2, 3)</text>
+<text x="262" y="60" class="num b s1" text-anchor="middle">A(2, 3)</text>
 <circle cx="70" cy="214" r="3" class="dot s2"/>
-<text x="70" y="232" class="lbl s2" text-anchor="middle">B(−6, −3)</text>
+<text x="70" y="232" class="num b s2" text-anchor="middle">B(−6, −3)</text>
 <circle cx="334" cy="166" r="3" class="dot s3"/>
-<text x="342" y="182" class="lbl s3" text-anchor="start">C(5, −1)</text>
+<text x="342" y="182" class="num b s3" text-anchor="start">C(5, −1)</text>
 <path d="M252.4 77.2 L259.6 86.8 L269.2 79.6" class="hl s7"/>
 </svg>
 :::
@@ -168,11 +168,11 @@ $\therefore AB$ এর বিপরীত কোণ $\angle ACB$ স্থূল
 <line x1="70" y1="286" x2="334" y2="238" pathLength="1" class="draw s5 sA"/>
 <line x1="334" y1="238" x2="342.0" y2="62.0" pathLength="1" class="draw s6 sA"/>
 <circle cx="342.0" cy="62.0" r="3" class="dot s1"/>
-<text x="342.0" y="52.0" class="lbl s1" text-anchor="middle">A(16/3, 19/3)</text>
+<text x="342.0" y="52.0" class="num b s1" text-anchor="middle">A(16/3, 19/3)</text>
 <circle cx="70" cy="286" r="3" class="dot s2"/>
-<text x="70" y="304" class="lbl s2" text-anchor="middle">B(−6, −3)</text>
+<text x="70" y="304" class="num b s2" text-anchor="middle">B(−6, −3)</text>
 <circle cx="334" cy="238" r="3" class="dot s3"/>
-<text x="342" y="254" class="lbl s3" text-anchor="start">C(5, −1)</text>
+<text x="342" y="254" class="num b s3" text-anchor="start">C(5, −1)</text>
 <path d="M314.3 241.6 A20 20 0 0 1 334.9 218.0" class="arc s7"/>
 </svg>
 :::

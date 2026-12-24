@@ -24,19 +24,19 @@
     - **দূরত্ব ও সরণ**
     - **দ্রুতি ও বেগ**
     - **ত্বরণ ও মন্দন**
-  - **নিরাপত্তা** — অতিরিক্ত গতির ঝুঁকি
+  - **নিরাপত্তা** — অতিরিক্ত গতির ঝুঁকি ও নিরাপদ ভ্রমণ
 :::
 
-### পাঠ-১: স্থিতি ও গতি
+### স্থিতি ও গতি (পাঠ-১)
 
 আমাদের চারপাশের বস্তুগুলোকে সহজেই দুই দলে ভাগ করা যায়। এক দল এক জায়গায় দাঁড়িয়ে আছে। আরেক দল জায়গা বদলে চলেছে।
 
 ::: fig চিত্র: রাস্তার দৃশ্য — কে স্থির, কে গতিশীল (পাঠ্যবইয়ের চিত্র ১০.১ ও ১০.২-এর ধারণা)
-<svg viewBox="0 0 540 350" width="520" class="anim">
+<svg viewBox="0 0 540 372" width="520" class="anim">
 <rect x="0" y="40" width="540" height="150" rx="0" class="nostroke" style="fill:#eef7ff;stroke:none"/>
 <rect x="0" y="182" width="540" height="16" rx="0" class="nostroke" style="fill:#d9c7a8;stroke:none"/>
-<rect x="0" y="198" width="540" height="112" rx="0" class="nostroke" style="fill:#c9ced8;stroke:none"/>
-<line x1="0" y1="254" x2="540" y2="254" class="thick dash" style="stroke:#ffffff"/>
+<rect x="0" y="198" width="540" height="136" rx="0" class="nostroke" style="fill:#c9ced8;stroke:none"/>
+<line x1="0" y1="278" x2="540" y2="278" class="thick dash" style="stroke:#ffffff"/>
 <line x1="0" y1="198" x2="540" y2="198" class="thin" />
 <g transform="translate(70 190)"><g>
 <rect x="0" y="-116" width="86" height="116" rx="0" class="" style="fill:#f3c9a5;stroke:#8a5a17"/>
@@ -51,7 +51,7 @@
 <rect x="65.0" y="-60" width="12" height="12" rx="0" class="fillA" />
 <rect x="35.0" y="-20" width="16" height="20" rx="0" class="" style="fill:#a9743a;stroke:#6b4518"/>
 </g></g>
-<g transform="translate(262 190) scale(1.15)"><g>
+<g transform="translate(250 190) scale(1.15)"><g>
 <path d="M-5 0 L-3 -45 L3 -45 L5 0 Z" class="" style="fill:#a9743a;stroke:#6b4518"/>
 <path d="M-10 -40 C-34 -40 -34 -66 -18 -68 C-18 -92 18 -92 18 -68 C34 -66 34 -40 10 -40 Z" class="" style="fill:#69b578;stroke:#18794e"/>
 </g></g>
@@ -62,18 +62,18 @@
 <rect x="-5" y="-5" width="10" height="5" rx="0" class="fillGray" />
 </g></g>
 <text x="113" y="60" class="bn b tC" text-anchor="middle">দালান</text>
-<text x="262" y="68" class="bn b tC" text-anchor="middle">গাছ</text>
+<text x="250" y="68" class="bn b tC" text-anchor="middle">গাছ</text>
 <text x="430" y="78" class="bn b tC" text-anchor="middle">ল্যাম্পপোস্ট</text>
 <rect x="120.0" y="7" width="300" height="22" rx="8" class="fillC sC " /><text x="270" y="23" class="bn b tC " text-anchor="middle">সবুজ লেবেল = স্থির (জায়গা বদলায় না)</text>
-<g class="s1"><g transform="translate(196 250) scale(0.92)"><g><animateTransform attributeName="transform" type="translate" values="0 0;40 0" dur="3s" repeatCount="indefinite"/>
+<g class="s1"><g transform="translate(196 272) scale(0.92)"><g><animateTransform attributeName="transform" type="translate" values="0 0;40 0" dur="3s" repeatCount="indefinite"/>
 <rect x="0" y="-66" width="166" height="54" rx="8" class="" style="fill:#f59e0b;stroke:#8a4b00"/>
 <rect x="8" y="-72" width="130" height="6" rx="2" class="" style="fill:#d97706;stroke:#8a4b00"/>
 <rect x="10" y="-58" width="24" height="22" rx="3" class="fillW" />
 <rect x="40" y="-58" width="24" height="22" rx="3" class="fillW" />
-<path d="M45 -36 V-41 Q52 -46 59 -41 V-36 Z" class="" style="fill:#64748b;stroke:#17202e"/>
+<path d="M45 -36 V-41 Q52 -46 59 -41 V-36 Z" class="" style="fill:#5b3fa0;stroke:#17202e"/>
 <circle cx="52" cy="-48" r="5.5" style="fill:#e8b88a;stroke:#8a5a17"/><path d="M46.5 -49 A5.5 5.5 0 0 1 57.5 -49 Q52 -52.125 46.5 -49 Z" class="" style="fill:#2b2118;stroke:#2b2118"/>
 <rect x="70" y="-58" width="24" height="22" rx="3" class="fillW" />
-<path d="M75 -36 V-41 Q82 -46 89 -41 V-36 Z" class="" style="fill:#5b3fa0;stroke:#17202e"/>
+<path d="M75 -36 V-41 Q82 -46 89 -41 V-36 Z" class="" style="fill:#64748b;stroke:#17202e"/>
 <circle cx="82" cy="-48" r="5.5" style="fill:#e8b88a;stroke:#8a5a17"/><path d="M76.5 -49 A5.5 5.5 0 0 1 87.5 -49 Q82 -52.125 76.5 -49 Z" class="" style="fill:#2b2118;stroke:#2b2118"/>
 <rect x="100" y="-58" width="24" height="22" rx="3" class="fillW" />
 <path d="M105 -36 V-41 Q112 -46 119 -41 V-36 Z" class="" style="fill:#64748b;stroke:#17202e"/>
@@ -84,7 +84,7 @@
 <circle cx="34" cy="-11" r="11" class="" style="fill:#3b4252;stroke:#17202e"/><circle cx="34" cy="-11" r="4.95" class="fillGray" />
 <circle cx="124" cy="-11" r="11" class="" style="fill:#3b4252;stroke:#17202e"/><circle cx="124" cy="-11" r="4.95" class="fillGray" />
 </g></g></g>
-<g class="s2"><g transform="translate(20 300) scale(0.95)"><g><animateTransform attributeName="transform" type="translate" values="0 0;30 0" dur="4s" repeatCount="indefinite"/>
+<g class="s2"><g transform="translate(20 322) scale(0.95)"><g><animateTransform attributeName="transform" type="translate" values="0 0;30 0" dur="4s" repeatCount="indefinite"/>
 <circle cx="0" cy="-15" r="15" class="" style="fill:none;stroke:#17202e;stroke-width:2.4"/><circle cx="0" cy="-15" r="2" class="dot" /><path d="M-14 -15 H14 M0 -29 V-1" class="thin sG" />
 <circle cx="68" cy="-15" r="15" class="" style="fill:none;stroke:#17202e;stroke-width:2.4"/><circle cx="68" cy="-15" r="2" class="dot" /><path d="M54 -15 H82 M68 -29 V-1" class="thin sG" />
 <path d="M10 -26 L44 -15 L68 -15 L60 -48 M44 -15 L41 -42 M53 -50 L63 -47" class="thick" />
@@ -96,19 +96,19 @@
 <path d="M48 -62 L60 -49" class="" style="stroke:#e8b88a;stroke-width:3.5;stroke-linecap:round"/>
 <circle cx="52" cy="-79" r="7.5" style="fill:#e8b88a;stroke:#8a5a17"/><path d="M44.5 -80 A7.5 7.5 0 0 1 59.5 -80 Q52 -84.625 44.5 -80 Z" class="" style="fill:#2b2118;stroke:#2b2118"/>
 </g></g></g>
-<g class="s3"><g transform="translate(410 302) scale(0.95)"><g><animateTransform attributeName="transform" type="translate" values="0 0;34 0" dur="2.4s" repeatCount="indefinite"/>
+<g class="s3"><g transform="translate(410 326) scale(0.95)"><g><animateTransform attributeName="transform" type="translate" values="0 0;34 0" dur="2.4s" repeatCount="indefinite"/>
 <path d="M2 -12 L4 -26 L20 -28 L32 -44 L62 -44 L74 -28 L90 -25 L90 -12 Z" class="" style="fill:#e5484d;stroke:#8f1d20"/>
 <path d="M26 -28 L35 -40 L46 -40 L46 -28 Z M50 -28 L50 -40 L60 -40 L68 -28 Z" class="fillA" />
 <circle cx="22" cy="-9" r="9" class="" style="fill:#3b4252;stroke:#17202e"/><circle cx="22" cy="-9" r="4.05" class="fillGray" />
 <circle cx="70" cy="-9" r="9" class="" style="fill:#3b4252;stroke:#17202e"/><circle cx="70" cy="-9" r="4.05" class="fillGray" />
 </g></g></g>
-<line x1="356" y1="218" x2="396" y2="218" class="thick hl arrow s1" />
-<line x1="106" y1="262" x2="142" y2="262" class="thick hl arrow s2" />
-<line x1="502" y1="282" x2="532" y2="282" class="thick hl arrow s3" />
-<text x="272" y="276" class="bn b tB s1" text-anchor="middle">চলন্ত বাস</text>
-<text x="150" y="296" class="bn b tB s2" text-anchor="middle">চলন্ত রিকশা</text>
-<text x="356" y="300" class="bn b tB s3" text-anchor="middle">চলন্ত গাড়ি</text>
-<rect x="100.0" y="321" width="340" height="22" rx="8" class="fillB sB " /><text x="270" y="337" class="bn b tB " text-anchor="middle">কমলা লেবেল ও তীর = গতিশীল (জায়গা বদলায়)</text>
+<line x1="364" y1="240" x2="404" y2="240" class="thick hl arrow s1" />
+<line x1="106" y1="286" x2="142" y2="286" class="thick hl arrow s2" />
+<line x1="502" y1="306" x2="532" y2="306" class="thick hl arrow s3" />
+<text x="272" y="296" class="bn b tB s1" text-anchor="middle">চলন্ত বাস</text>
+<text x="150" y="320" class="bn b tB s2" text-anchor="middle">চলন্ত রিকশা</text>
+<text x="356" y="324" class="bn b tB s3" text-anchor="middle">চলন্ত গাড়ি</text>
+<rect x="100.0" y="343" width="340" height="22" rx="8" class="fillB sB " /><text x="270" y="359" class="bn b tB " text-anchor="middle">কমলা লেবেল ও তীর = গতিশীল (জায়গা বদলায়)</text>
 </svg>
 :::
 
@@ -125,7 +125,7 @@
 আনুশেহ বাসস্ট্যান্ডে দাঁড়িয়ে আছে। সে একবার গাছটির দিকে তাকাল। কিছুক্ষণ পর আবার তাকাল। গাছটি তার কাছ থেকে আগে যত দূরে ছিল, এখনও তত দূরেই আছে, আর একই দিকে আছে। ঘরবাড়ি, ল্যাম্পপোস্ট, বাসস্টপ — সবার বেলায় একই কথা। তাই আনুশেহ বলে, এগুলো **স্থির**।
 :::
 
-এখানে আনুশেহ দেখছে, তাই সে হলো **পর্যবেক্ষক** (observer)। আর "আনুশেহর সাপেক্ষে" মানে আনুশেহর সাথে তুলনা করে। বস্তুটি তার থেকে কত দূরে আর কোন দিকে আছে, এই দুটি মিলে হয় বস্তুর **অবস্থান** (position)।
+এখানে আনুশেহ দেখছে, তাই সে হলো **পর্যবেক্ষক** (observer)। আর “আনুশেহর সাপেক্ষে” মানে আনুশেহর সাথে তুলনা করে। বস্তুটি তার থেকে কত দূরে আর কোন দিকে আছে, এই দুটি মিলে হয় বস্তুর **অবস্থান** (position)।
 
 ::: formula স্থিতি (rest)
 সময় পার হলেও পর্যবেক্ষকের সাপেক্ষে কোনো বস্তুর অবস্থান যদি না বদলায়, তবে বস্তুটি **স্থির**। বস্তুর এই স্থির থাকার অবস্থাকে বলে **স্থিতি**।
@@ -147,6 +147,10 @@
 
 ::: concept আরিয়ান কী দেখছে
 আরিয়ান রেলস্টেশনে ট্রেনের অপেক্ষায় দাঁড়িয়ে। একটি ট্রেন না থেমে স্টেশন পার হয়ে চলে গেল। প্রথমে ট্রেনটি ছিল তার এক পাশে, তারপর সামনে, তারপর অন্য পাশে। প্রতি মুহূর্তে ট্রেনের জায়গা বদলেছে। তাই আরিয়ান বলে, ট্রেনটি **গতিশীল**।
+:::
+
+::: formula গতি (motion)
+সময়ের সাথে পর্যবেক্ষকের সাপেক্ষে কোনো বস্তুর অবস্থান যদি বদলায়, তবে বস্তুটি **গতিশীল**। বস্তুর এই অবস্থাকে বলে **গতি**।
 :::
 
 ::: fig চিত্র: তিন মুহূর্তে আরিয়ান, গাছ ও ট্রেন — শুধু ট্রেনের অবস্থান বদলাচ্ছে
@@ -280,10 +284,6 @@
 
 ছবির খাড়া ড্যাশ-রেখাটি দেখো। আরিয়ান তিনবারই একই রেখায় আছে, গাছটিও নিজের জায়গায়। কিন্তু ট্রেনটি প্রতিবার আরও ডানে সরে গেছে।
 
-::: formula গতি (motion)
-সময়ের সাথে পর্যবেক্ষকের সাপেক্ষে কোনো বস্তুর অবস্থান যদি বদলায়, তবে বস্তুটি **গতিশীল**। বস্তুর এই অবস্থাকে বলে **গতি**।
-:::
-
 ::: task কাজ (পাঠ্যবই পৃষ্ঠা ৮৩): কলম এদিক-সেদিক নাড়া
 হাতে ধরা কলমটি এদিক-সেদিক নাড়তে থাকো। আশপাশের বস্তুর সাপেক্ষে তার অবস্থান বদলাচ্ছে কি না, তুলনা করো।
 
@@ -362,15 +362,15 @@
 </g></g></g>
 <line x1="340" y1="92" x2="378" y2="92" class="thick hl arrow s3" />
 <line x1="280" y1="108" x2="388" y2="108" class="thin s3" />
-<g class="s4"><g transform="translate(436 108) scale(1.02)"><g>
+<g class="s4"><g transform="translate(450 108) scale(1.02)"><g>
 <path d="M-5 0 L-3 -45 L3 -45 L5 0 Z" class="" style="fill:#a9743a;stroke:#6b4518"/>
 <path d="M-10 -40 C-34 -40 -34 -66 -18 -68 C-18 -92 18 -92 18 -68 C34 -66 34 -40 10 -40 Z" class="" style="fill:#69b578;stroke:#18794e"/>
 </g></g></g>
-<circle cx="480" cy="56" r="6" class="fillRed s4" opacity="0.4"/>
-<g class="s4"><g transform="translate(480 96)"><g><animateTransform attributeName="transform" type="translate" values="0 -40;0 0" dur="1.6s" repeatCount="indefinite"/>
+<circle cx="472" cy="54" r="6" class="fillRed s4" opacity="0.6"/>
+<g class="s4"><g transform="translate(472 102)"><g><animateTransform attributeName="transform" type="translate" values="0 -48;0 0" dur="1.6s" repeatCount="indefinite"/>
 <circle cx="0" cy="0" r="6" class="fillRed" />
 </g></g></g>
-<line x1="480" y1="66" x2="480" y2="84" class="thick hl arrow s4" />
+<line x1="490" y1="70" x2="490" y2="100" class="thick hl arrow s4" />
 <line x1="412" y1="108" x2="522" y2="108" class="thin s4" />
 </svg>
 :::
@@ -385,8 +385,9 @@
 | বস্তুকে বলা হয় | স্থির | গতিশীল |
 | কলমের কাজ | কলম ধরে রাখা | কলম এদিক-সেদিক নাড়া |
 | উদাহরণ | ঘরবাড়ি, গাছ, ল্যাম্পপোস্ট | চলন্ত বাস, উড়ন্ত পাখি, গড়ানো ফুটবল |
-| নির্ভর করে | কে পর্যবেক্ষক, তার উপর | কে পর্যবেক্ষক, তার উপর |
 :::
+
+একটি জায়গায় দুটির মিল আছে: বস্তু স্থিতিতে আছে না গতিতে, তা **পর্যবেক্ষকের সাপেক্ষে** ঠিক হয়।
 
 ::: steps স্থির না গতিশীল — কীভাবে বুঝবে
 1. **পর্যবেক্ষক ঠিক করো:** কার সাপেক্ষে দেখছ, আগে সেটা বলো।

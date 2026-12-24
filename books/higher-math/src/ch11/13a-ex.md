@@ -1,6 +1,6 @@
 ## নমুনা প্রশ্ন
 
-::: tip এই অনুশীলনীতে যা যা লাগবে
+::: tip এই অংশে যা যা লাগবে
 - **দূরত্ব:** $(x_1,y_1)$ ও $(x_2,y_2)$ এর দূরত্ব $\sqrt{(x_1-x_2)^2+(y_1-y_2)^2}$
 - **ঢাল:** $m=\dfrac{y_1-y_2}{x_1-x_2}=\tan\theta$, যেখানে $\theta$ হলো $x$ অক্ষের ধনাত্মক দিকের সাথে রেখার কোণ
 - **রেখার সমীকরণ:** $y=mx+c$ অথবা $y-y_1=m(x-x_1)$; $x$ অক্ষে $y=0$, $y$ অক্ষে $x=0$
@@ -78,9 +78,9 @@ y-3&=\frac23(x+1)\\
 <text x="121" y="15" class="lbl" text-anchor="middle">Y</text>
 <line x1="52" y1="24" x2="304" y2="276" pathLength="1" class="draw s3 sA thick"/>
 <circle cx="276" cy="248" r="3" class="dot s1"/>
-<text x="285" y="244" class="lbl s1" text-anchor="start">P(6, −3)</text>
+<text x="285" y="244" class="num b s1" text-anchor="start">P(6, −3)</text>
 <circle cx="80" cy="52" r="3" class="dot s2"/>
-<text x="72" y="66" class="lbl s2" text-anchor="end">Q(−1, 4)</text>
+<text x="72" y="66" class="num b s2" text-anchor="end">Q(−1, 4)</text>
 <circle cx="108" cy="80" r="3" class="dot s5"/>
 <text x="117" y="76" class="lbl s5" text-anchor="start">R</text>
 <path d="M 216.0 164.0 A 24 24 0 0 0 175.0 147.0" pathLength="1" class="arc draw s4"/>
@@ -151,13 +151,13 @@ $A(-4,13)$, $B(8,8)$, $C(13,-4)$ এবং $D(1,1)$ একটি চতুর্
 <line x1="143" y1="262" x2="58" y2="58" pathLength="1" class="draw s5 sA"/>
 <line x1="262" y1="143" x2="143" y2="262" class="dash aux s7"/>
 <circle cx="58" cy="58" r="3" class="dot s1"/>
-<text x="58" y="48" class="lbl s1" text-anchor="middle">A(−4, 13)</text>
+<text x="58" y="48" class="num b s1" text-anchor="middle">A(−4, 13)</text>
 <circle cx="262" cy="143" r="3" class="dot s1"/>
-<text x="270" y="139" class="lbl s1" text-anchor="start">B(8, 8)</text>
+<text x="270" y="139" class="num b s1" text-anchor="start">B(8, 8)</text>
 <circle cx="347" cy="347" r="3" class="dot s1"/>
-<text x="347" y="365" class="lbl s1" text-anchor="middle">C(13, −4)</text>
+<text x="347" y="365" class="num b s1" text-anchor="middle">C(13, −4)</text>
 <circle cx="143" cy="262" r="3" class="dot s1"/>
-<text x="157" y="264" class="lbl s1" text-anchor="start">D(1, 1)</text>
+<text x="157" y="264" class="num b s1" text-anchor="start">D(1, 1)</text>
 <circle cx="183.8" cy="279" r="3" class="dot s8"/>
 <text x="177.8" y="296" class="lbl s8" text-anchor="middle">E</text>
 <circle cx="318.7" cy="279" r="3" class="dot s8"/>

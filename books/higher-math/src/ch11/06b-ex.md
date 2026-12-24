@@ -53,13 +53,13 @@ $$=\frac12(x_1y_2+x_2y_3+x_3y_4+x_4y_1-x_2y_1-x_3y_2-x_4y_3-x_1y_4)\text{ বর
 <line x1="302" y1="78" x2="246" y2="162" pathLength="1" class="draw s7 sA"/>
 <line x1="246" y1="162" x2="134" y2="190" pathLength="1" class="draw s8 sA"/>
 <circle cx="134" cy="190" r="3" class="dot s1"/>
-<text x="142" y="207" class="lbl s1" text-anchor="start">A(0, 0)</text>
+<text x="142" y="207" class="num b s1" text-anchor="start">A(0, 0)</text>
 <circle cx="78" cy="78" r="3" class="dot s2"/>
-<text x="78" y="68" class="lbl s2" text-anchor="middle">B(−2, 4)</text>
+<text x="78" y="68" class="num b s2" text-anchor="middle">B(−2, 4)</text>
 <circle cx="302" cy="78" r="3" class="dot s3"/>
-<text x="302" y="68" class="lbl s3" text-anchor="middle">C(6, 4)</text>
+<text x="302" y="68" class="num b s3" text-anchor="middle">C(6, 4)</text>
 <circle cx="246" cy="162" r="3" class="dot s4"/>
-<text x="255" y="172" class="lbl s4" text-anchor="start">D(4, 1)</text>
+<text x="255" y="172" class="num b s4" text-anchor="start">D(4, 1)</text>
 </svg>
 :::
 
@@ -114,13 +114,13 @@ $\therefore$ ক্ষেত্রফল $21$ বর্গ একক।
 <line x1="204" y1="230" x2="282" y2="178" pathLength="1" class="draw s7 sA"/>
 <line x1="282" y1="178" x2="204" y2="74" pathLength="1" class="draw s8 sA"/>
 <circle cx="204" cy="74" r="3" class="dot s1"/>
-<text x="212" y="66" class="lbl s1" text-anchor="start">A(1, 4)</text>
+<text x="212" y="66" class="num b s1" text-anchor="start">A(1, 4)</text>
 <circle cx="74" cy="100" r="3" class="dot s2"/>
-<text x="60" y="90" class="lbl s2" text-anchor="middle">B(−4, 3)</text>
+<text x="60" y="90" class="num b s2" text-anchor="middle">B(−4, 3)</text>
 <circle cx="204" cy="230" r="3" class="dot s3"/>
-<text x="210" y="248" class="lbl s3" text-anchor="start">C(1, −2)</text>
+<text x="210" y="248" class="num b s3" text-anchor="start">C(1, −2)</text>
 <circle cx="282" cy="178" r="3" class="dot s4"/>
-<text x="290" y="194" class="lbl s4" text-anchor="start">D(4, 0)</text>
+<text x="290" y="194" class="num b s4" text-anchor="start">D(4, 0)</text>
 </svg>
 :::
 
@@ -173,13 +173,13 @@ $\therefore$ ক্ষেত্রফল $24$ বর্গ একক।
 <line x1="256" y1="74" x2="282" y2="126" pathLength="1" class="draw s7 sA"/>
 <line x1="282" y1="126" x2="152" y2="126" pathLength="1" class="draw s8 sA"/>
 <circle cx="152" cy="126" r="3" class="dot s1"/>
-<text x="144" y="120" class="lbl s1" text-anchor="end">A(0, 1)</text>
+<text x="144" y="120" class="num b s1" text-anchor="end">A(0, 1)</text>
 <circle cx="74" cy="230" r="3" class="dot s2"/>
-<text x="74" y="248" class="lbl s2" text-anchor="middle">B(−3, −3)</text>
+<text x="74" y="248" class="num b s2" text-anchor="middle">B(−3, −3)</text>
 <circle cx="256" cy="74" r="3" class="dot s3"/>
-<text x="256" y="64" class="lbl s3" text-anchor="middle">C(4, 3)</text>
+<text x="256" y="64" class="num b s3" text-anchor="middle">C(4, 3)</text>
 <circle cx="282" cy="126" r="3" class="dot s4"/>
-<text x="290" y="140" class="lbl s4" text-anchor="start">D(5, 1)</text>
+<text x="290" y="140" class="num b s4" text-anchor="start">D(5, 1)</text>
 <circle cx="195.3" cy="126" r="8" class="hl s9"/>
 </svg>
 :::
@@ -227,13 +227,13 @@ $$\frac12\{(0-9+4+5)-(-3-12+15+0)\}=\frac12(0-0)=0,$$
 <line x1="282" y1="126" x2="256" y2="74" pathLength="1" class="draw s7 sA"/>
 <line x1="256" y1="74" x2="152" y2="126" pathLength="1" class="draw s8 sA"/>
 <circle cx="152" cy="126" r="3" class="dot s1"/>
-<text x="144" y="120" class="lbl s1" text-anchor="end">A(0, 1)</text>
+<text x="144" y="120" class="num b s1" text-anchor="end">A(0, 1)</text>
 <circle cx="74" cy="230" r="3" class="dot s2"/>
-<text x="74" y="248" class="lbl s2" text-anchor="middle">B(−3, −3)</text>
+<text x="74" y="248" class="num b s2" text-anchor="middle">B(−3, −3)</text>
 <circle cx="256" cy="74" r="3" class="dot s3"/>
-<text x="256" y="64" class="lbl s3" text-anchor="middle">C(4, 3)</text>
+<text x="256" y="64" class="num b s3" text-anchor="middle">C(4, 3)</text>
 <circle cx="282" cy="126" r="3" class="dot s4"/>
-<text x="290" y="140" class="lbl s4" text-anchor="start">D(5, 1)</text>
+<text x="290" y="140" class="num b s4" text-anchor="start">D(5, 1)</text>
 </svg>
 :::
 

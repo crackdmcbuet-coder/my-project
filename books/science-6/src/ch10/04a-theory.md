@@ -2,7 +2,7 @@
 
 বেগ কী, তা তুমি জেনেছ। কিন্তু রাস্তায় কোনো গাড়ির বেগ সব সময় একই থাকে না। কখনো বাড়ে, কখনো কমে। বেগ কত তাড়াতাড়ি বাড়ছে বা কমছে, এবার সেটাই মাপতে শিখব। শেষে দেখব, অতিরিক্ত গতি কেন বিপদ ডেকে আনে।
 
-### ত্বরণ: বেগ যখন বাড়ে
+### ত্বরণ: বেগ যখন বাড়ে (পাঠ-১১)
 
 ::: concept সাইকেলে জোরে প্যাডেল দেওয়া
 তুমি আস্তে আস্তে সাইকেল চালাচ্ছ। হঠাৎ জোরে প্যাডেল দিতে শুরু করলে। এক সেকেন্ড পরে সাইকেল আগের চেয়ে একটু দ্রুত চলছে, দুই সেকেন্ড পরে আরও দ্রুত। এই যে প্রতি সেকেন্ডে বেগ একটু একটু করে বাড়ছে, এরই হিসাব হলো **ত্বরণ**।
@@ -19,94 +19,6 @@
 | $4$ | $35+5$ | $40$ |
 | $5$ | $40+5$ | $45$ |
 
-::: fig চিত্র: মোটরসাইকেলের ত্বরণ — প্রতি সেকেন্ডে বেগের তীর $5$ মিটার/সেকেন্ড করে লম্বা হচ্ছে
-<svg viewBox="0 0 550 424" width="520" class="anim">
-<text x="48" y="20" class="bn b" text-anchor="middle">সময়</text>
-<text x="300" y="20" class="bn b" text-anchor="middle">বেগের তীর (একক: মিটার/সেকেন্ড)</text>
-<text x="505" y="20" class="bn b" text-anchor="middle">বেড়েছে</text>
-<line x1="14" y1="86" x2="535" y2="86" class="thin sG"/>
-<text x="48" y="68" class="num s1" text-anchor="middle">0 সেকেন্ড</text>
-<g transform="translate(92,44) scale(1)" class="s1">
-<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
-<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
-<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
-<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
-<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
-<line x1="165" y1="64" x2="289" y2="64" style="stroke-width:9" class="sA s1"/>
-<path d="M289 54 l16 10 l-16 10 z" style="fill:#1f6fb5;stroke:none" class="s1"/>
-<text x="313" y="69" class="num b s1" text-anchor="start">20</text>
-<line x1="14" y1="148" x2="535" y2="148" class="thin sG"/>
-<text x="48" y="130" class="num s2" text-anchor="middle">1 সেকেন্ড</text>
-<g transform="translate(92,106) scale(1)" class="s2">
-<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
-<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
-<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
-<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
-<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
-<line x1="165" y1="126" x2="289" y2="126" style="stroke-width:9" class="sA s2"/>
-<line x1="289" y1="126" x2="320" y2="126" style="stroke-width:9" class="sB s2"/>
-<path d="M320 116 l16 10 l-16 10 z" style="fill:#e07b1a;stroke:none" class="s2"/>
-<text x="344" y="131" class="num b s2" text-anchor="start">25</text>
-<text x="505" y="131" class="num b tB s2" text-anchor="middle">+5</text>
-<line x1="14" y1="210" x2="535" y2="210" class="thin sG"/>
-<text x="48" y="192" class="num s3" text-anchor="middle">2 সেকেন্ড</text>
-<g transform="translate(92,168) scale(1)" class="s3">
-<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
-<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
-<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
-<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
-<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
-<line x1="165" y1="188" x2="289" y2="188" style="stroke-width:9" class="sA s3"/>
-<line x1="289" y1="188" x2="351" y2="188" style="stroke-width:9" class="sB s3"/>
-<path d="M351 178 l16 10 l-16 10 z" style="fill:#e07b1a;stroke:none" class="s3"/>
-<text x="375" y="193" class="num b s3" text-anchor="start">30</text>
-<text x="505" y="193" class="num b tB s3" text-anchor="middle">+5</text>
-<line x1="14" y1="272" x2="535" y2="272" class="thin sG"/>
-<text x="48" y="254" class="num s4" text-anchor="middle">3 সেকেন্ড</text>
-<g transform="translate(92,230) scale(1)" class="s4">
-<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
-<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
-<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
-<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
-<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
-<line x1="165" y1="250" x2="289" y2="250" style="stroke-width:9" class="sA s4"/>
-<line x1="289" y1="250" x2="382" y2="250" style="stroke-width:9" class="sB s4"/>
-<path d="M382 240 l16 10 l-16 10 z" style="fill:#e07b1a;stroke:none" class="s4"/>
-<text x="406" y="255" class="num b s4" text-anchor="start">35</text>
-<text x="505" y="255" class="num b tB s4" text-anchor="middle">+5</text>
-<line x1="14" y1="334" x2="535" y2="334" class="thin sG"/>
-<text x="48" y="316" class="num s5" text-anchor="middle">4 সেকেন্ড</text>
-<g transform="translate(92,292) scale(1)" class="s5">
-<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
-<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
-<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
-<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
-<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
-<line x1="165" y1="312" x2="289" y2="312" style="stroke-width:9" class="sA s5"/>
-<line x1="289" y1="312" x2="413" y2="312" style="stroke-width:9" class="sB s5"/>
-<path d="M413 302 l16 10 l-16 10 z" style="fill:#e07b1a;stroke:none" class="s5"/>
-<text x="437" y="317" class="num b s5" text-anchor="start">40</text>
-<text x="505" y="317" class="num b tB s5" text-anchor="middle">+5</text>
-<line x1="14" y1="396" x2="535" y2="396" class="thin sG"/>
-<text x="48" y="378" class="num s6" text-anchor="middle">5 সেকেন্ড</text>
-<g transform="translate(92,354) scale(1)" class="s6">
-<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
-<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
-<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
-<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
-<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
-<line x1="165" y1="374" x2="289" y2="374" style="stroke-width:9" class="sA s6"/>
-<line x1="289" y1="374" x2="444" y2="374" style="stroke-width:9" class="sB s6"/>
-<path d="M444 364 l16 10 l-16 10 z" style="fill:#e07b1a;stroke:none" class="s6"/>
-<text x="468" y="379" class="num b s6" text-anchor="start">45</text>
-<text x="505" y="379" class="num b tB s6" text-anchor="middle">+5</text>
-<rect x="150" y="402" width="16" height="10" class="fillA sA"/>
-<text x="174" y="412" class="num" text-anchor="start">আদি বেগ 20</text>
-<rect x="300" y="402" width="16" height="10" class="fillB sB"/>
-<text x="324" y="412" class="bn" text-anchor="start">বেড়ে যাওয়া বেগ</text>
-</svg>
-:::
-
 ::: cards হিসাবের চারটি শব্দ
 - **আদি বেগ**
   হিসাব শুরুর সময়ের বেগ। একে প্রাথমিক বেগও বলে। এখানে $20$ মিটার/সেকেন্ড।
@@ -116,6 +28,94 @@
   শেষ বেগ থেকে আদি বেগ বিয়োগ করলে যা পাওয়া যায়। এখানে $25$ মিটার/সেকেন্ড।
 - **মোট সময়**
   বেগ বাড়তে যত সময় লেগেছে। এখানে $5$ সেকেন্ড।
+:::
+
+::: fig চিত্র: মোটরসাইকেলের ত্বরণ — প্রতি সেকেন্ডে বেগের তীর $5$ মিটার/সেকেন্ড করে লম্বা হচ্ছে
+<svg viewBox="0 0 550 424" width="520" class="anim">
+<text x="48" y="20" class="bn b" text-anchor="middle">সময়</text>
+<text x="300" y="20" class="bn b" text-anchor="middle">বেগের তীর (একক: মিটার/সেকেন্ড)</text>
+<text x="518" y="20" class="bn b" text-anchor="middle">বেড়েছে</text>
+<line x1="14" y1="86" x2="535" y2="86" class="thin sG"/>
+<text x="48" y="68" class="num s1" text-anchor="middle">0 সেকেন্ড</text>
+<g transform="translate(92,44) scale(1)" class="s1">
+<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
+<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
+<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
+<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
+<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
+<line x1="165" y1="64" x2="281" y2="64" style="stroke-width:9" class="sA s1"/>
+<path d="M281 54 l16 10 l-16 10 z" style="fill:#1b6ca8;stroke:none" class="s1"/>
+<text x="305" y="69" class="num b s1" text-anchor="start">20</text>
+<line x1="14" y1="148" x2="535" y2="148" class="thin sG"/>
+<text x="48" y="130" class="num s2" text-anchor="middle">1 সেকেন্ড</text>
+<g transform="translate(92,106) scale(1)" class="s2">
+<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
+<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
+<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
+<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
+<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
+<line x1="165" y1="126" x2="297" y2="126" style="stroke-width:9" class="sA s2"/>
+<line x1="297" y1="126" x2="314" y2="126" style="stroke-width:9" class="sB s2"/>
+<path d="M314 116 l16 10 l-16 10 z" style="fill:#c2410c;stroke:none" class="s2"/>
+<text x="338" y="131" class="num b s2" text-anchor="start">25</text>
+<text x="522" y="131" class="num b tB s2" text-anchor="middle">+5</text>
+<line x1="14" y1="210" x2="535" y2="210" class="thin sG"/>
+<text x="48" y="192" class="num s3" text-anchor="middle">2 সেকেন্ড</text>
+<g transform="translate(92,168) scale(1)" class="s3">
+<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
+<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
+<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
+<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
+<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
+<line x1="165" y1="188" x2="297" y2="188" style="stroke-width:9" class="sA s3"/>
+<line x1="297" y1="188" x2="347" y2="188" style="stroke-width:9" class="sB s3"/>
+<path d="M347 178 l16 10 l-16 10 z" style="fill:#c2410c;stroke:none" class="s3"/>
+<text x="371" y="193" class="num b s3" text-anchor="start">30</text>
+<text x="522" y="193" class="num b tB s3" text-anchor="middle">+5</text>
+<line x1="14" y1="272" x2="535" y2="272" class="thin sG"/>
+<text x="48" y="254" class="num s4" text-anchor="middle">3 সেকেন্ড</text>
+<g transform="translate(92,230) scale(1)" class="s4">
+<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
+<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
+<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
+<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
+<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
+<line x1="165" y1="250" x2="297" y2="250" style="stroke-width:9" class="sA s4"/>
+<line x1="297" y1="250" x2="380" y2="250" style="stroke-width:9" class="sB s4"/>
+<path d="M380 240 l16 10 l-16 10 z" style="fill:#c2410c;stroke:none" class="s4"/>
+<text x="404" y="255" class="num b s4" text-anchor="start">35</text>
+<text x="522" y="255" class="num b tB s4" text-anchor="middle">+5</text>
+<line x1="14" y1="334" x2="535" y2="334" class="thin sG"/>
+<text x="48" y="316" class="num s5" text-anchor="middle">4 সেকেন্ড</text>
+<g transform="translate(92,292) scale(1)" class="s5">
+<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
+<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
+<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
+<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
+<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
+<line x1="165" y1="312" x2="297" y2="312" style="stroke-width:9" class="sA s5"/>
+<line x1="297" y1="312" x2="413" y2="312" style="stroke-width:9" class="sB s5"/>
+<path d="M413 302 l16 10 l-16 10 z" style="fill:#c2410c;stroke:none" class="s5"/>
+<text x="437" y="317" class="num b s5" text-anchor="start">40</text>
+<text x="522" y="317" class="num b tB s5" text-anchor="middle">+5</text>
+<line x1="14" y1="396" x2="535" y2="396" class="thin sG"/>
+<text x="48" y="378" class="num s6" text-anchor="middle">5 সেকেন্ড</text>
+<g transform="translate(92,354) scale(1)" class="s6">
+<circle cx="12" cy="32" r="9" class="fillGray"/><circle cx="50" cy="32" r="9" class="fillGray"/>
+<path d="M12 32 L22 20 L40 20 L50 32 M40 20 L43 8 L38 6" class="thick"/>
+<path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
+<path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
+<circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
+<line x1="165" y1="374" x2="297" y2="374" style="stroke-width:9" class="sA s6"/>
+<line x1="297" y1="374" x2="446" y2="374" style="stroke-width:9" class="sB s6"/>
+<path d="M446 364 l16 10 l-16 10 z" style="fill:#c2410c;stroke:none" class="s6"/>
+<text x="470" y="379" class="num b s6" text-anchor="start">45</text>
+<text x="522" y="379" class="num b tB s6" text-anchor="middle">+5</text>
+<rect x="150" y="402" width="16" height="10" class="fillA sA"/>
+<text x="174" y="412" class="num" text-anchor="start">আদি বেগ 20</text>
+<rect x="300" y="402" width="16" height="10" class="fillB sB"/>
+<text x="324" y="412" class="bn" text-anchor="start">বেড়ে যাওয়া বেগ</text>
+</svg>
 :::
 
 ::: formula ত্বরণ (acceleration)
@@ -131,10 +131,10 @@ $$\text{ত্বরণ}=\frac{\text{বেগের মোট বৃদ্ধ�
 | ত্বরণ | প্রতি সেকেন্ডে বেগের বৃদ্ধি | মিটার/সেকেন্ড$^2$ |
 :::
 
-::: concept এককে «সেকেন্ড» দুবার কেন?
-মোটরসাইকেলটির বেগ বাড়ে «প্রতি সেকেন্ডে $5$ মিটার/সেকেন্ড»। কথাটিতে «সেকেন্ড» দুবার আছে। প্রথমটি বলে, কত সময়ে বেগ বাড়ল। দ্বিতীয়টি বেগের নিজের এককের অংশ।
+::: concept এককে “সেকেন্ড” দুবার কেন?
+মোটরসাইকেলটির বেগ বাড়ে “প্রতি সেকেন্ডে $5$ মিটার/সেকেন্ড”। কথাটিতে “সেকেন্ড” দুবার আছে। প্রথমটি বলে, কত সময়ে বেগ বাড়ল। দ্বিতীয়টি বেগের নিজের এককের অংশ।
 
-বেগের একক মিটার/সেকেন্ড। তাকে আবার সেকেন্ড দিয়ে ভাগ করলে হয় মিটার/সেকেন্ড$^2$। পড়তে হয় «মিটার প্রতি সেকেন্ড বর্গ»। সংক্ষেপে লেখা হয় মি/সে$^2$।
+বেগের একক মিটার/সেকেন্ড। তাকে আবার সেকেন্ড দিয়ে ভাগ করলে হয় মিটার/সেকেন্ড$^2$। পড়তে হয় “মিটার প্রতি সেকেন্ড বর্গ”। সংক্ষেপে লেখা হয় মি/সে$^2$।
 :::
 
 ::: example পাঠ্যবইয়ের উদাহরণ (পৃষ্ঠা ৮৯-৯০)
@@ -228,7 +228,7 @@ $$\begin{aligned}
 একটি গাড়ি সোজা পথে সব সময় $30$ মিটার/সেকেন্ড বেগে চলছে। তার বেগ অনেক, কিন্তু বেগ বাড়ছে না। তাই তার ত্বরণ শূন্য। ত্বরণ বলে বেগ **কত তাড়াতাড়ি বাড়ছে**, বেগ কত তা নয়।
 :::
 
-### মন্দন: বেগ যখন কমে
+### মন্দন: বেগ যখন কমে (পাঠ-১১)
 
 ::: concept ব্রেক চাপলে কী হয়
 সাইকেল চালিয়ে বাড়ির কাছে এসে তুমি ব্রেক চাপলে। সাইকেল ধীরে ধীরে আস্তে হয়ে থেমে গেল। এখানেও বেগ বদলেছে, তবে উল্টো দিকে: বাড়েনি, কমেছে। প্রতি সেকেন্ডে বেগ কমার এই হিসাব হলো **মন্দন**।
@@ -248,7 +248,7 @@ $$\begin{aligned}
 <path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
 <path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
 <circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
-<line x1="165" y1="64" x2="365" y2="64" style="stroke-width:9" class="sA s1"/><path d="M365 54 l16 10 l-16 10 z" style="fill:#1f6fb5;stroke:none" class="s1"/>
+<line x1="165" y1="64" x2="365" y2="64" style="stroke-width:9" class="sA s1"/><path d="M365 54 l16 10 l-16 10 z" style="fill:#1b6ca8;stroke:none" class="s1"/>
 <text x="392" y="69" class="num b s1" text-anchor="start">20</text>
 <rect x="438" y="49" width="96" height="28" rx="6" class="fillR sR s1"/><text x="486" y="68" class="bn small b s1" text-anchor="middle">ব্রেক চাপা হলো</text>
 <line x1="14" y1="148" x2="535" y2="148" class="thin sG"/>
@@ -259,7 +259,7 @@ $$\begin{aligned}
 <path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
 <path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
 <circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
-<line x1="165" y1="126" x2="315" y2="126" style="stroke-width:9" class="sA s2"/><path d="M315 116 l16 10 l-16 10 z" style="fill:#1f6fb5;stroke:none" class="s2"/>
+<line x1="165" y1="126" x2="315" y2="126" style="stroke-width:9" class="sA s2"/><path d="M315 116 l16 10 l-16 10 z" style="fill:#1b6ca8;stroke:none" class="s2"/>
 <text x="392" y="131" class="num b s2" text-anchor="start">15</text>
 <line x1="337" y1="126" x2="381" y2="126" class="dash sR s2"/>
 <text x="534" y="131" class="num tB s2" text-anchor="end">বেগ কমছে −5</text>
@@ -271,7 +271,7 @@ $$\begin{aligned}
 <path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
 <path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
 <circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
-<line x1="165" y1="188" x2="265" y2="188" style="stroke-width:9" class="sA s3"/><path d="M265 178 l16 10 l-16 10 z" style="fill:#1f6fb5;stroke:none" class="s3"/>
+<line x1="165" y1="188" x2="265" y2="188" style="stroke-width:9" class="sA s3"/><path d="M265 178 l16 10 l-16 10 z" style="fill:#1b6ca8;stroke:none" class="s3"/>
 <text x="392" y="193" class="num b s3" text-anchor="start">10</text>
 <line x1="287" y1="188" x2="381" y2="188" class="dash sR s3"/>
 <text x="534" y="193" class="num tB s3" text-anchor="end">বেগ কমছে −5</text>
@@ -283,7 +283,7 @@ $$\begin{aligned}
 <path d="M20 17 h12 l3 -4 h7 l2 8 h-10 l-3 6 h-8 z" class="fillRed"/>
 <path d="M25 16 L28 -1 L40 7 M25 16 L35 20 L31 30" style="stroke:#24508f;stroke-width:3"/>
 <circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
-<line x1="165" y1="250" x2="215" y2="250" style="stroke-width:9" class="sA s4"/><path d="M215 240 l16 10 l-16 10 z" style="fill:#1f6fb5;stroke:none" class="s4"/>
+<line x1="165" y1="250" x2="215" y2="250" style="stroke-width:9" class="sA s4"/><path d="M215 240 l16 10 l-16 10 z" style="fill:#1b6ca8;stroke:none" class="s4"/>
 <text x="392" y="255" class="num b s4" text-anchor="start">5</text>
 <line x1="237" y1="250" x2="381" y2="250" class="dash sR s4"/>
 <text x="534" y="255" class="num tB s4" text-anchor="end">বেগ কমছে −5</text>
@@ -309,8 +309,8 @@ $$\text{মন্দন}=\frac{\text{বেগের মোট হ্রাস}}
 মন্দনের এককও মিটার/সেকেন্ড$^2$।
 :::
 
-::: concept «ঋণাত্মক» কেন বলে?
-বেগ কমলে শেষ বেগ আদি বেগের চেয়ে ছোট হয়। তখন ত্বরণের সূত্রে «শেষ বেগ − আদি বেগ» বসালে উত্তরে বিয়োগ চিহ্ন আসে। যেমন, $1$ সেকেন্ডে বেগ $20$ থেকে $15$ মিটার/সেকেন্ড হলে ত্বরণ $=\dfrac{15-20}{1}=-5$ মি/সে$^2$। এই বিয়োগ চিহ্ন জানিয়ে দেয়, বেগ কমছে। একই কথা বলা যায় এভাবে: মন্দন $5$ মি/সে$^2$।
+::: concept “ঋণাত্মক” কেন বলে?
+বেগ কমলে শেষ বেগ আদি বেগের চেয়ে ছোট হয়। তখন ত্বরণের সূত্রে “শেষ বেগ − আদি বেগ” বসালে উত্তরে বিয়োগ চিহ্ন আসে। যেমন, $1$ সেকেন্ডে বেগ $20$ থেকে $15$ মিটার/সেকেন্ড হলে ত্বরণ $=\dfrac{15-20}{1}=-5$ মি/সে$^2$। এই বিয়োগ চিহ্ন জানিয়ে দেয়, বেগ কমছে। একই কথা বলা যায় এভাবে: মন্দন $5$ মি/সে$^2$।
 :::
 
 ::: example নিজেদের উদাহরণ ৩: গাড়ির মন্দন
@@ -333,7 +333,7 @@ $$\begin{aligned}
 :::
 
 ::: warn বিয়োগ চিহ্ন দুবার নয়
-«মন্দন $4$ মি/সে$^2$» আর «ত্বরণ $-4$ মি/সে$^2$» একই কথা। কিন্তু «মন্দন $-4$ মি/সে$^2$» লিখো না। «মন্দন» শব্দটিই বলে দেয় যে বেগ কমছে।
+“মন্দন $4$ মি/সে$^2$” আর “ত্বরণ $-4$ মি/সে$^2$” একই কথা। কিন্তু “মন্দন $-4$ মি/সে$^2$” লিখো না। “মন্দন” শব্দটিই বলে দেয় যে বেগ কমছে।
 :::
 
 ### ত্বরণ ও মন্দনের তুলনা
@@ -395,7 +395,7 @@ $$\begin{aligned}
 <circle cx="30" cy="-7" r="6.5" class="fillGold"/></g>
 <line x1="374" y1="218" x2="424" y2="218" style="stroke:#d92d20;stroke-width:8" class="s6"/><path d="M424 209 l14 9 l-14 9 z" style="fill:#d92d20;stroke:none" class="s6"/>
 <line x1="294" y1="236" x2="530" y2="236" class="thin sG"/>
-<text x="412" y="272" class="bn b tB" text-anchor="middle">বেগ কমে</text>
+<text x="412" y="272" class="bn b tR" text-anchor="middle">বেগ কমে</text>
 </svg>
 :::
 
@@ -412,5 +412,5 @@ $$\begin{aligned}
 :::
 
 ::: tip মনে রাখার ছড়া
-**ত্বরণে তাড়া, মন্দনে মন্দা।** «ত্বরা» মানে তাড়াতাড়ি, তাই ত্বরণে বেগ বাড়ে। «মন্দ» মানে ধীর, তাই মন্দনে বেগ কমে।
+**ত্বরণে তাড়া, মন্দনে মন্দা।** “ত্বরা” মানে তাড়াতাড়ি, তাই ত্বরণে বেগ বাড়ে। “মন্দ” মানে ধীর, তাই মন্দনে বেগ কমে।
 :::

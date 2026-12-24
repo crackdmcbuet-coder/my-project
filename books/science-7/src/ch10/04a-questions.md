@@ -31,7 +31,7 @@
 **নিচের চিত্র দুটো ভালোভাবে লক্ষ করো এবং ৩ ও ৪ নং প্রশ্নের উত্তর দাও।**
 
 ::: fig A ও B দুটি কণার গঠন
-<svg viewBox="0 0 500 230" width="480">
+<svg viewBox="20 8 460 212" width="410">
 <circle cx="110" cy="100" r="75" class="sA"/>
 <circle cx="110" cy="100" r="42" class="fillD sD"/>
 <text x="110" y="95" class="num" text-anchor="middle">3n</text>
@@ -91,7 +91,7 @@ A ও B চিত্রের ক্ষেত্রে কোনটি সঠি
 (গ) A ও B এর মধ্যে আকর্ষণ হয় &emsp; (ঘ) A ও B এর মধ্যে বিকর্ষণ হয়
 :::
 ::: sol
-প্রোটন ও ইলেকট্রন গুনে দেখো।
+প্রোটন ও ইলেকট্রন গুনে দেখো। নিউট্রনের আধান নেই, তাই সেগুলো গুনতে হবে না।
 
 | চিত্র | প্রোটন | ইলেকট্রন | মোট আধান |
 |---|---|---|---|
@@ -101,10 +101,6 @@ A ও B চিত্রের ক্ষেত্রে কোনটি সঠি
 দুটিই ধনাত্মক, অর্থাৎ সমধর্মী আধানযুক্ত। সমধর্মী আধান পরস্পরকে বিকর্ষণ করে।
 
 **উত্তর:** (ঘ) A ও B এর মধ্যে বিকর্ষণ হয়
-:::
-
-::: warn নিউট্রন গুনে ভুল কোরো না
-আধান বের করতে শুধু **প্রোটন ও ইলেকট্রন** গুনবে। নিউট্রন আধান নিরপেক্ষ, তাই $12$টি নিউট্রন থাকলেও B-এর আধান বদলায় না।
 :::
 
 ### সৃজনশীল প্রশ্ন
@@ -176,8 +172,10 @@ A ও B চিত্রের ক্ষেত্রে কোনটি সঠি
 <text x="103" y="156" class="num b s1" text-anchor="middle">+</text>
 <text x="145" y="156" class="num b s1" text-anchor="middle">−</text>
 <path d="M161 76 V150 H159" class="sB s1"/>
-<line x1="197" y1="64" x2="195" y2="98" class="sD thick s2"/>
-<line x1="203" y1="63" x2="205" y2="98" class="sD thick s2"/>
+<line x1="196" y1="63" x2="190" y2="100" class="s2" style="stroke:#6b7280;stroke-width:1.8"/>
+<circle cx="190" cy="100" r="3.2" class="s2" style="fill:#f5b301;stroke:#8a5a17;stroke-width:1"/>
+<line x1="203" y1="60" x2="214" y2="96" class="s2" style="stroke:#6b7280;stroke-width:1.8"/>
+<circle cx="214" cy="96" r="3.2" class="s2" style="fill:#f5b301;stroke:#8a5a17;stroke-width:1"/>
 <text x="123" y="215" class="bn b s1" text-anchor="middle">প্রবাহ চালু</text>
 <text x="123" y="237" class="bn s2" text-anchor="middle">আলপিন আটকে থাকে</text>
 <line x1="247" y1="20" x2="247" y2="240" class="dash thin"/>
@@ -192,8 +190,10 @@ A ও B চিত্রের ক্ষেত্রে কোনটি সঠি
 <text x="395" y="156" class="num b s3" text-anchor="middle">−</text>
 <path d="M411 76 V104" class="sB s3"/>
 <path d="M409 150 H427 V126" class="sB s3"/>
-<line x1="441" y1="184" x2="471" y2="187" class="sD thick s4"/>
-<line x1="441" y1="177" x2="471" y2="178" class="sD thick s4"/>
+<line x1="438" y1="186" x2="472" y2="190" class="s4" style="stroke:#6b7280;stroke-width:1.8"/>
+<circle cx="472" cy="190" r="3.2" class="s4" style="fill:#f5b301;stroke:#8a5a17;stroke-width:1"/>
+<line x1="438" y1="180" x2="474" y2="176" class="s4" style="stroke:#6b7280;stroke-width:1.8"/>
+<circle cx="474" cy="176" r="3.2" class="s4" style="fill:#f5b301;stroke:#8a5a17;stroke-width:1"/>
 <text x="373" y="215" class="bn b s3" text-anchor="middle">প্রবাহ বন্ধ</text>
 <text x="373" y="237" class="bn s4" text-anchor="middle">আলপিন পড়ে যায়</text>
 </svg>
@@ -215,8 +215,9 @@ A ও B চিত্রের ক্ষেত্রে কোনটি সঠি
 ::: q ২
 নিচের চিত্র দুটি লক্ষ করো।
 
-::: fig চিত্র : ১
-<svg viewBox="90 15 220 285" width="190">
+::: fig উদ্দীপকের চিত্র দুটি
+<svg viewBox="100 10 620 360" width="540">
+<g transform="translate(0,20)">
 <path d="M172 82 C168 120 110 140 110 205 C110 260 155 290 200 290 C245 290 290 260 290 205 C290 140 232 120 228 82 Z" class="fillA sA"/>
 <rect x="168" y="36" width="64" height="46" rx="4" class="fillGold"/>
 <line x1="168" y1="56" x2="154" y2="56" class="thick"/>
@@ -229,11 +230,9 @@ A ও B চিত্রের ক্ষেত্রে কোনটি সঠি
 <line x1="198" y1="178" x2="185" y2="212" class="thin"/>
 <line x1="202" y1="178" x2="215" y2="212" class="thin"/>
 <path d="M180 160 L160 205 l8 9 l8 -7 l8 9 l8 -7 l8 9 l8 -7 l8 9 l8 -7 l8 7 l8 -11 L220 160" class="sR"/>
-</svg>
-:::
-
-::: fig চিত্র : ২
-<svg viewBox="0 0 460 340" width="400">
+</g>
+<text x="200" y="358" class="bn b" text-anchor="middle">চিত্র : ১</text>
+<g transform="translate(285,-22)">
 <path d="M150 190 H60 V50 H208" class=""/>
 <path d="M252 50 H400 V190 H360" class=""/>
 <path d="M320 190 H228" class=""/>
@@ -254,6 +253,8 @@ A ও B চিত্রের ক্ষেত্রে কোনটি সঠি
 <circle cx="130" cy="290" r="16" class="fillGray"/>
 <circle cx="210" cy="290" r="16" class="fillGray"/>
 <text x="170" y="328" class="bn" text-anchor="middle">ধাতব দুটি গোলক</text>
+</g>
+<text x="515" y="358" class="bn b" text-anchor="middle">চিত্র : ২</text>
 </svg>
 :::
 

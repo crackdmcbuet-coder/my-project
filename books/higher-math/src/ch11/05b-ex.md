@@ -50,13 +50,13 @@
 <line x1="146" y1="266" x2="290" y2="74" class="dash sC s4"/>
 <line x1="98" y1="170" x2="338" y2="170" class="dash sD s5"/>
 <circle cx="146" cy="266" r="3.2" class="dot s1"/>
-<text x="155" y="282" class="lbl s1" text-anchor="start">A(0, −1)</text>
+<text x="155" y="282" class="num b s1" text-anchor="start">A(0, −1)</text>
 <circle cx="98" cy="170" r="3.2" class="dot s1"/>
-<text x="91" y="163" class="lbl s1" text-anchor="end">B(−2, 3)</text>
+<text x="91" y="163" class="num b s1" text-anchor="end">B(−2, 3)</text>
 <circle cx="290" cy="74" r="3.2" class="dot s1"/>
-<text x="296" y="66" class="lbl s1" text-anchor="start">C(6, 7)</text>
+<text x="296" y="66" class="num b s1" text-anchor="start">C(6, 7)</text>
 <circle cx="338" cy="170" r="3.2" class="dot s1"/>
-<text x="346" y="175" class="lbl s1" text-anchor="start">D(8, 3)</text>
+<text x="346" y="175" class="num b s1" text-anchor="start">D(8, 3)</text>
 <text x="116.0" y="224.0" class="num tA s2" text-anchor="end">2√5</text>
 <text x="186.8" y="113.6" class="num tB s3" text-anchor="middle">4√5</text>
 <text x="249.2" y="231.2" class="num tB s3" text-anchor="start">4√5</text>
@@ -194,13 +194,13 @@ $\therefore a=15$ বা $a=5$। দুইটি মানের জন্য $
 <line x1="326" y1="66" x2="426" y2="306" pathLength="1" class="draw thick sB s5"/>
 <line x1="426" y1="306" x2="86" y2="166" pathLength="1" class="draw thick sB s6"/>
 <circle cx="86" cy="166" r="3.2" class="dot s1"/>
-<text x="80" y="158" class="lbl s1" text-anchor="end">A(−2, 1)</text>
+<text x="80" y="158" class="num b s1" text-anchor="end">A(−2, 1)</text>
 <circle cx="326" cy="66" r="3.2" class="dot s1"/>
-<text x="334" y="58" class="lbl s1" text-anchor="start">B(10, 6)</text>
+<text x="334" y="58" class="num b s1" text-anchor="start">B(10, 6)</text>
 <circle cx="226" cy="306" r="3.2" class="dot s3"/>
-<text x="226" y="326" class="lbl s3" text-anchor="middle">C₁(5, −6)</text>
+<text x="226" y="326" class="num b s3" text-anchor="middle">C₁(5, −6)</text>
 <circle cx="426" cy="306" r="3.2" class="dot s5"/>
-<text x="426" y="326" class="lbl s5" text-anchor="middle">C₂(15, −6)</text>
+<text x="426" y="326" class="num b s5" text-anchor="middle">C₂(15, −6)</text>
 <text x="198.0" y="104.0" class="num s2" text-anchor="end">13</text>
 <text x="282.0" y="158.0" class="num tA s3" text-anchor="end">13</text>
 <text x="384.0" y="171.0" class="num tB s5" text-anchor="start">13</text>

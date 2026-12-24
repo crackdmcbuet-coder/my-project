@@ -58,13 +58,13 @@ t&=20
 <line x1="474" y1="60" x2="168" y2="42" pathLength="1" class="draw s5 sA"/>
 <line x1="168" y1="42" x2="222" y2="132" class="dash aux s6"/>
 <circle cx="168" cy="42" r="3" class="dot s1"/>
-<text x="172" y="33" class="lbl s1" text-anchor="start">A(3, 4)</text>
+<text x="172" y="33" class="num b s1" text-anchor="start">A(3, 4)</text>
 <circle cx="42" cy="78" r="3" class="dot s1"/>
-<text x="40" y="102" class="lbl s1" text-anchor="middle">B(−4, 2)</text>
+<text x="40" y="102" class="num b s1" text-anchor="middle">B(−4, 2)</text>
 <circle cx="222" cy="132" r="3" class="dot s1"/>
-<text x="228" y="148" class="lbl s1" text-anchor="start">C(6, −1)</text>
+<text x="228" y="148" class="num b s1" text-anchor="start">C(6, −1)</text>
 <circle cx="474" cy="60" r="3" class="dot s1"/>
-<text x="474" y="49" class="lbl s1" text-anchor="middle">D(20, 3)</text>
+<text x="474" y="49" class="num b s1" text-anchor="middle">D(20, 3)</text>
 </svg>
 :::
 
@@ -105,11 +105,11 @@ t&=20
 <line x1="54" y1="114" x2="354" y2="204" pathLength="1" class="draw s3 sA"/>
 <line x1="354" y1="204" x2="264" y2="54" pathLength="1" class="draw s4 sA"/>
 <circle cx="264" cy="54" r="3" class="dot s1"/>
-<text x="272" y="47" class="lbl s1" text-anchor="start">A(3, 4)</text>
+<text x="272" y="47" class="num b s1" text-anchor="start">A(3, 4)</text>
 <circle cx="54" cy="114" r="3" class="dot s1"/>
-<text x="50" y="99" class="lbl s1" text-anchor="middle">B(−4, 2)</text>
+<text x="50" y="99" class="num b s1" text-anchor="middle">B(−4, 2)</text>
 <circle cx="354" cy="204" r="3" class="dot s1"/>
-<text x="362" y="218" class="lbl s1" text-anchor="start">C(6, −1)</text>
+<text x="362" y="218" class="num b s1" text-anchor="start">C(6, −1)</text>
 <circle cx="254" cy="174" r="3" class="dot s6"/>
 <text x="256" y="166" class="lbl s6" text-anchor="start">E</text>
 <circle cx="336" cy="174" r="3" class="dot s6"/>
@@ -209,13 +209,13 @@ k&=\pm5
 <line x1="240" y1="132" x2="168" y2="60" pathLength="1" class="draw s4 sA"/>
 <line x1="168" y1="60" x2="96" y2="132" pathLength="1" class="draw s5 sA"/>
 <circle cx="96" cy="132" r="3" class="dot s1"/>
-<text x="92" y="122" class="lbl s1" text-anchor="end">A(−a, 0)</text>
+<text x="92" y="122" class="num b s1" text-anchor="end">A(−a, 0)</text>
 <circle cx="168" cy="204" r="3" class="dot s1"/>
-<text x="176" y="220" class="lbl s1" text-anchor="start">B(0, −a)</text>
+<text x="176" y="220" class="num b s1" text-anchor="start">B(0, −a)</text>
 <circle cx="240" cy="132" r="3" class="dot s1"/>
-<text x="246" y="122" class="lbl s1" text-anchor="start">C(a, 0)</text>
+<text x="246" y="122" class="num b s1" text-anchor="start">C(a, 0)</text>
 <circle cx="168" cy="60" r="3" class="dot s1"/>
-<text x="176" y="52" class="lbl s1" text-anchor="start">D(0, a)</text>
+<text x="176" y="52" class="num b s1" text-anchor="start">D(0, a)</text>
 </svg>
 :::
 
@@ -270,11 +270,11 @@ $t=1$ হলে $A$ ও $C$ দুটিই $(1,1)$ হয়ে যায়, �
 <text x="47" y="28" class="num small" text-anchor="end">7</text>
 <line x1="38" y1="38" x2="234" y2="234" pathLength="1" class="draw s4 sA thick"/>
 <circle cx="192" cy="192" r="3" class="dot s1"/>
-<text x="200" y="186" class="lbl s1" text-anchor="start">A(5, 1)</text>
+<text x="200" y="186" class="num b s1" text-anchor="start">A(5, 1)</text>
 <circle cx="108" cy="108" r="3" class="dot s2"/>
-<text x="116" y="102" class="lbl s2" text-anchor="start">B(2, 4)</text>
+<text x="116" y="102" class="num b s2" text-anchor="start">B(2, 4)</text>
 <circle cx="80" cy="80" r="3" class="dot s3"/>
-<text x="88" y="74" class="lbl s3" text-anchor="start">C(1, 5)</text>
+<text x="88" y="74" class="num b s3" text-anchor="start">C(1, 5)</text>
 </svg>
 :::
 

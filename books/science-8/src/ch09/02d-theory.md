@@ -9,7 +9,7 @@
 :::
 
 ::: fig চিত্র ৯.৭: অ্যামিটারের বিভিন্ন অংশ ও প্রতীক
-<svg viewBox="0 0 510 308" width="510" class="anim">
+<svg viewBox="0 0 510 308" width="430" class="anim">
 <polygon points="343,80 362,92 362,226 343,238" style="fill:#475569"/><rect x="155" y="78" width="190" height="162" rx="8" style="fill:#f8fafc;stroke-width:2"/><path d="M155 215 H345 V232 a8 8 0 0 1 -8 8 H163 a8 8 0 0 1 -8 -8 Z" style="fill:#dbeafe"/>
 <rect x="190" y="64" width="10" height="14" style="fill:#c9b27a"/><rect x="183" y="48" width="24" height="17" rx="4" style="fill:#e5484d"/>
 <rect x="300" y="64" width="10" height="14" style="fill:#c9b27a"/><rect x="293" y="48" width="24" height="17" rx="4" style="fill:#26303d"/>
@@ -96,7 +96,7 @@ $1$ অ্যাম্পিয়ার $= 1000$ মিলিঅ্যাম্
 :::
 
 ::: fig চিত্র ৯.৮: ভোল্টমিটারের বিভিন্ন অংশ ও প্রতীক
-<svg viewBox="0 0 510 308" width="510" class="anim">
+<svg viewBox="0 0 510 308" width="430" class="anim">
 <polygon points="343,80 362,92 362,226 343,238" style="fill:#475569"/><rect x="155" y="78" width="190" height="162" rx="8" style="fill:#f8fafc;stroke-width:2"/><path d="M155 215 H345 V232 a8 8 0 0 1 -8 8 H163 a8 8 0 0 1 -8 -8 Z" style="fill:#ece6f7"/>
 <rect x="190" y="64" width="10" height="14" style="fill:#c9b27a"/><rect x="183" y="48" width="24" height="17" rx="4" style="fill:#e5484d"/>
 <rect x="300" y="64" width="10" height="14" style="fill:#c9b27a"/><rect x="293" y="48" width="24" height="17" rx="4" style="fill:#26303d"/>
@@ -265,7 +265,7 @@ $1$ অ্যাম্পিয়ার $= 1000$ মিলিঅ্যাম্
 
 (ক) বর্তনী সম্পূর্ণ হয়, প্রবাহ চলে  (খ) বর্তনী সম্পূর্ণ হয়, প্রবাহ চলে না
 
-(গ) বর্তনীতে ফাঁক থাকে, প্রবাহ চলে  (ঘ) বর্তনীতে ফাঁক থাকে, প্রবাহ চলে না
+(গ) বর্তনীতে ফাঁক থাকে, প্রবাহ চলে&emsp;(ঘ) বর্তনীতে ফাঁক থাকে, প্রবাহ চলে না
 :::
 ::: sol
 এখানে "বন্ধ" মানে পথ জোড়া লাগানো। তাই বর্তনী সম্পূর্ণ হয় এবং প্রবাহ চলে। (ঘ) হলো চাবি খোলা থাকার অবস্থা।
