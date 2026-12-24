@@ -1,0 +1,7 @@
+{
+  "name": "class1-english-uccharon-ortho",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "@fontsource/hind-siliguri": "^5.0.0" }
+}
