@@ -5,7 +5,7 @@
 ::: q বহুনির্বাচনি ১
 ৩ সেমি ব্যাসার্ধবিশিষ্ট বৃত্তের কেন্দ্র থেকে ৬ সেমি দৈর্ঘ্যের জ্যা-এর দূরত্ব কত সেমি?
 
-ক) ৬   খ) ৩   গ) ২   ঘ) ০
+ক) ৬ &emsp; খ) ৩ &emsp; গ) ২ &emsp; ঘ) ০
 :::
 ::: sol
 বৃত্তের ব্যাসার্ধ ৩ সেমি, তাই ব্যাস $= ২ \times ৩ = ৬$ সেমি।
@@ -28,7 +28,7 @@ iii. ক্ষেত্রফল $= ২\pi r^{২}$ বর্গ একক
 
 নিচের কোনটি সঠিক?
 
-ক) i ও ii   খ) i ও iii   গ) ii ও iii   ঘ) i, ii ও iii
+ক) i ও ii &emsp; খ) i ও iii &emsp; গ) ii ও iii &emsp; ঘ) i, ii ও iii
 :::
 ::: sol
 এখানে ব্যাসার্ধ $r$ নয়, $২r$। সূত্রে $r$-এর জায়গায় $২r$ বসাতে হবে।
@@ -40,7 +40,7 @@ iii. ক্ষেত্রফল $= ২\pi r^{২}$ বর্গ একক
 **উত্তর:** ক) i ও ii
 :::
 
-**চিত্রের আলোকে ৩ ও ৪ নম্বর প্রশ্নের উত্তর দাও:**
+<p style="break-after:avoid"><strong>চিত্রের আলোকে ৩ ও ৪ নম্বর প্রশ্নের উত্তর দাও:</strong></p>
 
 <svg viewBox="0 0 250 205" width="250" data-caption="চিত্র: O বৃত্তটির কেন্দ্র, BE = ৪ সেমি">
 <circle cx="125" cy="100" r="80" fill="none" stroke="#1e293b" stroke-width="1.5"/>
@@ -68,7 +68,7 @@ iii. ক্ষেত্রফল $= ২\pi r^{২}$ বর্গ একক
 ::: q বহুনির্বাচনি ৩
 $OE = OF$ হলে, $CD$ = কত সেমি?
 
-ক) ৩ সেমি   খ) ৪ সেমি   গ) ৬ সেমি   ঘ) ৮ সেমি
+ক) ৩ সেমি &emsp; খ) ৪ সেমি &emsp; গ) ৬ সেমি &emsp; ঘ) ৮ সেমি
 :::
 ::: sol
 চিত্রে $OE \perp AB$। কেন্দ্র থেকে জ্যা-এর ওপর লম্ব জ্যাকে সমদ্বিখণ্ডিত করে, তাই $AE = BE = ৪$ সেমি।
@@ -85,7 +85,7 @@ $$\therefore CD = AB = ৮ \text{ সেমি}$$
 ::: q বহুনির্বাচনি ৪
 $AB = CD$ এবং $OE = ৩$ সেমি হলে, বৃত্তটির ব্যাসার্ধ কত সেমি?
 
-ক) ৩   খ) ৪   গ) ৫   ঘ) ৬
+ক) ৩ &emsp; খ) ৪ &emsp; গ) ৫ &emsp; ঘ) ৬
 :::
 ::: sol
 <svg viewBox="0 0 250 205" width="250" data-caption="চিত্র: OEB সমকোণী ত্রিভুজ">
@@ -150,10 +150,10 @@ $O$ কেন্দ্রবিশিষ্ট দুইটি সমকেন�
 <text x="76.2" y="173.6" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
 <text x="203.8" y="173.6" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">B</text>
 <text x="140" y="179.6" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">M</text>
-<text x="99.6" y="137.8" font-size="11" text-anchor="middle" fill="#1e293b">৩ মি</text>
+<text x="98.6" y="137.3" font-size="12.5" text-anchor="middle" fill="#1e293b">৩ মি</text>
 <text x="140" y="74" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">C</text>
 <line x1="184.2" y1="73" x2="213.6" y2="40.3" stroke="#1e293b" stroke-width="1.2"/>
-<text x="184.9" y="54.6" font-size="11" text-anchor="middle" fill="#1e293b">২ মি</text>
+<text x="182.9" y="54.1" font-size="12.5" text-anchor="middle" fill="#1e293b">২ মি</text>
 <text x="63.3" y="222.7" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">P</text>
 <text x="230.7" y="209.6" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">Q</text>
 <text x="234.3" y="49.3" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">R</text>
@@ -302,7 +302,5 @@ $$\begin{aligned}
 \therefore r &= \sqrt{৮১} = ৯
 \end{aligned}$$
 
-**উত্তর:** ব্যাসার্ধ ৯ সেমি।
-
-এখানে $\pi$-এর মান বসানোর দরকারই পড়েনি — দুই পক্ষ থেকে $\pi$ কাটা গেছে।
+**উত্তর:** ব্যাসার্ধ ৯ সেমি। (এখানে $\pi$-এর মান বসানোর দরকারই পড়েনি — দুই পক্ষ থেকে $\pi$ কাটা গেছে।)
 :::

@@ -38,9 +38,9 @@
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $\triangle CBH$ ও $\triangle ABC$-এ $\angle BHC = \angle ACB$</td><td style="text-align:left">[প্রত্যেকেই সমকোণ]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">এবং $\angle CBH = \angle ABC$</td><td style="text-align:left">[সাধারণ কোণ]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">$\therefore \triangle CBH$ ও $\triangle ABC$ সদৃশ।</td><td style="text-align:left">[দুইটি কোণ সমান]</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">$\therefore \dfrac{BC}{AB} = \dfrac{BH}{BC}$, অর্থাৎ $\dfrac{a}{c} = \dfrac{e}{a}$ ......... (1)</td><td style="text-align:left">[সদৃশ ত্রিভুজদ্বয়ের অনুরূপ বাহুগুলো সমানুপাতিক]</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">$\therefore \dfrac{BC}{AB} = \dfrac{BH}{BC}$, অর্থাৎ $\dfrac{a}{c} = \dfrac{e}{a}$ ......... (১)</td><td style="text-align:left">[সদৃশ ত্রিভুজদ্বয়ের অনুরূপ বাহুগুলো সমানুপাতিক]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(২) অনুরূপভাবে, $\triangle ACH$ ও $\triangle ABC$ সদৃশ।</td><td style="text-align:left">[(i) উভয় ত্রিভুজ সমকোণী, (ii) $\angle A$ সাধারণ কোণ]</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">$\therefore \dfrac{AC}{AB} = \dfrac{AH}{AC}$, অর্থাৎ $\dfrac{b}{c} = \dfrac{d}{b}$ ......... (2)</td><td style="text-align:left">[অনুরূপ বাহুগুলো সমানুপাতিক]</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">$\therefore \dfrac{AC}{AB} = \dfrac{AH}{AC}$, অর্থাৎ $\dfrac{b}{c} = \dfrac{d}{b}$ ......... (২)</td><td style="text-align:left">[অনুরূপ বাহুগুলো সমানুপাতিক]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) অনুপাত দুইটি থেকে পাই, $a^{২} = c \times e$ এবং $b^{২} = c \times d$</td><td style="text-align:left">[আড়গুণন করে]</td></tr>
 </tbody></table>
 
@@ -56,7 +56,7 @@ a^{২} + b^{২} &= c \times e + c \times d \\
 $$\therefore\ c^{২} = a^{২} + b^{২} \qquad \text{(প্রমাণিত)}$$
 
 ::: warn অনুপাত লেখার সময় সাবধান
-সদৃশ ত্রিভুজের অনুপাতে **একই ত্রিভুজের বাহু ওপরে ওপরে, অন্য ত্রিভুজের বাহু নিচে নিচে** (বা উল্টোটা) রাখতে হয়, এবং ওপর-নিচের বাহু দুইটি অনুরূপ হতে হয়। যেমন (1)-এ $\dfrac{BC}{AB}$: ছোট ত্রিভুজের অতিভুজ ÷ বড় ত্রিভুজের অতিভুজ; $\dfrac{BH}{BC}$: ছোটটির ($\angle BCH$-এর বিপরীত) বাহু ÷ বড়টির ($\angle A$-এর বিপরীত) বাহু।
+সদৃশ ত্রিভুজের অনুপাতে **একই ত্রিভুজের বাহু ওপরে ওপরে, অন্য ত্রিভুজের বাহু নিচে নিচে** (বা উল্টোটা) রাখতে হয়, এবং ওপর-নিচের বাহু দুইটি অনুরূপ হতে হয়। যেমন (১)-এ $\dfrac{BC}{AB}$: ছোট ত্রিভুজের অতিভুজ ÷ বড় ত্রিভুজের অতিভুজ; $\dfrac{BH}{BC}$: ছোটটির ($\angle BCH$-এর বিপরীত) বাহু ÷ বড়টির ($\angle A$-এর বিপরীত) বাহু।
 :::
 
 ::: easy প্রমাণ ২ আসলে কী বলছে

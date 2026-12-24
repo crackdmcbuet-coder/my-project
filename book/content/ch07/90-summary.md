@@ -36,11 +36,7 @@
 
 - **নিশ্ছেদ সেট:** $A \cap B = \varnothing$ হলে $A$ ও $B$ পরস্পর নিশ্ছেদ।
 
-**যাচাই করার মতো ধর্ম**
-
-- $A \cup B = B \cup A$, $A \cap B = B \cap A$
-- $(A \cup B)' = A' \cap B'$
-- $(A \cap B)' = A' \cup B'$
+**যাচাই করার মতো ধর্ম:** $A \cup B = B \cup A$; &nbsp; $A \cap B = B \cap A$; &nbsp; $(A \cup B)' = A' \cap B'$; &nbsp; $(A \cap B)' = A' \cup B'$
 :::
 
 <svg viewBox="0 0 470 165" width="460" data-caption="চিত্র: তিনটি দরকারি ভেনচিত্র — রং করা অংশ যথাক্রমে A ∪ B, A ∩ B এবং A-এর পূরক সেট">

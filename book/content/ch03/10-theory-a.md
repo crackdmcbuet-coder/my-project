@@ -25,16 +25,16 @@ $$\text{পরিমাপ} = \text{সংখ্যা} \times \text{একক} 
 
 <svg viewBox="0 0 340 150" width="330" data-caption="চিত্র: ১ বর্গ একক (বাঁয়ে) ও ১ ঘন একক (ডানে)">
 <rect x="40" y="40" width="70" height="70" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
-<text x="75" y="128" font-size="12" text-anchor="middle">১ একক</text>
-<text x="34" y="79" font-size="12" text-anchor="end">১ একক</text>
-<text x="75" y="80" font-size="12" text-anchor="middle">১ বর্গ একক</text>
+<text x="75" y="128" font-size="13" text-anchor="middle">১ একক</text>
+<text x="34" y="79" font-size="13" text-anchor="end">১ একক</text>
+<text x="75" y="80" font-size="13" text-anchor="middle">১ বর্গ একক</text>
 <polygon points="200,50 226,28 296,28 270,50" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
 <polygon points="270,50 296,28 296,98 270,120" fill="#fde68a" stroke="#1e293b" stroke-width="1.5"/>
 <rect x="200" y="50" width="70" height="70" fill="#fef9e7" stroke="#1e293b" stroke-width="1.5"/>
-<text x="235" y="138" font-size="12" text-anchor="middle">১ একক</text>
-<text x="194" y="89" font-size="12" text-anchor="end">১ একক</text>
-<text x="290" y="122" font-size="12">১ একক</text>
-<text x="235" y="90" font-size="12" text-anchor="middle">১ ঘন একক</text>
+<text x="235" y="138" font-size="13" text-anchor="middle">১ একক</text>
+<text x="194" y="89" font-size="13" text-anchor="end">১ একক</text>
+<text x="290" y="122" font-size="13">১ একক</text>
+<text x="235" y="90" font-size="13" text-anchor="middle">১ ঘন একক</text>
 </svg>
 
 ::: tip
@@ -108,19 +108,19 @@ $$\text{পরিমাপ} = \text{সংখ্যা} \times \text{একক} 
 <rect x="252" y="140" width="60" height="24" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/>
 <rect x="312" y="164" width="60" height="24" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/>
 <rect x="372" y="188" width="60" height="24" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/>
-<text x="42" y="61" font-size="12" text-anchor="middle">কিলো</text>
-<text x="102" y="85" font-size="12" text-anchor="middle">হেক্টো</text>
-<text x="162" y="109" font-size="12" text-anchor="middle">ডেকা</text>
-<text x="222" y="133" font-size="12" text-anchor="middle">একক</text>
-<text x="282" y="157" font-size="12" text-anchor="middle">ডেসি</text>
-<text x="342" y="181" font-size="12" text-anchor="middle">সেন্টি</text>
-<text x="402" y="205" font-size="12" text-anchor="middle">মিলি</text>
+<text x="42" y="61" font-size="13" text-anchor="middle">কিলো</text>
+<text x="102" y="85" font-size="13" text-anchor="middle">হেক্টো</text>
+<text x="162" y="109" font-size="13" text-anchor="middle">ডেকা</text>
+<text x="222" y="133" font-size="13" text-anchor="middle">একক</text>
+<text x="282" y="157" font-size="13" text-anchor="middle">ডেসি</text>
+<text x="342" y="181" font-size="13" text-anchor="middle">সেন্টি</text>
+<text x="402" y="205" font-size="13" text-anchor="middle">মিলি</text>
 <line x1="200" y1="40" x2="376" y2="110.4" stroke="#b91c1c" stroke-width="1.5"/>
 <polygon points="380,112 370.2,112.4 373.1,105" fill="#b91c1c"/>
-<text x="250" y="36" font-size="12" fill="#b91c1c">নামার সময়: প্রতি ধাপে × ১০</text>
+<text x="250" y="36" font-size="13" fill="#b91c1c">নামার সময়: প্রতি ধাপে × ১০</text>
 <line x1="240" y1="216" x2="64" y2="145.6" stroke="#1d4ed8" stroke-width="1.5"/>
 <polygon points="60,144 66.9,151 69.8,143.6" fill="#1d4ed8"/>
-<text x="14" y="224" font-size="12" fill="#1d4ed8">ওঠার সময়: প্রতি ধাপে ÷ ১০</text>
+<text x="14" y="224" font-size="13" fill="#1d4ed8">ওঠার সময়: প্রতি ধাপে ÷ ১০</text>
 </svg>
 
 ::: rule একক বদলানোর নিয়ম
@@ -431,9 +431,9 @@ $$\text{ভুলের পরিমাণ} = (৮২০ - ৭৫০) \text{ ম
 <polygon points="70,60 104,36 194,36 160,60" fill="#bfdbfe" stroke="#1e293b" stroke-width="1.5"/>
 <polygon points="160,60 194,36 194,156 160,180" fill="#93c5fd" stroke="#1e293b" stroke-width="1.5"/>
 <rect x="70" y="60" width="90" height="120" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
-<text x="115" y="197" font-size="12" text-anchor="middle">৩ মিটার</text>
-<text x="64" y="124" font-size="12" text-anchor="end">৪ মিটার</text>
-<text x="184" y="182" font-size="12">২ মিটার</text>
+<text x="115" y="197" font-size="13" text-anchor="middle">৩ মিটার</text>
+<text x="64" y="124" font-size="13" text-anchor="end">৪ মিটার</text>
+<text x="184" y="182" font-size="13">২ মিটার</text>
 </svg>
 
 ::: sol

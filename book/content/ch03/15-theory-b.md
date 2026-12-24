@@ -21,15 +21,15 @@
 <line x1="120" y1="30" x2="120" y2="120" stroke="#1e293b" stroke-width="0.8"/>
 <line x1="30" y1="60" x2="150" y2="60" stroke="#1e293b" stroke-width="0.8"/>
 <line x1="30" y1="90" x2="150" y2="90" stroke="#1e293b" stroke-width="0.8"/>
-<text x="90" y="138" font-size="12" text-anchor="middle">দৈর্ঘ্য ৪ একক</text>
-<text x="90" y="22" font-size="12" text-anchor="middle">মোট ১২টি বর্গ</text>
-<text x="156" y="79" font-size="12">প্রস্থ ৩ একক</text>
+<text x="90" y="138" font-size="13" text-anchor="middle">দৈর্ঘ্য ৪ একক</text>
+<text x="90" y="22" font-size="13" text-anchor="middle">মোট ১২টি বর্গ</text>
+<text x="156" y="79" font-size="13">প্রস্থ ৩ একক</text>
 <rect x="250" y="30" width="110" height="90" fill="#fef3c7" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
 <polygon points="250,120 360,120 272,30" fill="#fde68a" stroke="#1e293b" stroke-width="1.5"/>
 <line x1="272" y1="30" x2="272" y2="120" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="4 3"/>
 <rect x="272" y="110" width="10" height="10" fill="none" stroke="#b91c1c" stroke-width="1"/>
-<text x="305" y="138" font-size="12" text-anchor="middle">ভূমি</text>
-<text x="277" y="98" font-size="12" fill="#b91c1c">উচ্চতা</text>
+<text x="305" y="138" font-size="13" text-anchor="middle">ভূমি</text>
+<text x="277" y="98" font-size="13" fill="#b91c1c">উচ্চতা</text>
 </svg>
 
 - **আয়তক্ষেত্র:** দৈর্ঘ্য ৪ একক ও প্রস্থ ৩ একক হলে প্রতি সারিতে ৪টি করে ৩ সারিতে মোট $৪ \times ৩ = ১২$টি একক বর্গ বসে। তাই ক্ষেত্রফল = দৈর্ঘ্য × প্রস্থ।
@@ -51,10 +51,10 @@
 <line x1="51" y1="12" x2="51" y2="122"/><line x1="62" y1="12" x2="62" y2="122"/><line x1="73" y1="12" x2="73" y2="122"/><line x1="84" y1="12" x2="84" y2="122"/><line x1="95" y1="12" x2="95" y2="122"/><line x1="106" y1="12" x2="106" y2="122"/><line x1="117" y1="12" x2="117" y2="122"/><line x1="128" y1="12" x2="128" y2="122"/><line x1="139" y1="12" x2="139" y2="122"/>
 <line x1="40" y1="23" x2="150" y2="23"/><line x1="40" y1="34" x2="150" y2="34"/><line x1="40" y1="45" x2="150" y2="45"/><line x1="40" y1="56" x2="150" y2="56"/><line x1="40" y1="67" x2="150" y2="67"/><line x1="40" y1="78" x2="150" y2="78"/><line x1="40" y1="89" x2="150" y2="89"/><line x1="40" y1="100" x2="150" y2="100"/><line x1="40" y1="111" x2="150" y2="111"/>
 </g>
-<text x="95" y="140" font-size="12" text-anchor="middle">১০ মি.মি. = ১ সে.মি.</text>
-<text x="164" y="40" font-size="12">লাল ঘরটি: ১ বর্গ মি.মি.</text>
-<text x="164" y="72" font-size="12">মোট ঘর:</text>
-<text x="164" y="90" font-size="12">১০ × ১০ = ১০০টি</text>
+<text x="95" y="140" font-size="13" text-anchor="middle">১০ মি.মি. = ১ সে.মি.</text>
+<text x="164" y="40" font-size="13">লাল ঘরটি: ১ বর্গ মি.মি.</text>
+<text x="164" y="72" font-size="13">মোট ঘর:</text>
+<text x="164" y="90" font-size="13">১০ × ১০ = ১০০টি</text>
 </svg>
 
 ::: tip
@@ -268,12 +268,12 @@ $$\text{আয়তন} = \text{তলার ক্ষেত্রফল} \time
 <polygon points="60,60 96,32 206,32 170,60" fill="#bfdbfe" stroke="#1e293b" stroke-width="1.5"/>
 <polygon points="170,60 206,32 206,142 170,170" fill="#93c5fd" stroke="#1e293b" stroke-width="1.5"/>
 <rect x="60" y="60" width="110" height="110" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
-<text x="115" y="186" font-size="12" text-anchor="middle">১০ সে.মি.</text>
-<text x="54" y="119" font-size="12" text-anchor="end">১০ সে.মি.</text>
-<text x="196" y="170" font-size="12">১০ সে.মি.</text>
-<text x="115" y="112" font-size="12" text-anchor="middle">১০ × ১০ × ১০</text>
-<text x="115" y="130" font-size="12" text-anchor="middle">= ১০০০ ঘন সে.মি.</text>
-<text x="222" y="92" font-size="13" fill="#1d4ed8">= ১ লিটার</text>
+<text x="115" y="186" font-size="13" text-anchor="middle">১০ সে.মি.</text>
+<text x="54" y="119" font-size="13" text-anchor="end">১০ সে.মি.</text>
+<text x="196" y="170" font-size="13">১০ সে.মি.</text>
+<text x="115" y="112" font-size="13" text-anchor="middle">১০ × ১০ × ১০</text>
+<text x="115" y="130" font-size="13" text-anchor="middle">= ১০০০ ঘন সে.মি.</text>
+<text x="222" y="92" font-size="14" fill="#1d4ed8">= ১ লিটার</text>
 </svg>
 
 ### আয়তন পরিমাপে মেট্রিক এককাবলি

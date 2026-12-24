@@ -350,17 +350,6 @@ $\therefore ৫RQ^{২} = ৪(RM^{২} + QN^{২})$ (প্রমাণিত)
 :::
 
 ::: sol ক-এর সমাধান
-<svg viewBox="0 0 280 190" width="280" data-caption="চিত্র: AB = ১৫ সেমি, BC = ১২ সেমি, AC = ৯ সেমি">
-<polygon points="50,160 218,160 50,34" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
-<polyline points="59,160 59,151 50,151" fill="none" stroke="#1e293b" stroke-width="1"/>
-<text x="41" y="29.9" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
-<text x="227" y="173.9" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">B</text>
-<text x="41" y="173.9" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">C</text>
-<text x="134" y="177.2" font-size="12" text-anchor="middle" fill="#1e293b">১২ সেমি</text>
-<text x="23" y="101.2" font-size="12" text-anchor="middle" fill="#1e293b">৯ সেমি</text>
-<text x="149.6" y="80.4" font-size="12" text-anchor="middle" fill="#1e293b">১৫ সেমি</text>
-</svg>
-
 সবচেয়ে বড় বাহু $AB = ১৫$ সেমি।
 
 $$AB^{২} = ১৫^{২} = ২২৫$$
@@ -371,6 +360,17 @@ $\therefore AB^{২} = AC^{২} + BC^{২}$
 
 সুতরাং পিথাগোরাসের বিপরীত উপপাদ্য অনুসারে $AC$ ও $BC$ বাহুর অন্তর্ভুক্ত কোণটি সমকোণ, অর্থাৎ $\angle ACB = ৯০^{\circ}$ এবং $AB$ অতিভুজ।
 
+<svg viewBox="0 0 280 190" width="238" data-caption="চিত্র: AB = ১৫ সেমি, BC = ১২ সেমি, AC = ৯ সেমি">
+<polygon points="50,160 218,160 50,34" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="59,160 59,151 50,151" fill="none" stroke="#1e293b" stroke-width="1"/>
+<text x="41" y="29.9" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
+<text x="227" y="173.9" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">B</text>
+<text x="41" y="173.9" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">C</text>
+<text x="134" y="177.2" font-size="12" text-anchor="middle" fill="#1e293b">১২ সেমি</text>
+<text x="23" y="101.2" font-size="12" text-anchor="middle" fill="#1e293b">৯ সেমি</text>
+<text x="149.6" y="80.4" font-size="12" text-anchor="middle" fill="#1e293b">১৫ সেমি</text>
+</svg>
+
 তাহলে $\angle BAC$ সমকোণ **নয়**; এটি ত্রিভুজটির একটি সূক্ষ্মকোণ, এবং $\angle BAC + \angle ABC = ৯০^{\circ}$। $\angle BAC$-এর বিপরীত বাহু $BC = ১২$ সেমি, যা $\angle ABC$-এর বিপরীত বাহু $AC = ৯$ সেমি থেকে বড়; তাই $\angle BAC$ দুই সূক্ষ্মকোণের মধ্যে বড়টি, অর্থাৎ $৪৫^{\circ}$-এর বেশি। ত্রিভুজটি মাপমতো এঁকে চাঁদা দিয়ে মাপলে পাওয়া যায় $\angle BAC \approx ৫৩^{\circ}$ (তখন $\angle ABC \approx ৩৭^{\circ}$)।
 
 **উত্তর:** ত্রিভুজটি সমকোণী, যার $\angle ACB = ৯০^{\circ}$; $\angle BAC$ একটি সূক্ষ্মকোণ, যার মান প্রায় $৫৩^{\circ}$।
@@ -379,7 +379,7 @@ $\therefore AB^{২} = AC^{২} + BC^{২}$
 :::
 
 ::: sol খ-এর সমাধান
-<svg viewBox="0 0 240 165" width="240" data-caption="চিত্র: ∠C = ৯০°, AB = ৫ সেমি, AC = ৪ সেমি">
+<svg viewBox="0 0 240 165" width="204" data-caption="চিত্র: ∠C = ৯০°, AB = ৫ সেমি, AC = ৪ সেমি">
 <polygon points="55,135 183,135 55,39" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <polyline points="64,135 64,126 55,126" fill="none" stroke="#1e293b" stroke-width="1"/>
 <text x="192" y="148.9" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
@@ -403,7 +403,7 @@ AB^{২} &= AC^{২} + BC^{২} \\
 :::
 
 ::: sol গ-এর সমাধান
-<svg viewBox="0 0 260 190" width="260" data-caption="চিত্র: লম্ব ৬ সেমি, অতিভুজ ১০ সেমি">
+<svg viewBox="0 0 260 190" width="221" data-caption="চিত্র: লম্ব ৬ সেমি, অতিভুজ ১০ সেমি">
 <polygon points="55,160 199,160 55,52" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <polyline points="64,160 64,151 55,151" fill="none" stroke="#1e293b" stroke-width="1"/>
 <text x="127" y="177.2" font-size="12" text-anchor="middle" fill="#1e293b">ভূমি = ?</text>

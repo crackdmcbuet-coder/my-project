@@ -54,7 +54,7 @@ $$\text{অতিভুজ}^{২} = \text{ভূমি}^{২} + \text{উন্�
 
 ৫. $ABCD$ আয়তের দৈর্ঘ্য $AB = ১৫$ সেমি এবং কর্ণ $AC = ১৭$ সেমি। আয়তটির প্রস্থ ও ক্ষেত্রফল নির্ণয় করো।
 
-<svg viewBox="0 0 250 150" width="250" data-caption="চিত্র: নিজে করো ৫-এর আয়ত ABCD">
+<svg viewBox="0 0 250 150" width="195" data-caption="চিত্র: নিজে করো ৫-এর আয়ত ABCD">
 <polygon points="40,125 175,125 175,53 40,53" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <line x1="40" y1="125" x2="175" y2="53" stroke="#1e293b" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 3"/>
 <polyline points="166,125 166,116 175,116" fill="none" stroke="#1e293b" stroke-width="1"/>

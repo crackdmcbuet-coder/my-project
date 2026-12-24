@@ -93,13 +93,13 @@ $$\begin{aligned}
 <svg viewBox="0 0 370 240" width="300" data-caption="চিত্র: বাগানের বাইরে চারদিকে ২ মিটার চওড়া রাস্তা">
 <rect x="40" y="34" width="250" height="190" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
 <rect x="60" y="54" width="210" height="150" fill="#dcfce7" stroke="#1e293b" stroke-width="1.5"/>
-<text x="165" y="26" font-size="12" text-anchor="middle">২৫ মিটার (রাস্তাসহ)</text>
-<text x="296" y="133" font-size="12">১৯ মিটার</text>
-<text x="165" y="76" font-size="12" text-anchor="middle">২১ মিটার</text>
-<text x="264" y="133" font-size="12" text-anchor="end">১৫ মিটার</text>
-<text x="150" y="133" font-size="13" text-anchor="middle">বাগান</text>
-<text x="165" y="219" font-size="11" text-anchor="middle">রাস্তা (২ মিটার চওড়া)</text>
-<text x="296" y="149" font-size="11" fill="#64748b">(রাস্তাসহ)</text>
+<text x="165" y="26" font-size="13" text-anchor="middle">২৫ মিটার (রাস্তাসহ)</text>
+<text x="296" y="133" font-size="13">১৯ মিটার</text>
+<text x="165" y="76" font-size="13" text-anchor="middle">২১ মিটার</text>
+<text x="264" y="133" font-size="13" text-anchor="end">১৫ মিটার</text>
+<text x="150" y="133" font-size="14" text-anchor="middle">বাগান</text>
+<text x="165" y="219" font-size="12" text-anchor="middle">রাস্তা (২ মিটার চওড়া)</text>
+<text x="296" y="149" font-size="12" fill="#64748b">(রাস্তাসহ)</text>
 </svg>
 
 রাস্তা দুই পাশেই ২ মিটার করে আছে। তাই দৈর্ঘ্য বাড়বে $২ + ২ = ৪$ মিটার, প্রস্থও বাড়বে ৪ মিটার।
@@ -138,12 +138,12 @@ $$\text{ঘাস লাগানোর মোট খরচ} = (১৬০ \times
 <rect x="30" y="127" width="280" height="16" fill="#fde68a" stroke="#1e293b" stroke-width="1"/>
 <rect x="162" y="30" width="16" height="210" fill="#fde68a" stroke="#1e293b" stroke-width="1"/>
 <rect x="162" y="127" width="16" height="16" fill="#f59e0b" stroke="#1e293b" stroke-width="1"/>
-<text x="170" y="22" font-size="12" text-anchor="middle">৪০ মিটার</text>
-<text x="316" y="139" font-size="12">৩০ মিটার</text>
-<text x="90" y="121" font-size="11" text-anchor="middle">দৈর্ঘ্য বরাবর রাস্তা</text>
-<text x="184" y="70" font-size="11">প্রস্থ বরাবর রাস্তা</text>
-<text x="184" y="160" font-size="11">১.৫ মি. × ১.৫ মি.</text>
-<text x="170" y="258" font-size="11" text-anchor="middle">প্রতিটি রাস্তা ১.৫ মিটার চওড়া</text>
+<text x="170" y="22" font-size="13" text-anchor="middle">৪০ মিটার</text>
+<text x="316" y="139" font-size="13">৩০ মিটার</text>
+<text x="90" y="121" font-size="12" text-anchor="middle">দৈর্ঘ্য বরাবর রাস্তা</text>
+<text x="184" y="70" font-size="12">প্রস্থ বরাবর রাস্তা</text>
+<text x="184" y="160" font-size="12">১.৫ মি. × ১.৫ মি.</text>
+<text x="170" y="258" font-size="12" text-anchor="middle">প্রতিটি রাস্তা ১.৫ মিটার চওড়া</text>
 </svg>
 
 দৈর্ঘ্য বরাবর রাস্তাটি পুরো ৪০ মিটার লম্বা ধরি:
@@ -174,11 +174,11 @@ $$\therefore \text{রাস্তাদ্বয়ের ক্ষেত্র
 <svg viewBox="0 0 360 152" width="270" data-caption="চিত্র: প্রস্থ ৪ মিটার কমলে নিচের ফালিটুকু বাদ যায়">
 <rect x="80" y="28" width="200" height="110" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
 <rect x="80" y="100" width="200" height="38" fill="#fecaca" stroke="#1e293b" stroke-width="1.2"/>
-<text x="180" y="20" font-size="12" text-anchor="middle">২০ মিটার</text>
-<text x="286" y="124" font-size="12">৪ মিটার</text>
-<text x="74" y="88" font-size="12" text-anchor="end">প্রস্থ = ?</text>
-<text x="180" y="69" font-size="12" text-anchor="middle">বাকি মেঝে (খরচ ৬০০০ টাকা)</text>
-<text x="180" y="124" font-size="12" text-anchor="middle">৮০ বর্গমিটার (খরচ ১৫০০ টাকা)</text>
+<text x="180" y="20" font-size="13" text-anchor="middle">২০ মিটার</text>
+<text x="286" y="124" font-size="13">৪ মিটার</text>
+<text x="74" y="88" font-size="13" text-anchor="end">প্রস্থ = ?</text>
+<text x="180" y="69" font-size="13" text-anchor="middle">বাকি মেঝে (খরচ ৬০০০ টাকা)</text>
+<text x="180" y="124" font-size="13" text-anchor="middle">৮০ বর্গমিটার (খরচ ১৫০০ টাকা)</text>
 </svg>
 
 **ধাপ ১ — বাদ যাওয়া ফালি:** কামরার দৈর্ঘ্য ২০ মিটার। প্রস্থ ৪ মিটার কমলে
@@ -215,21 +215,21 @@ $$\therefore \text{কামরাটির প্রস্থ} = \dfrac{\text{�
 ::: sol
 **পরিকল্পনা:** প্রতিটি দেয়াল আসলে একটি পাতলা আয়তাকার ঘনবস্তু — যার দৈর্ঘ্য আছে, উচ্চতা ৩ মিটার, আর পুরুত্ব ১৫ সে.মি.। চারটি দেয়ালের আয়তন আলাদা করে বের করে যোগ করব। কোনার অংশগুলো যেন একবারই গোনা হয়, সেজন্য কোনাগুলো দৈর্ঘ্যের দিকের দেয়ালের সাথে ধরব (চিত্র দেখো)।
 
-<svg viewBox="0 0 400 318" width="310" data-caption="চিত্র: ওপর থেকে দেখা ঘর — চারদিকে ১৫ সে.মি. পুরু দেয়াল (বড় করে আঁকা)">
-<rect x="40" y="30" width="268" height="14" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
-<rect x="40" y="254" width="268" height="14" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
-<rect x="40" y="44" width="14" height="210" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
-<rect x="294" y="44" width="14" height="210" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
-<rect x="54" y="44" width="240" height="210" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
-<text x="174" y="22" font-size="12" text-anchor="middle">৪ + ০.১৫ + ০.১৫ = ৪.৩ মিটার</text>
-<text x="174" y="68" font-size="12" text-anchor="middle">৪ মিটার</text>
-<text x="286" y="153" font-size="12" text-anchor="end">৩.৫ মিটার</text>
-<text x="174" y="153" font-size="13" text-anchor="middle">মেঝে</text>
-<text x="314" y="153" font-size="12">১৫ সে.মি.</text>
-<rect x="40" y="282" width="12" height="12" fill="#fca5a5" stroke="#1e293b" stroke-width="1"/>
-<text x="58" y="293" font-size="12">দৈর্ঘ্যের দিকের ২টি দেয়াল (কোনাসহ ৪.৩ মিটার লম্বা)</text>
-<rect x="40" y="300" width="12" height="12" fill="#93c5fd" stroke="#1e293b" stroke-width="1"/>
-<text x="58" y="311" font-size="12">প্রস্থের দিকের ২টি দেয়াল (৩.৫ মিটার লম্বা)</text>
+<svg viewBox="0 0 340 236" width="290" data-caption="চিত্র: ওপর থেকে দেখা ঘর — চারদিকে ১৫ সে.মি. পুরু দেয়াল (বড় করে আঁকা)">
+<rect x="60" y="28" width="184" height="12" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="60" y="180" width="184" height="12" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="60" y="40" width="12" height="140" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="232" y="40" width="12" height="140" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="72" y="40" width="160" height="140" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
+<text x="152" y="20" font-size="13" text-anchor="middle">৪ + ০.১৫ + ০.১৫ = ৪.৩ মিটার</text>
+<text x="152" y="60" font-size="13" text-anchor="middle">৪ মিটার</text>
+<text x="226" y="114" font-size="13" text-anchor="end">৩.৫ মিটার</text>
+<text x="118" y="114" font-size="13" text-anchor="middle">মেঝে</text>
+<text x="250" y="114" font-size="13">১৫ সে.মি.</text>
+<rect x="30" y="202" width="11" height="11" fill="#fca5a5" stroke="#1e293b" stroke-width="1"/>
+<text x="47" y="212" font-size="13">দৈর্ঘ্যের দিকের ২টি দেয়াল (কোনাসহ ৪.৩ মিটার লম্বা)</text>
+<rect x="30" y="219" width="11" height="11" fill="#93c5fd" stroke="#1e293b" stroke-width="1"/>
+<text x="47" y="229" font-size="13">প্রস্থের দিকের ২টি দেয়াল (৩.৫ মিটার লম্বা)</text>
 </svg>
 
 আগে পুরুত্বকে মিটারে নিই:
@@ -294,16 +294,16 @@ $$\begin{aligned}
 <rect x="52" y="40" width="195" height="52" fill="#bfdbfe"/>
 <rect x="92" y="59.5" width="114.4" height="32.5" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
 <path d="M52,34 L52,92 L247,92 L247,34" fill="none" stroke="#1e293b" stroke-width="1.8"/>
-<text x="149" y="81" font-size="13" text-anchor="middle">লোহা</text>
-<text x="46" y="70" font-size="12" text-anchor="end">৪ সে.মি.</text>
-<text x="149" y="110" font-size="12" text-anchor="middle">১৫ সে.মি.</text>
-<text x="149" y="130" font-size="12" text-anchor="middle">লোহাসহ পানিপূর্ণ</text>
+<text x="149" y="81" font-size="14" text-anchor="middle">লোহা</text>
+<text x="46" y="70" font-size="13" text-anchor="end">৪ সে.মি.</text>
+<text x="149" y="110" font-size="13" text-anchor="middle">১৫ সে.মি.</text>
+<text x="149" y="130" font-size="13" text-anchor="middle">লোহাসহ পানিপূর্ণ</text>
 <rect x="290" y="57.6" width="195" height="34.4" fill="#bfdbfe"/>
 <path d="M290,34 L290,92 L485,92 L485,34" fill="none" stroke="#1e293b" stroke-width="1.8"/>
 <line x1="290" y1="57.6" x2="485" y2="57.6" stroke="#1d4ed8" stroke-width="1"/>
-<text x="387" y="80" font-size="12" text-anchor="middle">পানির উচ্চতা = ?</text>
-<text x="387" y="110" font-size="12" text-anchor="middle">১৫ সে.মি.</text>
-<text x="387" y="130" font-size="12" text-anchor="middle">লোহা তোলার পর</text>
+<text x="387" y="80" font-size="13" text-anchor="middle">পানির উচ্চতা = ?</text>
+<text x="387" y="110" font-size="13" text-anchor="middle">১৫ সে.মি.</text>
+<text x="387" y="130" font-size="13" text-anchor="middle">লোহা তোলার পর</text>
 </svg>
 
 ::: sol ক-এর সমাধান

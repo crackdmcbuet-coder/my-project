@@ -25,26 +25,29 @@
 :::
 :::
 
-<svg viewBox="0 0 330 120" width="330" data-caption="চিত্র: পরিধিকে সোজা করে মেললে তাতে ব্যাস ধরে ৩ বার এবং আরেকটু বেশি">
-<circle cx="50" cy="58" r="23" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
-<line x1="27" y1="58" x2="73" y2="58" stroke="#2563eb" stroke-width="1.8"/>
-<text x="50" y="53.8" font-size="10.5" text-anchor="middle" fill="#2563eb">ব্যাস d</text>
-<text x="50" y="97.8" font-size="10.5" text-anchor="middle" fill="#1e293b">পরিধি c</text>
-<line x1="120" y1="58" x2="264.5" y2="58" stroke="#f59e0b" stroke-width="3"/>
-<line x1="120" y1="72" x2="166" y2="72" stroke="#2563eb" stroke-width="2.2"/>
-<text x="143" y="89.3" font-size="12" text-anchor="middle" fill="#2563eb">d</text>
-<line x1="166" y1="72" x2="212" y2="72" stroke="#16a34a" stroke-width="2.2"/>
-<text x="189" y="89.3" font-size="12" text-anchor="middle" fill="#16a34a">d</text>
-<line x1="212" y1="72" x2="258" y2="72" stroke="#9333ea" stroke-width="2.2"/>
-<text x="235" y="89.3" font-size="12" text-anchor="middle" fill="#9333ea">d</text>
-<line x1="120" y1="52" x2="120" y2="77" stroke="#64748b" stroke-width="1"/>
-<line x1="166" y1="52" x2="166" y2="77" stroke="#64748b" stroke-width="1"/>
-<line x1="212" y1="52" x2="212" y2="77" stroke="#64748b" stroke-width="1"/>
-<line x1="258" y1="52" x2="258" y2="77" stroke="#64748b" stroke-width="1"/>
-<line x1="264.5" y1="52" x2="264.5" y2="77" stroke="#64748b" stroke-width="1"/>
-<line x1="258" y1="72" x2="264.5" y2="72" stroke="#dc2626" stroke-width="2.2"/>
-<text x="262" y="101.6" font-size="10" text-anchor="middle" fill="#dc2626">প্রায় ০.১৪ d</text>
-<text x="192.3" y="46" font-size="11" text-anchor="middle" fill="#1e293b">পরিধি c (সোজা করে মেলা)</text>
+<svg viewBox="0 0 390 150" width="390" data-caption="চিত্র: পরিধিকে সোজা করে মেললে তাতে ব্যাস ধরে ৩ বার এবং আরেকটু বেশি">
+<circle cx="60" cy="66" r="27" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.2"/>
+<line x1="33" y1="66" x2="87" y2="66" stroke="#2563eb" stroke-width="2"/>
+<text x="60" y="61.3" font-size="12" text-anchor="middle" fill="#2563eb">ব্যাস d</text>
+<text x="60" y="112.5" font-size="12.5" text-anchor="middle" fill="#b45309">পরিধি c</text>
+<line x1="97" y1="66" x2="138" y2="66" stroke="#94a3b8" stroke-width="1.1"/>
+<polygon points="138,66 132,68.7 132,63.3" fill="#94a3b8" stroke="#94a3b8" stroke-width="0.5"/>
+<line x1="150" y1="66" x2="319.6" y2="66" stroke="#f59e0b" stroke-width="3.2"/>
+<line x1="150" y1="82" x2="204" y2="82" stroke="#2563eb" stroke-width="2.4"/>
+<text x="177" y="100" font-size="14" text-anchor="middle" fill="#2563eb" font-style="italic">d</text>
+<line x1="204" y1="82" x2="258" y2="82" stroke="#16a34a" stroke-width="2.4"/>
+<text x="231" y="100" font-size="14" text-anchor="middle" fill="#16a34a" font-style="italic">d</text>
+<line x1="258" y1="82" x2="312" y2="82" stroke="#9333ea" stroke-width="2.4"/>
+<text x="285" y="100" font-size="14" text-anchor="middle" fill="#9333ea" font-style="italic">d</text>
+<line x1="150" y1="59" x2="150" y2="88" stroke="#64748b" stroke-width="1"/>
+<line x1="204" y1="59" x2="204" y2="88" stroke="#64748b" stroke-width="1"/>
+<line x1="258" y1="59" x2="258" y2="88" stroke="#64748b" stroke-width="1"/>
+<line x1="312" y1="59" x2="312" y2="88" stroke="#64748b" stroke-width="1"/>
+<line x1="319.6" y1="59" x2="319.6" y2="88" stroke="#64748b" stroke-width="1"/>
+<line x1="312" y1="82" x2="319.6" y2="82" stroke="#dc2626" stroke-width="2.4"/>
+<line x1="315.8" y1="86" x2="315.8" y2="112" stroke="#dc2626" stroke-width="0.9"/>
+<text x="323.6" y="126.1" font-size="11.5" text-anchor="end" fill="#dc2626">বাড়তি অংশ (প্রায় ০.১৪ d)</text>
+<text x="234.8" y="50.5" font-size="12.5" text-anchor="middle" fill="#b45309">পরিধি c (সোজা করে মেলা)</text>
 </svg>
 
 ::: def π (পাই)
@@ -136,7 +139,7 @@ $$\begin{aligned}
 ::: sol
 **যেভাবে করবে:** কাগজের বৃত্তটি একবার ভাঁজ করলে ২ ভাগ, আবার ভাঁজ করলে ৪ ভাগ, তৃতীয়বার ভাঁজ করলে ৮ ভাগ হয়। ভাঁজ বরাবর কাটলে পিৎজার টুকরোর মতো সমান টুকরো পাবে। টুকরোগুলো একটি সোজা, পরেরটি উল্টো — এভাবে পাশাপাশি সাজাও।
 
-<svg viewBox="0 0 440 170" width="440" data-caption="চিত্র: বৃত্তকে ১৬টি সমান টুকরো করে উল্টো-সোজা সাজালে প্রায় একটি আয়তক্ষেত্র হয়">
+<svg viewBox="0 0 450 170" width="450" data-caption="চিত্র: বৃত্তকে ১৬টি সমান টুকরো করে উল্টো-সোজা সাজালে প্রায় একটি আয়তক্ষেত্র হয়">
 <path d="M72,80 L94.2,26.4 A58,58 0 0 0 72,22 Z" fill="#fef3c7" stroke="#1e293b" stroke-width="0.9"/>
 <path d="M72,80 L113,39 A58,58 0 0 0 94.2,26.4 Z" fill="#dbeafe" stroke="#1e293b" stroke-width="0.9"/>
 <path d="M72,80 L125.6,57.8 A58,58 0 0 0 113,39 Z" fill="#fef3c7" stroke="#1e293b" stroke-width="0.9"/>
@@ -172,11 +175,11 @@ $$\begin{aligned}
 <line x1="172" y1="124" x2="364.4" y2="124" stroke="#475569" stroke-width="1.1"/>
 <polygon points="364.4,124 358.4,126.7 358.4,121.3" fill="#475569" stroke="#475569" stroke-width="0.5"/>
 <polygon points="172,124 178,121.3 178,126.7" fill="#475569" stroke="#475569" stroke-width="0.5"/>
-<text x="268.2" y="141.1" font-size="11.5" text-anchor="middle" fill="#1e293b">দৈর্ঘ্য = পরিধির অর্ধেক = πr</text>
+<text x="268.2" y="141.5" font-size="12.5" text-anchor="middle" fill="#1e293b">দৈর্ঘ্য = পরিধির অর্ধেক = πr</text>
 <line x1="378.4" y1="52" x2="378.4" y2="108.9" stroke="#475569" stroke-width="1.1"/>
 <polygon points="378.4,108.9 375.7,102.9 381.1,102.9" fill="#475569" stroke="#475569" stroke-width="0.5"/>
 <polygon points="378.4,52 381.1,58 375.7,58" fill="#475569" stroke="#475569" stroke-width="0.5"/>
-<text x="387.4" y="84.6" font-size="11.5" text-anchor="start" fill="#1e293b">প্রস্থ = r</text>
+<text x="387.4" y="84.9" font-size="12.5" text-anchor="start" fill="#1e293b">প্রস্থ = r</text>
 <line x1="138" y1="80" x2="166" y2="80" stroke="#94a3b8" stroke-width="1.1"/>
 <polygon points="166,80 160,82.7 160,77.3" fill="#94a3b8" stroke="#94a3b8" stroke-width="0.5"/>
 </svg>
@@ -381,8 +384,8 @@ $$\begin{aligned}
 <line x1="120" y1="98" x2="167.5" y2="30.2" stroke="#1e293b" stroke-width="1.4"/>
 <line x1="120" y1="98" x2="83.2" y2="98" stroke="#1e293b" stroke-width="1.4"/>
 <circle cx="120" cy="98" r="2.3" fill="#1e293b"/>
-<text x="174.2" y="59.3" font-size="11.5" text-anchor="middle" fill="#1e293b">৯ সেমি</text>
-<text x="101.6" y="113" font-size="11" text-anchor="middle" fill="#1e293b">৪ সেমি</text>
+<text x="166.7" y="74.6" font-size="12.5" text-anchor="middle" fill="#1e293b">৯ সেমি</text>
+<text x="114" y="115.5" font-size="12.5" text-anchor="middle" fill="#1e293b">৪ সেমি</text>
 </svg>
 
 ::: sol
@@ -426,25 +429,25 @@ $$\text{মাঝের অংশের ক্ষেত্রফল} = \pi R^{�
 - অপর বাহুর দৈর্ঘ্য বেলনের **ব্যাসার্ধ** ($r$)।
 :::
 
-<svg viewBox="0 0 360 190" width="360" data-caption="চিত্র-১: আয়তক্ষেত্র; চিত্র-২: সেটিকে এক বাহুর চারদিকে ঘোরালে বেলন">
-<rect x="40" y="25" width="46" height="120" fill="#dbeafe" stroke="#1e293b" stroke-width="1.4"/>
-<line x1="40" y1="13" x2="40" y2="157" stroke="#dc2626" stroke-width="1" stroke-dasharray="6,3,2,3"/>
-<text x="63" y="161.7" font-size="13" text-anchor="middle" fill="#1e293b">r</text>
-<text x="96" y="89.7" font-size="13" text-anchor="middle" fill="#1e293b">h</text>
-<text x="24" y="88.8" font-size="10.5" text-anchor="middle" fill="#dc2626">অক্ষ</text>
-<text x="63" y="182" font-size="11" text-anchor="middle" fill="#1e293b">চিত্র-১</text>
-<path d="M173,32 L173,148 A62,16 0 0 0 297,148 L297,32" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
-<ellipse cx="235" cy="32" rx="62" ry="16" fill="#eff6ff" stroke="#1e293b" stroke-width="1.5"/>
-<path d="M173,148 A62,16 0 0 1 297,148" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,3"/>
-<line x1="235" y1="20" x2="235" y2="160" stroke="#dc2626" stroke-width="1" stroke-dasharray="6,3,2,3"/>
-<polygon points="235,32 297,32 297,148 235,148" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4,3"/>
-<circle cx="235" cy="32" r="2.3" fill="#1e293b"/>
-<circle cx="235" cy="148" r="2.3" fill="#1e293b"/>
-<text x="266" y="144.7" font-size="13" text-anchor="middle" fill="#1e293b">r</text>
-<text x="308" y="94.7" font-size="13" text-anchor="middle" fill="#1e293b">h</text>
-<text x="235" y="182" font-size="11" text-anchor="middle" fill="#1e293b">চিত্র-২</text>
-<line x1="114" y1="85" x2="157" y2="85" stroke="#94a3b8" stroke-width="1.1"/>
-<polygon points="157,85 151,87.7 151,82.3" fill="#94a3b8" stroke="#94a3b8" stroke-width="0.5"/>
+<svg viewBox="0 0 380 200" width="380" data-caption="চিত্র-১: আয়তক্ষেত্র; চিত্র-২: সেটিকে এক বাহুর চারদিকে ঘোরালে বেলন">
+<rect x="52" y="22" width="50" height="128" fill="#dbeafe" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="52" y1="10" x2="52" y2="162" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="6,3,2,3"/>
+<text x="77" y="167" font-size="16" text-anchor="middle" fill="#1e293b" font-style="italic">r</text>
+<text x="114" y="91" font-size="16" text-anchor="middle" fill="#1e293b" font-style="italic">h</text>
+<text x="32" y="90.5" font-size="12.5" text-anchor="middle" fill="#dc2626">অক্ষ</text>
+<text x="77" y="194.5" font-size="12.5" text-anchor="middle" fill="#1e293b">চিত্র-১</text>
+<path d="M184,30 L184,150 A66,17 0 0 0 316,150 L316,30" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+<ellipse cx="250" cy="30" rx="66" ry="17" fill="#eff6ff" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M184,150 A66,17 0 0 1 316,150" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="250" y1="16" x2="250" y2="172" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="6,3,2,3"/>
+<polygon points="250,30 316,30 316,150 250,150" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="250" cy="30" r="2.3" fill="#1e293b"/>
+<circle cx="250" cy="150" r="2.3" fill="#1e293b"/>
+<text x="283" y="26.5" font-size="13.5" text-anchor="middle" fill="#1e293b" font-style="italic">r</text>
+<text x="329" y="95" font-size="16" text-anchor="middle" fill="#1e293b" font-style="italic">h</text>
+<text x="294" y="194.5" font-size="12.5" text-anchor="middle" fill="#1e293b">চিত্র-২</text>
+<line x1="136" y1="88" x2="166" y2="88" stroke="#94a3b8" stroke-width="1.1"/>
+<polygon points="166,88 160,90.7 160,85.3" fill="#94a3b8" stroke="#94a3b8" stroke-width="0.5"/>
 </svg>
 
 দরজা তার কব্জার চারদিকে ঘোরে — কল্পনা করো দরজাটি পুরো এক পাক ঘুরল। দরজা যতটা জায়গা জুড়ে ঘুরবে, সেটিই একটি বেলন: কব্জার দিকটি অক্ষ, দরজার চওড়া দিকটি ব্যাসার্ধ, আর লম্বা দিকটি উচ্চতা।
@@ -460,30 +463,30 @@ $$\text{মাঝের অংশের ক্ষেত্রফল} = \pi R^{�
 তাই বেলনের বাঁকা গা-টুকুর (বক্রতলের) ক্ষেত্রফল $= ২\pi r \times h$। এর সাথে ওপর ও নিচের ঢাকনা — দুটি বৃত্তক্ষেত্র — যোগ করলে পুরো পৃষ্ঠের ক্ষেত্রফল পাওয়া যায়।
 :::
 
-<svg viewBox="0 0 420 200" width="420" data-caption="চিত্র: বেলনকে খুলে মেললে — দুটি বৃত্ত (দুই প্রান্ত) আর একটি আয়তক্ষেত্র (বক্রতল)">
-<path d="M28,62 L28,138 A34,10 0 0 0 96,138 L96,62" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
-<ellipse cx="62" cy="62" rx="34" ry="10" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
-<path d="M28,138 A34,10 0 0 1 96,138" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,3"/>
-<line x1="62" y1="62" x2="96" y2="62" stroke="#1e293b" stroke-width="1"/>
-<circle cx="62" cy="62" r="1.8" fill="#1e293b"/>
-<text x="79" y="59.3" font-size="12" text-anchor="middle" fill="#1e293b">r</text>
-<text x="18" y="104.3" font-size="12" text-anchor="middle" fill="#1e293b">h</text>
-<line x1="108" y1="100" x2="140" y2="100" stroke="#94a3b8" stroke-width="1.1"/>
-<polygon points="140,100 134,102.7 134,97.3" fill="#94a3b8" stroke="#94a3b8" stroke-width="0.5"/>
-<rect x="172" y="69" width="131.9" height="62" fill="#fef3c7" stroke="#1e293b" stroke-width="1.4"/>
-<circle cx="238" cy="48" r="21" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
-<circle cx="238" cy="152" r="21" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
-<line x1="238" y1="48" x2="259" y2="48" stroke="#1e293b" stroke-width="1"/>
-<circle cx="238" cy="48" r="1.8" fill="#1e293b"/>
-<text x="248" y="45.1" font-size="11.5" text-anchor="middle" fill="#1e293b">r</text>
-<line x1="238" y1="152" x2="259" y2="152" stroke="#1e293b" stroke-width="1"/>
-<circle cx="238" cy="152" r="1.8" fill="#1e293b"/>
-<text x="248" y="149.1" font-size="11.5" text-anchor="middle" fill="#1e293b">r</text>
-<text x="238" y="96.1" font-size="11.5" text-anchor="middle" fill="#1e293b">বক্রতল</text>
-<text x="238" y="113.1" font-size="11.5" text-anchor="middle" fill="#1e293b">দৈর্ঘ্য = ২πr</text>
-<text x="314.9" y="104.5" font-size="12.5" text-anchor="middle" fill="#1e293b">h</text>
-<text x="267" y="51.8" font-size="10.5" text-anchor="start" fill="#1e293b">ক্ষেত্রফল πr²</text>
-<text x="267" y="155.8" font-size="10.5" text-anchor="start" fill="#1e293b">ক্ষেত্রফল πr²</text>
+<svg viewBox="0 0 440 215" width="440" data-caption="চিত্র: বেলনকে খুলে মেললে — দুটি বৃত্ত (দুই প্রান্ত) আর একটি আয়তক্ষেত্র (বক্রতল)">
+<path d="M26,70 L26,150 A36,10 0 0 0 98,150 L98,70" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
+<ellipse cx="62" cy="70" rx="36" ry="10" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M26,150 A36,10 0 0 1 98,150" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="62" y1="70" x2="98" y2="70" stroke="#1e293b" stroke-width="1"/>
+<circle cx="62" cy="70" r="1.8" fill="#1e293b"/>
+<text x="80" y="57" font-size="15" text-anchor="middle" fill="#1e293b" font-style="italic">r</text>
+<text x="14" y="115" font-size="15" text-anchor="middle" fill="#1e293b" font-style="italic">h</text>
+<line x1="110" y1="110" x2="142" y2="110" stroke="#94a3b8" stroke-width="1.1"/>
+<polygon points="142,110 136,112.7 136,107.3" fill="#94a3b8" stroke="#94a3b8" stroke-width="0.5"/>
+<rect x="168" y="76" width="144.5" height="66" fill="#fef3c7" stroke="#1e293b" stroke-width="1.4"/>
+<circle cx="240.3" cy="53" r="23" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="240.3" cy="165" r="23" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="240.3" y1="53" x2="263.3" y2="53" stroke="#1e293b" stroke-width="1"/>
+<circle cx="240.3" cy="53" r="1.8" fill="#1e293b"/>
+<text x="251.8" y="48" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">r</text>
+<text x="273.3" y="57.3" font-size="12" text-anchor="start" fill="#1e293b">বৃত্তক্ষেত্র, ক্ষেত্রফল πr<tspan dy="-5" font-size="9">২</tspan></text>
+<line x1="240.3" y1="165" x2="263.3" y2="165" stroke="#1e293b" stroke-width="1"/>
+<circle cx="240.3" cy="165" r="1.8" fill="#1e293b"/>
+<text x="251.8" y="160" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">r</text>
+<text x="273.3" y="169.3" font-size="12" text-anchor="start" fill="#1e293b">বৃত্তক্ষেত্র, ক্ষেত্রফল πr<tspan dy="-5" font-size="9">২</tspan></text>
+<text x="240.3" y="103.5" font-size="12.5" text-anchor="middle" fill="#1e293b">বক্রতল</text>
+<text x="240.3" y="123.5" font-size="12.5" text-anchor="middle" fill="#1e293b">দৈর্ঘ্য = ২πr</text>
+<text x="321.5" y="113.5" font-size="12.5" text-anchor="start" fill="#1e293b">প্রস্থ = h</text>
 </svg>
 
 ::: formula বেলনের পৃষ্ঠের ক্ষেত্রফল
@@ -503,15 +506,18 @@ $$\begin{aligned}
 একটি সমবৃত্তভূমিক বেলনের ব্যাসার্ধ ৪.৫ সেমি ও উচ্চতা ৬ সেমি। বেলনটির বক্রপৃষ্ঠের ক্ষেত্রফল নির্ণয় করো ($\pi = ৩.১৪$)।
 
 ::: sol
-<svg viewBox="0 0 200 170" width="170" data-caption="চিত্র: উদাহরণ ৫-এর বেলন">
-<path d="M30,30 L30,132 A50,14 0 0 0 130,132 L130,30" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5"/>
-<ellipse cx="80" cy="30" rx="50" ry="14" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
-<path d="M30,132 A50,14 0 0 1 130,132" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,3"/>
-<line x1="80" y1="132" x2="130" y2="132" stroke="#1e293b" stroke-width="1"/>
-<circle cx="80" cy="132" r="1.8" fill="#1e293b"/>
-<circle cx="80" cy="30" r="1.8" fill="#1e293b"/>
-<text x="103" y="127.6" font-size="10" text-anchor="middle" fill="#1e293b">r = ৪.৫ সেমি</text>
-<text x="136" y="84.6" font-size="10" text-anchor="start" fill="#1e293b">h = ৬ সেমি</text>
+<svg viewBox="0 0 250 150" width="250">
+<path d="M33,22 L33,122 A52,13 0 0 0 137,122 L137,22" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5"/>
+<ellipse cx="85" cy="22" rx="52" ry="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M33,122 A52,13 0 0 1 137,122" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="85" y1="22" x2="137" y2="22" stroke="#1e293b" stroke-width="1.1"/>
+<circle cx="85" cy="22" r="2" fill="#1e293b"/>
+<text x="147" y="26.5" font-size="12.5" text-anchor="start" fill="#1e293b">r = ৪.৫ সেমি</text>
+<line x1="149" y1="36" x2="149" y2="122" stroke="#475569" stroke-width="1.1"/>
+<polygon points="149,122 146.3,116 151.7,116" fill="#475569" stroke="#475569" stroke-width="0.5"/>
+<polygon points="149,36 151.7,42 146.3,42" fill="#475569" stroke="#475569" stroke-width="0.5"/>
+<text x="157" y="82.5" font-size="12.5" text-anchor="start" fill="#1e293b">h = ৬ সেমি</text>
+<text x="85" y="84.3" font-size="12" text-anchor="middle" fill="#0f766e">বক্রপৃষ্ঠ</text>
 </svg>
 
 শুধু বক্রপৃষ্ঠ (বাঁকা গা) চাওয়া হয়েছে, দুই মাথার বৃত্ত নয়। তাই সূত্র $২\pi r h$।

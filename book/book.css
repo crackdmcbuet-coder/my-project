@@ -42,6 +42,8 @@ code { font-family: inherit; }
 .katex-display { margin: 0.4em 0; break-inside: avoid; }
 .katex-display > .katex { text-align: left; padding-left: 1.4em; }
 .katex-display > .katex > .katex-html { display: inline-block; }
+/* গণিতের আগের ভূমিকা-লাইন যেন গণিত থেকে আলাদা পৃষ্ঠায় না পড়ে */
+p:has(+ p > .katex-display:only-child) { break-after: avoid; }
 
 /* ---------- প্রচ্ছদ ---------- */
 .cover {
@@ -176,6 +178,9 @@ h4 { font-size: 11pt; color: #0f172a; margin: 2.2mm 0 0.8mm; padding-top: 1mm; }
 
 /* ---------- সারণি ---------- */
 table { border-collapse: collapse; margin: 2.4mm auto; font-size: 0.95em; break-inside: avoid; max-width: 100%; }
+/* লম্বা সারণি (৯+ সারি) পৃষ্ঠার মাঝে ভাঙতে পারে; কোনো সারি মাঝখান থেকে ভাঙে না */
+table:has(tbody tr:nth-child(9)) { break-inside: auto; }
+tr { break-inside: avoid; }
 th, td { border: 1px solid #94a3b8; padding: 0.8mm 2.4mm; text-align: center; vertical-align: middle; }
 th { background: var(--brand-soft); font-family: var(--sans); font-weight: 600; color: var(--brand-dark); }
 

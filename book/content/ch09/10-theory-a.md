@@ -21,7 +21,7 @@
 - **ভূমি** ও **উন্নতি** (লম্ব): যে দুইটি বাহু মিলে সমকোণ তৈরি করেছে।
 :::
 
-<svg viewBox="0 0 250 190" width="250" data-caption="চিত্র: ABC সমকোণী ত্রিভুজ, ∠ACB সমকোণ">
+<svg viewBox="0 0 250 200" width="250" data-caption="চিত্র: ABC সমকোণী ত্রিভুজ, ∠ACB সমকোণ">
 <polygon points="60,160 162,160 60,24" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <polyline points="60,151 69,151 69,160" fill="none" stroke="#1e293b" stroke-width="1"/>
 <text x="51" y="19.9" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>

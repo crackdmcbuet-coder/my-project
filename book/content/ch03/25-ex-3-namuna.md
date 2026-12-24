@@ -88,9 +88,9 @@ $$\therefore \text{পরিসীমা} = ২ \times (২৫ + ১৬) \text{ 
 <rect x="50" y="30" width="200" height="128" fill="#dcfce7" stroke="#1e293b" stroke-width="1.5"/>
 <line x1="50" y1="158" x2="250" y2="30" stroke="#b91c1c" stroke-width="1.4"/>
 <rect x="238" y="146" width="12" height="12" fill="none" stroke="#1e293b" stroke-width="1"/>
-<text x="150" y="176" font-size="12" text-anchor="middle">দৈর্ঘ্য ২৫ মিটার</text>
-<text x="256" y="98" font-size="12">প্রস্থ ১৬ মি.</text>
-<text x="128" y="86" font-size="12" fill="#b91c1c">কর্ণ</text>
+<text x="150" y="176" font-size="13" text-anchor="middle">দৈর্ঘ্য ২৫ মিটার</text>
+<text x="256" y="98" font-size="13">প্রস্থ ১৬ মি.</text>
+<text x="128" y="86" font-size="13" fill="#b91c1c">কর্ণ</text>
 </svg>
 
 $$\begin{aligned}
@@ -127,12 +127,12 @@ $$\therefore ৩ \text{ মিটার} = (৩ \times ৩৯.৩৭) \text{ ই
 <svg viewBox="0 0 390 248" width="300" data-caption="চিত্র: জমির ভেতরে চারদিকে ৪ মিটার পাড় রেখে পুকুর">
 <rect x="40" y="30" width="240" height="180" fill="#fde68a" stroke="#1e293b" stroke-width="1.5"/>
 <rect x="52" y="42" width="216" height="156" fill="#bfdbfe" stroke="#1e293b" stroke-width="1.5"/>
-<text x="160" y="22" font-size="12" text-anchor="middle">৮০ মিটার</text>
-<text x="286" y="124" font-size="12">৬০ মিটার</text>
-<text x="160" y="64" font-size="12" text-anchor="middle">৭২ মিটার</text>
-<text x="262" y="124" font-size="12" text-anchor="end">৫২ মিটার</text>
-<text x="150" y="124" font-size="13" text-anchor="middle">পুকুর</text>
-<text x="160" y="232" font-size="12" text-anchor="middle">হলুদ অংশ: পাড় (৪ মিটার চওড়া)</text>
+<text x="160" y="22" font-size="13" text-anchor="middle">৮০ মিটার</text>
+<text x="286" y="124" font-size="13">৬০ মিটার</text>
+<text x="160" y="64" font-size="13" text-anchor="middle">৭২ মিটার</text>
+<text x="262" y="124" font-size="13" text-anchor="end">৫২ মিটার</text>
+<text x="150" y="124" font-size="14" text-anchor="middle">পুকুর</text>
+<text x="160" y="232" font-size="13" text-anchor="middle">হলুদ অংশ: পাড় (৪ মিটার চওড়া)</text>
 </svg>
 
 $$\begin{aligned}
@@ -214,21 +214,21 @@ $$\begin{aligned}
 ::: sol গ-এর সমাধান
 উদাহরণ ১৪-এর নিয়মে করি। দেয়ালের পুরুত্ব $= ১৫$ সে.মি. $= \dfrac{১৫}{১০০}$ মিটার $= ০.১৫$ মিটার; দেয়ালের উচ্চতা ১০ মিটার।
 
-<svg viewBox="0 0 400 318" width="320" data-caption="চিত্র: ওপর থেকে দেখা অডিটোরিয়াম (দেয়াল বড় করে আঁকা)">
-<rect x="40" y="30" width="268" height="14" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
-<rect x="40" y="254" width="268" height="14" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
-<rect x="40" y="44" width="14" height="210" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
-<rect x="294" y="44" width="14" height="210" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
-<rect x="54" y="44" width="240" height="210" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
-<text x="174" y="22" font-size="12" text-anchor="middle">৪০ + ০.১৫ + ০.১৫ = ৪০.৩ মিটার</text>
-<text x="174" y="68" font-size="12" text-anchor="middle">৪০ মিটার</text>
-<text x="286" y="153" font-size="12" text-anchor="end">৩৫ মিটার</text>
-<text x="174" y="153" font-size="13" text-anchor="middle">ভেতরের অংশ</text>
-<text x="314" y="153" font-size="12">১৫ সে.মি.</text>
-<rect x="40" y="282" width="12" height="12" fill="#fca5a5" stroke="#1e293b" stroke-width="1"/>
-<text x="58" y="293" font-size="12">দৈর্ঘ্যের দিকের ২টি দেয়াল (কোনাসহ ৪০.৩ মিটার লম্বা)</text>
-<rect x="40" y="300" width="12" height="12" fill="#93c5fd" stroke="#1e293b" stroke-width="1"/>
-<text x="58" y="311" font-size="12">প্রস্থের দিকের ২টি দেয়াল (৩৫ মিটার লম্বা)</text>
+<svg viewBox="0 0 340 236" width="270" data-caption="চিত্র: ওপর থেকে দেখা অডিটোরিয়াম (দেয়াল বড় করে আঁকা)">
+<rect x="60" y="28" width="184" height="12" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="60" y="180" width="184" height="12" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="60" y="40" width="12" height="140" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="232" y="40" width="12" height="140" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="72" y="40" width="160" height="140" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
+<text x="152" y="20" font-size="13" text-anchor="middle">৪০ + ০.১৫ + ০.১৫ = ৪০.৩ মিটার</text>
+<text x="152" y="60" font-size="13" text-anchor="middle">৪০ মিটার</text>
+<text x="226" y="114" font-size="13" text-anchor="end">৩৫ মিটার</text>
+<text x="118" y="114" font-size="13" text-anchor="middle">ভেতর</text>
+<text x="250" y="114" font-size="13">১৫ সে.মি.</text>
+<rect x="30" y="202" width="11" height="11" fill="#fca5a5" stroke="#1e293b" stroke-width="1"/>
+<text x="47" y="212" font-size="13">দৈর্ঘ্যের দিকের ২টি দেয়াল (কোনাসহ ৪০.৩ মিটার লম্বা)</text>
+<rect x="30" y="219" width="11" height="11" fill="#93c5fd" stroke="#1e293b" stroke-width="1"/>
+<text x="47" y="229" font-size="13">প্রস্থের দিকের ২টি দেয়াল (৩৫ মিটার লম্বা)</text>
 </svg>
 
 **দৈর্ঘ্যের দিকের ২টি দেয়াল** (কোনাসহ প্রতিটির দৈর্ঘ্য $৪০ + ২ \times ০.১৫ = ৪০.৩$ মিটার):
@@ -241,7 +241,7 @@ $$\text{আয়তন} = ৩৫ \times ১০ \times ০.১৫ \times ২ \te
 
 $$\therefore \text{চার দেয়ালের মোট আয়তন} = (১২০.৯ + ১০৫) \text{ ঘনমিটার} = ২২৫.৯ \text{ ঘনমিটার}$$
 
-**যাচাই:** দেয়ালসহ বাইরের মাপ ৪০.৩ মি. × ৩৫.৩ মি. × ১০ মি.। বাইরের আয়তন − ভেতরের আয়তন $= (৪০.৩ \times ৩৫.৩ \times ১০) - (৪০ \times ৩৫ \times ১০) = ১৪২২৫.৯ - ১৪০০০ = ২২৫.৯$ ঘনমিটার।
+**যাচাই:** $(৪০.৩ \times ৩৫.৩ \times ১০) - (৪০ \times ৩৫ \times ১০) = ২২৫.৯$ ঘনমিটার (বাইরের − ভেতরের আয়তন)।
 
 **উত্তর:** ২২৫.৯ ঘনমিটার
 :::
@@ -269,9 +269,7 @@ $$\therefore \text{বর্গক্ষেত্রের ক্ষেত্র
 **উত্তর:** ৩৬ বর্গমিটার
 :::
 ::: sol খ-এর সমাধান
-মনে করি, ঘরের প্রস্থ $x$ মিটার। তাহলে দৈর্ঘ্য $(x + ৪)$ মিটার।
-
-পরিসীমা = ২ × (দৈর্ঘ্য + প্রস্থ)। শর্তানুসারে,
+মনে করি, ঘরের প্রস্থ $x$ মিটার। তাহলে দৈর্ঘ্য $(x + ৪)$ মিটার। পরিসীমা = ২ × (দৈর্ঘ্য + প্রস্থ) বলে,
 
 $$\begin{aligned}
 ২(x + ৪ + x) &= ৩২ \\

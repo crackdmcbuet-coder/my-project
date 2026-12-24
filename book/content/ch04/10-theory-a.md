@@ -159,18 +159,18 @@ $$\begin{aligned}
 \end{aligned}$$
 
 <svg viewBox="0 0 330 240" width="310" data-caption="চিত্র: (x + a) ও (x + b) বাহুর আয়তক্ষেত্রকে চার ভাগ করলে সূত্র ৪ পাওয়া যায়">
-<rect x="70" y="40" width="130" height="110" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
-<rect x="200" y="40" width="70" height="110" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
-<rect x="70" y="150" width="130" height="50" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5"/>
-<rect x="200" y="150" width="70" height="50" fill="#fee2e2" stroke="#1e293b" stroke-width="1.5"/>
-<text x="126" y="100" font-size="15" font-style="italic">x<tspan dy="-6" font-size="10">২</tspan></text>
-<text x="226" y="100" font-size="15" font-style="italic">ax</text>
-<text x="126" y="180" font-size="15" font-style="italic">bx</text>
-<text x="226" y="180" font-size="15" font-style="italic">ab</text>
-<text x="130" y="32" font-size="14" font-style="italic">x</text>
-<text x="230" y="32" font-size="14" font-style="italic">a</text>
-<text x="54" y="100" font-size="14" font-style="italic">x</text>
-<text x="54" y="180" font-size="14" font-style="italic">b</text>
+<rect x="80" y="40" width="110" height="110" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="190" y="40" width="70" height="110" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="80" y="150" width="110" height="50" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="190" y="150" width="70" height="50" fill="#fee2e2" stroke="#1e293b" stroke-width="1.5"/>
+<text x="127" y="100" font-size="15" font-style="italic">x<tspan dy="-6" font-size="10">২</tspan></text>
+<text x="216" y="100" font-size="15" font-style="italic">ax</text>
+<text x="127" y="180" font-size="15" font-style="italic">bx</text>
+<text x="216" y="180" font-size="15" font-style="italic">ab</text>
+<text x="131" y="32" font-size="14" font-style="italic">x</text>
+<text x="221" y="32" font-size="14" font-style="italic">a</text>
+<text x="64" y="100" font-size="14" font-style="italic">x</text>
+<text x="64" y="180" font-size="14" font-style="italic">b</text>
 </svg>
 
 ::: tip চিহ্নসহ ধরতে হবে

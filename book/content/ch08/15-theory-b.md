@@ -83,9 +83,9 @@
 
 <p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
-<table style="break-inside:auto">
+<table style="break-inside:auto;width:100%">
+<thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
-<tr><th style="text-align:left">ধাপ</th><th style="text-align:left">যথার্থতা</th></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $\triangle ABC$-এ $\angle BAC + \angle ACB + \angle B = ২$ সমকোণ</td><td style="text-align:left">ত্রিভুজের তিন কোণের সমষ্টি ২ সমকোণ</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(২) অনুরূপভাবে, $\triangle DAC$-এ $\angle DAC + \angle ACD + \angle D = ২$ সমকোণ</td><td style="text-align:left">ত্রিভুজের তিন কোণের সমষ্টি ২ সমকোণ</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) অতএব, $\angle DAC + \angle ACD + \angle D + \angle BAC + \angle ACB + \angle B = (২ + ২)$ সমকোণ</td><td style="text-align:left">(১) ও (২) যোগ করে</td></tr>
@@ -132,9 +132,9 @@
 
 <p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
-<table style="break-inside:auto">
+<table style="break-inside:auto;width:100%">
+<thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
-<tr><th style="text-align:left">ধাপ</th><th style="text-align:left">যথার্থতা</th></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $AB \parallel DC$ এবং $AC$ তাদের ছেদক, সুতরাং $\angle BAC = \angle ACD$</td><td style="text-align:left">একান্তর কোণ সমান</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(২) আবার, $BC \parallel AD$ এবং $AC$ তাদের ছেদক, সুতরাং $\angle ACB = \angle DAC$</td><td style="text-align:left">একান্তর কোণ সমান</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) এখন $\triangle ABC$ ও $\triangle ADC$-এ $\angle BAC = \angle ACD$, $\angle ACB = \angle DAC$ এবং $AC$ বাহু সাধারণ।<br>$\therefore \triangle ABC \cong \triangle ADC$</td><td style="text-align:left">ত্রিভুজের কোণ-বাহু-কোণ উপপাদ্য</td></tr>
@@ -166,6 +166,8 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 **২।** দেওয়া আছে, $ABCD$ চতুর্ভুজে $AB = CD$ এবং $\angle ABD = \angle BDC$। প্রমাণ করো যে, $ABCD$ একটি সামান্তরিক।
 
 ::: sol ১-এর সমাধান
+**বিশেষ নির্বচন:** মনে করি, $ABCD$ চতুর্ভুজের $AB = DC$ এবং $AB \parallel DC$। প্রমাণ করতে হবে যে, $ABCD$ একটি সামান্তরিক।
+
 <svg viewBox="0 0 268.6 163.9" width="269" data-caption="চিত্র: AB = DC এবং AB ∥ DC">
 <polygon points="41.8,124.4 191.8,124.4 226.8,39.4 76.8,39.4" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <line x1="41.8" y1="124.4" x2="226.8" y2="39.4" stroke="#1e293b" stroke-width="1.4"/>
@@ -181,17 +183,15 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 <text x="66.4" y="36.7" font-size="14" text-anchor="middle" font-style="italic" fill="#1e293b">D</text>
 </svg>
 
-**বিশেষ নির্বচন:** মনে করি, $ABCD$ চতুর্ভুজের $AB = DC$ এবং $AB \parallel DC$। প্রমাণ করতে হবে যে, $ABCD$ একটি সামান্তরিক।
-
 **অঙ্কন:** $A$ ও $C$ যোগ করি।
 
 <p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
-<table style="break-inside:auto">
+<table style="break-inside:auto;width:100%">
+<thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
-<tr><th style="text-align:left">ধাপ</th><th style="text-align:left">যথার্থতা</th></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $AB \parallel DC$ এবং $AC$ তাদের ছেদক, সুতরাং $\angle BAC = \angle ACD$</td><td style="text-align:left">একান্তর কোণ সমান</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(২) $\triangle ABC$ ও $\triangle CDA$-এ $AB = CD$, $AC = CA$ এবং অন্তর্ভুক্ত $\angle BAC =$ অন্তর্ভুক্ত $\angle DCA$।<br>$\therefore \triangle ABC \cong \triangle CDA$</td><td style="text-align:left">দেওয়া আছে; সাধারণ বাহু; (১) থেকে;<br>বাহু-কোণ-বাহু উপপাদ্য</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(২) $\triangle ABC$ ও $\triangle CDA$-এ<br>$AB = CD$ [দেওয়া আছে],<br>$AC = CA$ [সাধারণ বাহু]<br>এবং অন্তর্ভুক্ত $\angle BAC =$ অন্তর্ভুক্ত $\angle DCA$ [(১) থেকে]।<br>$\therefore \triangle ABC \cong \triangle CDA$</td><td style="text-align:left">বাহু-কোণ-বাহু উপপাদ্য</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) অতএব, $\angle ACB = \angle CAD$</td><td style="text-align:left">সর্বসম ত্রিভুজের অনুরূপ কোণ</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৪) কিন্তু এরা $BC$ ও $AD$ রেখার $AC$ ছেদক দ্বারা উৎপন্ন একান্তর কোণ। সুতরাং $BC \parallel AD$</td><td style="text-align:left">একান্তর কোণ সমান হলে রেখাদ্বয় সমান্তরাল</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৫) $AB \parallel DC$ এবং $BC \parallel AD$; অতএব $ABCD$ একটি সামান্তরিক <strong>(প্রমাণিত)</strong></td><td style="text-align:left">সামান্তরিকের সংজ্ঞা</td></tr>
@@ -200,6 +200,8 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 :::
 
 ::: sol ২-এর সমাধান
+**বিশেষ নির্বচন:** $ABCD$ চতুর্ভুজে $AB = CD$ এবং $\angle ABD = \angle BDC$। প্রমাণ করতে হবে যে, $ABCD$ একটি সামান্তরিক।
+
 <svg viewBox="0 0 241.3 157.6" width="241" data-caption="চিত্র: AB = CD এবং ∠ABD = ∠BDC">
 <polygon points="41.7,39.8 169.7,39.8 199.7,117.8 71.7,117.8" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <line x1="169.7" y1="39.8" x2="71.7" y2="117.8" stroke="#1e293b" stroke-width="1.4"/>
@@ -213,15 +215,13 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 <text x="61.5" y="130.9" font-size="14" text-anchor="middle" font-style="italic" fill="#1e293b">D</text>
 </svg>
 
-**বিশেষ নির্বচন:** $ABCD$ চতুর্ভুজে $AB = CD$ এবং $\angle ABD = \angle BDC$। প্রমাণ করতে হবে যে, $ABCD$ একটি সামান্তরিক।
-
 <p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
-<table style="break-inside:auto">
+<table style="break-inside:auto;width:100%">
+<thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
-<tr><th style="text-align:left">ধাপ</th><th style="text-align:left">যথার্থতা</th></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $\angle ABD = \angle BDC$; এরা $AB$ ও $DC$ রেখার $BD$ ছেদক দ্বারা উৎপন্ন একান্তর কোণ। সুতরাং $AB \parallel DC$</td><td style="text-align:left">একান্তর কোণ সমান হলে রেখাদ্বয় সমান্তরাল</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(২) $\triangle ABD$ ও $\triangle CDB$-এ $AB = CD$, $BD = DB$ এবং অন্তর্ভুক্ত $\angle ABD =$ অন্তর্ভুক্ত $\angle CDB$।<br>$\therefore \triangle ABD \cong \triangle CDB$</td><td style="text-align:left">দেওয়া আছে; সাধারণ বাহু;<br>বাহু-কোণ-বাহু উপপাদ্য</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(২) $\triangle ABD$ ও $\triangle CDB$-এ<br>$AB = CD$ [দেওয়া আছে],<br>$BD = DB$ [সাধারণ বাহু]<br>এবং অন্তর্ভুক্ত $\angle ABD =$ অন্তর্ভুক্ত $\angle CDB$ [দেওয়া আছে]।<br>$\therefore \triangle ABD \cong \triangle CDB$</td><td style="text-align:left">বাহু-কোণ-বাহু উপপাদ্য</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) অতএব, $\angle ADB = \angle CBD$</td><td style="text-align:left">সর্বসম ত্রিভুজের অনুরূপ কোণ</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৪) এরা $AD$ ও $BC$ রেখার $BD$ ছেদক দ্বারা উৎপন্ন একান্তর কোণ। সুতরাং $AD \parallel BC$</td><td style="text-align:left">একান্তর কোণ সমান হলে রেখাদ্বয় সমান্তরাল</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৫) $AB \parallel DC$ এবং $AD \parallel BC$; অতএব $ABCD$ একটি সামান্তরিক <strong>(প্রমাণিত)</strong></td><td style="text-align:left">সামান্তরিকের সংজ্ঞা</td></tr>
@@ -262,12 +262,12 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 
 <p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
-<table style="break-inside:auto">
+<table style="break-inside:auto;width:100%">
+<thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
-<tr><th style="text-align:left">ধাপ</th><th style="text-align:left">যথার্থতা</th></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $AB$ ও $DC$ রেখাদ্বয় সমান্তরাল এবং $AC$ এদের ছেদক। অতএব, $\angle BAC =$ একান্তর $\angle ACD$</td><td style="text-align:left">একান্তর কোণ সমান</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(২) $AB$ ও $DC$ রেখাদ্বয় সমান্তরাল এবং $BD$ এদের ছেদক। সুতরাং, $\angle BDC =$ একান্তর $\angle ABD$</td><td style="text-align:left">একান্তর কোণ সমান</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(৩) এখন, $\triangle AOB$ ও $\triangle COD$-এ $\angle OAB = \angle OCD$, $\angle OBA = \angle ODC$ এবং $AB = DC$।<br>সুতরাং $\triangle AOB \cong \triangle COD$</td><td style="text-align:left">(১) ও (২) থেকে;<br>সামান্তরিকের বিপরীত বাহু সমান (উপপাদ্য ২);<br>কোণ-বাহু-কোণ উপপাদ্য</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(৩) এখন, $\triangle AOB$ ও $\triangle COD$-এ<br>$\angle OAB = \angle OCD$ [(১) থেকে],<br>$\angle OBA = \angle ODC$ [(২) থেকে]<br>এবং $AB = DC$ [সামান্তরিকের বিপরীত বাহু সমান]।<br>সুতরাং $\triangle AOB \cong \triangle COD$</td><td style="text-align:left">কোণ-বাহু-কোণ উপপাদ্য</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৪) অতএব, $AO = CO$ এবং $BO = DO$ <strong>(প্রমাণিত)</strong></td><td style="text-align:left">সর্বসম ত্রিভুজের অনুরূপ বাহু</td></tr>
 </tbody>
 </table>
@@ -288,6 +288,8 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 **১।** প্রমাণ করো যে, চতুর্ভুজের কর্ণদ্বয় পরস্পরকে সমদ্বিখণ্ডিত করলে তা একটি সামান্তরিক।
 
 ::: sol
+**বিশেষ নির্বচন:** মনে করি, $ABCD$ চতুর্ভুজের $AC$ ও $BD$ কর্ণদ্বয় পরস্পরকে $O$ বিন্দুতে সমদ্বিখণ্ডিত করে, অর্থাৎ $AO = CO$ এবং $BO = DO$। প্রমাণ করতে হবে যে, $ABCD$ একটি সামান্তরিক।
+
 <svg viewBox="0 0 268.1 172.6" width="268" data-caption="চিত্র: AO = CO এবং BO = DO">
 <polygon points="61.6,38.8 41.6,133.8 206.6,133.8 226.6,38.8" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <line x1="61.6" y1="38.8" x2="206.6" y2="133.8" stroke="#1e293b" stroke-width="1.4"/>
@@ -305,17 +307,15 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 <text x="134.1" y="105.4" font-size="14" text-anchor="middle" font-style="italic" fill="#1e293b">O</text>
 </svg>
 
-**বিশেষ নির্বচন:** মনে করি, $ABCD$ চতুর্ভুজের $AC$ ও $BD$ কর্ণদ্বয় পরস্পরকে $O$ বিন্দুতে সমদ্বিখণ্ডিত করে, অর্থাৎ $AO = CO$ এবং $BO = DO$। প্রমাণ করতে হবে যে, $ABCD$ একটি সামান্তরিক।
-
 <p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
-<table style="break-inside:auto">
+<table style="break-inside:auto;width:100%">
+<thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
-<tr><th style="text-align:left">ধাপ</th><th style="text-align:left">যথার্থতা</th></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(১) $\triangle AOB$ ও $\triangle COD$-এ $AO = CO$, $BO = DO$ এবং অন্তর্ভুক্ত $\angle AOB =$ অন্তর্ভুক্ত $\angle COD$।<br>$\therefore \triangle AOB \cong \triangle COD$</td><td style="text-align:left">দেওয়া আছে; বিপ্রতীপ কোণ সমান;<br>বাহু-কোণ-বাহু উপপাদ্য</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(১) $\triangle AOB$ ও $\triangle COD$-এ<br>$AO = CO$ [দেওয়া আছে],<br>$BO = DO$ [দেওয়া আছে]<br>এবং অন্তর্ভুক্ত $\angle AOB =$ অন্তর্ভুক্ত $\angle COD$ [বিপ্রতীপ কোণ]।<br>$\therefore \triangle AOB \cong \triangle COD$</td><td style="text-align:left">বাহু-কোণ-বাহু উপপাদ্য</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(২) অতএব, $\angle OAB = \angle OCD$, অর্থাৎ $\angle CAB = \angle ACD$</td><td style="text-align:left">সর্বসম ত্রিভুজের অনুরূপ কোণ</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) এরা $AB$ ও $DC$ রেখার $AC$ ছেদক দ্বারা উৎপন্ন একান্তর কোণ। সুতরাং $AB \parallel DC$</td><td style="text-align:left">একান্তর কোণ সমান হলে রেখাদ্বয় সমান্তরাল</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(৪) একইভাবে, $\triangle AOD$ ও $\triangle COB$-এ $AO = CO$, $DO = BO$ এবং $\angle AOD = \angle COB$।<br>$\therefore \triangle AOD \cong \triangle COB$</td><td style="text-align:left">দেওয়া আছে; বিপ্রতীপ কোণ সমান;<br>বাহু-কোণ-বাহু উপপাদ্য</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(৪) একইভাবে, $\triangle AOD$ ও $\triangle COB$-এ<br>$AO = CO$, $DO = BO$ [দেওয়া আছে]<br>এবং অন্তর্ভুক্ত $\angle AOD =$ অন্তর্ভুক্ত $\angle COB$ [বিপ্রতীপ কোণ]।<br>$\therefore \triangle AOD \cong \triangle COB$</td><td style="text-align:left">বাহু-কোণ-বাহু উপপাদ্য</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৫) অতএব, $\angle OAD = \angle OCB$ এবং এরা একান্তর কোণ বলে $AD \parallel BC$</td><td style="text-align:left">একান্তর কোণ সমান হলে রেখাদ্বয় সমান্তরাল</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৬) $AB \parallel DC$ এবং $AD \parallel BC$; অতএব $ABCD$ একটি সামান্তরিক <strong>(প্রমাণিত)</strong></td><td style="text-align:left">সামান্তরিকের সংজ্ঞা</td></tr>
 </tbody>
@@ -352,11 +352,11 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 
 <p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
-<table style="break-inside:auto">
+<table style="break-inside:auto;width:100%">
+<thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
-<tr><th style="text-align:left">ধাপ</th><th style="text-align:left">যথার্থতা</th></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) আয়ত একটি সামান্তরিক। সুতরাং, $AO = CO$, $BO = DO$</td><td style="text-align:left">সামান্তরিকের কর্ণদ্বয় পরস্পরকে সমদ্বিখণ্ডিত করে (উপপাদ্য ৩)</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(২) এখন $\triangle ABD$ ও $\triangle DCA$-এ<br>$AB = DC$,<br>$AD = DA$<br>এবং অন্তর্ভুক্ত $\angle DAB =$ অন্তর্ভুক্ত $\angle ADC$।<br>সুতরাং, $\triangle ABD \cong \triangle DCA$</td><td style="text-align:left">সামান্তরিকের বিপরীত বাহু পরস্পর সমান;<br>সাধারণ বাহু;<br>প্রত্যেকে সমকোণ;<br>বাহু-কোণ-বাহু উপপাদ্য</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(২) এখন $\triangle ABD$ ও $\triangle DCA$-এ<br>$AB = DC$ [সামান্তরিকের বিপরীত বাহু পরস্পর সমান],<br>$AD = DA$ [সাধারণ বাহু]<br>এবং অন্তর্ভুক্ত $\angle DAB =$ অন্তর্ভুক্ত $\angle ADC$ [প্রত্যেকে সমকোণ]।<br>সুতরাং, $\triangle ABD \cong \triangle DCA$</td><td style="text-align:left">বাহু-কোণ-বাহু উপপাদ্য</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) অতএব, $BD = AC$, অর্থাৎ $AC = BD$ <strong>(প্রমাণিত)</strong></td><td style="text-align:left">সর্বসম ত্রিভুজের অনুরূপ বাহু</td></tr>
 </tbody>
 </table>
@@ -373,6 +373,8 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 **১।** প্রমাণ করো যে, আয়তের প্রত্যেকটি কোণ সমকোণ।
 
 ::: sol
+**বিশেষ নির্বচন:** মনে করি, $ABCD$ একটি আয়ত, অর্থাৎ $ABCD$ এমন একটি সামান্তরিক যার $\angle A =$ এক সমকোণ। প্রমাণ করতে হবে যে, $\angle A = \angle B = \angle C = \angle D =$ এক সমকোণ।
+
 <svg viewBox="0 0 232.2 169" width="232" data-caption="চিত্র: ABCD আয়ত, ∠A = এক সমকোণ">
 <polygon points="41.1,130.5 191.1,130.5 191.1,38.5 41.1,38.5" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <polyline points="50.1,130.5 50.1,121.5 41.1,121.5" fill="none" stroke="#1e293b" stroke-width="1.1"/>
@@ -382,13 +384,11 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 <text x="30" y="36.7" font-size="14" text-anchor="middle" font-style="italic" fill="#1e293b">D</text>
 </svg>
 
-**বিশেষ নির্বচন:** মনে করি, $ABCD$ একটি আয়ত, অর্থাৎ $ABCD$ এমন একটি সামান্তরিক যার $\angle A =$ এক সমকোণ। প্রমাণ করতে হবে যে, $\angle A = \angle B = \angle C = \angle D =$ এক সমকোণ।
-
 <p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
-<table style="break-inside:auto">
+<table style="break-inside:auto;width:100%">
+<thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
-<tr><th style="text-align:left">ধাপ</th><th style="text-align:left">যথার্থতা</th></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $AD \parallel BC$ এবং $AB$ তাদের ছেদক। সুতরাং $\angle A + \angle B = ২$ সমকোণ</td><td style="text-align:left">ছেদকের একই পাশের অন্তঃস্থ কোণদ্বয়ের সমষ্টি ২ সমকোণ</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(২) $\angle A = ১$ সমকোণ, সুতরাং $\angle B = ২$ সমকোণ $- ১$ সমকোণ $= ১$ সমকোণ</td><td style="text-align:left">(১) থেকে</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) $\angle C = \angle A = ১$ সমকোণ এবং $\angle D = \angle B = ১$ সমকোণ</td><td style="text-align:left">সামান্তরিকের বিপরীত কোণ সমান (উপপাদ্য ২)</td></tr>
@@ -430,11 +430,11 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 
 <p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
-<table style="break-inside:auto">
+<table style="break-inside:auto;width:100%">
+<thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
-<tr><th style="text-align:left">ধাপ</th><th style="text-align:left">যথার্থতা</th></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) রম্বস একটি সামান্তরিক। সুতরাং, $AO = CO$, $BO = DO$</td><td style="text-align:left">সামান্তরিকের কর্ণদ্বয় পরস্পরকে সমদ্বিখণ্ডিত করে (উপপাদ্য ৩)</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(২) এখন $\triangle AOB$ ও $\triangle COB$-এ<br>$AB = CB$,<br>$AO = CO$<br>এবং $OB = OB$।<br>অতএব, $\triangle AOB \cong \triangle COB$</td><td style="text-align:left">রম্বসের বাহুগুলো সমান;<br>(১) থেকে;<br>সাধারণ বাহু;<br>বাহু-বাহু-বাহু উপপাদ্য</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(২) এখন $\triangle AOB$ ও $\triangle COB$-এ<br>$AB = CB$ [রম্বসের বাহুগুলো সমান],<br>$AO = CO$ [(১) থেকে]<br>এবং $OB = OB$ [সাধারণ বাহু]।<br>অতএব, $\triangle AOB \cong \triangle COB$</td><td style="text-align:left">বাহু-বাহু-বাহু উপপাদ্য</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) সুতরাং, $\angle AOB = \angle BOC$</td><td style="text-align:left">সর্বসম ত্রিভুজের অনুরূপ কোণ</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৪) $\angle AOB + \angle BOC = ১$ সরলকোণ $= ২$ সমকোণ</td><td style="text-align:left">$AOC$ একটি সরলরেখা</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৫) অতএব, $\angle AOB = \angle BOC = ১$ সমকোণ</td><td style="text-align:left">(৩) ও (৪) থেকে</td></tr>
@@ -456,6 +456,8 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 **২।** একজন রাজমিস্ত্রি একটি আয়তাকার কংক্রিট স্ল্যাব তৈরি করেছেন। তিনি কত ভিন্নভাবে নিশ্চিত হতে পারেন যে তাঁর তৈরি স্ল্যাবটি সত্যিই আয়তাকার?
 
 ::: sol ১-এর সমাধান
+**বিশেষ নির্বচন:** মনে করি, $ABCD$ বর্গের $AC$ ও $BD$ কর্ণদ্বয় পরস্পরকে $O$ বিন্দুতে ছেদ করে। দেখাতে হবে যে, $AC = BD$ এবং $AO = CO$, $BO = DO$।
+
 <svg viewBox="0 0 190.4 193.8" width="190" data-caption="চিত্র: ABCD বর্গ ও তার দুই কর্ণ">
 <polygon points="39.2,152.9 151.2,152.9 151.2,40.9 39.2,40.9" fill="#ede9fe" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <line x1="39.2" y1="152.9" x2="151.2" y2="40.9" stroke="#1e293b" stroke-width="1.4"/>
@@ -473,15 +475,13 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 <text x="95.2" y="116.9" font-size="14" text-anchor="middle" font-style="italic" fill="#1e293b">O</text>
 </svg>
 
-**বিশেষ নির্বচন:** মনে করি, $ABCD$ বর্গের $AC$ ও $BD$ কর্ণদ্বয় পরস্পরকে $O$ বিন্দুতে ছেদ করে। দেখাতে হবে যে, $AC = BD$ এবং $AO = CO$, $BO = DO$।
-
 <p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
-<table style="break-inside:auto">
+<table style="break-inside:auto;width:100%">
+<thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
-<tr><th style="text-align:left">ধাপ</th><th style="text-align:left">যথার্থতা</th></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) বর্গ একটি সামান্তরিক। সুতরাং, $AO = CO$, $BO = DO$</td><td style="text-align:left">সামান্তরিকের কর্ণদ্বয় পরস্পরকে সমদ্বিখণ্ডিত করে (উপপাদ্য ৩)</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(২) $\triangle ABD$ ও $\triangle DCA$-এ $AB = DC$, $AD = DA$ এবং অন্তর্ভুক্ত $\angle DAB =$ অন্তর্ভুক্ত $\angle ADC$।<br>$\therefore \triangle ABD \cong \triangle DCA$</td><td style="text-align:left">বর্গের বাহুগুলো সমান; সাধারণ বাহু; প্রত্যেকে সমকোণ;<br>বাহু-কোণ-বাহু উপপাদ্য</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(২) $\triangle ABD$ ও $\triangle DCA$-এ<br>$AB = DC$ [বর্গের বাহুগুলো সমান],<br>$AD = DA$ [সাধারণ বাহু]<br>এবং অন্তর্ভুক্ত $\angle DAB =$ অন্তর্ভুক্ত $\angle ADC$ [প্রত্যেকে সমকোণ]।<br>$\therefore \triangle ABD \cong \triangle DCA$</td><td style="text-align:left">বাহু-কোণ-বাহু উপপাদ্য</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) অতএব, $BD = AC$ <strong>(দেখানো হলো)</strong></td><td style="text-align:left">সর্বসম ত্রিভুজের অনুরূপ বাহু</td></tr>
 </tbody>
 </table>
