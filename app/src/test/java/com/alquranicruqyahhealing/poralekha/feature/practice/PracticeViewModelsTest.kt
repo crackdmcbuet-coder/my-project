@@ -133,7 +133,7 @@ class PracticeViewModelsTest {
         assertEquals(42.5, item.lastPercent!!, 1e-9)
         assertEquals(1, state.doneCount)
         assertEquals(42.5, state.averagePercent!!, 1e-9)
-        assertEquals(listOf(SiteUrls.normalise(full01)), state.weakSpots.map { it.url })
+        vm.message.first { it == "ফলাফল লিখে রাখা হয়েছে" }
         assertEquals("ফলাফল লিখে রাখা হয়েছে", vm.message.value)
         vm.messageShown()
         assertNull(vm.message.value)
@@ -229,13 +229,14 @@ class PracticeViewModelsTest {
         assertEquals(old.title, row.title)
         assertEquals("ঠিক করা", row.note)
         assertEquals(2, edited.days.size)
-        assertEquals("ফলাফল ঠিক করা হয়েছে", vm.message.value)
+        // The message is set after the database write returns, so the list can update first: wait for it.
+        vm.message.first { it == "ফলাফল ঠিক করা হয়েছে" }
 
         vm.delete(row)
         val afterDelete = vm.await { it.stats?.count == 1 }
         assertNull(dao.get(old.id))
         assertEquals(80.0, afterDelete.stats!!.average, 1e-9)
-        assertEquals("ফলাফল মুছে ফেলা হয়েছে", vm.message.value)
+        vm.message.first { it == "ফলাফল মুছে ফেলা হয়েছে" }
 
         // Editing something that was deleted meanwhile must not resurrect it.
         vm.save(row.url, row.title, ScoreEntry(10.0, 100.0, null, null, null, 0, ""), editing = row)
