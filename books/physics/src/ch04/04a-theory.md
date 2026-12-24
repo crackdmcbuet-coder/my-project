@@ -20,12 +20,12 @@ $$\text{মাথাপ্রতি ব্যবহার}=\frac{\text{দেশ
 <line x1="345" y1="66" x2="345" y2="86" class="s2"/>
 <path d="M154 108 V86 H518 V108" class="s2"/>
 <path d="M154 142 V168 M43 188 V168 H265 V188 M117 168 V188 M191 168 V188" class="s3 sR"/>
-<path d="M518 142 V168 M356 188 V168 H660 V188 M432 168 V188 M508 168 V188 M584 168 V188" class="s4 sG"/>
+<path d="M518 142 V168 M356 188 V168 H660 V188 M432 168 V188 M508 168 V188 M584 168 V188" class="s4 sC"/>
 <rect x="275" y="26" width="140" height="40" rx="20" class="fillY s1"/>
 <text x="345" y="51" class="bn b s1" text-anchor="middle">শক্তির উৎস</text>
 <rect x="84" y="108" width="140" height="34" rx="8" class="fillR sR s2"/>
 <text x="154" y="130" class="bn b s2" text-anchor="middle">অনবায়নযোগ্য</text>
-<rect x="448" y="108" width="140" height="34" rx="8" class="fillC sG s2"/>
+<rect x="448" y="108" width="140" height="34" rx="8" class="fillC sC s2"/>
 <text x="518" y="130" class="bn b s2" text-anchor="middle">নবায়নযোগ্য</text>
 <rect x="9" y="188" width="68" height="34" rx="15" class="fillW sR s3"/>
 <text x="43" y="210" class="bn small s3" text-anchor="middle">তেল</text>
@@ -35,15 +35,15 @@ $$\text{মাথাপ্রতি ব্যবহার}=\frac{\text{দেশ
 <text x="191" y="210" class="bn small s3" text-anchor="middle">কয়লা</text>
 <rect x="230" y="188" width="76" height="34" rx="15" class="fillW sR s3"/>
 <text x="268" y="210" class="bn small s3" text-anchor="middle">নিউক্লিয়ার</text>
-<rect x="320" y="188" width="72" height="34" rx="15" class="fillW sG s4"/>
+<rect x="320" y="188" width="72" height="34" rx="15" class="fillW sC s4"/>
 <text x="356" y="210" class="bn small s4" text-anchor="middle">জলবিদ্যুৎ</text>
-<rect x="396" y="188" width="72" height="34" rx="15" class="fillW sG s4"/>
+<rect x="396" y="188" width="72" height="34" rx="15" class="fillW sC s4"/>
 <text x="432" y="210" class="bn small s4" text-anchor="middle">বায়োমাস</text>
-<rect x="472" y="188" width="72" height="34" rx="15" class="fillW sG s4"/>
+<rect x="472" y="188" width="72" height="34" rx="15" class="fillW sC s4"/>
 <text x="508" y="210" class="bn small s4" text-anchor="middle">সৌরশক্তি</text>
-<rect x="548" y="188" width="72" height="34" rx="15" class="fillW sG s4"/>
+<rect x="548" y="188" width="72" height="34" rx="15" class="fillW sC s4"/>
 <text x="584" y="210" class="bn small s4" text-anchor="middle">বায়ুশক্তি</text>
-<rect x="624" y="188" width="72" height="34" rx="15" class="fillW sG s4"/>
+<rect x="624" y="188" width="72" height="34" rx="15" class="fillW sC s4"/>
 <text x="660" y="210" class="bn small s4" text-anchor="middle">জিওথার্মাল</text>
 </svg>
 :::
@@ -76,11 +76,11 @@ $$\text{মাথাপ্রতি ব্যবহার}=\frac{\text{দেশ
 <rect x="5" y="30" width="150" height="180" class="fillA nostroke"/>
 <rect x="5" y="150" width="150" height="60" class="fillN sN"/>
 <line x1="40" y1="150" x2="40" y2="108" class="thick sN"/>
-<circle cx="40" cy="95" r="22" class="fillGreen sG"/>
+<circle cx="40" cy="95" r="22" class="fillGreen sC"/>
 <line x1="84" y1="150" x2="84" y2="92" class="thick sN"/>
-<circle cx="84" cy="78" r="26" class="fillGreen sG"/>
+<circle cx="84" cy="78" r="26" class="fillGreen sC"/>
 <line x1="126" y1="150" x2="126" y2="114" class="thick sN"/>
-<circle cx="126" cy="102" r="19" class="fillGreen sG"/>
+<circle cx="126" cy="102" r="19" class="fillGreen sC"/>
 <text x="80" y="232" class="bn b" text-anchor="middle">১. গাছপালা</text>
 <text x="80" y="252" class="bn small" text-anchor="middle">লক্ষ-কোটি বছর আগে</text>
 </g>
@@ -88,7 +88,7 @@ $$\text{মাথাপ্রতি ব্যবহার}=\frac{\text{দেশ
 <g class="s2">
 <rect x="178" y="30" width="150" height="180" class="fillA nostroke"/>
 <rect x="178" y="80" width="150" height="70" class="fillN sN"/>
-<rect x="178" y="150" width="150" height="22" class="fillGreen sG"/>
+<rect x="178" y="150" width="150" height="22" class="fillGreen sC"/>
 <rect x="178" y="172" width="150" height="38" class="fillGray"/>
 <path d="M190 161 h24 M204 161 l8 -7 M230 163 h26 M244 163 l-8 -7 M272 160 h26 M286 160 l8 7" class="sN"/>
 <text x="253" y="120" class="bn small" text-anchor="middle">মাটি</text>
@@ -154,7 +154,7 @@ $$\text{মাথাপ্রতি ব্যবহার}=\frac{\text{দেশ
 <path d="M328 172 H400 V191 H452" class="arrow s4"/>
 <rect x="458" y="12" width="170" height="38" rx="8" class="fillY s3"/>
 <text x="543" y="36" class="bn s3" text-anchor="middle">পেট্রল</text>
-<rect x="458" y="64" width="170" height="38" rx="8" class="fillC sG s3"/>
+<rect x="458" y="64" width="170" height="38" rx="8" class="fillC sC s3"/>
 <text x="543" y="88" class="bn s3" text-anchor="middle">ডিজেল</text>
 <rect x="458" y="118" width="170" height="38" rx="8" class="fillA sA s4"/>
 <text x="543" y="142" class="bn s4" text-anchor="middle">কেরোসিন</text>
@@ -212,10 +212,10 @@ $$\mathrm{C + O_2 \to CO_2} + \text{তাপশক্তি}$$
 ::: fig চিত্র: পৃথিবীতে ব্যবহৃত শক্তির ভাগ
 <svg viewBox="0 0 560 230" width="460" class="anim">
 <circle cx="140" cy="115" r="92" class="fillR sR s1"/>
-<path d="M140 115 L140 23 A92 92 0 0 1 227.5 86.6 Z" class="fillGreen sG s2"/>
+<path d="M140 115 L140 23 A92 92 0 0 1 227.5 86.6 Z" class="fillGreen sC s2"/>
 <text x="118" y="150" class="num b big s1" text-anchor="middle">4/5</text>
 <text x="172" y="78" class="num b s2" text-anchor="middle">1/5</text>
-<rect x="290" y="40" width="22" height="22" rx="4" class="fillGreen sG s2"/>
+<rect x="290" y="40" width="22" height="22" rx="4" class="fillGreen sC s2"/>
 <text x="324" y="57" class="bn b s2">নবায়নযোগ্য: 1/5 = 20%</text>
 <text x="324" y="80" class="bn small s2">বেশির ভাগ জলবিদ্যুৎ, তারপর বায়োমাস</text>
 <rect x="290" y="125" width="22" height="22" rx="4" class="fillR sR s1"/>
@@ -230,9 +230,9 @@ $$\mathrm{C + O_2 \to CO_2} + \text{তাপশক্তি}$$
 
 ::: fig চিত্র: জলবিদ্যুৎকেন্দ্রের গঠন
 <svg viewBox="0 0 690 330" width="560" class="anim">
-<polygon points="110,230 330,230 330,262 440,262 480,240 560,240 560,290 110,290" class="fillN sN"/>
+<polygon points="110,230 336,230 336,262 440,262 480,240 560,240 560,290 110,290" class="fillN sN"/>
 <polygon points="110,90 256,90 256,230 110,230" class="fillBlue nostroke s1"/>
-<path d="M440 262 V247 H468 L480 240 L440 262" class="fillBlue nostroke s3"/>
+<polygon points="440,262 440,247 467,247" class="fillBlue nostroke s3"/>
 <polygon points="250,70 276,70 322,262 242,262" class="fillGray"/>
 <rect x="336" y="150" width="104" height="112" class="fillY"/>
 <path d="M243 180 L352 236" style="stroke:#3f86c9;stroke-width:11" class="s2"/>
@@ -273,13 +273,13 @@ $$\mathrm{C + O_2 \to CO_2} + \text{তাপশক্তি}$$
 
 #### বায়োমাস (Biomass)
 
-লাকড়ি, খড়কুটো — এগুলোই **বায়োমাস**। জলবিদ্যুতের পর নবায়নযোগ্য শক্তির সবচেয়ে বড় উৎস এটি। পৃথিবীর বহু মানুষের কাছে তেল, গ্যাস বা বিদ্যুৎ পৌঁছায়নি; তাদের রান্না ও দৈনন্দিন জীবন চলে লাকড়ি-খড়কুটো জ্বালিয়ে।
+লাকড়ি, খড়কুটো — এগুলোই **বায়োমাস**। জলবিদ্যুতের পর নবায়নযোগ্য শক্তির সবচেয়ে বড় উৎস এটি। পৃথিবীর বহু মানুষের কাছে তেল, গ্যাস বা বিদ্যুৎ পৌঁছায়নি; তাদের রান্না ও দৈনন্দিন জীবন চলে লাকড়ি-খড়কুটো জ্বালিয়ে। তাদের ব্যবহার করা এই শক্তি পৃথিবীর মোট শক্তির একটা বড় অংশ।
 
 ::: fig চিত্র: বায়োমাস কেন নবায়নযোগ্য — চক্রটি বারবার চলে
 <svg viewBox="0 0 560 250" width="450" class="anim">
-<rect x="195" y="12" width="170" height="50" rx="8" class="fillC sG s1"/>
+<rect x="195" y="12" width="170" height="50" rx="8" class="fillC sC s1"/>
 <text x="280" y="42" class="bn b s1" text-anchor="middle">গাছপালা বড় হয়</text>
-<path d="M368 40 Q450 50 455 96" class="arrow thick sG s2"/>
+<path d="M368 40 Q450 50 455 96" class="arrow thick sC s2"/>
 <rect x="375" y="102" width="170" height="50" rx="8" class="fillN sN s2"/>
 <text x="460" y="132" class="bn b s2" text-anchor="middle">লাকড়ি, খড়কুটো</text>
 <path d="M455 156 Q450 210 370 214" class="arrow thick sN s3"/>
@@ -288,7 +288,7 @@ $$\mathrm{C + O_2 \to CO_2} + \text{তাপশক্তি}$$
 <path d="M192 214 Q110 210 105 158" class="arrow thick sB s4"/>
 <rect x="15" y="102" width="170" height="50" rx="8" class="fillY s4"/>
 <text x="100" y="132" class="bn b s4" text-anchor="middle">নতুন চারা গজায়</text>
-<path d="M105 98 Q110 50 190 40" class="arrow thick sG s5"/>
+<path d="M105 98 Q110 50 190 40" class="arrow thick sC s5"/>
 <text x="280" y="122" class="bn small s5" text-anchor="middle">অল্প সময়েই</text>
 <text x="280" y="142" class="bn small s5" text-anchor="middle">উৎস ফিরে আসে</text>
 </svg>

@@ -8,7 +8,7 @@
   { "n": 7,  "bn": "৭",  "title": "ব্যবহারিক জ্যামিতি", "en": "Practical Geometry", "pdf": [141, 156] },
   { "n": 8,  "bn": "৮",  "title": "বৃত্ত", "en": "Circle", "pdf": [157, 178] },
   { "n": 9,  "bn": "৯",  "title": "ত্রিকোণমিতিক অনুপাত", "en": "Trigonometric Ratios", "pdf": [179, 201] },
-  { "n": 10, "bn": "১০", "title": "দূরত্ব ও উচ্চতা", "en": "Distance and Height", "pdf": [202, 209] },
+  { "n": 10, "bn": "১০", "title": "দূরত্ব ও উচ্চতা", "en": "Distance and Elevation", "pdf": [202, 209] },
   { "n": 11, "bn": "১১", "title": "বীজগাণিতিক অনুপাত ও সমানুপাত", "en": "Algebraic Ratio and Proportion", "pdf": [210, 228] },
   { "n": 12, "bn": "১২", "title": "দুই চলকবিশিষ্ট সরল সহসমীকরণ", "en": "Simple Simultaneous Equations in Two Variables", "pdf": [229, 253] },
   { "n": 13, "bn": "১৩", "title": "সসীম ধারা", "en": "Finite Series", "pdf": [254, 270] },

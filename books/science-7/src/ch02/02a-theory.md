@@ -164,7 +164,7 @@
 <ellipse cx="280" cy="60" rx="44.2" ry="26" style="fill:#a8dc8c;stroke:#2f7d32"/><rect x="252.7" y="49.6" width="13" height="20.8" rx="1" style="fill:#2f9e44;stroke:none"/><rect x="273.5" y="49.6" width="13" height="20.8" rx="1" style="fill:#2f9e44;stroke:none"/><rect x="294.3" y="49.6" width="13" height="20.8" rx="1" style="fill:#2f9e44;stroke:none"/><text x="280" y="106" class="bn b tC" text-anchor="middle">ক্লোরোপ্লাস্ট</text><text x="280" y="123" class="bn small" text-anchor="middle">সবুজ, আলোয় থাকা অংশে</text>
 <ellipse cx="480" cy="60" rx="44.2" ry="26" style="fill:#ff9b8a;stroke:#b42318"/><circle cx="456.6" cy="60" r="5.2" style="fill:#d92d20;stroke:none"/><circle cx="472.2" cy="49.6" r="5.2" style="fill:#d92d20;stroke:none"/><circle cx="474.8" cy="70.4" r="5.2" style="fill:#d92d20;stroke:none"/><circle cx="490.4" cy="60" r="5.2" style="fill:#d92d20;stroke:none"/><circle cx="506" cy="57.4" r="5.2" style="fill:#d92d20;stroke:none"/><text x="480" y="106" class="bn b tR" text-anchor="middle">ক্রোমোপ্লাস্ট</text><text x="480" y="123" class="bn small" text-anchor="middle">রঙিন, পাপড়ি ও ফলে</text>
 <line x1="130" y1="48" x2="229" y2="48" class="arrow thick s1 sC"/><text x="180" y="38" class="bn small s1" text-anchor="middle">আলো পেলে</text>
-<line x1="230" y1="74" x2="131" y2="74" class="arrow thick s2 sG"/><text x="180" y="92" class="bn small s2" text-anchor="middle">আলো না পেলে</text>
+<line x1="230" y1="74" x2="131" y2="74" class="arrow thick s2 sG"/><text x="180" y="97" class="bn small s2" text-anchor="middle">আলো না পেলে</text>
 <line x1="331" y1="60" x2="429" y2="60" class="arrow thick s3 sR"/><text x="380" y="50" class="bn small s3" text-anchor="middle">ফল পাকলে</text>
 </svg>
 :::

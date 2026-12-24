@@ -54,10 +54,8 @@ $$\begin{aligned}
 (a+b)^2 &= a^2+2ab+b^2 \\
 &= a^2-2ab+4ab+b^2 \\
 &= (a^2-2ab+b^2)+4ab \\
-&= (a-b)^2+4ab
+&= (a-b)^2+4ab \quad \text{(প্রমাণিত)}
 \end{aligned}$$
-
-**(প্রমাণিত)**
 
 ::: formula অনুসিদ্ধান্ত ৪
 $$(a-b)^2=(a+b)^2-4ab$$
@@ -69,10 +67,8 @@ $$\begin{aligned}
 (a-b)^2 &= a^2-2ab+b^2 \\
 &= a^2+2ab-4ab+b^2 \\
 &= (a^2+2ab+b^2)-4ab \\
-&= (a+b)^2-4ab
+&= (a+b)^2-4ab \quad \text{(প্রমাণিত)}
 \end{aligned}$$
-
-**(প্রমাণিত)**
 
 ::: tip কোনটায় যোগ, কোনটায় বিয়োগ?
 $a$ ও $b$ দুটিই ধনাত্মক হলে $(a+b)^2$ বড়, $(a-b)^2$ ছোট। **ছোটটা থেকে বড়টা পেতে $4ab$ যোগ, বড়টা থেকে ছোটটা পেতে $4ab$ বিয়োগ।**
@@ -83,35 +79,35 @@ $a$ ও $b$ দুটিই ধনাত্মক হলে $(a+b)^2$ বড়,
 $(a+b)^2$ আর $(a-b)^2$ এর বিস্তার নিচে নিচে লিখলে দেখা যায়, শুধু মাঝের পদের চিহ্ন আলাদা। যোগ করলে মাঝের পদ কাটা যায়, বিয়োগ করলে দুই পাশের পদ কাটা যায়।
 
 ::: fig চিত্র: যোগ করলে $2ab$ কাটা যায়, বিয়োগ করলে $a^2$ ও $b^2$ কাটা যায়
-<svg viewBox="0 0 470 236" width="450" class="anim">
+<svg viewBox="0 0 470 236" width="380" class="anim">
 <text x="118" y="39" class="lbl s1" text-anchor="end">(a + b)²</text>
 <rect x="150" y="16" width="90" height="36" rx="6" class="fillA sA s1"/>
 <rect x="255" y="16" width="90" height="36" rx="6" class="fillB sB s1"/>
 <rect x="360" y="16" width="90" height="36" rx="6" class="fillC sC s1"/>
 <text x="195" y="39" class="lbl s1" text-anchor="middle">a²</text>
-<text x="300" y="39" class="lbl s1" text-anchor="middle">+ 2ab</text>
+<text x="300" y="39" class="lbl s1" text-anchor="middle">+ <tspan class="num" font-style="normal">2</tspan>ab</text>
 <text x="405" y="39" class="lbl s1" text-anchor="middle">+ b²</text>
 <text x="118" y="87" class="lbl s2" text-anchor="end">(a − b)²</text>
 <rect x="150" y="64" width="90" height="36" rx="6" class="fillA sA s2"/>
 <rect x="255" y="64" width="90" height="36" rx="6" class="fillB sB s2"/>
 <rect x="360" y="64" width="90" height="36" rx="6" class="fillC sC s2"/>
 <text x="195" y="87" class="lbl s2" text-anchor="middle">a²</text>
-<text x="300" y="87" class="lbl s2" text-anchor="middle">− 2ab</text>
+<text x="300" y="87" class="lbl s2" text-anchor="middle">− <tspan class="num" font-style="normal">2</tspan>ab</text>
 <text x="405" y="87" class="lbl s2" text-anchor="middle">+ b²</text>
 <line x1="20" y1="114" x2="450" y2="114" class="thick s3"/>
 <text x="118" y="151" class="bn b tA s3" text-anchor="end">যোগ করলে</text>
 <rect x="150" y="128" width="90" height="36" rx="6" class="fillA sA s3"/>
 <rect x="255" y="128" width="90" height="36" rx="6" class="fillW dash s3"/>
 <rect x="360" y="128" width="90" height="36" rx="6" class="fillC sC s3"/>
-<text x="195" y="151" class="lbl s3" text-anchor="middle">2a²</text>
+<text x="195" y="151" class="lbl s3" text-anchor="middle"><tspan class="num" font-style="normal">2</tspan>a²</text>
 <text x="300" y="151" class="num s3" text-anchor="middle">0</text>
-<text x="405" y="151" class="lbl s3" text-anchor="middle">+ 2b²</text>
+<text x="405" y="151" class="lbl s3" text-anchor="middle">+ <tspan class="num" font-style="normal">2</tspan>b²</text>
 <text x="118" y="207" class="bn b tB s4" text-anchor="end">বিয়োগ করলে</text>
 <rect x="150" y="184" width="90" height="36" rx="6" class="fillW dash s4"/>
 <rect x="255" y="184" width="90" height="36" rx="6" class="fillB sB s4"/>
 <rect x="360" y="184" width="90" height="36" rx="6" class="fillW dash s4"/>
 <text x="195" y="207" class="num s4" text-anchor="middle">0</text>
-<text x="300" y="207" class="lbl s4" text-anchor="middle">4ab</text>
+<text x="300" y="207" class="lbl s4" text-anchor="middle"><tspan class="num" font-style="normal">4</tspan>ab</text>
 <text x="405" y="207" class="num s4" text-anchor="middle">0</text>
 </svg>
 :::
@@ -126,10 +122,8 @@ $$\begin{aligned}
 (a+b)^2+(a-b)^2 &= (a^2+2ab+b^2)+(a^2-2ab+b^2) \\
 &= a^2+2ab+b^2+a^2-2ab+b^2 \\
 &= 2a^2+2b^2 \\
-&= 2(a^2+b^2)
+&= 2(a^2+b^2) \quad \text{(প্রমাণিত)}
 \end{aligned}$$
-
-**(প্রমাণিত)**
 
 ::: formula অনুসিদ্ধান্ত ৬
 $$(a+b)^2-(a-b)^2=4ab$$
@@ -140,10 +134,8 @@ $$(a+b)^2-(a-b)^2=4ab$$
 $$\begin{aligned}
 (a+b)^2-(a-b)^2 &= (a^2+2ab+b^2)-(a^2-2ab+b^2) \\
 &= a^2+2ab+b^2-a^2+2ab-b^2 \\
-&= 4ab
+&= 4ab \quad \text{(প্রমাণিত)}
 \end{aligned}$$
-
-**(প্রমাণিত)**
 
 ::: warn
 বিয়োগের পর বন্ধনী তুললে ভেতরের **প্রতিটি** চিহ্ন বদলায়: $-(a^2-2ab+b^2)=-a^2+2ab-b^2$। শুধু প্রথম পদের চিহ্ন বদলে বাকিগুলো আগের মতো রাখলে উত্তর ভুল হবে।
@@ -285,10 +277,8 @@ $$\begin{aligned}
 p^2+\frac1{p^2} &= \left(p-\frac1p\right)^2+2\times p\times\frac1p \\
 &= (8)^2+2 \\
 &= 64+2 \\
-&= 66
+&= 66 \quad \text{(প্রমাণিত)}
 \end{aligned}$$
-
-**(প্রমাণিত)**
 
 **বিকল্প পদ্ধতি (দুই পাশ বর্গ করে):** দেওয়া আছে, $p-\dfrac1p=8$
 
@@ -297,10 +287,8 @@ $$\begin{aligned}
 &\text{বা, } p^2-2\times p\times\frac1p+\left(\frac1p\right)^2=64 \\
 &\text{বা, } p^2-2+\frac1{p^2}=64 \\
 &\text{বা, } p^2+\frac1{p^2}=64+2 \\
-&\therefore p^2+\frac1{p^2}=66
+&\therefore p^2+\frac1{p^2}=66 \quad \text{(প্রমাণিত)}
 \end{aligned}$$
-
-**(প্রমাণিত)**
 :::
 :::
 

@@ -24,9 +24,9 @@
 <circle cx="48" cy="113" r="8" class="fillN sN "/>
 <rect x="117" y="142" width="30" height="30" class="dash sN"/>
 <line x1="132" y1="138" x2="132" y2="116" class="hl arrow s1"/>
-<rect x="117" y="80" width="30" height="30" class="fillN sN"/>
-<line x1="162" y1="172" x2="162" y2="110" class="aux arrow2"/>
-<text x="170" y="146" class="num">h = 6 m</text>
+<rect x="117" y="80" width="30" height="30" class="fillN sN s1"/>
+<line x1="162" y1="172" x2="162" y2="110" class="aux arrow2 s1"/>
+<text x="170" y="146" class="num s1">h = 6 m</text>
 <rect x="214" y="68" width="8" height="7" class="fillGray sG s2"/>
 <circle cx="218" cy="92" r="18" class="fillW sG s2"/>
 <line x1="218" y1="92" x2="229.3" y2="85.5" class="hl s2"/>
@@ -48,9 +48,9 @@
 <circle cx="320" cy="113" r="8" class="fillN sN "/>
 <rect x="389" y="142" width="30" height="30" class="dash sN"/>
 <line x1="404" y1="138" x2="404" y2="116" class="hl arrow s1"/>
-<rect x="389" y="80" width="30" height="30" class="fillN sN"/>
-<line x1="434" y1="172" x2="434" y2="110" class="aux arrow2"/>
-<text x="442" y="146" class="num">h = 6 m</text>
+<rect x="389" y="80" width="30" height="30" class="fillN sN s1"/>
+<line x1="434" y1="172" x2="434" y2="110" class="aux arrow2 s1"/>
+<text x="442" y="146" class="num s1">h = 6 m</text>
 <rect x="486" y="68" width="8" height="7" class="fillGray sG s2"/>
 <circle cx="490" cy="92" r="18" class="fillW sG s2"/>
 <line x1="490" y1="92" x2="501.3" y2="98.5" class="hl s2"/>
@@ -189,7 +189,7 @@ $$1\,\mathrm{kW} = 10^3\,\mathrm{W} \qquad 1\,\mathrm{MW} = 10^6\,\mathrm{W}$$
 :::
 
 ::: tip বাড়তি সূত্র: সমবেগে চললে $P = Fv$
-বস্তু সমবেগে চললে $v = \dfrac{s}{t}$। তাই
+বল $F$ যে দিকে, বস্তু সেই দিকে সমবেগে চললে $v = \dfrac{s}{t}$। তাই
 
 $$P = \frac{W}{t} = \frac{Fs}{t} = Fv$$
 

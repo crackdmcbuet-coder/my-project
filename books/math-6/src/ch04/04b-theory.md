@@ -3,11 +3,18 @@
 প্রথমে সূত্র ছাড়া, শুধু ভেঙে লিখে গুণ করি।
 
 ::: example উদাহরণ ৮
-ভেঙে লিখে সরল করো: (i) $a\times a^2$  (ii) $a^3\times a^2$  (iii) $a^4\times a^3$
+ভেঙে লিখে সরল করো: (i) $a\times a^2$ &emsp;(ii) $a^3\times a^2$ &emsp;(iii) $a^4\times a^3$
 
 ::: sol
+
+<div style="break-inside:avoid">
+
 **(i)** $a^2$ তে $a$ আছে $2$টি, বাইরে $1$টি; মোট $3$টি।
 $$a\times a^2=a\times(a\times a)=a^3$$
+
+</div>
+
+<div style="break-inside:avoid">
 
 **(ii)** প্রথমটিতে $3$টি, দ্বিতীয়টিতে $2$টি; মোট $5$টি।
 $$\begin{aligned}
@@ -16,6 +23,10 @@ a^3\times a^2 &= (a\times a\times a)\times(a\times a) \\
 &= a^5
 \end{aligned}$$
 
+</div>
+
+<div style="break-inside:avoid">
+
 **(iii)** প্রথমটিতে $4$টি, দ্বিতীয়টিতে $3$টি; মোট $7$টি।
 $$\begin{aligned}
 a^4\times a^3 &= (a\times a\times a\times a)\times(a\times a\times a) \\
@@ -23,9 +34,13 @@ a^4\times a^3 &= (a\times a\times a\times a)\times(a\times a\times a) \\
 &= a^7
 \end{aligned}$$
 
-**উত্তর:** (i) $a^3$  (ii) $a^5$  (iii) $a^7$
+</div>
+
+**উত্তর:** (i) $a^3$ &emsp;(ii) $a^5$ &emsp;(iii) $a^7$
 :::
 :::
+
+<div style="break-inside:avoid">
 
 এবার সূচকগুলোর দিকে তাকাও:
 
@@ -34,6 +49,8 @@ a^4\times a^3 &= (a\times a\times a\times a)\times(a\times a\times a) \\
 | $a^1\times a^2$ | $a^3$ | $1+2=3$ |
 | $a^3\times a^2$ | $a^5$ | $3+2=5$ |
 | $a^4\times a^3$ | $a^7$ | $4+3=7$ |
+
+</div>
 
 প্রতিবারই সূচক দুটির **যোগফল** পাওয়া যাচ্ছে।
 
@@ -76,7 +93,7 @@ $$a^m\times a^n=a^{m+n}\qquad (m \text{ ও } n \text{ পূর্ণসংখ�
 :::
 
 ::: example উদাহরণ ৯
-গুণ করো: (i) $a^4\times a^5$  (ii) $x^3\times x^8$  (iii) $x^5\times x^9$
+গুণ করো: (i) $a^4\times a^5$ &emsp;(ii) $x^3\times x^8$ &emsp;(iii) $x^5\times x^9$
 
 ::: sol
 প্রতিটিতে ভিত্তি একই, তাই $a^m\times a^n=a^{m+n}$ সূত্রে সূচক যোগ করি।
@@ -87,7 +104,7 @@ $$a^m\times a^n=a^{m+n}\qquad (m \text{ ও } n \text{ পূর্ণসংখ�
 
 **(iii)** $x^5\times x^9=x^{5+9}=x^{14}$
 
-**উত্তর:** (i) $a^9$  (ii) $x^{11}$  (iii) $x^{14}$
+**উত্তর:** (i) $a^9$ &emsp;(ii) $x^{11}$ &emsp;(iii) $x^{14}$
 :::
 :::
 
@@ -96,8 +113,14 @@ $$a^m\times a^n=a^{m+n}\qquad (m \text{ ও } n \text{ পূর্ণসংখ�
 :::
 
 ::: tip সূচক ঋণাত্মক হলেও নিয়ম একই
+
+<div style="break-inside:avoid">
+
 গুণনবিধিতে $m$ ও $n$ পূর্ণসংখ্যা, তাই ঋণাত্মক পূর্ণসংখ্যাও হতে পারে (তখন $a\neq0$)। তখনও সূচক শুধু যোগ করবে, তবে চিহ্নসহ:
 $$a^5\times a^{-2}=a^{5+(-2)}=a^{5-2}=a^3$$
+
+</div>
+
 বিপরীত দুটি সংখ্যার যোগফল $0$, যেমন $4+(-4)=0$। তাই যোগ করে সূচক $0$-ও আসতে পারে।
 :::
 
@@ -126,6 +149,9 @@ $$a^5\times a^{-2}=a^{5+(-2)}=a^{5-2}=a^3$$
 (ii) $a\times a\times a\times b\times c\times b\times c\times a\times c\times b$
 
 ::: sol
+
+<div style="break-inside:avoid">
+
 **(i)** সংখ্যা, $a$, $b$ ও $c$ আলাদা করে সাজাই।
 $$\begin{aligned}
 &2a\times3b^2\times4c\times6a^2\times5b^3 \\
@@ -133,7 +159,12 @@ $$\begin{aligned}
 &= 720\times a^{1+2}\times b^{2+3}\times c \\
 &= 720a^3b^5c
 \end{aligned}$$
+
+</div>
+
 সংখ্যার গুণ: $2\times3=6$, $6\times4=24$, $24\times6=144$, $144\times5=720$।
+
+<div style="break-inside:avoid">
 
 **(ii)** এখানে সংখ্যা নেই, শুধু গুনতে হবে কোন অক্ষর কত বার আছে: $a$ আছে $4$ বার, $b$ আছে $3$ বার, $c$ আছে $3$ বার।
 $$\begin{aligned}
@@ -142,7 +173,9 @@ $$\begin{aligned}
 &= a^4b^3c^3
 \end{aligned}$$
 
-**উত্তর:** (i) $720a^3b^5c$  (ii) $a^4b^3c^3$
+</div>
+
+**উত্তর:** (i) $720a^3b^5c$ &emsp;(ii) $a^4b^3c^3$
 :::
 :::
 
@@ -162,9 +195,12 @@ $2a^3\times3a^2$ এ সহগ $2$ ও $3$ **গুণ** হয়ে $6$, আ�
 :::
 
 ::: example উদাহরণ ১১
-$a=1$, $b=2$, $c=3$ হলে মান নির্ণয় করো: (i) $a^2+b^2+c^2$  (ii) $a^2+2ab-c$
+$a=1$, $b=2$, $c=3$ হলে মান নির্ণয় করো: (i) $a^2+b^2+c^2$ &emsp;(ii) $a^2+2ab-c$
 
 ::: sol
+
+<div style="break-inside:avoid">
+
 **(i)**
 $$\begin{aligned}
 a^2+b^2+c^2 &= 1^2+2^2+3^2 \\
@@ -172,6 +208,10 @@ a^2+b^2+c^2 &= 1^2+2^2+3^2 \\
 &= 1+4+9 \\
 &= 14
 \end{aligned}$$
+
+</div>
+
+<div style="break-inside:avoid">
 
 **(ii)** $2ab$ মানে $2\times a\times b$।
 $$\begin{aligned}
@@ -181,7 +221,9 @@ a^2+2ab-c &= 1^2+2\times1\times2-3 \\
 &= 2
 \end{aligned}$$
 
-**উত্তর:** (i) $14$  (ii) $2$
+</div>
+
+**উত্তর:** (i) $14$ &emsp;(ii) $2$
 :::
 :::
 
@@ -190,7 +232,7 @@ a^2+2ab-c &= 1^2+2\times1\times2-3 \\
 :::
 
 ::: task কাজ (পাঠ্যবই পৃষ্ঠা ৮৬)
-**১।** সরল করো: (i) $a\times a^3$  (ii) $a^3\times a^5$  (iii) $a^9\times a^6$
+**১।** সরল করো: (i) $a\times a^3$ &emsp;(ii) $a^3\times a^5$ &emsp;(iii) $a^9\times a^6$
 
 **২।** $a=2$ হলে, $2a^3\times3a^2$ এর মান নির্ণয় করো।
 
@@ -207,7 +249,9 @@ a^2+2ab-c &= 1^2+2\times1\times2-3 \\
 
 (iii) $a^9\times a^6=a^{9+6}=a^{15}$
 
-**উত্তর:** (i) $a^4$  (ii) $a^8$  (iii) $a^{15}$
+**উত্তর:** (i) $a^4$ &emsp;(ii) $a^8$ &emsp;(iii) $a^{15}$
+
+<div style="break-inside:avoid">
 
 **২।** আগে সরল করি, তারপর $a=2$ বসাই।
 $$\begin{aligned}
@@ -219,24 +263,20 @@ $$\begin{aligned}
 &= 6\times32 \\
 &= 192
 \end{aligned}$$
+
+</div>
+
 **যাচাই:** সরাসরি মান বসালে $2a^3=2\times8=16$ এবং $3a^2=3\times4=12$; $16\times12=192$। মিলে গেল।
 
 **উত্তর:** $192$
 
+<div style="break-inside:avoid">
+
 **৩।** $m$টি $x$ একসাথে গুণ করলে পাই
 $$\underbrace{x\times x\times x\times\cdots\times x}_{m\text{ বার } x}=x^m$$
 
+</div>
+
 **উত্তর:** ঘাত $x^m$ ($x$ এর $m$ তম ঘাত), সূচক $m$, ভিত্তি $x$।
 :::
-:::
-
-::: cards সূচকের মূল কথা
-- **ঘাত**
-  $a^n$ মানে $n$টি $a$ এর গুণফল।
-- **লুকানো সূচক**
-  $a=a^1$; সূচক $1$ লেখা হয় না।
-- **গুণনবিধি**
-  $a^m\times a^n=a^{m+n}$, ভিত্তি একই হতে হবে।
-- **সহগ থাকলে**
-  সংখ্যা গুণ, সূচক যোগ।
 :::

@@ -148,7 +148,7 @@
 :::
 
 ::: fig চিত্র ২.৭ (নতুন করে আঁকা): কয়েকটি অমেরুদণ্ডী প্রাণী
-<svg viewBox="0 0 520 324" width="500">
+<svg viewBox="0 0 520 324" width="425">
 <rect x="6" y="6" width="160" height="150" rx="8" class="fillW sG"/><g transform="translate(36 8) scale(0.95)">
 <path d="M25.0,98.0 L27.4,94.5 L29.6,91.9 L31.7,89.8 L33.8,88.0 L35.9,86.5 L38.0,85.2 L40.1,83.9 L42.3,82.8 L44.6,81.6 L47.0,80.3 L49.6,79.0 L52.3,77.4 L55.1,75.7 L58.0,73.6 L61.0,71.1 L64.0,68.2 L66.7,64.8 L69.1,60.9 L71.1,56.6 L72.7,51.9 L73.7,47.0 L74.2,42.3 L74.4,38.2 L74.7,35.6 L75.2,33.5 L75.7,31.8 L76.2,30.5 L76.8,29.4 L77.6,28.4 L78.7,27.5 L80.4,26.7 L82.5,26.3 L85.3,26.3 L89.0,27.2 L95.0,12.8 L90.8,10.3 L85.9,8.3 L80.7,7.2 L75.4,6.9 L70.0,7.7 L64.7,9.6 L59.9,12.6 L55.6,16.5 L52.0,21.1 L49.2,26.4 L47.1,32.3 L45.8,37.7 L45.0,40.7 L44.1,42.6 L43.3,43.9 L42.5,44.9 L41.8,45.7 L41.0,46.4 L40.0,47.1 L38.9,48.0 L37.4,49.0 L35.6,50.2 L33.4,51.5 L31.0,53.1 L28.4,54.8 L25.5,56.9 L22.5,59.2 L19.4,61.9 L16.2,64.9 L13.2,68.4 L10.3,72.3 L7.6,76.6 L5.1,81.3 L3.0,86.0Z" style="fill:#5e6b3a;stroke:#2c3517;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"/><path d="M29.6,91.9 L7.6,76.6" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M33.8,88.0 L13.2,68.4" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M38.0,85.2 L19.4,61.9" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M42.3,82.8 L25.5,56.9" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M47.0,80.3 L31.0,53.1" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M52.3,77.4 L35.6,50.2" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M58.0,73.6 L38.9,48.0" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M64.0,68.2 L41.0,46.4" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M69.1,60.9 L42.5,44.9" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M72.7,51.9 L44.1,42.6" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M74.2,42.3 L45.8,37.7" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M74.7,35.6 L49.2,26.4" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M75.7,31.8 L55.6,16.5" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M76.8,29.4 L64.7,9.6" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M78.7,27.5 L75.4,6.9" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><path d="M82.5,26.3 L85.9,8.3" style="fill:none;stroke:#2c3517;stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="14" cy="96" rx="14" ry="7" style="fill:#414b26;stroke:#2c3517;stroke-width:1.5" transform="rotate(-15 14 96)"/><ellipse cx="93" cy="20" rx="4" ry="6" style="fill:#414b26;stroke:#2c3517;stroke-width:1.3" transform="rotate(-30 93 20)"/>
 </g><text x="86" y="146" class="bn b tA" text-anchor="middle">জোঁক</text><rect x="180" y="6" width="160" height="150" rx="8" class="fillW sG"/><g transform="translate(260 62) scale(1)">
@@ -222,14 +222,7 @@
 
 ### অমেরুদণ্ডী প্রাণীর নানা দল
 
-::: tree অমেরুদণ্ডী প্রাণীর পাঁচটি দল
-- **অমেরুদণ্ডী প্রাণী**
-  - **কেঁচো, জোঁক** — দেহ অনেক খণ্ডে বিভক্ত
-  - **শামুক, ঝিনুক** — অখণ্ডিত দেহ, শক্ত খোলস, মাংসল পা
-  - **পতঙ্গ** — মস্তক, বক্ষ, উদর; সন্ধিযুক্ত পা
-  - **তারামাছ, সামুদ্রিক শশা** — ত্বকে কাঁটার মতো অংশ
-  - **জেলিফিশ, প্রবালকীট** — সিলেন্টেরন, একটি মাত্র ছিদ্র
-:::
+প্রাণিজগতের শ্রেণিবিন্যাসের ছবিতে অমেরুদণ্ডীর পাঁচটি দল দেখেছ। এবার প্রতিটি দলকে একটু কাছ থেকে চিনি।
 
 #### ১. কেঁচো ও জোঁক
 

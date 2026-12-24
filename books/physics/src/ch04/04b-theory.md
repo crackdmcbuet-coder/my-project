@@ -1,4 +1,4 @@
-#### সৌরশক্তি, বায়ুশক্তি ও ভূতাপীয় শক্তি
+#### সৌরশক্তি, বায়ুশক্তি, বায়োফুয়েল ও ভূতাপীয় শক্তি
 
 জলবিদ্যুৎ ও বায়োমাসের পর গুরুত্বপূর্ণ নবায়নযোগ্য উৎস হলো সৌরশক্তি, বায়ুশক্তি, বায়োফুয়েল ও জিওথার্মাল।
 
@@ -57,6 +57,8 @@
 <text x="492" y="159" class="bn small" text-anchor="middle">পানি</text>
 <text x="642" y="142" class="bn small" text-anchor="middle">গরম</text>
 <text x="642" y="159" class="bn small" text-anchor="middle">বাষ্প</text>
+<text x="567" y="150" class="bn small b" text-anchor="middle">গভীর</text>
+<text x="567" y="167" class="bn small b" text-anchor="middle">গর্ত</text>
 <text x="567" y="243" class="bn small b" style="fill:#ffffff" text-anchor="middle">উত্তপ্ত শিলা</text>
 <path d="M606 74 H650" class="hl arrow"/>
 <text x="640" y="62" class="bn small" text-anchor="middle">বিদ্যুৎ</text>
@@ -155,7 +157,7 @@ $$\begin{aligned}
 | ভবিষ্যৎ | বর্তমান হারে বড়জোর দুই শত বছর | ব্যবহার দিন দিন বাড়ছে |
 :::
 
-### ৪.৪.৩ শক্তির রূপান্তর এবং পরিবেশের উপর প্রভাব
+### ৪.৪.৩ শক্তির রূপান্তর এবং পরিবেশের উপর প্রভাব (Transformation of energy and its effect on the environment)
 
 উন্নতির জন্য শক্তি চাই, কিন্তু সেই শক্তি জোগাড় করতে গিয়ে অনেক সময় পরিবেশ ধ্বংস হয়। মানুষ এখন তাই যেকোনো শক্তি যেকোনোভাবে ব্যবহার করতে রাজি নয়; প্রকৃতির ক্ষতি না করে শক্তি পেতে চায়।
 
@@ -174,7 +176,7 @@ $$\begin{aligned}
 ::: fig চিত্র: $\mathrm{CO_2}$ যেভাবে তাপ ধরে রাখে
 <svg viewBox="0 0 640 290" width="520" class="anim">
 <rect x="10" y="10" width="620" height="230" class="fillA nostroke"/>
-<rect x="10" y="238" width="620" height="42" class="fillC sG"/>
+<rect x="10" y="238" width="620" height="42" class="fillC sC"/>
 <text x="480" y="264" class="bn b" text-anchor="middle">পৃথিবীপৃষ্ঠ</text>
 <rect x="10" y="84" width="620" height="38" class="fillGray s3"/>
 <text x="440" y="108" class="bn b s3" text-anchor="middle">CO₂ ও অন্য গ্রিনহাউস গ্যাস</text>
@@ -261,13 +263,13 @@ $$\begin{aligned}
 <polygon points="10,120 90,150 290,175 350,175 630,185 630,228 10,228" class="fillN sN"/>
 <polygon points="10,98 296,98 296,176 290,175 90,150 10,120" class="fillBlue nostroke s2"/>
 <polygon points="292,78 316,78 346,186 288,186" class="fillGray s1"/>
-<path d="M60 134 V96 L88 74 L116 96 V134 Z" class="fillY s2"/>
-<rect x="46" y="98" width="84" height="40" style="fill:#3b82f6;fill-opacity:0.6;stroke:none" class="s2"/>
+<path d="M60 138.8 V96 L88 74 L116 96 V153.2 L90 150 Z" class="fillY s2"/>
+<polygon points="60,98 116,98 116,153.2 90,150 60,138.8" style="fill:#3b82f6;fill-opacity:0.6;stroke:none" class="s2"/>
 <path d="M225 166 V76" class="thick sN s2"/>
-<circle cx="225" cy="66" r="14" class="fillGreen sG s2"/>
-<path d="M344 173 L630 183" style="stroke:#3f86c9;stroke-width:3" class="s3"/>
-<path d="M400 188 l8 14 l-7 10 M455 189 l-8 12 l9 12 M515 190 l7 12 l-8 12 M580 191 l-6 12 l9 10" class="sN s3"/>
-<path d="M490 184 V138 M490 160 L472 144 M490 152 L508 136" class="thick sN s3"/>
+<circle cx="225" cy="66" r="14" class="fillGreen sC s2"/>
+<path d="M344 173 L430 176" style="stroke:#3f86c9;stroke-width:3" class="s3"/>
+<path d="M455 178.8 l-6 10 l8 9 l-4 10 M530 181.4 l6 10 l-8 9 l5 10 M565 182.7 l-5 9 l7 9 l-4 9 M600 183.9 l6 10 l-8 9 l4 8" class="sN s3"/>
+<path d="M490 180 V138 M490 160 L472 144 M490 152 L508 136" class="thick sN s3"/>
 <text x="304" y="66" class="bn b s1" text-anchor="middle">বাঁধ</text>
 <text x="150" y="34" class="bn b tA s2" text-anchor="middle">উজান: বিস্তীর্ণ এলাকা প্লাবিত</text>
 <text x="172" y="134" style="fill:#ffffff" class="bn small b s2" text-anchor="middle">জমে থাকা পানি</text>
@@ -302,12 +304,17 @@ $$\begin{aligned}
   নিজের সূর্য, বাতাস ও গ্যাস ব্যবহার করলে জ্বালানি আমদানির খরচ কমে।
 :::
 
-::: steps শক্তির নিরাপদ ও কার্যকর ব্যবহার
-1. **অপচয় বন্ধ:** ঘর থেকে বের হওয়ার সময় বাতি-পাখা বন্ধ করো, রান্না শেষে চুলা নিভিয়ে দাও।
-2. **দক্ষ যন্ত্র:** একই কাজে কম শক্তি লাগে এমন যন্ত্র বেছে নাও, যেমন এলইডি বাতি।
-3. **ভাগাভাগি:** কাছের পথ হেঁটে বা সাইকেলে, দূরের পথ বাস-ট্রেনে যাও।
-4. **নবায়নযোগ্য উৎস:** সুযোগ থাকলে সৌর প্যানেল বসাও, গাছ কাটলে নতুন গাছ লাগাও।
-5. **নিরাপত্তা:** গ্যাসের গন্ধ পেলে আগুন জ্বালাবে না, দরজা-জানালা খুলে দাও; ভেজা হাতে বৈদ্যুতিক সুইচ ধরবে না।
+::: cards শক্তির নিরাপদ ও কার্যকর ব্যবহার
+- **অপচয় বন্ধ**
+  ঘর থেকে বের হওয়ার সময় বাতি-পাখা বন্ধ করো, রান্না শেষে চুলা নিভিয়ে দাও।
+- **দক্ষ যন্ত্র**
+  একই কাজে কম শক্তি লাগে এমন যন্ত্র বেছে নাও, যেমন এলইডি বাতি।
+- **যাতায়াতে সাশ্রয়**
+  কাছের পথ হেঁটে বা সাইকেলে, দূরের পথ বাস-ট্রেনে যাও।
+- **নবায়নযোগ্য উৎস**
+  সুযোগ থাকলে সৌর প্যানেল বসাও, গাছ কাটলে নতুন গাছ লাগাও।
+- **নিরাপত্তা**
+  গ্যাসের গন্ধ পেলে আগুন বা বৈদ্যুতিক সুইচ জ্বালাবে না, দরজা-জানালা খুলে দাও; ভেজা হাতে বৈদ্যুতিক সুইচ ধরবে না।
 :::
 
 ### নিজেকে যাচাই করো

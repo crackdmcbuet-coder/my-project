@@ -1,7 +1,7 @@
 ### পাঠ্যবইয়ের "নিজে করো" ও উদাহরণ
 
 ::: task নিজে করো: কাগজের পতন (পাঠ্যবই পৃষ্ঠা ৯০)
-**কী করবে:** একটি কাগজ ওপর থেকে ছেড়ে দিয়ে নিচে পড়ার সময় অনুমান করো। তারপর একই কাগজ দলামোচা করে ছোট বলের মতো বানিয়ে একই উচ্চতা থেকে ছাড়ো।
+**কী করবে:** একটি কাগজ উপর থেকে ছেড়ে দিয়ে নিচে পড়ার সময় অনুমান করো। তারপর একই কাগজ দলামোচা করে ছোট বলের মতো বানিয়ে একই উচ্চতা থেকে ছাড়ো।
 
 ::: sol
 **কী দেখবে:** খোলা কাগজ দুলে দুলে ধীরে নামে। দলামোচা কাগজ অনেক তাড়াতাড়ি পড়ে।
@@ -12,10 +12,10 @@
 <text x="375.0" y="26.0" class="bn b" text-anchor="middle">দলামোচা কাগজ</text>
 <line x1="20.0" y1="235.0" x2="230.0" y2="235.0" class="thick sN"/>
 <line x1="270.0" y1="235.0" x2="480.0" y2="235.0" class="thick sN"/>
-<g><path d="M60 100 Q92 88 125 100 T190 100 L182 110 Q150 120 117 109 T52 110 Z" class="fillY sB"/><animateTransform attributeName="transform" type="translate" values="0 -45;14 0;-10 50;0 115" dur="5s" repeatCount="indefinite"/></g>
-<g class="s1"><line x1="70.0" y1="160.0" x2="70.0" y2="125.0" class="arrow aux"/><line x1="97.0" y1="160.0" x2="97.0" y2="125.0" class="arrow aux"/><line x1="153.0" y1="160.0" x2="153.0" y2="125.0" class="arrow aux"/><line x1="180.0" y1="160.0" x2="180.0" y2="125.0" class="arrow aux"/><text x="125.0" y="205.0" class="bn tA" text-anchor="middle">বাতাসের বাধা বেশি</text><line x1="125.0" y1="112.0" x2="125.0" y2="150.0" class="arrow sD thick"/><text x="125.0" y="172.0" class="bn small tD" text-anchor="middle">ওজন</text></g>
-<g><path d="M358 88 L368 78 L384 80 L394 92 L391 108 L378 116 L362 112 L355 101 Z" class="fillY sB"/><path d="M362 92 L374 98 L386 90 M374 98 L372 110 M366 84 L374 98" class="thin sB"/><animateTransform attributeName="transform" type="translate" values="0 -45;0 119;0 119" keyTimes="0;.3;1" dur="5s" repeatCount="indefinite"/></g>
-<g class="s2"><line x1="352.0" y1="140.0" x2="352.0" y2="122.0" class="arrow aux"/><line x1="398.0" y1="140.0" x2="398.0" y2="122.0" class="arrow aux"/><line x1="375.0" y1="117.0" x2="375.0" y2="155.0" class="arrow sD thick"/><text x="375.0" y="177.0" class="bn small tD" text-anchor="middle">ওজন</text><text x="375.0" y="205.0" class="bn tA" text-anchor="middle">বাতাসের বাধা কম</text></g>
+<g><path d="M60 100 Q92 88 125 100 T190 100 L182 110 Q150 120 117 109 T52 110 Z" class="fillY sB"/><animateTransform attributeName="transform" type="translate" values="0 -45;14 -30;-10 -14;0 0;0 0" keyTimes="0;.25;.5;.75;1" dur="5s" repeatCount="indefinite"/></g>
+<g class="s1"><g><animateTransform attributeName="transform" type="translate" values="0 -45;14 -30;-10 -14;0 0;0 0" keyTimes="0;.25;.5;.75;1" dur="5s" repeatCount="indefinite"/><line x1="70.0" y1="160.0" x2="70.0" y2="125.0" class="arrow aux"/><line x1="97.0" y1="160.0" x2="97.0" y2="125.0" class="arrow aux"/><line x1="153.0" y1="160.0" x2="153.0" y2="125.0" class="arrow aux"/><line x1="180.0" y1="160.0" x2="180.0" y2="125.0" class="arrow aux"/></g><text x="125.0" y="205.0" class="bn tA" text-anchor="middle">বাতাসের বাধা বেশি</text><g><animateTransform attributeName="transform" type="translate" values="0 -45;14 -30;-10 -14;0 0;0 0" keyTimes="0;.25;.5;.75;1" dur="5s" repeatCount="indefinite"/><line x1="125.0" y1="112.0" x2="125.0" y2="150.0" class="arrow sD thick"/><text x="125.0" y="172.0" class="bn small tD" text-anchor="middle">ওজন</text></g></g>
+<g><path d="M358 88 L368 78 L384 80 L394 92 L391 108 L378 116 L362 112 L355 101 Z" class="fillY sB"/><path d="M362 92 L374 98 L386 90 M374 98 L372 110 M366 84 L374 98" class="thin sB"/><animateTransform attributeName="transform" type="translate" values="0 -45;0 0;0 0" keyTimes="0;.25;1" dur="5s" repeatCount="indefinite"/></g>
+<g class="s2"><g><animateTransform attributeName="transform" type="translate" values="0 -45;0 0;0 0" keyTimes="0;.25;1" dur="5s" repeatCount="indefinite"/><line x1="352.0" y1="140.0" x2="352.0" y2="122.0" class="arrow aux"/><line x1="398.0" y1="140.0" x2="398.0" y2="122.0" class="arrow aux"/><line x1="375.0" y1="117.0" x2="375.0" y2="155.0" class="arrow sD thick"/><text x="375.0" y="177.0" class="bn small tD" text-anchor="middle">ওজন</text></g><text x="375.0" y="205.0" class="bn tA" text-anchor="middle">বাতাসের বাধা কম</text></g>
 <text x="125.0" y="256.0" class="bn tR" text-anchor="middle">দেরিতে পৌঁছায়</text>
 <text x="375.0" y="256.0" class="bn tC" text-anchor="middle">তাড়াতাড়ি পৌঁছায়</text>
 </svg>
@@ -23,12 +23,12 @@
 
 **কেন:** দুই ক্ষেত্রে কাগজের ভর ও ওজন একই। পার্থক্য শুধু বাতাসের বাধায়। খোলা কাগজের ক্ষেত্রফল বেশি, তাই বেশি বাতাস তাকে বাধা দেয়। দলামোচা করলে ক্ষেত্রফল কমে, বাতাসের বাধাও কমে।
 
-**সিদ্ধান্ত:** বাতাসের মধ্য দিয়ে চলার সময়ও বস্তু ঘর্ষণের মতো বাধা পায়, আর সেই বাধা বস্তুর আকৃতির ওপর নির্ভর করে।
+**সিদ্ধান্ত:** বাতাসের মধ্য দিয়ে চলার সময়ও বস্তু ঘর্ষণের মতো বাধা পায়, আর সেই বাধা বস্তুর আকৃতির উপর নির্ভর করে।
 :::
 :::
 
 ::: example উদাহরণ: কাঠের টুকরো নাড়ানো (পাঠ্যবই পৃষ্ঠা ৯০)
-মেঝেতে রাখা $10\,\mathrm{kg}$ ভরের একটি কাঠের টুকরোর ঘর্ষণ সহগ $\mu_s=0.01$। (ক) এটিকে নাড়াতে কত বল লাগবে? (খ) কাঠের ওপর $100\,\mathrm{kg}$ ভরের পাথর রাখলে কত বল লাগবে? (গ) মেঝে ঘর্ষণহীন হলে কী হতো?
+মেঝেতে রাখা $10\,\mathrm{kg}$ ভরের একটি কাঠের টুকরোর ঘর্ষণ সহগ $\mu_s=0.01$। (ক) এটিকে নাড়াতে কত বল লাগবে? (খ) কাঠের উপর $100\,\mathrm{kg}$ ভরের পাথর রাখলে কত বল লাগবে? (গ) মেঝে ঘর্ষণহীন হলে কী হতো?
 
 ::: sol
 **দেওয়া আছে:** কাঠের ভর $m=10\,\mathrm{kg}$, পাথরের ভর $M=100\,\mathrm{kg}$, $\mu_s=0.01$, $g=9.8\,\mathrm{m\,s^{-2}}$
@@ -40,7 +40,7 @@
 ::: fig চিত্র: লম্ব বল $11$ গুণ হলে সর্বোচ্চ স্থিতি ঘর্ষণও $11$ গুণ (তির স্কেলে আঁকা নয়)
 <svg viewBox="0 0 510 226" width="460" class="anim">
 <g class="s1"><line x1="10.0" y1="160.0" x2="235.0" y2="160.0" class="thick sN"/><rect x="75.0" y="125.0" width="90.0" height="35.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><text x="120.0" y="148.0" class="num" text-anchor="middle">10 kg</text><line x1="165.0" y1="140.0" x2="189.0" y2="140.0" class="arrow aux thick"/><line x1="75.0" y1="155.0" x2="51.0" y2="155.0" class="arrow sR thick"/><text x="177.0" y="130.0" class="lbl tA" text-anchor="middle">F</text><text x="63.0" y="141.0" class="lbl tR" text-anchor="middle">f</text><text x="120.0" y="30.0" class="bn b" text-anchor="middle">শুধু কাঠ</text><text x="120.0" y="190.0" class="bn" text-anchor="middle">লম্ব বল 98 N</text><text x="120.0" y="214.0" class="bn tR" text-anchor="middle">সর্বোচ্চ ঘর্ষণ 0.98 N</text></g>
-<g class="s2"><line x1="270.0" y1="160.0" x2="495.0" y2="160.0" class="thick sN"/><rect x="335.0" y="125.0" width="90.0" height="35.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><text x="380.0" y="148.0" class="num" text-anchor="middle">10 kg</text><path d="M342 125 L338 100 L352 72 L384 62 L410 74 L421 104 L416 125 Z" class="fillGray"/><text x="380.0" y="102.0" class="num" text-anchor="middle">100 kg</text><line x1="425.0" y1="140.0" x2="487.0" y2="140.0" class="arrow aux thick"/><line x1="335.0" y1="155.0" x2="273.0" y2="155.0" class="arrow sR thick"/><text x="456.0" y="130.0" class="lbl tA" text-anchor="middle">F</text><text x="304.0" y="141.0" class="lbl tR" text-anchor="middle">f</text><text x="380.0" y="30.0" class="bn b" text-anchor="middle">কাঠের ওপর পাথর</text><text x="380.0" y="190.0" class="bn" text-anchor="middle">লম্ব বল 1078 N</text><text x="380.0" y="214.0" class="bn tR" text-anchor="middle">সর্বোচ্চ ঘর্ষণ 10.78 N</text></g>
+<g class="s2"><line x1="270.0" y1="160.0" x2="495.0" y2="160.0" class="thick sN"/><rect x="335.0" y="125.0" width="90.0" height="35.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><text x="380.0" y="148.0" class="num" text-anchor="middle">10 kg</text><path d="M342 125 L338 100 L352 72 L384 62 L410 74 L421 104 L416 125 Z" class="fillGray"/><text x="380.0" y="102.0" class="num" text-anchor="middle">100 kg</text><line x1="425.0" y1="140.0" x2="487.0" y2="140.0" class="arrow aux thick"/><line x1="335.0" y1="155.0" x2="273.0" y2="155.0" class="arrow sR thick"/><text x="456.0" y="130.0" class="lbl tA" text-anchor="middle">F</text><text x="304.0" y="141.0" class="lbl tR" text-anchor="middle">f</text><text x="380.0" y="30.0" class="bn b" text-anchor="middle">কাঠের উপর পাথর</text><text x="380.0" y="190.0" class="bn" text-anchor="middle">লম্ব বল 1078 N</text><text x="380.0" y="214.0" class="bn tR" text-anchor="middle">সর্বোচ্চ ঘর্ষণ 10.78 N</text></g>
 </svg>
 :::
 
@@ -52,7 +52,7 @@ f_s &= \mu_s mg \\
 &= 0.98\,\mathrm{N}
 \end{aligned}$$
 
-**(খ)** পাথর রাখলে মেঝের ওপর মোট ভর $m+M=110\,\mathrm{kg}$
+**(খ)** পাথর রাখলে মেঝের উপর মোট ভর $m+M=110\,\mathrm{kg}$
 
 $$\begin{aligned}
 f_s &= \mu_s (m+M)g \\
@@ -162,9 +162,15 @@ s_2 &= \tfrac12\times0.5\times8 = 2\,\mathrm{m}
 ::: task নিজে করো: স্থিতি ঘর্ষণ ও গতি ঘর্ষণ (পাঠ্যবই পৃষ্ঠা ৯১)
 **কী লাগবে:** কয়েকটি ম্যাচের খালি বাক্স, মাটি ও একটি বই। বাক্সগুলোতে মাটি ভরে একটু ভারী করে নাও।
 
-**কী করবে:** বইয়ের ওপর একটি ম্যাচ বাক্স রেখে বইয়ের এক পাশ ধীরে ধীরে উঁচু করো। বাক্সটি যে কোণে নড়তে শুরু করে, তা খেয়াল করো। এরপর একটির ওপর আরও এক বা একাধিক বাক্স রেখে পরীক্ষাটি আবার করো।
+**কী করবে:** বইয়ের উপর একটি ম্যাচ বাক্স রেখে বইয়ের এক পাশ ধীরে ধীরে উঁচু করো। বাক্সটি যে কোণে নড়তে শুরু করে, তা খেয়াল করো। এরপর একটির উপর আরও এক বা একাধিক বাক্স রেখে পরীক্ষাটি আবার করো।
 
 ::: sol
+**কী দেখবে:**
+
+- প্রথমে স্থিতি ঘর্ষণের কারণে বাক্সটি স্থির থাকে।
+- একটি **নির্দিষ্ট কোণে** পৌঁছালেই বাক্সটি নড়তে শুরু করে। তখন ঢাল বরাবর বল সর্বোচ্চ স্থিতি ঘর্ষণ ছাড়িয়ে গেছে।
+- একাধিক বাক্স রাখলেও কোণটি **একই** থাকে।
+
 ::: fig চিত্র: বই ধীরে ধীরে ঢালু করার তিন ধাপ
 <svg viewBox="0 0 570 214" width="520" class="anim">
 <g class="s1"><rect x="2.0" y="4.0" width="186.0" height="204.0" rx="8" class="fillW sG"/><text x="95.0" y="30.0" class="bn b" text-anchor="middle">১. বই সমতল</text><line x1="12.0" y1="161.0" x2="178.0" y2="161.0" class="thick sN"/><g transform="rotate(0 165 160)"><rect x="25" y="146" width="140" height="14" class="fillD sD"/><rect x="56" y="128" width="32" height="18" class="fillGold"/></g><text x="95.0" y="184.0" class="bn small" text-anchor="middle">ঢাল বরাবর বল শূন্য</text><text x="95.0" y="201.0" class="bn small tC" text-anchor="middle">ম্যাচ বাক্স স্থির</text></g>
@@ -173,19 +179,13 @@ s_2 &= \tfrac12\times0.5\times8 = 2\,\mathrm{m}
 </svg>
 :::
 
-**কী দেখবে:**
-
-- প্রথমে স্থিতি ঘর্ষণের কারণে বাক্সটি স্থির থাকে।
-- একটি **নির্দিষ্ট কোণে** পৌঁছালেই বাক্সটি নড়তে শুরু করে। তখন ঢাল বরাবর বল সর্বোচ্চ স্থিতি ঘর্ষণ ছাড়িয়ে গেছে।
-- একাধিক বাক্স রাখলেও কোণটি **একই** থাকে।
-
 **কেন একই কোণ:** বাক্স বাড়ালে লম্ব বল বাড়ে, তাই ঘর্ষণও বাড়ে। কিন্তু ওজন বাড়ায় ঢাল বরাবর টানও ঠিক একই হারে বাড়ে। দুটির অনুপাত একই থাকে, তাই কোণ বদলায় না।
 
 **সিদ্ধান্ত:** ঐ কোণ $\theta$ মাপলেই স্থিতি ঘর্ষণ সহগ পাওয়া যায়: $\mu_s=\tan\theta$।
 :::
 :::
 
-::: fig চিত্র: ঢালু বইয়ে ম্যাচ বাক্সের ওপর বল (পাঠ্যবইয়ের চিত্র 3.18-এর বিশ্লেষণ)
+::: fig চিত্র: ঢালু বইয়ে ম্যাচ বাক্সের উপর বল (পাঠ্যবইয়ের চিত্র 3.18-এর বিশ্লেষণ)
 <svg viewBox="0 0 560 350" width="500" class="anim">
 <line x1="60.0" y1="313.0" x2="500.0" y2="313.0" class="thick sN"/>
 <g transform="rotate(28 440 300)"><rect x="60" y="300" width="380" height="14" class="fillD sD" style="fill-opacity:.7"/></g>
@@ -230,7 +230,7 @@ $N=mg$ খাটে শুধু অনুভূমিক তলে (বলও �
 :::
 
 ::: example বাড়তি উদাহরণ ৩: ঢাল থেকে $\mu_s$
-একটি বই $20^\circ$ ঢালু করতেই তার ওপরের $0.05\,\mathrm{kg}$ ভরের ম্যাচ বাক্স নড়তে শুরু করল। (ক) $\mu_s$ কত? (খ) সমতল বইয়ের ওপর বাক্সটি নাড়াতে কত বল লাগত?
+একটি বই $20^\circ$ ঢালু করতেই তার উপরের $0.05\,\mathrm{kg}$ ভরের ম্যাচ বাক্স নড়তে শুরু করল। (ক) $\mu_s$ কত? (খ) সমতল বইয়ের উপর বাক্সটি নাড়াতে কত বল লাগত?
 
 ::: sol
 **দেওয়া আছে:** $\theta=20^\circ$, $m=0.05\,\mathrm{kg}$, $g=9.8\,\mathrm{m\,s^{-2}}$
@@ -280,7 +280,7 @@ f_s &= \mu_s mg \\
 যানবাহনে চাকা লাগানো হয় কেন?
 :::
 ::: sol
-চাকা রাস্তার ওপর গড়িয়ে চলে, তাই সেখানে আবর্ত ঘর্ষণ কাজ করে। সব ঘর্ষণের মধ্যে আবর্ত ঘর্ষণ সবচেয়ে ছোট। ফলে ঘষে টানার তুলনায় অনেক কম বলেই যানবাহন চালানো যায়।
+চাকা রাস্তার উপর গড়িয়ে চলে, তাই সেখানে আবর্ত ঘর্ষণ কাজ করে। সব ঘর্ষণের মধ্যে আবর্ত ঘর্ষণ সবচেয়ে ছোট। ফলে ঘষে টানার তুলনায় অনেক কম বলেই যানবাহন চালানো যায়।
 :::
 
 ::: q ক্যু ৫
@@ -299,7 +299,7 @@ $$\begin{aligned}
 ::: q MCQ ১
 কোন ঘর্ষণ বল সবচেয়ে ছোট?
 
-(ক) স্থিতি ঘর্ষণ  (খ) গতি ঘর্ষণ  (গ) আবর্ত ঘর্ষণ  (ঘ) সবগুলো সমান
+(ক) স্থিতি ঘর্ষণ&emsp;(খ) গতি ঘর্ষণ&emsp;(গ) আবর্ত ঘর্ষণ&emsp;(ঘ) সবগুলো সমান
 :::
 ::: sol
 গড়িয়ে চলার সময়ের আবর্ত ঘর্ষণ সবচেয়ে ছোট, তাই যানবাহনে চাকা ব্যবহার করা হয়।
@@ -310,7 +310,7 @@ $$\begin{aligned}
 ::: q MCQ ২
 ঘর্ষণ সহগের একক কোনটি?
 
-(ক) $\mathrm{N}$  (খ) $\mathrm{kg}$  (গ) $\mathrm{N\,kg^{-1}}$  (ঘ) একক নেই
+(ক) $\mathrm{N}$&emsp;(খ) $\mathrm{kg}$&emsp;(গ) $\mathrm{N\,kg^{-1}}$&emsp;(ঘ) একক নেই
 :::
 ::: sol
 $\mu=\dfrac fN$ দুটি বলের অনুপাত, তাই একক কাটাকাটি হয়ে যায়।
@@ -321,7 +321,7 @@ $\mu=\dfrac fN$ দুটি বলের অনুপাত, তাই এক�
 ::: q MCQ ৩
 $5\,\mathrm{kg}$ ভরের স্থির ব্লকের $\mu_s=0.2$। এতে $6\,\mathrm{N}$ অনুভূমিক বল দিলে ঘর্ষণ বল কত? ($g=9.8\,\mathrm{m\,s^{-2}}$)
 
-(ক) $0\,\mathrm{N}$  (খ) $3.8\,\mathrm{N}$  (গ) $6\,\mathrm{N}$  (ঘ) $9.8\,\mathrm{N}$
+(ক) $0\,\mathrm{N}$&emsp;(খ) $3.8\,\mathrm{N}$&emsp;(গ) $6\,\mathrm{N}$&emsp;(ঘ) $9.8\,\mathrm{N}$
 :::
 ::: sol
 সর্বোচ্চ স্থিতি ঘর্ষণ $0.2\times5\times9.8=9.8\,\mathrm{N}$। প্রযুক্ত $6\,\mathrm{N}$ এর চেয়ে কম, তাই ব্লক স্থির এবং ঘর্ষণ প্রযুক্ত বলের সমান। (ঘ) হলো সর্বোচ্চ মান, এ মুহূর্তের মান নয়।
@@ -330,9 +330,9 @@ $5\,\mathrm{kg}$ ভরের স্থির ব্লকের $\mu_s=0.2$। 
 :::
 
 ::: q MCQ ৪
-বই $\theta$ কোণে ঢালু করলে একটি ম্যাচ বাক্স নড়তে শুরু করে। তিনটি একই রকম বাক্স একটির ওপর একটি রাখলে কোন কোণে নড়বে?
+বই $\theta$ কোণে ঢালু করলে একটি ম্যাচ বাক্স নড়তে শুরু করে। তিনটি একই রকম বাক্স একটির উপর একটি রাখলে কোন কোণে নড়বে?
 
-(ক) $\dfrac{\theta}{3}$  (খ) $\theta$  (গ) $3\theta$  (ঘ) কখনোই নড়বে না
+(ক) $\dfrac{\theta}{3}$&emsp;(খ) $\theta$&emsp;(গ) $3\theta$&emsp;(ঘ) কখনোই নড়বে না
 :::
 ::: sol
 $\mu_s=\tan\theta$-তে ভর নেই। ভর বাড়লে ঘর্ষণ ও ঢাল বরাবর বল একই হারে বাড়ে, তাই কোণ একই থাকে।
@@ -351,7 +351,7 @@ iii. তল দুটিকে বেশি চাপ দিলে এটি ক
 
 নিচের কোনটি সঠিক?
 
-(ক) i ও ii  (খ) i ও iii  (গ) ii ও iii  (ঘ) i, ii ও iii
+(ক) i ও ii&emsp;(খ) i ও iii&emsp;(গ) ii ও iii&emsp;(ঘ) i, ii ও iii
 :::
 ::: sol
 i সঠিক, বলের দিক উল্টালে ঘর্ষণের দিকও উল্টে যায়। ii সঠিক, যেমন সিলিন্ডার ও পিস্টনে তাপ সৃষ্টি হয়। iii ভুল, চাপ বাড়লে খাঁজ গভীরে ঢুকে ঘর্ষণ বাড়ে।

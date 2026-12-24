@@ -23,9 +23,9 @@
 </svg>
 :::
 
-**বিশেষ নির্বচন:** মনে করি, $\triangle ABC$ এর $BC$ বাহুকে $D$ পর্যন্ত বর্ধিত করায় বহিঃস্থ $\angle ACD$ উৎপন্ন হয়েছে। এর বিপরীত অন্তঃস্থ কোণ দুটি $\angle BAC$ ও $\angle ABC$। প্রমাণ করতে হবে যে, $\angle ACD=\angle BAC+\angle ABC$।
+**বিশেষ নির্বচন:** মনে করি, $\triangle ABC$-এর $BC$ বাহুকে $D$ পর্যন্ত বর্ধিত করায় বহিঃস্থ $\angle ACD$ উৎপন্ন হয়েছে। এর বিপরীত অন্তঃস্থ কোণ দুটি $\angle BAC$ ও $\angle ABC$। প্রমাণ করতে হবে যে, $\angle ACD=\angle BAC+\angle ABC$।
 
-**অঙ্কন:** $C$ বিন্দু দিয়ে $BA$ রেখার সমান্তরাল $CE$ রশ্মি আঁকি, যেন $E$ ও $A$ বিন্দু $BD$ এর একই পাশে থাকে।
+**অঙ্কন:** $C$ বিন্দু দিয়ে $BA$ রেখার সমান্তরাল $CE$ রশ্মি আঁকি, যেন $E$ ও $A$ বিন্দু $BD$-এর একই পাশে থাকে।
 
 **প্রমাণ:**
 
@@ -34,11 +34,11 @@
 | ১. $\angle BAC=\angle ACE$ (চিত্রে $1$ চিহ্নিত) | $BA\parallel CE$, $AC$ ছেদক; একান্তর কোণ সমান |
 | ২. $\angle ABC=\angle ECD$ (চিত্রে $2$ চিহ্নিত) | $BA\parallel CE$, $BD$ ছেদক; অনুরূপ কোণ সমান |
 | ৩. $\angle BAC+\angle ABC=\angle ACE+\angle ECD$ | ধাপ ১ ও ২ যোগ করে |
-| ৪. $\angle ACE+\angle ECD=\angle ACD$ | $CE$ রশ্মি $\angle ACD$ এর ভেতরে |
+| ৪. $\angle ACE+\angle ECD=\angle ACD$ | $CE$ রশ্মি $\angle ACD$-এর ভেতরে |
 | ৫. $\therefore\angle ACD=\angle BAC+\angle ABC$ | ধাপ ৩ ও ৪ থেকে **(প্রমাণিত)** |
 
 ::: tip মিলিয়ে দেখার আরেক পথ
-$\angle ACD+\angle ACB=180^\circ$ (রৈখিক সন্নিহিত কোণ) এবং $\angle BAC+\angle ABC+\angle ACB=180^\circ$ (উপপাদ্য ৪)। দুটির ডানপক্ষ সমান; উভয় বামপক্ষ থেকে $\angle ACB$ বাদ দিলে একই ফল পাওয়া যায়।
+$\angle ACD+\angle ACB=180^\circ$ (রৈখিক যুগল) এবং $\angle BAC+\angle ABC+\angle ACB=180^\circ$ (উপপাদ্য ৪)। দুটির ডানপক্ষ সমান; উভয় বামপক্ষ থেকে $\angle ACB$ বাদ দিলে একই ফল পাওয়া যায়।
 :::
 :::
 
@@ -79,7 +79,7 @@ $\therefore$ ত্রিভুজের যেকোনো দুই বাহ�
 :::
 
 ::: q ১১
-চিত্রে, $ABC$ ত্রিভুজের $\angle B=$ এক সমকোণ এবং $D$, অতিভুজ $AC$ এর মধ্যবিন্দু। প্রমাণ করো যে, $BD=\dfrac{1}{2}AC$।
+চিত্রে, $ABC$ ত্রিভুজের $\angle B=$ এক সমকোণ এবং $D$, অতিভুজ $AC$-এর মধ্যবিন্দু। প্রমাণ করো যে, $BD=\dfrac{1}{2}AC$।
 
 ::: fig চিত্র: প্রশ্নের চিত্র
 <svg viewBox="0 0 220 190" width="190">
@@ -96,9 +96,9 @@ $\therefore$ ত্রিভুজের যেকোনো দুই বাহ�
 :::
 :::
 ::: sol
-**কৌশল:** $BD$ কে দ্বিগুণ করে $BE$ বানাই, তারপর দেখাই $BE=AC$।
+**কৌশল:** $BD$-কে দ্বিগুণ করে $BE$ বানাই, তারপর দেখাই $BE=AC$।
 
-::: fig চিত্র: $BD$ কে $E$ পর্যন্ত বর্ধিত করা হয়েছে, $DE=BD$
+::: fig চিত্র: $BD$-কে $E$ পর্যন্ত বর্ধিত করা হয়েছে, $DE=BD$
 <svg viewBox="0 0 240 200" width="250" class="anim">
 <polygon points="40,30 40,170 190,170" class="fillA"/>
 <path d="M40 160 L50 160 L50 170" class="thin"/>
@@ -123,22 +123,27 @@ $\therefore$ ত্রিভুজের যেকোনো দুই বাহ�
 </svg>
 :::
 
-**বিশেষ নির্বচন:** দেওয়া আছে, $\triangle ABC$ এ $\angle ABC=$ এক সমকোণ এবং $AD=DC$। প্রমাণ করতে হবে যে, $BD=\dfrac12AC$।
+**বিশেষ নির্বচন:** দেওয়া আছে, $\triangle ABC$-এ $\angle ABC=$ এক সমকোণ এবং $AD=DC$। প্রমাণ করতে হবে যে, $BD=\dfrac12AC$।
 
-**অঙ্কন:** $BD$ কে $E$ পর্যন্ত বর্ধিত করি যেন $DE=BD$ হয়। $C$, $E$ যোগ করি।
+**অঙ্কন:** $BD$-কে $E$ পর্যন্ত বর্ধিত করি যেন $DE=BD$ হয়। $C$, $E$ যোগ করি।
 
 **প্রমাণ:**
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\triangle ABD$ ও $\triangle CED$ এ $AD=CD$, $BD=ED$ | $D$, $AC$ এর মধ্যবিন্দু; অঙ্কন অনুসারে |
+| ১. $\triangle ABD$ ও $\triangle CED$-এ $AD=CD$, $BD=ED$ | $D$, $AC$-এর মধ্যবিন্দু; অঙ্কন অনুসারে |
 | ২. অন্তর্ভুক্ত $\angle ADB=$ অন্তর্ভুক্ত $\angle CDE$ | বিপ্রতীপ কোণ সমান |
 | ৩. $\therefore\triangle ABD\cong\triangle CED$ | বাহু-কোণ-বাহু উপপাদ্য |
 | ৪. $\therefore AB=CE$ এবং $\angle BAD=\angle ECD$ | সর্বসম ত্রিভুজের অনুরূপ বাহু ও কোণ |
 | ৫. $\therefore AB\parallel CE$ | $AC$ ছেদকের একান্তর $\angle BAC=\angle ECA$ |
 | ৬. $\angle ABC+\angle BCE=$ দুই সমকোণ | $AB\parallel CE$, $BC$ ছেদকের একই পাশের অন্তঃস্থ কোণ |
 | ৭. $\therefore\angle BCE=$ এক সমকোণ | $\angle ABC=$ এক সমকোণ |
-| ৮. $\triangle ABC$ ও $\triangle ECB$ এ $AB=EC$, $BC=CB$, $\angle ABC=\angle ECB$ | ধাপ ৪; সাধারণ বাহু; উভয়ই সমকোণ |
+
+এবার $\triangle ABC$ ও $\triangle ECB$ তুলনা করি।
+
+| ধাপ | যথার্থতা |
+|:---|:---|
+| ৮. $\triangle ABC$ ও $\triangle ECB$-এ $AB=EC$, $BC=CB$, $\angle ABC=\angle ECB$ | ধাপ ৪; সাধারণ বাহু; উভয়ই সমকোণ |
 | ৯. $\therefore\triangle ABC\cong\triangle ECB$, তাই $AC=EB$ | বাহু-কোণ-বাহু উপপাদ্য |
 | ১০. $BD=\dfrac12BE$ | অঙ্কন অনুসারে $BD=DE$ |
 | ১১. $\therefore BD=\dfrac12AC$ | ধাপ ৯ ও ১০ থেকে **(প্রমাণিত)** |
@@ -149,7 +154,7 @@ $AD=DC=\dfrac12AC$, তাই $AD=BD=CD$। অর্থাৎ সমকোণ�
 :::
 
 ::: q ১২
-$\triangle ABC$ এ $AB>AC$ এবং $\angle A$ এর সমদ্বিখণ্ডক $AD$, $BC$ বাহুকে $D$ বিন্দুতে ছেদ করে। প্রমাণ করো যে, $\angle ADB$ স্থূলকোণ।
+$\triangle ABC$-এ $AB>AC$ এবং $\angle A$-এর সমদ্বিখণ্ডক $AD$, $BC$ বাহুকে $D$ বিন্দুতে ছেদ করে। প্রমাণ করো যে, $\angle ADB$ স্থূলকোণ।
 :::
 ::: sol
 ::: fig চিত্র: $AB>AC$, $\angle 1=\angle 2$; $\angle ADB$ স্থূলকোণ
@@ -168,15 +173,15 @@ $\triangle ABC$ এ $AB>AC$ এবং $\angle A$ এর সমদ্বিখণ
 </svg>
 :::
 
-**বিশেষ নির্বচন:** দেওয়া আছে, $\triangle ABC$ এ $AB>AC$ এবং $AD$, $\angle BAC$ এর সমদ্বিখণ্ডক; অর্থাৎ $\angle BAD=\angle CAD$ (চিত্রে $\angle 1=\angle 2$)। প্রমাণ করতে হবে যে, $\angle ADB$ স্থূলকোণ।
+**বিশেষ নির্বচন:** দেওয়া আছে, $\triangle ABC$-এ $AB>AC$ এবং $AD$, $\angle BAC$-এর সমদ্বিখণ্ডক; অর্থাৎ $\angle BAD=\angle CAD$ (চিত্রে $\angle 1=\angle 2$)। প্রমাণ করতে হবে যে, $\angle ADB$ স্থূলকোণ।
 
 **প্রমাণ:**
 
 | ধাপ | যথার্থতা |
 |:---|:---|
 | ১. $\angle ACB>\angle ABC$ | $AB>AC$; বৃহত্তর বাহুর বিপরীত কোণ বৃহত্তর (উপপাদ্য ১১) |
-| ২. $\angle ADB=\angle ACD+\angle CAD$ | $\triangle ADC$ এর বহিঃস্থ কোণ (অনুসিদ্ধান্ত ২) |
-| ৩. $\angle ADC=\angle ABD+\angle BAD$ | $\triangle ABD$ এর বহিঃস্থ কোণ (অনুসিদ্ধান্ত ২) |
+| ২. $\angle ADB=\angle ACD+\angle CAD$ | $\triangle ADC$-এর বহিঃস্থ কোণ (অনুসিদ্ধান্ত ২) |
+| ৩. $\angle ADC=\angle ABD+\angle BAD$ | $\triangle ABD$-এর বহিঃস্থ কোণ (অনুসিদ্ধান্ত ২) |
 | ৪. $\angle ACD+\angle CAD>\angle ABD+\angle BAD$ | ধাপ ১-এর দুই পক্ষে সমান কোণ $\angle CAD=\angle BAD$ যোগ করে |
 | ৫. $\therefore\angle ADB>\angle ADC$ | ধাপ ২, ৩ ও ৪ থেকে |
 | ৬. $\angle ADB+\angle ADC=$ দুই সমকোণ | $BC$ রেখার $D$ বিন্দুতে $AD$ মিলিত হয়েছে (উপপাদ্য ১) |
@@ -192,7 +197,7 @@ $\therefore\angle ADB$ স্থূলকোণ। **(প্রমাণিত)*
 প্রমাণ করো যে, কোনো রেখাংশের লম্বসমদ্বিখণ্ডকের উপরিস্থিত যেকোনো বিন্দু উক্ত রেখাংশের প্রান্ত বিন্দুদ্বয় হতে সমদূরবর্তী।
 :::
 ::: sol
-::: fig চিত্র: $PQ$, $AB$ এর লম্বসমদ্বিখণ্ডক; $C$ তার উপর যেকোনো বিন্দু
+::: fig চিত্র: $PQ$, $AB$-এর লম্বসমদ্বিখণ্ডক; $C$ তার ওপর যেকোনো বিন্দু
 <svg viewBox="0 0 300 250" width="280" class="anim">
 <line x1="50" y1="190" x2="250" y2="190" pathLength="1" class="draw s1"/>
 <line x1="150" y1="235" x2="150" y2="35" pathLength="1" class="aux draw s2"/>
@@ -211,7 +216,7 @@ $\therefore\angle ADB$ স্থূলকোণ। **(প্রমাণিত)*
 </svg>
 :::
 
-**বিশেষ নির্বচন:** মনে করি, $PQ$ রেখা $AB$ রেখাংশের লম্বসমদ্বিখণ্ডক এবং তা $AB$ কে $M$ বিন্দুতে ছেদ করে। অর্থাৎ $AM=BM$ এবং $PQ\perp AB$। $C$, $PQ$ এর উপর যেকোনো একটি বিন্দু। প্রমাণ করতে হবে যে, $CA=CB$।
+**বিশেষ নির্বচন:** মনে করি, $PQ$ রেখা $AB$ রেখাংশের লম্বসমদ্বিখণ্ডক এবং তা $AB$-কে $M$ বিন্দুতে ছেদ করে। অর্থাৎ $AM=BM$ এবং $PQ\perp AB$। $C$, $PQ$-এর ওপর যেকোনো একটি বিন্দু। প্রমাণ করতে হবে যে, $CA=CB$।
 
 **অঙ্কন:** $C,A$ এবং $C,B$ যোগ করি।
 
@@ -219,7 +224,7 @@ $\therefore\angle ADB$ স্থূলকোণ। **(প্রমাণিত)*
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\triangle ACM$ ও $\triangle BCM$ এ $AM=BM$ | $M$, $AB$ এর মধ্যবিন্দু |
+| ১. $\triangle ACM$ ও $\triangle BCM$-এ $AM=BM$ | $M$, $AB$-এর মধ্যবিন্দু |
 | ২. $CM=CM$ | সাধারণ বাহু |
 | ৩. অন্তর্ভুক্ত $\angle AMC=$ অন্তর্ভুক্ত $\angle BMC$ | $PQ\perp AB$, তাই উভয়ই এক সমকোণ |
 | ৪. $\therefore\triangle ACM\cong\triangle BCM$ | বাহু-কোণ-বাহু উপপাদ্য |

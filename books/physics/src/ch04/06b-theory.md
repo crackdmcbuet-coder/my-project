@@ -123,7 +123,7 @@
 
 ### তাপ থেকে বিদ্যুৎ: নিউক্লিয়ার বিদ্যুৎকেন্দ্র
 
-চেইন রি-অ্যাকশনে প্রচণ্ড তাপশক্তি বের হয়। সেই তাপ থেকে বিদ্যুৎ তৈরির পথটি ৪.৫ অংশের চিত্র ৪.০৫-এ দেখেছ।
+চেইন রি-অ্যাকশনে প্রচণ্ড তাপশক্তি বের হয়। সেই তাপ থেকে বিদ্যুৎ তৈরির পথটি ৪.৫ অংশের চিত্র ৪.০৫-এ দেখেছ। এ ধরনের বিদ্যুৎকেন্দ্রকে বলে **নিউক্লিয়ার বিদ্যুৎকেন্দ্র**।
 
 ::: steps নিউক্লিয়ার শক্তি থেকে বিদ্যুৎশক্তি
 1. **তাপ:** রি-অ্যাক্টরে নিউক্লিয়াস ভেঙে তাপশক্তি বের হয়।
@@ -134,7 +134,7 @@
 
 ::: cards এক নজরে সুবিধা ও সাবধানতা
 - **বিপুল বিদ্যুৎ**
-  একটি কেন্দ্র থেকেই সহজে হাজার মেগাওয়াট ($1000\,\mathrm{MW}$) বিদ্যুৎ পাওয়া সম্ভব
+  একটি কেন্দ্র থেকেই সহজে $1000\,\mathrm{MW}$ (হাজার মেগাওয়াট) বিদ্যুৎ পাওয়া সম্ভব
 - **অল্প জ্বালানি**
   সামান্য ভর থেকেই বিপুল শক্তি আসে, কারণ $c^2$ বিশাল
 - **তেজস্ক্রিয় বর্জ্য**
@@ -152,17 +152,17 @@
 :::
 
 ::: fig চিত্র: কন্ট্রোল রড উপরে তুললে বিক্রিয়া চলে, ভেতরে নামালে কমে বা বন্ধ হয়
-<svg viewBox="0 0 530 326" width="510" class="anim">
-<text x="130.0" y="22.0" class="bn b s1" text-anchor="middle">রড উপরে তোলা</text>
+<svg viewBox="0 -34 530 360" width="510" class="anim">
+<text x="130.0" y="-14.0" class="bn b s1" text-anchor="middle">রড উপরে তোলা</text>
 <rect x="40" y="120" width="180" height="140" rx="10" class="fillA sA"/>
 <rect x="55" y="135" width="18" height="112" rx="3" class="fillGold"/>
 <rect x="99" y="135" width="18" height="112" rx="3" class="fillGold"/>
 <rect x="143" y="135" width="18" height="112" rx="3" class="fillGold"/>
 <rect x="187" y="135" width="18" height="112" rx="3" class="fillGold"/>
-<rect x="68" y="32" width="124" height="8" class="fillGray"/>
-<rect x="80" y="40" width="10" height="92" rx="2" style="fill:#5b6472;stroke:#333"/>
-<rect x="124" y="40" width="10" height="92" rx="2" style="fill:#5b6472;stroke:#333"/>
-<rect x="168" y="40" width="10" height="92" rx="2" style="fill:#5b6472;stroke:#333"/>
+<rect x="68" y="0" width="124" height="8" class="fillGray"/>
+<rect x="80" y="8" width="10" height="124" rx="2" style="fill:#5b6472;stroke:#333"/>
+<rect x="124" y="8" width="10" height="124" rx="2" style="fill:#5b6472;stroke:#333"/>
+<rect x="168" y="8" width="10" height="124" rx="2" style="fill:#5b6472;stroke:#333"/>
 <circle cx="85.0" cy="165.0" r="4.5" class="fillBlue sA s2"/>
 <circle cx="129.0" cy="200.0" r="4.5" class="fillBlue sA s2"/>
 <circle cx="173.0" cy="175.0" r="4.5" class="fillBlue sA s2"/>
@@ -170,7 +170,7 @@
 <circle cx="129.0" cy="160.0" r="4.5" class="fillBlue sA s2"/>
 <circle cx="173.0" cy="220.0" r="4.5" class="fillBlue sA s2"/>
 <text x="130.0" y="284.0" class="bn tC s2" text-anchor="middle">নিউট্রন মুক্ত, বিক্রিয়া চলে</text>
-<text x="400.0" y="22.0" class="bn b s3" text-anchor="middle">রড ভেতরে নামানো</text>
+<text x="400.0" y="-14.0" class="bn b s3" text-anchor="middle">রড ভেতরে নামানো</text>
 <rect x="310" y="120" width="180" height="140" rx="10" class="fillA sA"/>
 <rect x="325" y="135" width="18" height="112" rx="3" class="fillGold"/>
 <rect x="369" y="135" width="18" height="112" rx="3" class="fillGold"/>
@@ -180,7 +180,9 @@
 <rect x="350" y="118" width="10" height="124" rx="2" style="fill:#5b6472;stroke:#333"/>
 <rect x="394" y="118" width="10" height="124" rx="2" style="fill:#5b6472;stroke:#333"/>
 <rect x="438" y="118" width="10" height="124" rx="2" style="fill:#5b6472;stroke:#333"/>
-<circle cx="364.5" cy="190.0" r="4" class="fillBlue sA s4"/>
+<circle cx="355" cy="190" r="4" class="fillBlue sA s4"/>
+<circle cx="399" cy="165" r="4" class="fillBlue sA s4"/>
+<circle cx="443" cy="215" r="4" class="fillBlue sA s4"/>
 <text x="400.0" y="284.0" class="bn tB s4" text-anchor="middle">নিউট্রন শোষিত, বিক্রিয়া কমে/বন্ধ</text>
 <text x="265.0" y="62.0" class="bn b" text-anchor="middle">কন্ট্রোল রড</text>
 <line x1="228.0" y1="68.0" x2="175.0" y2="80.0" class="lead"/>

@@ -16,7 +16,6 @@ $$12x \le 50 \quad\Rightarrow\quad x \le \dfrac{50}{12} = 4\dfrac{1}{6}$$
 | সমস্যার ভাষা | «সমান», «মোট ঠিক এত» | «বেশি», «কম», «অনূর্ধ্ব», «কমপক্ষে» |
 | গাণিতিক বাক্য | $5x + 32 = 97$ | $5x + 32 \le 97$ |
 | সমাধান | একটি নির্দিষ্ট মান: $x = 13$ | মানের একটি পরিসর: $x \le 13$ |
-| ঋণাত্মক সংখ্যা দিয়ে গুণ বা ভাগ | চিহ্ন যেমন ছিল তেমন | অসমতার দিক উল্টে যায় |
 :::
 
 ::: steps বাস্তব সমস্যাকে অসমতায় সমাধানের ধাপ
@@ -72,31 +71,31 @@ $$12x \le 50 \quad\Rightarrow\quad x \le \dfrac{50}{12} = 4\dfrac{1}{6}$$
 <text x="518" y="236" class="num" text-anchor="middle">60</text>
 <text x="8" y="39" class="bn s1">40-এর কম</text>
 <rect x="166" y="18" width="84" height="32" rx="6" class="fillA sA s1"/>
-<text x="208" y="39" class="num tA b s1" text-anchor="middle">x &lt; 40</text>
+<text x="208" y="39" class="num tA b s1" text-anchor="middle"><tspan class="lbl">x</tspan> &lt; 40</text>
 <line x1="408" y1="34" x2="268" y2="34" class="thick hl arrow s1"/>
 <circle cx="408" cy="34" r="5.5" class="fillW hl s1"/>
 <text x="8" y="91" class="bn s2">অনূর্ধ্ব 40,</text>
 <text x="8" y="109" class="bn s2">40-এর বেশি নয়</text>
 <rect x="166" y="78" width="84" height="32" rx="6" class="fillB sB s2"/>
-<text x="208" y="99" class="num tB b s2" text-anchor="middle">x ≤ 40</text>
+<text x="208" y="99" class="num tB b s2" text-anchor="middle"><tspan class="lbl">x</tspan> ≤ 40</text>
 <line x1="408" y1="94" x2="268" y2="94" class="thick hl arrow s2"/>
 <circle cx="408" cy="94" r="5.5" class="dot s2"/>
 <text x="8" y="159" class="bn s3">40-এর বেশি</text>
 <rect x="166" y="138" width="84" height="32" rx="6" class="fillC sC s3"/>
-<text x="208" y="159" class="num tC b s3" text-anchor="middle">x &gt; 40</text>
+<text x="208" y="159" class="num tC b s3" text-anchor="middle"><tspan class="lbl">x</tspan> &gt; 40</text>
 <line x1="408" y1="154" x2="548" y2="154" class="thick hl arrow s3"/>
 <circle cx="408" cy="154" r="5.5" class="fillW hl s3"/>
 <text x="8" y="211" class="bn s4">কমপক্ষে 40,</text>
 <text x="8" y="229" class="bn s4">40-এর নিচে নয়</text>
 <rect x="166" y="198" width="84" height="32" rx="6" class="fillD sD s4"/>
-<text x="208" y="219" class="num tD b s4" text-anchor="middle">x ≥ 40</text>
+<text x="208" y="219" class="num tD b s4" text-anchor="middle"><tspan class="lbl">x</tspan> ≥ 40</text>
 <line x1="408" y1="214" x2="548" y2="214" class="thick hl arrow s4"/>
 <circle cx="408" cy="214" r="5.5" class="dot s4"/>
 </svg>
 :::
 
 ::: warn «নয়» বা «পায়নি» থাকলে সাবধান
-«$40$-এর নিচে পায়নি» মানে $40$-এর চেয়ে কম পায়নি — ঠিক $40$ পেলেও কথাটি সত্য। তাই এটি $x \ge 40$, কখনোই $x > 40$ নয়। একইভাবে «$100$-এর বেশি নয়» হলো $x \le 100$। নিয়মটি সহজ: «কম নয়» $\Rightarrow\ \ge$ এবং «বেশি নয়» $\Rightarrow\ \le$।
+«$40$-এর নিচে পায়নি» মানে $40$-এর চেয়ে কম পায়নি — ঠিক $40$ পেলেও কথাটি সত্য। তাই এটি $x \ge 40$, কখনোই $x > 40$ নয়। একইভাবে «$100$-এর বেশি নয়» হলো $x \le 100$। নিয়মটি সহজ: «কম নয়» হলে $\ge$ আর «বেশি নয়» হলে $\le$।
 :::
 
 ::: tip সীমার মান বসিয়ে চিহ্ন যাচাই
@@ -158,15 +157,15 @@ x &\ge 10 \qquad [\text{উভয়পক্ষকে } 4 \text{ দিয়�
 <line x1="200" y1="66" x2="200" y2="100" class="thin dash aux s1"/>
 <line x1="200" y1="66" x2="484" y2="66" class="aux arrow s1"/>
 <circle cx="200" cy="66" r="4.5" class="dot s1"/>
-<text x="400" y="58" class="num tA b s1" text-anchor="middle">x ≥ 10</text>
+<text x="400" y="58" class="num tA b s1" text-anchor="middle"><tspan class="lbl">x</tspan> ≥ 10</text>
 <line x1="320" y1="38" x2="320" y2="100" class="thin dash sC s2"/>
 <line x1="320" y1="38" x2="36" y2="38" class="sC arrow s2"/>
 <circle cx="320" cy="38" r="4.5" class="fillW sC s2"/>
-<text x="120" y="30" class="num tC b s2" text-anchor="middle">x &lt; 12</text>
+<text x="120" y="30" class="num tC b s2" text-anchor="middle"><tspan class="lbl">x</tspan> &lt; 12</text>
 <line x1="200" y1="100" x2="320" y2="100" pathLength="1" class="draw thick hl s3"/>
 <circle cx="200" cy="100" r="5.5" class="dot s3"/>
 <circle cx="320" cy="100" r="5.5" class="fillW hl s3"/>
-<text x="260" y="144" class="num tB b s3" text-anchor="middle">10 ≤ x &lt; 12</text>
+<text x="260" y="144" class="num tB b s3" text-anchor="middle">10 ≤ <tspan class="lbl">x</tspan> &lt; 12</text>
 </svg>
 :::
 
@@ -201,7 +200,7 @@ $$\begin{aligned}
 x &\le 5 \qquad [\text{উভয়পক্ষকে } 13 \text{ দিয়ে ভাগ}]
 \end{aligned}$$
 
-$x$ পেনসিলের সংখ্যা, তাই $x$-এর সম্ভাব্য মান $0, 1, 2, 3, 4, 5$; এর মধ্যে সবচেয়ে বড়টি $5$।
+$x$ পেনসিলের সংখ্যা এবং ছাত্রটি পেনসিল কিনেছে, তাই $x$-এর সম্ভাব্য মান $1, 2, 3, 4, 5$; সবচেয়ে বড়টি $5$।
 
 ::: fig চিত্র: পেনসিল বাড়ালে মোট মূল্য কীভাবে বাড়ে — $x = 5$-এ ঠিক $97$ টাকা, $x = 6$-এ সীমা পার
 <svg viewBox="0 0 460 236" width="430" class="anim">
@@ -209,19 +208,19 @@ $x$ পেনসিলের সংখ্যা, তাই $x$-এর সম্�
 <line x1="60" y1="190" x2="60" y2="40" class="axis arrow"/>
 <text x="68" y="34" class="bn small">মোট মূল্য (টাকা)</text>
 <rect x="90" y="104.8" width="50" height="85.2" class="fillC sC s1"/>
-<text x="115" y="98" class="num s1" text-anchor="middle">71</text>
+<text x="115" y="123" class="num s1" text-anchor="middle">71</text>
 <rect x="170" y="89.2" width="50" height="100.8" class="fillC sC s2"/>
-<text x="195" y="83" class="num s2" text-anchor="middle">84</text>
+<text x="195" y="107" class="num s2" text-anchor="middle">84</text>
 <rect x="250" y="73.6" width="50" height="116.4" class="fillC sC s3"/>
-<text x="275" y="67" class="num b s3" text-anchor="middle">97</text>
+<text x="275" y="93" class="num b s3" text-anchor="middle">97</text>
 <rect x="330" y="58" width="50" height="132" class="fillR sR s5"/>
-<text x="355" y="51" class="num tR b s5" text-anchor="middle">110</text>
+<text x="355" y="93" class="num tR b s5" text-anchor="middle">110</text>
 <line x1="60" y1="73.6" x2="420" y2="73.6" class="dash hl s4"/>
 <text x="66" y="66" class="bn tB small s4">সীমা 97 টাকা</text>
-<text x="115" y="207" class="num" text-anchor="middle">x = 3</text>
-<text x="195" y="207" class="num" text-anchor="middle">x = 4</text>
-<text x="275" y="207" class="num" text-anchor="middle">x = 5</text>
-<text x="355" y="207" class="num" text-anchor="middle">x = 6</text>
+<text x="115" y="207" class="num" text-anchor="middle"><tspan class="lbl">x</tspan> = 3</text>
+<text x="195" y="207" class="num" text-anchor="middle"><tspan class="lbl">x</tspan> = 4</text>
+<text x="275" y="207" class="num" text-anchor="middle"><tspan class="lbl">x</tspan> = 5</text>
+<text x="355" y="207" class="num" text-anchor="middle"><tspan class="lbl">x</tspan> = 6</text>
 <text x="195" y="228" class="bn tC small s3" text-anchor="middle">সীমার মধ্যে</text>
 <text x="355" y="228" class="bn tR small s5" text-anchor="middle">সীমা ছাড়াল</text>
 </svg>
@@ -295,7 +294,7 @@ $x$ কেজি আপেলের দাম $= 140x$ টাকা। তাই
 
 $$50x \le 1000 - 140x \qquad \text{অর্থাৎ} \qquad 140x + 50x \le 1000$$
 
-::: fig চিত্র: $1000$ টাকার নোটটি কীভাবে ভাগ হলো
+::: fig চিত্র: $1000$ টাকার নোটটি কীভাবে ভাগ হলো ($x = 4$ ধরে আঁকা)
 <svg viewBox="0 0 540 166" width="520" class="anim">
 <path d="M30 34 v-8 h480 v8" class="thin sG"/>
 <text x="270" y="18" class="bn b" text-anchor="middle">1000 টাকার নোট</text>
@@ -339,8 +338,7 @@ x &\le \dfrac{100}{19} = 5\dfrac{5}{19}
 :::
 :::
 
-::: warn তিনটি প্রচলিত ভুল
-- **চিহ্নে «সমান» বাদ দেওয়া বা বাড়তি বসানো:** «অনূর্ধ্ব», «সর্বাধিক», «নিচে পায়নি» — এগুলোতে সমান চিহ্ন থাকে ($\le$ বা $\ge$); «বেশি», «কম» — এগুলোতে থাকে না ($>$ বা $<$)।
-- **লুকানো শর্ত ভুলে যাওয়া:** উদাহরণ ৬-এ শুধু $x < 12$ লিখলে উত্তর অসম্পূর্ণ; «$40$-এর নিচে পায়নি» শর্ত থেকে $x \ge 10$-ও লাগবে।
-- **গোনা জিনিসে ভগ্নাংশ রেখে দেওয়া:** নোট বা পেনসিলের সংখ্যা $5\dfrac{5}{19}$ হতে পারে না; সীমার ভেতরের পূর্ণসংখ্যাগুলোই উত্তর।
+::: warn দুটি প্রচলিত ভুল
+- **লুকানো শর্ত ভুলে যাওয়া:** উদাহরণ ৬-এ শুধু $x < 12$ লিখলে অসম্পূর্ণ; $x \ge 10$-ও লাগবে।
+- **গোনা জিনিসে ভগ্নাংশ রাখা:** নোটের সংখ্যা $5.26$ হয় না; সীমার ভেতরের পূর্ণসংখ্যাই উত্তর।
 :::

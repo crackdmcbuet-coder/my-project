@@ -85,7 +85,7 @@ $BC$ ভূমি স্থির রেখে $A$ শীর্ষকে $BC$ �
 #### (খ) একটি কোণের সমান কোণ আঁকা
 
 ::: fig চিত্র: $E$ বিন্দুতে $\angle x$ এর সমান কোণ
-<svg viewBox="0 25 440 145" width="370" class="anim">
+<svg viewBox="0 25 440 152" width="370" class="anim">
 <line x1="30" y1="140" x2="190" y2="140" class=""/>
 <line x1="30" y1="140" x2="101.7" y2="37.6" class=""/>
 <line x1="230" y1="140" x2="410" y2="140" pathLength="1" class="draw  s1"/>
@@ -118,7 +118,7 @@ $BC$ ভূমি স্থির রেখে $A$ শীর্ষকে $BC$ �
 #### (গ) একটি বিন্দু দিয়ে সমান্তরাল রেখা আঁকা
 
 ::: fig চিত্র: $A$ দিয়ে $BC$ এর সমান্তরাল $AG$ ($\angle 1=\angle 2$)
-<svg viewBox="0 8 400 174" width="320" class="anim">
+<svg viewBox="0 6 400 184" width="320" class="anim">
 <line x1="50" y1="150" x2="350" y2="150" class=""/>
 <circle cx="90" cy="40" r="2.5" class="dot"/>
 <text x="90" y="28" class="lbl" text-anchor="middle">A</text>
@@ -158,7 +158,7 @@ $$\frac12\times b\times h=\frac b2\times h$$
 **বিশেষ নির্বচন:** $ABC$ একটি নির্দিষ্ট ত্রিভুজ এবং $\angle x$ একটি নির্দিষ্ট কোণ। এমন সামান্তরিক আঁকতে হবে, যার একটি কোণ $=\angle x$ এবং ক্ষেত্রফল $=\triangle ABC$ এর ক্ষেত্রফল।
 
 ::: fig চিত্র: সম্পাদ্য ১৩ এর অঙ্কন — সামান্তরিক $ECGF$
-<svg viewBox="0 52 600 235" width="500" class="anim">
+<svg viewBox="0 52 600 240" width="500" class="anim">
 <polygon points="200,230 290,230 370.8,90 280.8,90" class="fillC s14"/>
 <polygon points="60,90 110,230 290,230" class=""/>
 <line x1="290" y1="230" x2="345" y2="230" pathLength="1" class="draw thin s1"/>
@@ -204,7 +204,7 @@ $$\frac12\times b\times h=\frac b2\times h$$
 তাহলে $ECGF$-ই উদ্দিষ্ট সামান্তরিক।
 
 ::: fig চিত্র: সম্পাদ্য ১৩ এর প্রমাণ — $AE$ যোগ করা হলো
-<svg viewBox="0 0 450 195" width="400" class="anim">
+<svg viewBox="0 4 450 200" width="300" class="anim">
 <polygon points="40,35 90,175 180,175" class="fillB s2"/>
 <polygon points="180,175 270,175 350.8,35 260.8,35" class="fillC s3"/>
 <polygon points="40,35 180,175 270,175" class="fillA s2"/>

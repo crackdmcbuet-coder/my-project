@@ -156,21 +156,21 @@ $$\begin{aligned}
 <svg viewBox="0 0 338 142" width="338" class="anim">
 <text x="80" y="29" class="bn tA s1" text-anchor="end">১ম রাশি</text>
 <rect x="92" y="8" width="72" height="32" rx="6" class="fillA sA s1"/>
-<text x="128" y="29" class="lbl s1" text-anchor="middle">x + 2</text>
+<text x="128" y="29" class="lbl s1" text-anchor="middle">x + <tspan class="num" font-style="normal">2</tspan></text>
 <rect x="172" y="8" width="72" height="32" rx="6" class="fillA sA s1"/>
-<text x="208" y="29" class="lbl s1" text-anchor="middle">x − 5</text>
+<text x="208" y="29" class="lbl s1" text-anchor="middle">x − <tspan class="num" font-style="normal">5</tspan></text>
 <text x="80" y="73" class="bn tA s2" text-anchor="end">২য় রাশি</text>
 <rect x="172" y="52" width="72" height="32" rx="6" class="fillA sA s2"/>
-<text x="208" y="73" class="lbl s2" text-anchor="middle">x − 5</text>
+<text x="208" y="73" class="lbl s2" text-anchor="middle">x − <tspan class="num" font-style="normal">5</tspan></text>
 <rect x="252" y="52" width="72" height="32" rx="6" class="fillA sA s2"/>
-<text x="288" y="73" class="lbl s2" text-anchor="middle">x − 5</text>
+<text x="288" y="73" class="lbl s2" text-anchor="middle">x − <tspan class="num" font-style="normal">5</tspan></text>
 <text x="80" y="117" class="bn tB s3" text-anchor="end">ল.সা.গু.</text>
 <rect x="92" y="96" width="72" height="32" rx="6" class="fillB sB s3"/>
-<text x="128" y="117" class="lbl s3" text-anchor="middle">x + 2</text>
+<text x="128" y="117" class="lbl s3" text-anchor="middle">x + <tspan class="num" font-style="normal">2</tspan></text>
 <rect x="172" y="96" width="72" height="32" rx="6" class="fillB sB s3"/>
-<text x="208" y="117" class="lbl s3" text-anchor="middle">x − 5</text>
+<text x="208" y="117" class="lbl s3" text-anchor="middle">x − <tspan class="num" font-style="normal">5</tspan></text>
 <rect x="252" y="96" width="72" height="32" rx="6" class="fillB sB s3"/>
-<text x="288" y="117" class="lbl s3" text-anchor="middle">x − 5</text>
+<text x="288" y="117" class="lbl s3" text-anchor="middle">x − <tspan class="num" font-style="normal">5</tspan></text>
 </svg>
 :::
 

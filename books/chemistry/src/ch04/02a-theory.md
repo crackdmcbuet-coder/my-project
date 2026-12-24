@@ -13,7 +13,7 @@
 - **গ্রুপ বা শ্রেণি (Group):** পর্যায় সারণির উপর থেকে নিচে নেমে যাওয়া খাড়া কলাম বা স্তম্ভ। মোট $18$টি।
 :::
 
-::: fig চিত্র: আধুনিক পর্যায় সারণির কাঠামো — রঙ দিয়ে $7$টি পর্যায়, উপরে $1$ থেকে $18$ গ্রুপ নম্বর, ডানে প্রতি পর্যায়ে মৌলের সংখ্যা
+::: fig চিত্র: আধুনিক পর্যায় সারণির কাঠামো — রং দিয়ে $7$টি পর্যায়, উপরে $1$ থেকে $18$ গ্রুপ নম্বর, ডানে প্রতি পর্যায়ে মৌলের সংখ্যা
 <svg viewBox="0 0 626 312" width="560" class="anim">
 <text x="56" y="24" class="bn tA s8" text-anchor="end" style="font-size:12px">গ্রুপ</text><line x1="136.2" y1="38" x2="136.2" y2="105" class="aux thick arrow s8"/><text x="149" y="62" class="bn b tA s8" text-anchor="start" style="font-size:13px">গ্রুপ (Group): উপর থেকে নিচে</text><line x1="153" y1="100" x2="379.2" y2="100" class="hl thick arrow s8"/><text x="149" y="89" class="bn b tB s8" text-anchor="start" style="font-size:13px">পর্যায় (Period): বাম থেকে ডানে</text><text x="79.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">1</text><text x="106.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">2</text><text x="133.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">3</text>
 <text x="160.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">4</text><text x="187.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">5</text><text x="214.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">6</text><text x="241.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">7</text><text x="268.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">8</text><text x="295.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">9</text><text x="322.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">10</text><text x="349.5" y="24" class="num b s8" text-anchor="middle" style="font-size:12px">11</text>
@@ -67,18 +67,13 @@
 
 ### সাজানোর বৈশিষ্ট্য
 
-::: cards আধুনিক পর্যায় সারণির মূল বৈশিষ্ট্য
-- **(a) সারি ও স্তম্ভ**
-  $7$টি পর্যায় আর $18$টি গ্রুপ আছে।
-- **(b) বিস্তার**
-  প্রতিটি পর্যায় বামে গ্রুপ $1$ থেকে শুরু হয়ে ডানে গ্রুপ $18$ পর্যন্ত যায়।
-- **(c) নিচের দুই সারি**
-  ল্যান্থানাইড পর্যায় $6$-এর এবং অ্যাকটিনাইড পর্যায় $7$-এর অংশ।
-- **(d) পর্যায়ে মৌল**
-  $2, 8, 8, 18, 18, 32, 32$ — মোট $118$টি।
-- **(e) গ্রুপে মৌল**
-  গ্রুপভেদে $4$, $6$, $7$ বা $32$টি — মোট $118$টি।
-:::
+আধুনিক পর্যায় সারণির মূল বৈশিষ্ট্যগুলো হলো:
+
+- **(a) সারি ও স্তম্ভ:** $7$টি পর্যায় আর $18$টি গ্রুপ আছে।
+- **(b) বিস্তার:** প্রতিটি পর্যায় বামে গ্রুপ $1$ থেকে শুরু হয়ে ডানে গ্রুপ $18$ পর্যন্ত যায়।
+- **(c) নিচের দুই সারি:** ল্যান্থানাইড পর্যায় $6$-এর এবং অ্যাকটিনাইড পর্যায় $7$-এর অংশ।
+- **(d) পর্যায়ে মৌল:** $2, 8, 8, 18, 18, 32, 32$ — মোট $118$টি।
+- **(e) গ্রুপে মৌল:** গ্রুপভেদে $4$, $6$, $7$ বা $32$টি — মোট $118$টি।
 
 "বিস্তৃত" মানে সব ঘর ভরা, এমন নয়। পর্যায় $1$-এ শুধু $\mathrm{H}$ (গ্রুপ $1$) আর $\mathrm{He}$ (গ্রুপ $18$); মাঝের ঘরগুলো ফাঁকা। পর্যায় $2$ ও $3$-এও গ্রুপ $3$ থেকে $12$ ফাঁকা।
 

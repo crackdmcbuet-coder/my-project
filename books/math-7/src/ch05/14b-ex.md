@@ -57,24 +57,24 @@ $$\begin{aligned}
 <svg viewBox="0 0 338 186" width="338" class="anim">
 <text x="80" y="29" class="bn tA s1" text-anchor="end">১ম রাশি</text>
 <rect x="252" y="8" width="72" height="32" rx="6" class="fillA sA s1"/>
-<text x="288" y="29" class="lbl s1" text-anchor="middle">x + 5</text>
+<text x="288" y="29" class="lbl s1" text-anchor="middle">x + <tspan class="num" font-style="normal">5</tspan></text>
 <text x="80" y="73" class="bn tA s2" text-anchor="end">২য় রাশি</text>
 <rect x="92" y="52" width="72" height="32" rx="6" class="fillA sA s2"/>
 <text x="128" y="73" class="lbl s2" text-anchor="middle">x</text>
 <rect x="252" y="52" width="72" height="32" rx="6" class="fillA sA s2"/>
-<text x="288" y="73" class="lbl s2" text-anchor="middle">x + 5</text>
+<text x="288" y="73" class="lbl s2" text-anchor="middle">x + <tspan class="num" font-style="normal">5</tspan></text>
 <text x="80" y="117" class="bn tA s3" text-anchor="end">৩য় রাশি</text>
 <rect x="172" y="96" width="72" height="32" rx="6" class="fillA sA s3"/>
-<text x="208" y="117" class="lbl s3" text-anchor="middle">x + 2</text>
+<text x="208" y="117" class="lbl s3" text-anchor="middle">x + <tspan class="num" font-style="normal">2</tspan></text>
 <rect x="252" y="96" width="72" height="32" rx="6" class="fillA sA s3"/>
-<text x="288" y="117" class="lbl s3" text-anchor="middle">x + 5</text>
+<text x="288" y="117" class="lbl s3" text-anchor="middle">x + <tspan class="num" font-style="normal">5</tspan></text>
 <text x="80" y="161" class="bn tB s4" text-anchor="end">ল.সা.গু.</text>
 <rect x="92" y="140" width="72" height="32" rx="6" class="fillB sB s4"/>
 <text x="128" y="161" class="lbl s4" text-anchor="middle">x</text>
 <rect x="172" y="140" width="72" height="32" rx="6" class="fillB sB s4"/>
-<text x="208" y="161" class="lbl s4" text-anchor="middle">x + 2</text>
+<text x="208" y="161" class="lbl s4" text-anchor="middle">x + <tspan class="num" font-style="normal">2</tspan></text>
 <rect x="252" y="140" width="72" height="32" rx="6" class="fillB sB s4"/>
-<text x="288" y="161" class="lbl s4" text-anchor="middle">x + 5</text>
+<text x="288" y="161" class="lbl s4" text-anchor="middle">x + <tspan class="num" font-style="normal">5</tspan></text>
 </svg>
 :::
 
@@ -200,38 +200,38 @@ $$\begin{aligned}
 <svg viewBox="0 0 518 186" width="518" class="anim">
 <text x="80" y="29" class="bn tA s1" text-anchor="end">১ম রাশি</text>
 <rect x="232" y="8" width="62" height="32" rx="6" class="fillA sA s1"/>
-<text x="263" y="29" class="lbl s1" text-anchor="middle">x + 2</text>
+<text x="263" y="29" class="lbl s1" text-anchor="middle">x + <tspan class="num" font-style="normal">2</tspan></text>
 <rect x="372" y="8" width="62" height="32" rx="6" class="fillA sA s1"/>
-<text x="403" y="29" class="lbl s1" text-anchor="middle">x − 5</text>
+<text x="403" y="29" class="lbl s1" text-anchor="middle">x − <tspan class="num" font-style="normal">5</tspan></text>
 <text x="80" y="73" class="bn tA s2" text-anchor="end">২য় রাশি</text>
 <rect x="92" y="52" width="62" height="32" rx="6" class="fillA sA s2"/>
 <text x="123" y="73" class="lbl s2" text-anchor="middle">x</text>
 <rect x="232" y="52" width="62" height="32" rx="6" class="fillA sA s2"/>
-<text x="263" y="73" class="lbl s2" text-anchor="middle">x + 2</text>
+<text x="263" y="73" class="lbl s2" text-anchor="middle">x + <tspan class="num" font-style="normal">2</tspan></text>
 <rect x="302" y="52" width="62" height="32" rx="6" class="fillA sA s2"/>
-<text x="333" y="73" class="lbl s2" text-anchor="middle">x + 4</text>
+<text x="333" y="73" class="lbl s2" text-anchor="middle">x + <tspan class="num" font-style="normal">4</tspan></text>
 <text x="80" y="117" class="bn tA s3" text-anchor="end">৩য় রাশি</text>
 <rect x="92" y="96" width="62" height="32" rx="6" class="fillA sA s3"/>
 <text x="123" y="117" class="lbl s3" text-anchor="middle">x</text>
 <rect x="162" y="96" width="62" height="32" rx="6" class="fillA sA s3"/>
 <text x="193" y="117" class="lbl s3" text-anchor="middle">x</text>
 <rect x="232" y="96" width="62" height="32" rx="6" class="fillA sA s3"/>
-<text x="263" y="117" class="lbl s3" text-anchor="middle">x + 2</text>
+<text x="263" y="117" class="lbl s3" text-anchor="middle">x + <tspan class="num" font-style="normal">2</tspan></text>
 <rect x="442" y="96" width="62" height="32" rx="6" class="fillA sA s3"/>
-<text x="473" y="117" class="lbl s3" text-anchor="middle">x − 7</text>
+<text x="473" y="117" class="lbl s3" text-anchor="middle">x − <tspan class="num" font-style="normal">7</tspan></text>
 <text x="80" y="161" class="bn tB s4" text-anchor="end">ল.সা.গু.</text>
 <rect x="92" y="140" width="62" height="32" rx="6" class="fillB sB s4"/>
 <text x="123" y="161" class="lbl s4" text-anchor="middle">x</text>
 <rect x="162" y="140" width="62" height="32" rx="6" class="fillB sB s4"/>
 <text x="193" y="161" class="lbl s4" text-anchor="middle">x</text>
 <rect x="232" y="140" width="62" height="32" rx="6" class="fillB sB s4"/>
-<text x="263" y="161" class="lbl s4" text-anchor="middle">x + 2</text>
+<text x="263" y="161" class="lbl s4" text-anchor="middle">x + <tspan class="num" font-style="normal">2</tspan></text>
 <rect x="302" y="140" width="62" height="32" rx="6" class="fillB sB s4"/>
-<text x="333" y="161" class="lbl s4" text-anchor="middle">x + 4</text>
+<text x="333" y="161" class="lbl s4" text-anchor="middle">x + <tspan class="num" font-style="normal">4</tspan></text>
 <rect x="372" y="140" width="62" height="32" rx="6" class="fillB sB s4"/>
-<text x="403" y="161" class="lbl s4" text-anchor="middle">x − 5</text>
+<text x="403" y="161" class="lbl s4" text-anchor="middle">x − <tspan class="num" font-style="normal">5</tspan></text>
 <rect x="442" y="140" width="62" height="32" rx="6" class="fillB sB s4"/>
-<text x="473" y="161" class="lbl s4" text-anchor="middle">x − 7</text>
+<text x="473" y="161" class="lbl s4" text-anchor="middle">x − <tspan class="num" font-style="normal">7</tspan></text>
 </svg>
 :::
 

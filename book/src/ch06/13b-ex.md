@@ -14,7 +14,7 @@ $ABC$ ত্রিভুজের $\angle A=$ এক সমকোণ। $BC$ ব
 
 ১. $\angle DEP=90^\circ$ আঁকি।
 
-২. $\angle DEP$ এর ভেতরে যেকোনো রশ্মি $EF$ আঁকি।
+২. $\angle DEP$-এর ভেতরে যেকোনো রশ্মি $EF$ আঁকি।
 
 ::: fig চিত্র: সন্নিহিত ও পূরক কোণ $\angle DEF$ ও $\angle PEF$
 <svg viewBox="0 0 270 225" width="250" class="anim">
@@ -37,11 +37,11 @@ $ABC$ ত্রিভুজের $\angle A=$ এক সমকোণ। $BC$ ব
 
 *(এই অংশের $D$ বিন্দুর সাথে উদ্দীপকের $D$ বিন্দুর কোনো সম্পর্ক নেই।)*
 
-**(খ)** **বিশেষ নির্বচন:** $\triangle ABC$-এ $\angle A=$ এক সমকোণ এবং $BC$ এর মধ্যবিন্দু $D$, অর্থাৎ $BD=CD$। $A$, $D$ যোগ করা হলো। দেখাতে হবে যে, $AB+AC>2AD$।
+**(খ)** **বিশেষ নির্বচন:** $\triangle ABC$-এ $\angle A=$ এক সমকোণ এবং $BC$-এর মধ্যবিন্দু $D$, অর্থাৎ $BD=CD$। $A$, $D$ যোগ করা হলো। দেখাতে হবে যে, $AB+AC>2AD$।
 
-**অঙ্কন:** $AD$ কে $N$ পর্যন্ত বর্ধিত করি যেন $DN=AD$ হয়। $C$, $N$ যোগ করি।
+**অঙ্কন:** $AD$-কে $N$ পর্যন্ত বর্ধিত করি যেন $DN=AD$ হয়। $C$, $N$ যোগ করি।
 
-::: fig চিত্র: $AD$ কে $N$ পর্যন্ত বর্ধিত, $DN=AD$
+::: fig চিত্র: $AD$-কে $N$ পর্যন্ত বর্ধিত, $DN=AD$
 <svg viewBox="0 0 320 230" width="300" class="anim">
 <polygon points="60.0,190.0 60.0,60.0 260.0,190.0" class="fillA"/>
 <line x1="60.0" y1="190.0" x2="160.0" y2="125.0" pathLength="1" class="hl draw s1"/>
@@ -69,10 +69,15 @@ $ABC$ ত্রিভুজের $\angle A=$ এক সমকোণ। $BC$ ব
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\triangle ABD$ ও $\triangle NCD$-এ $BD=CD$ | $D$, $BC$ এর মধ্যবিন্দু |
+| ১. $\triangle ABD$ ও $\triangle NCD$-এ $BD=CD$ | $D$, $BC$-এর মধ্যবিন্দু |
 | ২. $AD=ND$ | অঙ্কন অনুসারে |
 | ৩. অন্তর্ভুক্ত $\angle ADB=$ অন্তর্ভুক্ত $\angle NDC$ | বিপ্রতীপ কোণ |
 | ৪. $\therefore \triangle ABD\cong\triangle NCD$, তাই $AB=NC$ | বাহু-কোণ-বাহু (উপপাদ্য ৫) |
+
+এবার $\triangle ACN$-এর দুই বাহুর সমষ্টি দেখি।
+
+| ধাপ | যথার্থতা |
+|:---|:---|
 | ৫. $\triangle ACN$-এ $NC+AC>AN$ | দুই বাহুর সমষ্টি তৃতীয় বাহুর চেয়ে বড় (উপপাদ্য ১৩) |
 | ৬. $\therefore AB+AC>AN$ | ধাপ ৪ থেকে $NC=AB$ |
 | ৭. $AN=AD+DN=2AD$ | ধাপ ২ |
@@ -80,7 +85,7 @@ $ABC$ ত্রিভুজের $\angle A=$ এক সমকোণ। $BC$ ব
 
 **(গ)** **বিশেষ নির্বচন:** $\triangle ABC$-এ $\angle BAC=90^\circ$ এবং $BD=CD$। প্রমাণ করতে হবে যে, $AD=\dfrac12BC$।
 
-**অঙ্কন:** (খ)-এর মতোই $AD$ কে $N$ পর্যন্ত বর্ধিত করি যেন $DN=AD$ হয়, এবং $C$, $N$ যোগ করি।
+**অঙ্কন:** (খ)-এর মতোই $AD$-কে $N$ পর্যন্ত বর্ধিত করি যেন $DN=AD$ হয়, এবং $C$, $N$ যোগ করি।
 
 ::: fig চিত্র: $AB\parallel NC$, তাই $\angle NCA=90^\circ$
 <svg viewBox="0 0 320 230" width="300" class="anim">
@@ -122,6 +127,11 @@ $ABC$ ত্রিভুজের $\angle A=$ এক সমকোণ। $BC$ ব
 | ৩. $\therefore AB\parallel NC$ | সমান একান্তর কোণ ($BC$ ছেদক) |
 | ৪. $\angle BAC+\angle NCA=180^\circ$ | $AC$ ছেদকের একই পাশের অন্তঃস্থ কোণ |
 | ৫. $\therefore \angle NCA=180^\circ-90^\circ=90^\circ$ | $\angle BAC=90^\circ$ |
+
+এবার $\triangle ABC$ ও $\triangle CNA$ তুলনা করি।
+
+| ধাপ | যথার্থতা |
+|:---|:---|
 | ৬. $\triangle ABC$ ও $\triangle CNA$-এ $AB=CN$, $AC=CA$ | ধাপ ২; সাধারণ বাহু |
 | ৭. অন্তর্ভুক্ত $\angle BAC=$ অন্তর্ভুক্ত $\angle NCA$ | প্রত্যেকে $90^\circ$ |
 | ৮. $\therefore \triangle ABC\cong\triangle CNA$, তাই $BC=NA$ | বাহু-কোণ-বাহু (উপপাদ্য ৫) |
@@ -134,7 +144,7 @@ $ABC$ ত্রিভুজের $\angle A=$ এক সমকোণ। $BC$ ব
 :::
 
 ::: q ৬
-$\triangle ABC$ এর $D$ ও $E$ যথাক্রমে $AB$ ও $AC$ এর মধ্যবিন্দু এবং $\angle B$ ও $\angle C$ এর সমদ্বিখণ্ডকদ্বয় $O$ বিন্দুতে মিলিত হয়েছে।
+$\triangle ABC$-এর $D$ ও $E$ যথাক্রমে $AB$ ও $AC$-এর মধ্যবিন্দু এবং $\angle B$ ও $\angle C$-এর সমদ্বিখণ্ডকদ্বয় $O$ বিন্দুতে মিলিত হয়েছে।
 
 (ক) $\triangle PQR$ সমবাহু ত্রিভুজের $QR$ বাহুকে $S$ পর্যন্ত বর্ধিত করা হলে $R$ বিন্দুতে উৎপন্ন সন্নিহিত অন্তঃস্থ কোণের পরিমাণ নির্ণয় করো।
 
@@ -143,9 +153,9 @@ $\triangle ABC$ এর $D$ ও $E$ যথাক্রমে $AB$ ও $AC$ এর
 (গ) প্রমাণ করো যে, $\angle BOC=90^\circ+\dfrac12\angle A$
 :::
 ::: sol
-**(ক)** $QR$ কে $S$ পর্যন্ত বর্ধিত করায় $R$ বিন্দুতে বহিঃস্থ কোণ $\angle PRS$; তার সন্নিহিত অন্তঃস্থ কোণ $\angle PRQ$।
+**(ক)** $QR$-কে $S$ পর্যন্ত বর্ধিত করায় $R$ বিন্দুতে বহিঃস্থ কোণ $\angle PRS$; তার সন্নিহিত অন্তঃস্থ কোণ $\angle PRQ$।
 
-::: fig চিত্র: সমবাহু $\triangle PQR$ এর $QR$ বাহু $S$ পর্যন্ত বর্ধিত
+::: fig চিত্র: সমবাহু $\triangle PQR$-এর $QR$ বাহু $S$ পর্যন্ত বর্ধিত
 <svg viewBox="0 0 330 195" width="310" class="anim">
 <polygon points="115.0,35.0 40.0,164.9 190.0,164.9" class="fillA"/>
 <line x1="190.0" y1="164.9" x2="300.0" y2="164.9" pathLength="1" class="arrow draw s1"/>
@@ -169,9 +179,9 @@ $$3\angle PRQ=180^\circ \quad\Rightarrow\quad \angle PRQ=60^\circ$$
 
 **উত্তর:** সন্নিহিত অন্তঃস্থ কোণ $\angle PRQ=60^\circ$। (আর বহিঃস্থ $\angle PRS=180^\circ-60^\circ=120^\circ$।)
 
-**(খ)** **বিশেষ নির্বচন:** $\triangle ABC$-এ $AB$ ও $AC$ এর মধ্যবিন্দু যথাক্রমে $D$ ও $E$। $D$, $E$ যোগ করা হলো। প্রমাণ করতে হবে যে, $DE\parallel BC$ এবং $DE=\dfrac12BC$।
+**(খ)** **বিশেষ নির্বচন:** $\triangle ABC$-এ $AB$ ও $AC$-এর মধ্যবিন্দু যথাক্রমে $D$ ও $E$। $D$, $E$ যোগ করা হলো। প্রমাণ করতে হবে যে, $DE\parallel BC$ এবং $DE=\dfrac12BC$।
 
-**অঙ্কন:** $DE$ কে $F$ পর্যন্ত বর্ধিত করি যেন $EF=DE$ হয়। $C$, $F$ যোগ করি।
+**অঙ্কন:** $DE$-কে $F$ পর্যন্ত বর্ধিত করি যেন $EF=DE$ হয়। $C$, $F$ যোগ করি।
 
 ::: fig চিত্র: $EF=DE$ এবং $CF$ যোগ করা হলো
 <svg viewBox="0 0 330 230" width="310" class="anim">
@@ -206,22 +216,27 @@ $$3\angle PRQ=180^\circ \quad\Rightarrow\quad \angle PRQ=60^\circ$$
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\triangle ADE$ ও $\triangle CFE$-এ $AE=CE$ | $E$, $AC$ এর মধ্যবিন্দু |
+| ১. $\triangle ADE$ ও $\triangle CFE$-এ $AE=CE$ | $E$, $AC$-এর মধ্যবিন্দু |
 | ২. $DE=FE$ | অঙ্কন অনুসারে |
 | ৩. অন্তর্ভুক্ত $\angle AED=$ অন্তর্ভুক্ত $\angle CEF$ | বিপ্রতীপ কোণ |
 | ৪. $\therefore \triangle ADE\cong\triangle CFE$ | বাহু-কোণ-বাহু (উপপাদ্য ৫) |
 | ৫. $\therefore AD=CF$ এবং $\angle ADE=\angle CFE$ | সর্বসম ত্রিভুজের অনুরূপ বাহু ও কোণ |
 | ৬. $\therefore AD\parallel CF$, অর্থাৎ $BD\parallel CF$ | $\angle ADE$ ও $\angle CFE$ সমান একান্তর কোণ ($DF$ ছেদক) |
-| ৭. $BD=AD=CF$ | $D$, $AB$ এর মধ্যবিন্দু; ধাপ ৫ |
+
+এবার দেখাই যে $BDFC$ একটি সামান্তরিক।
+
+| ধাপ | যথার্থতা |
+|:---|:---|
+| ৭. $BD=AD=CF$ | $D$, $AB$-এর মধ্যবিন্দু; ধাপ ৫ |
 | ৮. $\therefore BDFC$ একটি সামান্তরিক | $BD$ ও $CF$ সমান ও সমান্তরাল |
 | ৯. $\therefore DF\parallel BC$, অর্থাৎ $DE\parallel BC$ | সামান্তরিকের বিপরীত বাহু সমান্তরাল |
 | ১০. $DF=BC$ | সামান্তরিকের বিপরীত বাহু সমান |
 | ১১. $DF=DE+EF=2DE$, তাই $2DE=BC$ | ধাপ ২ |
 | ১২. $\therefore DE\parallel BC$ এবং $DE=\dfrac12BC$ | ধাপ ৯ ও ১১ **(প্রমাণিত)** |
 
-**(গ)** **বিশেষ নির্বচন:** $\triangle ABC$-এর $\angle B$ ও $\angle C$ এর সমদ্বিখণ্ডক $BO$ ও $CO$ পরস্পর $O$ বিন্দুতে মিলিত হয়েছে। প্রমাণ করতে হবে যে, $\angle BOC=90^\circ+\dfrac12\angle A$।
+**(গ)** **বিশেষ নির্বচন:** $\triangle ABC$-এর $\angle B$ ও $\angle C$-এর সমদ্বিখণ্ডক $BO$ ও $CO$ পরস্পর $O$ বিন্দুতে মিলিত হয়েছে। প্রমাণ করতে হবে যে, $\angle BOC=90^\circ+\dfrac12\angle A$।
 
-::: fig চিত্র: $\angle B$ ও $\angle C$ এর সমদ্বিখণ্ডক $O$ বিন্দুতে মিলিত
+::: fig চিত্র: $\angle B$ ও $\angle C$-এর সমদ্বিখণ্ডক $O$ বিন্দুতে মিলিত
 <svg viewBox="0 0 330 235" width="310" class="anim">
 <polygon points="140.0,30.0 40.0,200.0 290.0,200.0" class="fillA"/>
 <line x1="40.0" y1="200.0" x2="150.3" y2="136.9" pathLength="1" class="hl draw s1"/>
@@ -252,7 +267,7 @@ $$3\angle PRQ=180^\circ \quad\Rightarrow\quad \angle PRQ=60^\circ$$
 | ৭. $\therefore \angle BOC=90^\circ+\dfrac12\angle A$ | সরল করে **(প্রমাণিত)** |
 
 ::: tip
-সংখ্যা দিয়ে মিলিয়ে নাও: $\angle A=60^\circ$ হলে $\angle BOC=90^\circ+30^\circ=120^\circ$। $\angle BOC$ সবসময় $90^\circ$ এর চেয়ে বড়, অর্থাৎ স্থূলকোণ।
+সংখ্যা দিয়ে মিলিয়ে নাও: $\angle A=60^\circ$ হলে $\angle BOC=90^\circ+30^\circ=120^\circ$। $\angle BOC$ সবসময় $90^\circ$-এর চেয়ে বড়, অর্থাৎ স্থূলকোণ।
 :::
 :::
 
@@ -265,7 +280,7 @@ $$3\angle PRQ=180^\circ \quad\Rightarrow\quad \angle PRQ=60^\circ$$
 
 (গ) $\angle C$ ও $\angle D$ পরস্পর সম্পূরক এবং $\angle C-\angle D=60^\circ$ হলে, $\angle C$-এর মান নির্ণয় করো।
 
-(ঘ) $\triangle ABC$-এর $BC$ বাহুর উপর যেকোনো বিন্দু $D$ হলে প্রমাণ করো যে, $AB+BC+AC>2AD$।
+(ঘ) $\triangle ABC$-এর $BC$ বাহুর ওপর যেকোনো বিন্দু $D$ হলে প্রমাণ করো যে, $AB+BC+AC>2AD$।
 :::
 ::: sol
 **(ক)** $AB=AC$ বলে $\angle ABC=\angle ACB$ (উপপাদ্য ৬)।
@@ -308,7 +323,7 @@ $$\angle ACD=\angle BAC+\angle ABC=80^\circ+50^\circ=130^\circ$$
 
 **উত্তর:** $\angle ACD=130^\circ$
 
-**(খ)** **বিশেষ নির্বচন:** $\triangle PQR$-এ $PQ=PR$; $QR$, $PR$, $PQ$ এর মধ্যবিন্দু যথাক্রমে $D$, $E$, $F$। $D,E$ ও $D,F$ যোগ করা হলো। দেখাতে হবে যে, $DE=DF$।
+**(খ)** **বিশেষ নির্বচন:** $\triangle PQR$-এ $PQ=PR$; $QR$, $PR$, $PQ$-এর মধ্যবিন্দু যথাক্রমে $D$, $E$, $F$। $D,E$ ও $D,F$ যোগ করা হলো। দেখাতে হবে যে, $DE=DF$।
 
 ::: fig চিত্র: $PQ=PR$; $D$, $E$, $F$ মধ্যবিন্দু
 <svg viewBox="0 0 300 230" width="280" class="anim">
@@ -339,8 +354,8 @@ $$\angle ACD=\angle BAC+\angle ABC=80^\circ+50^\circ=130^\circ$$
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $DE=\dfrac12PQ$ | $D$, $E$ যথাক্রমে $QR$, $PR$ এর মধ্যবিন্দু; তৃতীয় বাহু $PQ$ (উপপাদ্য ১৪) |
-| ২. $DF=\dfrac12PR$ | $D$, $F$ যথাক্রমে $QR$, $PQ$ এর মধ্যবিন্দু; তৃতীয় বাহু $PR$ (উপপাদ্য ১৪) |
+| ১. $DE=\dfrac12PQ$ | $D$, $E$ যথাক্রমে $QR$, $PR$-এর মধ্যবিন্দু; তৃতীয় বাহু $PQ$ (উপপাদ্য ১৪) |
+| ২. $DF=\dfrac12PR$ | $D$, $F$ যথাক্রমে $QR$, $PQ$-এর মধ্যবিন্দু; তৃতীয় বাহু $PR$ (উপপাদ্য ১৪) |
 | ৩. $\dfrac12PQ=\dfrac12PR$ | দেওয়া আছে $PQ=PR$ |
 | ৪. $\therefore DE=DF$ | ধাপ ১, ২ ও ৩ **(দেখানো হলো)** |
 
@@ -359,9 +374,9 @@ $$2\angle C=240^\circ \quad\Rightarrow\quad \angle C=120^\circ$$
 
 **উত্তর:** $\angle C=120^\circ$
 
-**(ঘ)** **বিশেষ নির্বচন:** $\triangle ABC$-এর $BC$ বাহুর উপর $D$ যেকোনো একটি বিন্দু। $A$, $D$ যোগ করা হলো। প্রমাণ করতে হবে যে, $AB+BC+AC>2AD$।
+**(ঘ)** **বিশেষ নির্বচন:** $\triangle ABC$-এর $BC$ বাহুর ওপর $D$ যেকোনো একটি বিন্দু। $A$, $D$ যোগ করা হলো। প্রমাণ করতে হবে যে, $AB+BC+AC>2AD$।
 
-::: fig চিত্র: $BC$ এর উপর যেকোনো বিন্দু $D$
+::: fig চিত্র: $BC$-এর ওপর যেকোনো বিন্দু $D$
 <svg viewBox="0 0 310 220" width="290" class="anim">
 <polygon points="120.0,35.0 45.0,185.0 175.0,185.0" class="fillA s2"/>
 <polygon points="120.0,35.0 175.0,185.0 275.0,185.0" class="fillC s3"/>
@@ -381,7 +396,7 @@ $$2\angle C=240^\circ \quad\Rightarrow\quad \angle C=120^\circ$$
 | ১. $\triangle ABD$-এ $AB+BD>AD$ | দুই বাহুর সমষ্টি তৃতীয় বাহুর চেয়ে বড় (উপপাদ্য ১৩) |
 | ২. $\triangle ACD$-এ $AC+CD>AD$ | একই কারণে (উপপাদ্য ১৩) |
 | ৩. $AB+(BD+CD)+AC>2AD$ | ধাপ ১ ও ২ যোগ করে |
-| ৪. $BD+CD=BC$ | $D$ বিন্দু $BC$ বাহুর উপর |
+| ৪. $BD+CD=BC$ | $D$ বিন্দু $BC$ বাহুর ওপর |
 | ৫. $\therefore AB+BC+AC>2AD$ | ধাপ ৩ ও ৪ **(প্রমাণিত)** |
 
 $D$ বিন্দু $B$-এর সাথে মিলে গেলে $AD=AB$; তখন $BC+AC>AB$ থেকে সরাসরি $AB+BC+AC>2AB=2AD$। $D$ বিন্দু $C$-এর সাথে মিললেও একইভাবে দেখানো যায়।

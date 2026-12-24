@@ -69,8 +69,6 @@ $$\frac12=\frac{1\times3}{2\times3}=\frac36, \qquad \frac13=\frac{1\times2}{3\ti
 $$\frac{a}{b}=\frac{a\times c}{b\times c} \qquad (b\neq0,\ c\neq0)$$
 :::
 
-এই অধ্যায়ে ধরে নেওয়া হয় যে কোনো ভগ্নাংশের হরই শূন্য নয়।
-
 ### অক্ষর থাকলেও একই কাজ
 
 $\dfrac{a}{2b}$ ও $\dfrac{m}{3n}$ ভগ্নাংশ দুটির হর $2b$ ও $3n$। আগে হরের ল.সা.গু. বের করি:
@@ -149,13 +147,7 @@ $4x\times2x^2=8x^3$-কেও সাধারণ হর করা যেত। �
 
 $12$ ও $18$-এর ল.সা.গু. বের করতে যেমন $12=2\times2\times3$ আর $18=2\times3\times3$ ভাঙি, তেমনি $a^2-4$-এর মতো হরকেও আগে উৎপাদকে ভাঙতে হয়। তখন কোন উৎপাদক দুই হরেই আছে তা চোখে পড়ে।
 
-::: compare উৎপাদকে ভাঙার তিনটি উপায়
-| হরের চেহারা | যা করবে | উদাহরণ |
-|---|---|---|
-| সব পদে একই রাশি আছে | সাধারণ উৎপাদক বের করো | $x^2+3x=x(x+3)$ |
-| দুটি বর্গের বিয়োগ | $x^2-y^2=(x+y)(x-y)$ | $a^2-4=(a+2)(a-2)$ |
-| তিন পদ, যেমন $x^2+5x+6$ | মাঝের পদ দুই ভাগ করো | $x^2+5x+6=(x+2)(x+3)$ |
-:::
+হর ভাঙতে লঘুকরণের সেই একই পথগুলো লাগে: সাধারণ উৎপাদক নেওয়া, দুই বর্গের অন্তরের সূত্র, আর মধ্যপদ বিশ্লেষণ।
 
 ::: example উদাহরণ ৫
 সাধারণ হরবিশিষ্ট ভগ্নাংশে রূপান্তর করো: $\dfrac{2}{a^2-4},\ \dfrac{5}{a^2+3a-10}$
@@ -244,43 +236,43 @@ x^2-x-12 &= x^2+3x-4x-12 \\
 <rect x="130" y="12" width="78" height="34" rx="6" class="fillA sA s1"/>
 <text x="169" y="34" class="lbl s1" text-anchor="middle">x</text>
 <rect x="216" y="12" width="78" height="34" rx="6" class="dash hl s5"/>
-<text x="255" y="34" class="lbl tB s5" text-anchor="middle">x + 2</text>
+<text x="255" y="34" class="lbl tB s5" text-anchor="middle">x <tspan class="num" font-style="normal">+ 2</tspan></text>
 <rect x="302" y="12" width="78" height="34" rx="6" class="fillA sA s1"/>
-<text x="341" y="34" class="lbl s1" text-anchor="middle">x + 3</text>
+<text x="341" y="34" class="lbl s1" text-anchor="middle">x <tspan class="num" font-style="normal">+ 3</tspan></text>
 <rect x="388" y="12" width="78" height="34" rx="6" class="dash hl s5"/>
-<text x="427" y="34" class="lbl tB s5" text-anchor="middle">x − 4</text>
+<text x="427" y="34" class="lbl tB s5" text-anchor="middle">x <tspan class="num" font-style="normal">− 4</tspan></text>
 <text x="118" y="80" class="bn s2" text-anchor="end">২য় হর</text>
 <rect x="130" y="58" width="78" height="34" rx="6" class="dash hl s6"/>
 <text x="169" y="80" class="lbl tB s6" text-anchor="middle">x</text>
 <rect x="216" y="58" width="78" height="34" rx="6" class="fillA sA s2"/>
-<text x="255" y="80" class="lbl s2" text-anchor="middle">x + 2</text>
+<text x="255" y="80" class="lbl s2" text-anchor="middle">x <tspan class="num" font-style="normal">+ 2</tspan></text>
 <rect x="302" y="58" width="78" height="34" rx="6" class="fillA sA s2"/>
-<text x="341" y="80" class="lbl s2" text-anchor="middle">x + 3</text>
+<text x="341" y="80" class="lbl s2" text-anchor="middle">x <tspan class="num" font-style="normal">+ 3</tspan></text>
 <rect x="388" y="58" width="78" height="34" rx="6" class="dash hl s6"/>
-<text x="427" y="80" class="lbl tB s6" text-anchor="middle">x − 4</text>
+<text x="427" y="80" class="lbl tB s6" text-anchor="middle">x <tspan class="num" font-style="normal">− 4</tspan></text>
 <text x="118" y="126" class="bn s3" text-anchor="end">৩য় হর</text>
 <rect x="130" y="104" width="78" height="34" rx="6" class="dash hl s7"/>
 <text x="169" y="126" class="lbl tB s7" text-anchor="middle">x</text>
 <rect x="216" y="104" width="78" height="34" rx="6" class="dash hl s7"/>
-<text x="255" y="126" class="lbl tB s7" text-anchor="middle">x + 2</text>
+<text x="255" y="126" class="lbl tB s7" text-anchor="middle">x <tspan class="num" font-style="normal">+ 2</tspan></text>
 <rect x="302" y="104" width="78" height="34" rx="6" class="fillA sA s3"/>
-<text x="341" y="126" class="lbl s3" text-anchor="middle">x + 3</text>
+<text x="341" y="126" class="lbl s3" text-anchor="middle">x <tspan class="num" font-style="normal">+ 3</tspan></text>
 <rect x="388" y="104" width="78" height="34" rx="6" class="fillA sA s3"/>
-<text x="427" y="126" class="lbl s3" text-anchor="middle">x − 4</text>
+<text x="427" y="126" class="lbl s3" text-anchor="middle">x <tspan class="num" font-style="normal">− 4</tspan></text>
 <line x1="20" y1="152" x2="470" y2="152" class="thin s4"/>
 <text x="118" y="188" class="bn s4" text-anchor="end">হরের ল.সা.গু.</text>
 <rect x="130" y="166" width="78" height="34" rx="6" class="fillC sC s4"/>
 <text x="169" y="188" class="lbl s4" text-anchor="middle">x</text>
 <rect x="216" y="166" width="78" height="34" rx="6" class="fillC sC s4"/>
-<text x="255" y="188" class="lbl s4" text-anchor="middle">x + 2</text>
+<text x="255" y="188" class="lbl s4" text-anchor="middle">x <tspan class="num" font-style="normal">+ 2</tspan></text>
 <rect x="302" y="166" width="78" height="34" rx="6" class="fillC sC s4"/>
-<text x="341" y="188" class="lbl s4" text-anchor="middle">x + 3</text>
+<text x="341" y="188" class="lbl s4" text-anchor="middle">x <tspan class="num" font-style="normal">+ 3</tspan></text>
 <rect x="388" y="166" width="78" height="34" rx="6" class="fillC sC s4"/>
-<text x="427" y="188" class="lbl s4" text-anchor="middle">x − 4</text>
+<text x="427" y="188" class="lbl s4" text-anchor="middle">x <tspan class="num" font-style="normal">− 4</tspan></text>
 <rect x="60" y="222" width="22" height="16" rx="4" class="fillA sA s1"/>
 <text x="90" y="235" class="bn small s1">হরে আছে</text>
 <rect x="210" y="222" width="22" height="16" rx="4" class="dash hl s5"/>
-<text x="240" y="235" class="bn small s5">হরে নেই, তাই এটি দিয়ে লব ও হরকে গুণ</text>
+<text x="240" y="235" class="bn small s5">হরে নেই, তাই এটি দিয়ে লব ও হরকে গুণ করি</text>
 </svg>
 :::
 

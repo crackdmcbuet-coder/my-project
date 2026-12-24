@@ -16,7 +16,7 @@
 - এরা পানিতে ভাসা কাঠ, পাতা বা অন্য কিছুর সাথে দেহ আটকে রাখে, অথবা মুক্তভাবে সাঁতার কাটে।
 
 ::: fig চিত্র ১.২: <i>Hydra</i>-র লম্বচ্ছেদ (লম্বালম্বি কাটলে যেমন দেখায়)
-<svg viewBox="0 0 540 410" width="460" class="anim">
+<svg viewBox="0 0 540 410" width="400" class="anim">
 <path d="M288,142 C350,135 370,95 392,62" class="s5" style="fill:none;stroke:#1b6ca8;stroke-width:16;stroke-linecap:round"/>
 <path d="M288,142 C350,135 370,95 392,62" class="s5" style="fill:none;stroke:#a5d0f5;stroke-width:13.6;stroke-linecap:round"/>
 <path d="M288,142 C350,135 370,95 392,62" class="s5" style="fill:none;stroke:#f9c08a;stroke-width:7;stroke-linecap:round"/>

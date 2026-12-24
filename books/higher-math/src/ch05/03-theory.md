@@ -11,7 +11,7 @@ $\sqrt{2x+9}-\sqrt{x-4}=\sqrt{x+1}$ — এ ধরনের সমীকরণ�
 :::
 
 ::: formula মূলচিহ্ন সরানোর ভিত্তি
-$A\geq 0$ হলে $\sqrt{A}$ বলতে $A$ এর **অঋণাত্মক** বর্গমূলকে বোঝায়, এবং
+$A\geq 0$ হলে $\sqrt{A}$ বলতে $A$ এর **অঋণাত্মক** বর্গমূলকে বোঝায়। $A\geq0$ ও $B\geq0$ হলে
 $$\left(\sqrt{A}\right)^2=A \qquad\qquad \left(\sqrt{A}\pm\sqrt{B}\right)^2=A+B\pm2\sqrt{A}\sqrt{B}$$
 দুই পক্ষ সমান হলে তাদের বর্গও সমান: $P=Q$ হলে $P^2=Q^2$।
 :::
@@ -51,6 +51,7 @@ x&=(x-2)^2=x^2-4x+4\\
 <text x="46" y="24" class="lbl" text-anchor="middle">y</text>
 <text x="50" y="165" class="num" text-anchor="middle">0</text>
 <text x="105" y="167" class="num" text-anchor="middle">1</text>
+<text x="156" y="167" class="num" text-anchor="middle">2</text>
 <text x="195" y="167" class="num" text-anchor="middle">3</text>
 <text x="240" y="167" class="num" text-anchor="middle">4</text>
 <text x="285" y="167" class="num" text-anchor="middle">5</text>
@@ -61,7 +62,7 @@ x&=(x-2)^2=x^2-4x+4\\
 <path d="M60.0,150.0 L61.8,141.0 L67.2,132.0 L76.2,123.0 L88.8,114.0 L105.0,105.0 L124.8,96.0 L148.2,87.0 L175.2,78.0 L205.8,69.0 L240.0,60.0 L277.8,51.0 L319.2,42.0 L364.2,33.0" pathLength="1" class="draw s1 sA thick"/>
 <text x="352" y="54" class="lbl tA s1" text-anchor="middle">y = √x</text>
 <line x1="60" y1="240" x2="278" y2="22" pathLength="1" class="draw s2 hl"/>
-<text x="224" y="30" class="lbl tB s2" text-anchor="middle">y = x − 2</text>
+<text x="186" y="30" class="lbl tB s2" text-anchor="middle">y = x − 2</text>
 <circle cx="240" cy="60" r="4.5" class="dot s3"/>
 <line x1="240" y1="60" x2="240" y2="150" class="dash thin s3"/>
 <text x="254" y="84" class="bn tC b s3">x = 4 আসল মূল</text>
@@ -304,8 +305,11 @@ $$\begin{aligned}
 
 **শুদ্ধি পরীক্ষা:**
 
-- $x=\dfrac{144}{7}$ হলে $x+16=\dfrac{256}{7}$, তাই $\dfrac{x}{x+16}=\dfrac{144}{256}=\dfrac{9}{16}$। বামপক্ষ $=\dfrac34+\dfrac43=\dfrac{9+16}{12}=\dfrac{25}{12}=$ ডানপক্ষ।
-- $x=-\dfrac{256}{7}$ হলে $x+16=-\dfrac{144}{7}$, তাই $\dfrac{x}{x+16}=\dfrac{256}{144}=\dfrac{16}{9}$। বামপক্ষ $=\dfrac43+\dfrac34=\dfrac{25}{12}=$ ডানপক্ষ।
+$x=\dfrac{144}{7}$ হলে $x+16=\dfrac{256}{7}$, তাই
+$$\frac{x}{x+16}=\frac{144}{256}=\frac{9}{16},\qquad \text{বামপক্ষ}=\frac34+\frac43=\frac{9+16}{12}=\frac{25}{12}=\text{ডানপক্ষ}$$
+
+$x=-\dfrac{256}{7}$ হলে $x+16=-\dfrac{144}{7}$, তাই
+$$\frac{x}{x+16}=\frac{256}{144}=\frac{16}{9},\qquad \text{বামপক্ষ}=\frac43+\frac34=\frac{16+9}{12}=\frac{25}{12}=\text{ডানপক্ষ}$$
 
 দ্বিতীয় ক্ষেত্রে $x$ ঋণাত্মক হলেও লব ও হর দুটিই ঋণাত্মক, তাই ভগ্নাংশটি ধনাত্মক এবং বর্গমূল সংজ্ঞায়িত।
 
@@ -354,15 +358,20 @@ $$\begin{aligned}
 <text x="446" y="204" class="lbl" text-anchor="middle">x</text>
 <text x="216" y="28" class="lbl" text-anchor="middle">y</text>
 <text x="110" y="227" class="num" text-anchor="middle">-3</text>
+<text x="150" y="227" class="num" text-anchor="middle">-2</text>
 <text x="190" y="227" class="num" text-anchor="middle">-1</text>
 <text x="240" y="227" class="num" text-anchor="middle">0</text>
 <text x="270" y="227" class="num" text-anchor="middle">1</text>
+<text x="310" y="227" class="num" text-anchor="middle">2</text>
 <text x="350" y="227" class="num" text-anchor="middle">3</text>
 <text x="222" y="62" class="num" text-anchor="end">2</text>
-<text x="222" y="155" class="num" text-anchor="end">1</text>
-<path d="M46.0,193.0 L60.7,192.0 L75.3,190.8 L90.0,189.4 L104.7,187.8 L119.3,185.7 L134.0,183.0 L148.7,179.4 L163.3,174.1 L178.0,164.5 L184.0,156.8 L187.6,148.3 L189.2,140.5 L190.0,121.8 L190.8,103.1 L192.4,95.3 L196.0,86.9 L202.0,79.6 L210.0,74.3 L220.0,71.0 L230.0,70.0 L240.0,71.0 L250.0,74.3 L258.0,79.6 L264.0,86.9 L267.6,95.3 L269.2,103.1 L270.0,121.8 L270.8,140.5 L272.4,148.3 L276.0,156.8 L282.0,164.5 L296.7,174.1 L311.3,179.4 L326.0,183.0 L340.7,185.7 L355.3,187.8 L370.0,189.4 L384.7,190.8 L399.3,192.0 L414.0,193.0" pathLength="1" class="draw s1 sA thick"/>
+<text x="222" y="145" class="num" text-anchor="end">1</text>
+<path d="M46.0,193.0 L70.0,191.3 L90.0,189.4 L110.0,187.1 L130.0,183.8 L142.0,181.2 L154.0,177.8 L162.0,174.7 L168.0,171.7 L174.0,167.9 L178.0,164.5 L182.0,159.9 L184.0,156.8 L186.0,152.9 L187.6,148.3 L188.8,143.1 L189.6,136.7 L189.9,130.6 L190.0,121.8 L190.1,113.0 L190.4,106.9 L191.2,100.5 L192.4,95.3 L194.0,90.8 L196.0,86.9 L198.0,83.9 L202.0,79.6 L206.0,76.6 L210.0,74.3 L214.0,72.7 L218.0,71.4 L222.0,70.6 L226.0,70.2 L230.0,70.0 L234.0,70.2 L238.0,70.6 L242.0,71.4 L246.0,72.7 L250.0,74.3 L254.0,76.6 L258.0,79.6 L262.0,83.9 L264.0,86.9 L266.0,90.8 L267.6,95.3 L268.8,100.5 L269.6,106.9 L269.9,113.0 L270.0,121.8 L270.1,130.6 L270.4,136.7 L271.2,143.1 L272.4,148.3 L274.0,152.9 L276.0,156.8 L278.0,159.9 L282.0,164.5 L286.0,167.9 L292.0,171.7 L298.0,174.7 L306.0,177.8 L318.0,181.2 L330.0,183.8 L350.0,187.1 L370.0,189.4 L390.0,191.3 L414.0,193.0" pathLength="1" class="draw s1 sA thick"/>
 <line x1="40" y1="121.8" x2="425" y2="121.8" pathLength="1" class="draw s2 hl"/>
-<text x="386" y="112" class="lbl tB s2" text-anchor="middle">y = ∛2</text>
+<text x="362" y="112" class="lbl tB s2">y =</text>
+<path d="M391 106 l3 -2 l4 9 l5 -16 h13" class="thin sB s2"/>
+<text x="391" y="101" class="num small tB s2" text-anchor="middle">3</text>
+<text x="404" y="112" class="num tB s2">2</text>
 <circle cx="190" cy="121.8" r="4.5" class="dot s3"/>
 <circle cx="270" cy="121.8" r="4.5" class="dot s3"/>
 <path d="M190 121.8 V210 M270 121.8 V210" class="dash thin s3"/>

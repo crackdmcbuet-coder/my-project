@@ -9,12 +9,12 @@
 :::
 
 ::: formula ঘর্ষণ বল (Frictional Force)
-দুটি বস্তু পরস্পরের সংস্পর্শে থেকে একটির ওপর দিয়ে অন্যটি চলতে চেষ্টা করলে বা চলতে থাকলে স্পর্শতলে গতির বিরুদ্ধে যে বাধাদানকারী বল তৈরি হয়, তাকে ঘর্ষণ বল বলে।
+দুটি বস্তু পরস্পরের সংস্পর্শে থেকে একটির উপর দিয়ে অন্যটি চলতে চেষ্টা করলে বা চলতে থাকলে স্পর্শতলে গতির বিরুদ্ধে যে বাধাদানকারী বল তৈরি হয়, তাকে ঘর্ষণ বল বলে।
 
 প্রতীক $f$, একক নিউটন ($\mathrm{N}$)। এটি প্রয়োগ করা বলের **বিপরীত দিকে** কাজ করে।
 :::
 
-টেবিলের ওপর একটি কাঠের টুকরো ভাবো। ডান দিকে $F$ বল দিলে ঘর্ষণ $f$ কাজ করে বাম দিকে। তখন মনে হতে পারে, ঘর্ষণ যেহেতু বাম দিকে, বাম দিকে ঠেললে দুটি বল যোগ হয়ে বাড়তি বল পাওয়া যাবে। বাস্তবে তা হয় না। বলের দিক উল্টে দিলে ঘর্ষণও সঙ্গে সঙ্গে উল্টে যায়।
+টেবিলের উপর একটি কাঠের টুকরো ভাবো। ডান দিকে $F$ বল দিলে ঘর্ষণ $f$ কাজ করে বাম দিকে। তখন মনে হতে পারে, ঘর্ষণ যেহেতু বাম দিকে, বাম দিকে ঠেললে দুটি বল যোগ হয়ে বাড়তি বল পাওয়া যাবে। বাস্তবে তা হয় না। বলের দিক উল্টে দিলে ঘর্ষণও সঙ্গে সঙ্গে উল্টে যায়।
 
 ::: fig চিত্র: বল $F$ উল্টো দিকে দিলে ঘর্ষণ বল $f$-ও উল্টে যায় (পাঠ্যবইয়ের চিত্র ৩.১৫ অবলম্বনে)
 <svg viewBox="0 0 530 245" width="500" class="anim">
@@ -41,12 +41,12 @@
 $$F-f=ma$$
 
 ::: warn ঘর্ষণ কখনো নিজে থেকে বস্তুকে চালায় না
-স্থির টেবিলে রাখা টুকরোর ওপর কোনো অনুভূমিক বল না দিলে ঘর্ষণ বলও **শূন্য**। ঘর্ষণের নির্দিষ্ট কোনো দিক আগে থেকে ঠিক করা থাকে না; বল দেওয়ার পর তার বিপরীত দিকে ঘর্ষণ তৈরি হয়।
+স্থির টেবিলে রাখা টুকরোর উপর কোনো অনুভূমিক বল না দিলে ঘর্ষণ বলও **শূন্য**। ঘর্ষণের নির্দিষ্ট কোনো দিক আগে থেকে ঠিক করা থাকে না; বল দেওয়ার পর তার বিপরীত দিকে ঘর্ষণ তৈরি হয়।
 :::
 
-### ব্লকের ওপর কোন কোন বল কাজ করে
+### ব্লকের উপর কোন কোন বল কাজ করে
 
-ঘর্ষণের অঙ্ক করার আগে সব সময় মুক্তবস্তু চিত্র (free-body diagram) আঁকো, অর্থাৎ শুধু বস্তুটি এবং তার ওপর কাজ করা বলগুলো।
+ঘর্ষণের অঙ্ক করার আগে সব সময় মুক্তবস্তু চিত্র (free-body diagram) আঁকো, অর্থাৎ শুধু বস্তুটি এবং তার উপর কাজ করা বলগুলো।
 
 ::: fig চিত্র: অনুভূমিক তলে ব্লকের মুক্তবস্তু চিত্র (সমবেগে বা স্থির থাকলে $F=f$ এবং $N=mg$)
 <svg viewBox="0 0 480 310" width="430" class="anim">
@@ -75,12 +75,12 @@ $$F-f=ma$$
 
 ### ওজন চাপালে ঘর্ষণ বাড়ে কেন
 
-কাঠের টুকরোর ওপর বাড়তি ওজন বসালে ঘর্ষণ বেড়ে যায়। ব্যাপারটি একটু অদ্ভুত, কারণ ওজন কাজ করে নিচের দিকে, আর ঘর্ষণ কাজ করে তল বরাবর; দুটি পরস্পরের **লম্ব**। এর উত্তর লুকিয়ে আছে স্পর্শতলের গঠনে।
+কাঠের টুকরোর উপর বাড়তি ওজন বসালে ঘর্ষণ বেড়ে যায়। ব্যাপারটি একটু অদ্ভুত, কারণ ওজন কাজ করে নিচের দিকে, আর ঘর্ষণ কাজ করে তল বরাবর; দুটি পরস্পরের **লম্ব**। এর উত্তর লুকিয়ে আছে স্পর্শতলের গঠনে।
 
 ::: fig চিত্র: একই ব্লকে ওজন চাপালে ঘর্ষণ বাড়ে, নাড়াতে বেশি বল লাগে
 <svg viewBox="0 0 530 248" width="480" class="anim">
 <g class="s1"><rect x="29.0" y="179.0" width="14.0" height="40.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><rect x="207.0" y="179.0" width="14.0" height="40.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><rect x="15.0" y="165.0" width="220.0" height="14.0" rx="2" class="" style="fill:#e8c98f;stroke:#8a5a17"/><rect x="85.0" y="110.0" width="80.0" height="55.0" rx="3" class="fillA sA"/><text x="125.0" y="142.0" class="bn" text-anchor="middle">ব্লক</text><line x1="165.0" y1="137.0" x2="201.0" y2="137.0" class="arrow aux thick"/><text x="183.0" y="128.0" class="lbl tA" text-anchor="middle">F</text><line x1="85.0" y1="159.0" x2="49.0" y2="159.0" class="arrow thick sR"/><text x="67.0" y="146.0" class="lbl tR" text-anchor="middle">f</text><text x="125.0" y="30.0" class="bn b" text-anchor="middle">শুধু ব্লক</text><text x="125.0" y="236.0" class="bn tR" text-anchor="middle">চাপ কম, ঘর্ষণ কম</text></g>
-<g class="s2"><rect x="299.0" y="179.0" width="14.0" height="40.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><rect x="477.0" y="179.0" width="14.0" height="40.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><rect x="285.0" y="165.0" width="220.0" height="14.0" rx="2" class="" style="fill:#e8c98f;stroke:#8a5a17"/><rect x="355.0" y="110.0" width="80.0" height="55.0" rx="3" class="fillA sA"/><text x="395.0" y="142.0" class="bn" text-anchor="middle">ব্লক</text><rect x="367.0" y="78.0" width="56.0" height="32.0" rx="3" class="fillGray"/><text x="395.0" y="99.0" class="bn small" text-anchor="middle">ওজন</text><line x1="435.0" y1="137.0" x2="501.0" y2="137.0" class="arrow aux thick"/><text x="468.0" y="128.0" class="lbl tA" text-anchor="middle">F</text><line x1="355.0" y1="159.0" x2="289.0" y2="159.0" class="arrow thick sR"/><text x="322.0" y="146.0" class="lbl tR" text-anchor="middle">f</text><text x="395.0" y="30.0" class="bn b" text-anchor="middle">ওপরে ওজন চাপানো</text><text x="395.0" y="236.0" class="bn tR" text-anchor="middle">চাপ বেশি, ঘর্ষণ বেশি</text></g>
+<g class="s2"><rect x="299.0" y="179.0" width="14.0" height="40.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><rect x="477.0" y="179.0" width="14.0" height="40.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><rect x="285.0" y="165.0" width="220.0" height="14.0" rx="2" class="" style="fill:#e8c98f;stroke:#8a5a17"/><rect x="355.0" y="110.0" width="80.0" height="55.0" rx="3" class="fillA sA"/><text x="395.0" y="142.0" class="bn" text-anchor="middle">ব্লক</text><rect x="367.0" y="78.0" width="56.0" height="32.0" rx="3" class="fillGray"/><text x="395.0" y="99.0" class="bn small" text-anchor="middle">ওজন</text><line x1="435.0" y1="137.0" x2="501.0" y2="137.0" class="arrow aux thick"/><text x="468.0" y="128.0" class="lbl tA" text-anchor="middle">F</text><line x1="355.0" y1="159.0" x2="289.0" y2="159.0" class="arrow thick sR"/><text x="322.0" y="146.0" class="lbl tR" text-anchor="middle">f</text><text x="395.0" y="30.0" class="bn b" text-anchor="middle">উপরে ওজন চাপানো</text><text x="395.0" y="236.0" class="bn tR" text-anchor="middle">চাপ বেশি, ঘর্ষণ বেশি</text></g>
 </svg>
 :::
 
@@ -109,16 +109,16 @@ $$F-f=ma$$
 ::: steps ঘর্ষণ বল যেভাবে তৈরি হয়
 1. **স্পর্শ:** দুটি তলের এবড়োথেবড়ো উঁচু অংশগুলো একে অন্যকে ছোঁয়।
 2. **আটকে যাওয়া:** এক তলের খাঁজ অন্য তলের খাঁজে আটকে যায়।
-3. **গতিতে বাধা:** একটি তল অন্যটির ওপর দিয়ে যেতে চাইলে আটকানো অংশগুলো বাধা দেয়।
+3. **গতিতে বাধা:** একটি তল অন্যটির উপর দিয়ে যেতে চাইলে আটকানো অংশগুলো বাধা দেয়।
 4. **ঘর্ষণ বল:** এই বাধাই বিপরীত দিকের ঘর্ষণ বল হিসেবে প্রকাশ পায়।
 :::
 
-এবার ওজনের প্রশ্নের উত্তর দেওয়া যায়। ওপর থেকে চাপ দিলে আরও বেশি অংশ একে অন্যকে স্পর্শ করে এবং এক তলের খাঁজ অন্য তলের আরও গভীরে ঢোকে। ফলে সরাতে বাধা বেশি, অর্থাৎ ঘর্ষণ বেশি।
+এবার ওজনের প্রশ্নের উত্তর দেওয়া যায়। উপর থেকে চাপ দিলে আরও বেশি অংশ একে অন্যকে স্পর্শ করে এবং এক তলের খাঁজ অন্য তলের আরও গভীরে ঢোকে। ফলে সরাতে বাধা বেশি, অর্থাৎ ঘর্ষণ বেশি।
 
 ::: fig চিত্র: চাপ বাড়লে এক তলের খাঁজ অন্য তলের খাঁজে গভীরভাবে বসে
 <svg viewBox="0 0 530 235" width="480" class="anim">
-<g class="s1"><polygon points="25,55 25.0,92.0 50.0,118.0 75.0,92.0 100.0,118.0 125.0,92.0 150.0,118.0 175.0,92.0 200.0,118.0 225.0,92.0 225,55" class="fillA sA"/><polygon points="25,180 25.0,109.0 50.0,135.0 75.0,109.0 100.0,135.0 125.0,109.0 150.0,135.0 175.0,109.0 200.0,135.0 225.0,109.0 225,180" style="fill:#e8c98f;stroke:#8a5a17"/><text x="125.0" y="82.0" class="bn small" text-anchor="middle">ওপরের তল</text><text x="125.0" y="160.0" class="bn small" text-anchor="middle">নিচের তল</text><text x="125.0" y="204.0" class="bn b" text-anchor="middle">খাঁজ আলগাভাবে বসেছে</text><text x="125.0" y="226.0" class="bn tR" text-anchor="middle">ঘর্ষণ কম</text><line x1="125.0" y1="22.0" x2="125.0" y2="50.0" class="arrow thick hl"/><text x="170.0" y="40.0" class="bn small tB" text-anchor="middle">চাপ</text></g>
-<g class="s2"><polygon points="295,55 295.0,92.0 320.0,118.0 345.0,92.0 370.0,118.0 395.0,92.0 420.0,118.0 445.0,92.0 470.0,118.0 495.0,92.0 495,55" class="fillA sA"/><polygon points="295,180 295.0,96.0 320.0,122.0 345.0,96.0 370.0,122.0 395.0,96.0 420.0,122.0 445.0,96.0 470.0,122.0 495.0,96.0 495,180" style="fill:#e8c98f;stroke:#8a5a17"/><text x="395.0" y="82.0" class="bn small" text-anchor="middle">ওপরের তল</text><text x="395.0" y="160.0" class="bn small" text-anchor="middle">নিচের তল</text><text x="395.0" y="204.0" class="bn b" text-anchor="middle">খাঁজ গভীরে ঢুকেছে</text><text x="395.0" y="226.0" class="bn tR" text-anchor="middle">ঘর্ষণ বেশি</text><line x1="335.0" y1="22.0" x2="335.0" y2="50.0" class="arrow thick hl"/><line x1="395.0" y1="22.0" x2="395.0" y2="50.0" class="arrow thick hl"/><line x1="455.0" y1="22.0" x2="455.0" y2="50.0" class="arrow thick hl"/><text x="365.0" y="40.0" class="bn small tB" text-anchor="middle">চাপ</text></g>
+<g class="s1"><polygon points="25,55 25.0,92.0 50.0,118.0 75.0,92.0 100.0,118.0 125.0,92.0 150.0,118.0 175.0,92.0 200.0,118.0 225.0,92.0 225,55" class="fillA sA"/><polygon points="25,180 25.0,109.0 50.0,135.0 75.0,109.0 100.0,135.0 125.0,109.0 150.0,135.0 175.0,109.0 200.0,135.0 225.0,109.0 225,180" style="fill:#e8c98f;stroke:#8a5a17"/><text x="125.0" y="82.0" class="bn small" text-anchor="middle">উপরের তল</text><text x="125.0" y="160.0" class="bn small" text-anchor="middle">নিচের তল</text><text x="125.0" y="204.0" class="bn b" text-anchor="middle">খাঁজ আলগাভাবে বসেছে</text><text x="125.0" y="226.0" class="bn tR" text-anchor="middle">ঘর্ষণ কম</text><line x1="125.0" y1="22.0" x2="125.0" y2="50.0" class="arrow thick hl"/><text x="170.0" y="40.0" class="bn small tB" text-anchor="middle">চাপ</text></g>
+<g class="s2"><polygon points="295,55 295.0,92.0 320.0,118.0 345.0,92.0 370.0,118.0 395.0,92.0 420.0,118.0 445.0,92.0 470.0,118.0 495.0,92.0 495,55" class="fillA sA"/><polygon points="295,180 295.0,96.0 320.0,122.0 345.0,96.0 370.0,122.0 395.0,96.0 420.0,122.0 445.0,96.0 470.0,122.0 495.0,96.0 495,180" style="fill:#e8c98f;stroke:#8a5a17"/><text x="395.0" y="82.0" class="bn small" text-anchor="middle">উপরের তল</text><text x="395.0" y="160.0" class="bn small" text-anchor="middle">নিচের তল</text><text x="395.0" y="204.0" class="bn b" text-anchor="middle">খাঁজ গভীরে ঢুকেছে</text><text x="395.0" y="226.0" class="bn tR" text-anchor="middle">ঘর্ষণ বেশি</text><line x1="335.0" y1="22.0" x2="335.0" y2="50.0" class="arrow thick hl"/><line x1="395.0" y1="22.0" x2="395.0" y2="50.0" class="arrow thick hl"/><line x1="455.0" y1="22.0" x2="455.0" y2="50.0" class="arrow thick hl"/><text x="365.0" y="40.0" class="bn small tB" text-anchor="middle">চাপ</text></g>
 </svg>
 :::
 

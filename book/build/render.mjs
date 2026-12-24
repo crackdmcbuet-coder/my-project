@@ -121,6 +121,10 @@ export function preprocess(text) {
   lines.forEach((ln, i) => {
     if (/^```/.test(ln)) inFence = !inFence;
     if (inFence) return;
+    // chapter numbers in headings carry Bengali digits ("অধ্যায় 9" -> "অধ্যায় ৯")
+    if (/^#{1,4}\s.*অধ্যায় \d/.test(ln)) {
+      lines[i] = ln = ln.replace(/অধ্যায় (\d+)/g, (m, n) => 'অধ্যায় ' + n.replace(/\d/g, (d) => '০১২৩৪৫৬৭৮৯'[d]));
+    }
     // answer options written on one line: "(ক) ...  (খ) ..." — keep a wide gap (plain double spaces collapse)
     if (ln.includes('(ক)') && !ln.trimStart().startsWith('<') && !ln.trimStart().startsWith('|')) {
       lines[i] = ln = ln.replace(/(?:[ \t]{2,}|[ \t]*(?:&emsp;|\u2003)+[ \t]*)\((খ|গ|ঘ)\)/g, ' &emsp;&ensp;($1)');
