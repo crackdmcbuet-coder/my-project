@@ -2,16 +2,23 @@
 // Usage: node shots.js [review-dir]
 const { chromium } = require('playwright');
 const path = require('path');
+const fs = require('fs');
 (async () => {
   const review = process.argv[2];
   const browser = await chromium.launch();
   const url = 'file://' + path.join(__dirname, 'web', 'index.html');
   const errors = [];
+  // start from an empty set, so an image left by an earlier run is never taken for a figure state
+  const figDir = path.join(__dirname, 'fig');
+  fs.mkdirSync(figDir, { recursive: true });
+  for (const f of fs.readdirSync(figDir)) if (/^(bn|en)-.*\.png$/.test(f)) fs.unlinkSync(path.join(figDir, f));
   for (const lang of ['bn', 'en']) {
     const page = await browser.newPage({ viewport: { width: 700, height: 900 }, deviceScaleFactor: 2 });
     page.on('pageerror', e => errors.push(String(e)));
     await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
     await page.goto(url + '#' + lang + '-0');
+    await page.addStyleTag({ content: '.bar{display:none}' });
+    await page.evaluate(() => document.fonts.ready.then(() => true));
     await page.waitForTimeout(400);
     for (const fig of await page.$$('.lang-' + lang + ' .fig')) {
       const name = (await fig.getAttribute('id')).replace(lang + '-fig-', '');
@@ -60,5 +67,6 @@ const path = require('path');
     }
   }
   console.log('page errors:', errors.length ? errors : 'none');
+  if (errors.length) process.exitCode = 1;
   await browser.close();
 })();

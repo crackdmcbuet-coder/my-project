@@ -36,6 +36,23 @@
       b.setAttribute("aria-pressed", String(b.dataset.setlang === lang));
     });
     store("ruqyah-book-lang", lang);
+    if (keepPlace) {
+      // keep the address in step with the chosen language, so a reload or a copied link stays in it
+      var h = /^#(bn|en)(-[a-z0-9-]+)$/.exec(location.hash);
+      if (h && h[1] !== lang) { try { history.replaceState(null, "", "#" + lang + h[2]); } catch (e) {} }
+      // carry each figure's chosen state and the dhikr tally over to its copy in the other language
+      var other = lang === "bn" ? "en" : "bn";
+      document.querySelectorAll(".lang-" + other + " .fig[data-state]").forEach(function (from) {
+        var to = document.getElementById(lang + from.id.slice(2));
+        if (!to) return;
+        to.dataset.state = from.dataset.state;
+        to.querySelectorAll(".seg button").forEach(function (x) {
+          x.setAttribute("aria-pressed", String(x.dataset.val === from.dataset.state));
+        });
+        var src = from.querySelectorAll(".w-item");
+        to.querySelectorAll(".w-item").forEach(function (item, i) { if (src[i]) item.dataset.n = src[i].dataset.n || 0; });
+      });
+    }
     document.querySelectorAll(".w-item").forEach(paint);
     if (at) {
       var target = document.querySelector(".lang-" + lang + ' [data-ch="' + at.ch + '"]');
@@ -46,7 +63,7 @@
     }
   }
   document.querySelectorAll("[data-setlang]").forEach(function (b) {
-    b.addEventListener("click", function () { setLang(b.dataset.setlang, true); });
+    b.addEventListener("click", function () { if (b.dataset.setlang !== root.dataset.lang) setLang(b.dataset.setlang, true); });
   });
 
   // ---- contents rail --------------------------------------------------
@@ -102,7 +119,9 @@
     var n = Number(item.dataset.n || 0);
     item.style.setProperty("--p", t ? Math.min(n / t, 1) : (n ? 1 : 0));
     item.classList.toggle("done", t > 0 && n >= t);
-    item.querySelector("text").textContent = t ? num(n) + "/" + num(t) : num(n);
+    var label = t ? num(n) + "/" + num(t) : num(n);
+    item.querySelector("text").textContent = label;
+    item.querySelector("svg").setAttribute("aria-label", label);
   }
   function resetWird(fig) {
     fig.querySelectorAll(".w-item").forEach(function (item) { item.dataset.n = 0; paint(item); });

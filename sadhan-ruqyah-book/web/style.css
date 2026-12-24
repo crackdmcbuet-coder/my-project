@@ -7,7 +7,7 @@
   --line: #cdd8d3;
   --accent: #0b6b69;
   --accent-soft: #dcebe6;
-  --gold: #9a6c14;
+  --gold: #8f6412;
   --ok: #2b7850;
   --stop: #a5412c;
   --stop-soft: #f6e4de;
@@ -39,7 +39,7 @@ button { font: inherit; color: inherit; }
 
 /* top bar */
 .bar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 12px; padding: 10px 20px;
-  background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  background: var(--paper); background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .brand { font-family: var(--display); font-weight: 600; font-size: 15px; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--surface); gap: 2px; flex-wrap: wrap; }
 .seg button { border: 0; background: none; padding: 5px 14px; border-radius: 999px; cursor: pointer; font-family: var(--display); font-size: 14px; font-weight: 500; color: var(--muted); }
@@ -88,11 +88,12 @@ sup a { text-decoration: none; font-family: var(--display); font-size: .72em; pa
 .notes ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
 .notes li { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); }
 .notes li b { font-family: var(--display); font-weight: 600; }
+.notes li b a { text-decoration: none; color: inherit; }
 
 /* figures */
 .fig { margin: 30px 0 34px; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; font-family: var(--display); font-size: 15px; line-height: 1.45; }
 .fig > header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 16px; }
-.fig .no { font-size: 12.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); }
+.fig > header .no { font-size: 12.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); }
 .fig h5 { font-size: 20px; font-weight: 700; font-stretch: 90%; margin: 0; flex: 1 1 60%; line-height: 1.25; }
 .fig figcaption { margin-top: 16px; font-size: 13.5px; color: var(--muted); font-family: var(--body); }
 .fig .seg { margin-bottom: 16px; border-radius: 20px; }
@@ -164,6 +165,7 @@ sup a { text-decoration: none; font-family: var(--display); font-size: .72em; pa
 .times { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .tm { border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; gap: 8px; align-content: start; }
 .tm b { font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lang-bn .eyebrow, .lang-bn .fig > header .no, .lang-bn .tm b, .lang-bn .node .k { letter-spacing: 0; }
 .tm .g { aspect-ratio: 120 / 96; display: grid; align-items: center; }
 .tm svg { width: 100%; height: auto; color: var(--line); }
 .tm .hot { stroke: var(--stop); } .tm .hotf { fill: var(--stop); } .tm .goldf { fill: var(--gold); } .tm .mut { fill: var(--muted); }
@@ -193,6 +195,7 @@ sup a { text-decoration: none; font-family: var(--display); font-size: .72em; pa
 /* wird */
 .wird { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .w-item { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 12px; align-items: center; text-align: start; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: var(--paper); cursor: pointer; width: 100%; }
+.w-item { touch-action: manipulation; -webkit-user-select: none; user-select: none; }
 .w-item:hover { border-color: var(--accent); }
 .w-item.done { border-color: var(--ok); background: var(--accent-soft); }
 .w-item svg { width: 46px; height: 46px; }
@@ -208,8 +211,8 @@ sup a { text-decoration: none; font-family: var(--display); font-size: .72em; pa
 
 @keyframes march { to { background-position: 12px 0; } }
 @keyframes marchv { to { background-position: 0 12px; } }
-@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
-@keyframes swap { from { opacity: 0; transform: translateY(4px); } }
+@keyframes rise { from { transform: translateY(14px); } }
+@keyframes swap { from { transform: translateY(4px); } }
 @keyframes draw { from { stroke-dashoffset: 30; } }
 @keyframes turn { to { transform: rotate(360deg); } }
 @keyframes pulse { 50% { opacity: .45; } }

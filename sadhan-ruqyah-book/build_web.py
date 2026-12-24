@@ -23,7 +23,7 @@ def dg(n, lang):
 
 def quotes(s):
     s = re.sub(r'(^|[\s(\[—])"', r"\1“", s).replace('"', "”")
-    s = re.sub(r"(^|[\s(\[—“])'", r"\1‘", s).replace("'", "’")
+    s = re.sub(r"(^|[\s(\[—“-])'", r"\1‘", s).replace("'", "’")
     return s
 
 
@@ -49,7 +49,7 @@ FIG_TITLES = {
 FIG_SHORT = {
     "intents": ("নিয়ত", "Intention"), "lawful": ("শরয়ী রুকইয়াহ", "Lawful ruqyah"),
     "diagnosis": ("রোগ নির্ণয়", "Diagnosis"), "times": ("সতর্কতার সময়", "Times"),
-    "eye": ("নজর", "The eye"), "line": ("ইত্তিহাম ও তাখয়ীল", "Suspicion or imagining"),
+    "eye": ("নজর", "The eye"), "line": ("ইত্তিহাম ও তাখয়ীল", "Suspicion and imagining"),
     "athar": ("আসার", "The trace"), "wird": ("দৈনিক অযীফা", "Daily portion"),
 }
 
@@ -86,7 +86,7 @@ def fig_intents(t, lang):
          t("আগের সুস্থতায় ফিরে আসে", "Returns to his former health"),
          t("কষ্ট ও ক্লান্তি; তিলাওয়াত বাড়তি পরীক্ষা হয়ে দাঁড়ায়", "Hardship and exhaustion; the recitation becomes an added trial")),
         (t("চিকিৎসার মেয়াদ", "Length of treatment"),
-         t("অনেক সময় তিন দিনের কম", "Often under three days"),
+         t("তিন দিনের কম", "Under three days"),
          t("দীর্ঘ, কখনো বছরের পর বছর", "Long, sometimes years")),
     ]
     out.append('<div class="rows">')
@@ -118,7 +118,7 @@ def fig_lawful(t, lang):
         out.append("</ul></div>")
     out.append("</div>")
     cap = t("শর্তগুলো ড. নাসির আল-আকল ও শাইখ আব্দুল্লাহ আল-মানীর বক্তব্য থেকে, শাইখের গ্রন্থে যেভাবে এসেছে।",
-            "The conditions are those of Dr. Nasir al-'Aql and Shaykh Abdullah al-Mani', as recorded in the Shaykh's book.")
+            "The conditions are drawn from those of Dr. Nasir al-'Aql and Shaykh Abdullah al-Mani', as recorded in the Shaykh's book.")
     return "".join(out), cap, None
 
 
@@ -171,13 +171,13 @@ def fig_times(t, lang):
     panels = [
         (t("বছর", "Year"), year, t("প্রতি ঋতু শুরুর আগের চল্লিশ দিন", "The forty days before each season")),
         (t("মাস", "Month"), month, t("মাসের মাঝামাঝি; ১৩, ১৪ ও ১৫ তারিখে সিয়াম সুন্নাত", "Mid-month; fasting the 13th, 14th and 15th is Sunnah")),
-        (t("সপ্তাহ", "Week"), week, t("সোম ও বৃহস্পতিবার শয়তানের প্রভাব দুর্বল", "The devil's hold weakens on Monday and Thursday")),
+        (t("সপ্তাহ", "Week"), week, t("সোম ও বৃহস্পতিবার শয়তানের প্রভাব দুর্বল; বাকি দিনগুলোতে তা বাড়ে", "The devil's hold weakens on Monday and Thursday and grows on the other days")),
         (t("দিন", "Day"), day, t("সূর্যোদয়, ঠিক দুপুর ও সূর্যাস্ত", "Sunrise, high noon and sunset")),
     ]
     body = '<div class="times">' + "".join(
         f'<div class="tm"><b>{esc(k)}</b><div class="g">{g}</div><p>{esc(p)}</p></div>' for k, g, p in panels) + "</div>"
-    cap = t("শাইখের বর্ণনা অনুযায়ী। এ সময়গুলোতে যিকিরে গাফলতি করা যাবে না।",
-            "As the Shaykh describes. At these times dhikr is not to be neglected.")
+    cap = t("শাইখের বর্ণনা অনুযায়ী। ঝুঁকির সময়গুলোতে যিকিরে গাফলতি করা যাবে না।",
+            "As the Shaykh describes. At the times of risk dhikr is not to be neglected.")
     return body, cap, None
 
 
@@ -186,7 +186,7 @@ def fig_eye(t, lang):
                 ("b", t("বরকতের দুআসহ বর্ণনা", "Described with a prayer for blessing")),
                 ("c", t("বর্ণিত ব্যক্তির সুরক্ষা আছে", "The one described has protection"))],
                t("অবস্থা বেছে নিন", "Choose the case"))
-    plain = esc(t('"কী সুন্দর!" বলল, আল্লাহর নাম নিল না', 'Says "How beautiful!" and does not mention Allah'))
+    plain = esc(t("বর্ণনা দিল, আল্লাহর নাম নিল না", "Describes him and does not mention Allah"))
     blessed = esc(t("আল্লাহর নাম নিল, বরকতের দুআ করল", "Mentions Allah and asks blessing"))
     seize = esc(t("বর্ণনাটি লুফে নেয়", "Seizes the description"))
     body += ('<div class="flow">'
@@ -236,7 +236,7 @@ def fig_athar(t, lang):
          t("কাউকে সন্দেহ হয়? কেউ বর্ণনার কথা জানিয়েছে? স্বপ্নে কাউকে বা কোনো প্রাণীকে দেখেন?",
            "Does he suspect anyone? Was he told of a description? Does he see a person or an animal in dreams?")),
         (t("আসার নিন", "Take the trace"), t("খাবার বা পানীয়ের অবশিষ্টাংশ, অথবা দরজার হাতল মুছে", "What is left of food or drink, or a wiped door handle")),
-        (t("পানিতে মেশান", "Mix it with water"), t("সামান্যই যথেষ্ট", "A little is enough")),
+        (t("পানিতে মেশান", "Mix it with water"), t("সামান্য আসারই যথেষ্ট", "A small trace is enough")),
         (t("ঢালুন ও পান করুন", "Pour and drink"), t("একবার মাথায় ঢালুন; নজর ভেতরে লাগলে কিছুটা পান করুন", "Pour once over the head; drink some if the eye struck inside")),
     ], lang)
     chips = [t("একবারই", "Once only"), t("সবার প্রতি সুধারণা", "A good opinion of everyone"), t("শত্রুতা নয়", "No enmity"),
@@ -255,12 +255,12 @@ WIRD = [
     ("সূরা আল-বাকারার শেষ দুই আয়াত", "The last two verses of al-Baqarah", "", {"evening": 1, "sleep": 1},
      ("সন্ধ্যায় অথবা ঘুমের আগে", "In the evening or before sleep")),
     ("সূরা আল-ইখলাস, আল-ফালাক ও আন-নাস", "Al-Ikhlas, al-Falaq and an-Nas", "", {"morning": 3, "evening": 3, "sleep": 1, "prayer": 1}, None),
-    ("লা হাওলা ওয়ালা কুওয়াতা ইল্লা বিল্লাহ", "La hawla wa la quwwata illa billah", "لا حول ولا قوة إلا بالله", {"any": 0},
+    ("লা হাওলা ওয়া লা কুওয়াতা ইল্লা বিল্লাহ", "La hawla wa la quwwata illa billah", "لا حول ولا قوة إلا بالله", {"any": 0},
      ("নির্দিষ্ট সংখ্যা ছাড়া, বেশি বেশি", "Abundantly, with no set number")),
     ("সব ক্ষতি থেকে সুরক্ষা", "A guard from every harm", "بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم",
      {"morning": 3, "evening": 3}, None),
     ("আল্লাহর পরিপূর্ণ কালিমার আশ্রয়", "Refuge in Allah's perfect words", "أعوذ بكلمات الله التامات من شر ما خلق", {"evening": 3, "any": 1},
-     ("কোনো জায়গায় অবতরণ করলে", "On stopping at any place")),
+     ("সন্ধ্যায় তিনবার; কোনো জায়গায় অবতরণ করলে একবার", "Three times in the evening; once on stopping at any place")),
     ("হাসবিয়াল্লাহ", "Hasbiyallah", "حسبي الله لا إله إلا هو عليه توكلت وهو رب العرش العظيم", {"morning": 7, "evening": 7}, None),
     ("তাহলীল", "Tahlil", "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير", {"morning": 10, "evening": 10},
      ("অথবা দিনে একশ বার বা তার বেশি", "Or a hundred times a day or more")),
@@ -280,7 +280,7 @@ WIRD = [
 
 def fig_wird(t, lang):
     body = seg([("morning", t("সকাল", "Morning")), ("evening", t("সন্ধ্যা", "Evening")), ("sleep", t("ঘুমের সময়", "At sleep")),
-                ("prayer", t("ফরযের পর", "After each prayer")), ("any", t("উপলক্ষ ও সবসময়", "Occasions and always"))],
+                ("prayer", t("প্রতি ফরয সালাতের পর", "After each obligatory prayer")), ("any", t("উপলক্ষ ও সবসময়", "Occasions and always"))],
                t("সময় বেছে নিন", "Choose a time"))
     body += f'<p class="hint">{esc(t("গুনতে কার্ডে চাপ দিন।", "Tap a card to count."))}</p><div class="wird">'
     for bn, en, ar, slots, note in WIRD:
@@ -289,7 +289,7 @@ def fig_wird(t, lang):
         hidden = "" if first is not None else " hidden"
         label = f"{dg(0, lang)}/{dg(first, lang)}" if first else dg(0, lang)
         body += (f'<button type="button" class="w-item"{attrs}{hidden}>'
-                 f'<svg viewBox="0 0 46 46" aria-hidden="true"><circle class="trk" cx="23" cy="23" r="18"/>'
+                 f'<svg viewBox="0 0 46 46" role="img" aria-label="{label}"><circle class="trk" cx="23" cy="23" r="18"/>'
                  f'<circle class="prg" cx="23" cy="23" r="18"/><text x="23" y="23">{label}</text></svg>'
                  f'<span><b>{esc(t(bn, en))}</b>'
                  + (f'<span class="wa" lang="ar">{ar}</span>' if ar else "")
@@ -365,7 +365,7 @@ def render(lang):
             return
         if ch["fn"]:
             out.append('<aside class="notes"><ol>' + "".join(
-                f'<li id="{lang}-n{ch["n"]}-{i}"><b>{dg(i, lang)}</b><span>{esc(n)}</span></li>'
+                f'<li id="{lang}-n{ch["n"]}-{i}"><b><a href="#{lang}-r{ch["n"]}-{i}">{dg(i, lang)}</a></b><span>{esc(n)}</span></li>'
                 for i, n in enumerate(ch["fn"], 1)) + "</ol></aside>")
         out.append("</section>")
         ch["fn"], ch["open"] = [], False
@@ -392,6 +392,10 @@ def render(lang):
                 flush()
             mk, _, body = s[4:].strip().partition(" ")
             items.append(f'<li><span class="mk">{esc(mk)}</span><span>{inline(body)}</span></li>')
+        elif not s.startswith(("## ", "@sub:", "@ar:", "@center:", "@fig:")):
+            if items:
+                flush()
+            buf.append(s)
         else:
             flush()
             if s.startswith("## "):
@@ -433,18 +437,19 @@ def main():
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Anek+Bangla:wdth,wght@75..125,400..800&family=Tiro+Bangla:ital@0;1&display=swap">
 <link rel="stylesheet" href="style.css">
+<noscript><style>html[data-lang="bn"] main > .lang-en {{ display: block; }} .bar .seg, .tocbtn {{ display: none; }}</style></noscript>
 </head>
 <body>
 <div class="bar">
   <span class="brand"><span class="lang-bn">{html.escape(bn_meta["title"])}</span><span class="lang-en">{html.escape(en_meta["title"])}</span></span>
   <button type="button" class="tocbtn" id="tocbtn" aria-controls="toc" aria-expanded="false"><span class="lang-bn">সূচিপত্র</span><span class="lang-en">Contents</span></button>
-  <div class="seg" role="group" aria-label="Language">
-    <button type="button" data-setlang="bn" aria-pressed="true">বাংলা</button>
-    <button type="button" data-setlang="en" aria-pressed="false">English</button>
+  <div class="seg" role="group" aria-label="ভাষা / Language">
+    <button type="button" data-setlang="bn" lang="bn" aria-pressed="true">বাংলা</button>
+    <button type="button" data-setlang="en" lang="en" aria-pressed="false">English</button>
   </div>
 </div>
 <div class="shell">
-<nav class="toc" id="toc" aria-label="Contents">
+<nav class="toc" id="toc" aria-label="সূচিপত্র / Contents">
 {bn_toc}
 {en_toc}
 </nav>

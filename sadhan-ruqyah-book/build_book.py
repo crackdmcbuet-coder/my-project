@@ -66,6 +66,7 @@ STYLES = "".join([
     pstyle("Footnote", 'fo:text-align="justify" fo:line-height="130%" fo:margin-left="0.45cm" fo:text-indent="-0.45cm"', font(BODY, 8.5), 'style:class="extra"'),
     pstyle("Fig", 'fo:text-align="center" fo:margin-top="0.1cm" fo:margin-bottom="0.15cm"', font(BODY, 4)),
     pstyle("Footer", 'fo:text-align="center"', font(HEAD, 9)),
+    '<style:style style:name="FooterBn" style:family="paragraph" style:parent-style-name="Footer"><style:text-properties fo:language="bn" fo:country="BD" style:language-complex="bn" style:country-complex="BD"/></style:style>',
     ('<style:style style:name="Toc" style:family="paragraph"><style:paragraph-properties fo:text-align="start" '
      'fo:line-height="150%" fo:margin-bottom="0.1cm"><style:tab-stops><style:tab-stop style:position="11.1cm" '
      'style:type="right" style:leader-style="dotted" style:leader-text="."/></style:tab-stops>'
@@ -105,7 +106,7 @@ HEADER = f'''<?xml version="1.0" encoding="UTF-8"?>
 <office:master-styles>
 <style:master-page style:name="Standard" style:page-layout-name="pm1"><style:footer><text:p text:style-name="Footer"><text:page-number text:select-page="current"/></text:p></style:footer></style:master-page>
 <style:master-page style:name="First" style:page-layout-name="pm2" style:next-style-name="Standard"/>
-<style:master-page style:name="StandardBn" style:page-layout-name="pm1"><style:footer><text:p text:style-name="Footer"><text:page-number text:select-page="current"/></text:p></style:footer></style:master-page>
+<style:master-page style:name="StandardBn" style:page-layout-name="pm1"><style:footer><text:p text:style-name="FooterBn"><text:page-number text:select-page="current" style:num-format="Native Numbering"/></text:p></style:footer></style:master-page>
 <style:master-page style:name="FirstBn" style:page-layout-name="pm2" style:next-style-name="StandardBn"/>
 </office:master-styles>
 <office:body><office:text>
@@ -152,7 +153,7 @@ class Part:
 
 def quotes(s):
     s = re.sub(r'(^|[\s(\[—])"', r"\1“", s).replace('"', "”")
-    s = re.sub(r"(^|[\s(\[—“])'", r"\1‘", s).replace("'", "’")
+    s = re.sub(r"(^|[\s(\[—“-])'", r"\1‘", s).replace("'", "’")
     return s
 
 

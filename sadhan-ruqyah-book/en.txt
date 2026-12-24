@@ -1,7 +1,7 @@
 %lang: en
 %title_ar: الرقية الشرعية بنية الشفاء والهداية
 %title: Ruqyah with the Intention of Healing and Guidance
-%subtitle: A guide to ruqyah, gathered from his books and the subjects of his official channel
+%subtitle: A guide to ruqyah, gathered from the Shaykh's books and the subjects of his official channel
 %authorlabel: From the works of
 %author: Shaykh Dr. Abdullah ibn Muhammad as-Sadhan
 %extra: (may Allah preserve him)
@@ -13,7 +13,7 @@
 
 # About This Book
 
-Shaykh Abu Muhammad Abdullah ibn Muhammad ibn Abdur-Rahman as-Sadhan of Riyadh has practised and taught ruqyah for many years. Shaykh Abdullah ibn Jibrin wrote the foreword to his book of rules and described it as an excellent work on ruqyah and treatment with the Qur'an and Sunnah, whose rules were reached after long practice, experience and deep reflection. His book on treating the patient also carries forewords by Shaykh Abdullah ibn Sulayman al-Mani', Dr. Nasir al-'Aql, Dr. Muhammad al-Khumayyis and Shaykh Abdul-Muhsin al-'Ubaykan, and the author relates that he presented its contents to Shaykh Abdul-Aziz ibn Baz and Shaykh Muhammad ibn 'Uthaymin during their lifetimes.[^a1]
+Shaykh Abu Muhammad Abdullah ibn Muhammad ibn Abdur-Rahman as-Sadhan of Riyadh has practised and taught ruqyah for many years. Shaykh Abdullah ibn Jibrin wrote the foreword to his book of rules and described it as an excellent work on ruqyah and treatment with the Qur'an and Sunnah, whose rules were reached after long practice, experience and deep reflection. His book on treating the patient also carries forewords by Shaykh Abdullah ibn Sulayman al-Mani', Shaykh Abdullah ibn Jibrin, Dr. Nasir al-'Aql, Dr. Muhammad al-Khumayyis and Shaykh Abdul-Muhsin al-'Ubaykan, and the author relates that he presented its contents to Shaykh Abdul-Aziz ibn Baz and Shaykh Muhammad ibn 'Uthaymin during their lifetimes.[^a1]
 
 This book gathers the Shaykh's guidance on ruqyah in one place for the Bengali and English reader. It is drawn from three of his own works: Qawa'id ar-Ruqyah ash-Shar'iyyah (The Rules of Ruqyah), Kayfa Tu'alij Maridak bir-Ruqyah ash-Shar'iyyah (How to Treat Your Patient with Ruqyah) and al-Hisn al-Waqi (The Protecting Fortress). The subjects he addresses on his official channel are listed in the appendix, so that the reader can go from any chapter to the Shaykh's own voice.
 
@@ -33,7 +33,7 @@ The Shaykh closes his book of rules by naming three goals that the raqi keeps be
 
 @li: 2. To call the sick to leave sins and to hold to the morning and evening adhkar and the remembrance of Allah in every state.
 
-@li: 3. To oppose sorcerers and charlatans and those who follow their ways.
+@li: 3. To oppose the charlatans and sorcerers and their followers among the Sufis.
 
 Ruqyah does not belong to a particular group of people. He writes: treat yourself, your relatives and your friends, for this is among the best of deeds. He quotes Ibn Taymiyyah that it is the work of the prophets and the righteous, who never ceased repelling the devils from the children of Adam by what Allah and His Messenger commanded. When a person is afflicted, his ruqyah for himself, if he is able, is better than another person's ruqyah for him.[^b2]
 
@@ -47,7 +47,7 @@ Ruqyah does not belong to a particular group of people. He writes: treat yoursel
 
 @li: 3. To burn the jinn inside the body.
 
-Most raqis, he says, neglect the first and the second and practise only the third. The result is hardship and exhaustion for the patient and the raqi alike, and treatment that drags on, sometimes for years. Had they turned their thought to the guidance of the one who has attached itself, without speaking to it, the matter would often end in less than three days and the patient would return to his former health. He writes that he and those with him tried this method of da'wah and found great benefit in it, to the point that water and olive oil recited over with this intention, healing and guidance, clearly benefit.
+Most raqis, he says, neglect the first and the second and practise only the third. The result is hardship and exhaustion for the patient and the raqi alike, and treatment that drags on, sometimes for years. Had they turned their thought to the guidance of the one who has attached itself, without speaking to it, the matter would have ended completely in less than three days and the patient would have returned to his former health. He writes that he and those with him tried this method of da'wah and found great benefit in it, to the point that water and olive oil recited over with this intention, healing and guidance, clearly benefit.
 
 @fig: intents
 
@@ -59,7 +59,7 @@ This does not mean the intention is always da'wah and nothing else. If a patient
 
 The sign that the method is working is the patient's ease after the ruqyah. He should not come away exhausted, as happens with many raqis because of the mistaken picture of burning and torment.[^b5]
 
-## Why this matters
+## The evidence for this
 
 The Shaykh quotes Ibn al-Qayyim: since the devil is of two kinds, one seen, the human devil, and one unseen, the devil of the jinn, Allah commanded His Prophet to deal with the first by turning away, pardoning and repelling with what is better, and with the second by seeking refuge in Allah from him.[^b4] He also cites Shaykh Ibn 'Uthaymin on the verse "Let there be among you a nation calling to good" [Al 'Imran: 104]: the object of the call is left unstated so that it covers everyone to whom the call can be directed, and the jinn are included.[^b6]
 
@@ -140,6 +140,8 @@ The Shaykh records the conditions given by Dr. Nasir al-'Aql and by Shaykh Abdul
 
 @li: 5. The raqi is not one of those who draw near to devils. One sign of such a person is that he asks for something of the patient's clothing, nails or hair, or for details about the family.
 
+Shaykh al-Mani' lists two further conditions: that the ruqyah be in Arabic, for fear that other languages may carry faults in supplication that their own speakers do not notice, and that the one seeking ruqyah be a believer in Allah.
+
 @fig: lawful
 
 Ruqyah does not contradict reliance on Allah, because it is a lawful means that the Prophet (peace and blessings be upon him) used, approved and commanded. It is open to ijtihad and experience within these conditions. The test of any experience is two things: that it is presented to the scholars of the Shari'ah, and that it contains no shirk.[^c11]
@@ -169,11 +171,11 @@ Look closely at the patient's life until you know its faults, then draw up a pro
 
 ## Plant confidence in your patient
 
-When hardship strikes, the devil works to terrify the patient and then to take hold of him. The raqi calms his nerves and plants trust, first in his Lord and then in himself: what struck him was never going to miss him, the trial came because Allah loves him, and it will pass by Allah's will. Accepting what has happened is the first step in overcoming it. Surrendering to an illness makes it worse, and the devil has a hand in that. The Prophet (peace and blessings be upon him) taught us to give the sick person hope about his life.[^d2]
+When hardship strikes, the devil works to terrify the patient and then to take hold of him. The raqi calms his nerves and plants trust, first in his Lord and then in himself: what struck him was never going to miss him, the trial came because Allah loves him, and it will pass by Allah's will. Accepting what has happened is the first step in overcoming it. Surrendering to an illness makes it worse, and the devil has a hand in that. The Shaykh cites the report in Sunan Ibn Majah about giving the sick person hope about his life.[^d2]
 
 ## The future is in Allah's hand
 
-A patient who broods over tomorrow lives in unproductive thought. Fancies and whisperings rush in, he stops valuing the blessings he has, and his belief in the decree weakens. Remind him: "Whoever wakes secure in his home, healthy in his body, with food for his day, it is as though the world had been gathered for him." Caring about the future is a sign of intelligence; being lost in worry about it is something else. If he asks, "When will I be cured? Why do others enjoy health?", tell him that trial is Allah's way with His creation and that every hurt a Muslim suffers removes his sins.[^d3]
+A patient who broods over tomorrow lives in unproductive thought. Fancies and whisperings rush in, he stops valuing the blessings he has, and his belief in the decree weakens. Remind him that the Prophet (peace and blessings be upon him) said: "Whoever wakes secure in his home, healthy in his body, with food for his day, it is as though the world had been gathered for him." Caring about the future is a sign of intelligence; being lost in worry about it is something else. If he asks, "When will I be cured? Why do others enjoy health?", tell him that trial is Allah's way with His creation and that every hurt a Muslim suffers removes his sins.[^d3]
 
 ## Do not mislead the patient while diagnosing
 
@@ -187,13 +189,13 @@ Conjecture is what ruins people. The raqi works by thought and experience, far f
 
 Without this the poor patient wanders among raqis, one saying evil eye, another sorcery, a third a jinn in love. If the illness is bodily and linked to a devil, which the Shaykh says is the common case, recite with the intention of da'wah and healing and then refer him to the hospital to treat the affected organ. In this way the Qur'an, which is the foundation, is joined to the available medicine, as the Prophet (peace and blessings be upon him) did when he visited Sa'd, placed his hand on his chest and sent him to the physician al-Harith ibn Kaladah.
 
-@fig: diagnosis
-
 Many raqis err by filling the patient's mind with talk of black or red sorcery or of jinn ruling over him, until he despairs of Allah's mercy, and by beating and choking him. The Shaykh says this has nothing to do with the religion, and that such raqis must fear Allah and not become helpers of the devil against their brother.[^d5]
+
+@fig: diagnosis
 
 ## Most illnesses begin in idleness
 
-"Two blessings in which many people are cheated: health and free time." Anxiety, envy and fear wake only in emptiness. Advise the patient to fill his time with the remembrance of Allah until his heart settles, and teach him this supplication.[^d6]
+The Prophet (peace and blessings be upon him) said: "Two blessings in which many people are cheated: health and free time." Anxiety, envy and fear wake only in emptiness. Advise the patient to fill his time with the remembrance of Allah until his heart settles, and teach him this supplication.[^d6]
 
 @ar: اللهم رحمتك أرجو، فلا تكلني إلى نفسي طرفة عين، وأصلح لي شأني كله، لا إله إلا أنت
 
@@ -203,13 +205,13 @@ Many raqis err by filling the patient's mind with talk of black or red sorcery o
 
 Trifles are magnified mostly between husband and wife, and the devil spends all his effort there to bring them to divorce. The Shaykh's advice to the couple is that a quarrel should never stay the night with them. Elsewhere, people who bear great calamities bravely fall out with those closest to them over small matters. Your Muslim brother has enough good qualities to outweigh the bad, and remembering this leaves the devil no room in your chest.[^d7]
 
-## Remembrance of death that produces, not death that paralyses
+## Remembrance of death that produces, not the kind that paralyses
 
-The devil reminds the patient of death in a way that stops all work, to break him and deprive his family. The remembrance the Prophet (peace and blessings be upon him) commanded is the kind that leads to more good deeds. The devil also makes the sick grieve over sorrows they only expect: "The devil promises you poverty." [al-Baqarah: 268] Contentment with the decree lightens a calamity and brings its reward.[^d8]
+The devil reminds the patient of death in a way that stops all work, to break him, to deprive him of the enjoyment of his life and to scatter his family. The remembrance the Prophet (peace and blessings be upon him) commanded is the kind that leads to more good deeds. The devil also makes the sick grieve over sorrows they only expect: "The devil promises you poverty." [al-Baqarah: 268] Contentment with the decree lightens a calamity and brings its reward.[^d8]
 
 ## Fill the patient with optimism
 
-A person's feelings are made by his thoughts. The devil keeps reminding you of past sins to hold you back from obedience. You cannot bring back what has passed; you can erase its trace with sincere repentance and return to life with energy. "Seek the help of Allah and do not give up. If something befalls you, do not say: if only I had done such and such. Say: Allah decreed, and what He willed He did. For 'if only' opens the work of the devil."[^d9]
+A person's feelings are made by his thoughts. The devil keeps reminding you of past sins to hold you back from obedience. You cannot bring back what has passed; you can erase its trace with sincere repentance and return to life with energy. The Prophet (peace and blessings be upon him) said: "Seek the help of Allah and do not give up. If something befalls you, do not say: if only I had done such and such. Say: Allah decreed, and what He willed He did. For 'if only' opens the work of the devil."[^d9]
 
 ## Make him feel Allah's favour, and let him live with what remains
 
@@ -262,9 +264,9 @@ The Shaykh cites four reports to show that the Prophet (peace and blessings be u
 
 @li: 1. A woman brought her son who was seized at mealtimes. The Prophet (peace and blessings be upon him) wiped his chest and supplicated for him. (Ahmad)
 
-@li: 2. A man brought his afflicted son. The Prophet (peace and blessings be upon him) struck his back and said, "Be gone, enemy of Allah." In the narration of Ibn Majah from 'Uthman ibn Abi al-'As: "Come out, enemy of Allah."
+@li: 2. A man brought his afflicted son. The Prophet (peace and blessings be upon him) struck his back and said, "Be gone, enemy of Allah." (al-Haythami, Majma' az-Zawa'id) In a separate report in Ibn Majah, 'Uthman ibn Abi al-'As relates of his own case the wording: "Come out, enemy of Allah."
 
-@li: 3. A woman brought a boy who had not been well since birth. The Prophet (peace and blessings be upon him) blew lightly into his mouth and said, "Come out, enemy of Allah, for I am the Messenger of Allah." (al-Bayhaqi, Dala'il)
+@li: 3. A woman brought a boy who had not been well since birth. The Prophet (peace and blessings be upon him) spat lightly into his mouth and said, "Come out, enemy of Allah, for I am the Messenger of Allah." (al-Bayhaqi, Dala'il)
 
 @li: 4. Ibn Mas'ud recited the end of Surah al-Mu'minun in the ear of an afflicted man and he recovered. (Abu Ya'la)
 
@@ -280,7 +282,7 @@ Certainty and a good opinion of Allah are required. The patient does not "try ou
 
 Then comes the caution that the Shaykh marks as important. None of this means leaving the medical means, such as going to hospitals for diagnosis and treatment. The basis of treating any illness is the Qur'an and the reported supplications, and the medical means is added because it is commanded. One must be certain that cure is from Allah: when the cure descends the medicine benefits, and not the other way round. "And when I am ill, it is He who cures me." [ash-Shu'ara': 80] He cites: "For every illness there is a medicine, and when the medicine meets the illness it is cured by the permission of Allah," and "Seek treatment, servants of Allah." Psychiatric medication may be used when a person needs it. He regards it as a temporary calming means that is added to the foundation, which is ruqyah.[^e6]
 
-He was asked about a doctor who says a fracture needs a cast and has nothing to do with ruqyah. He answered that ruqyah certainly benefits and, in what he has witnessed, hastens recovery. The cast stays; the Qur'an is added to it. He notes that the illnesses treated by ruqyah in the Prophet's time were bodily ones, such as the man stung by a scorpion.[^e7]
+He was asked about a doctor who says a fracture needs a cast and has nothing to do with ruqyah. He answered that ruqyah certainly benefits and, in what he has witnessed, hastens recovery. The cast stays; the Qur'an is added to it. Dr. Nasir al-'Aql, in an answer the Shaykh records, notes that the illnesses treated by ruqyah in the Prophet's time were bodily ones, such as the man stung by a scorpion.[^e7]
 
 His wish, stated more than once, is for Qur'anic clinics beside the medical and psychological clinics in hospitals, under official supervision, staffed by raqis known for uprightness and knowledge and chosen by clear standards. This follows the hadith: "Take the two cures, the Qur'an and honey."[^e8]
 
@@ -310,6 +312,8 @@ In the other book he lists illnesses in which, in his experience, the devil has 
 
 The devil uses a person's weakness and his distraction from dhikr. The Shaykh names the following times.[^e12]
 
+@fig: times
+
 @li: • In the year: the transition between seasons. He counts the forty days before each season begins as a time of risk to health, to be met by avoiding chills and changing draughts and by not neglecting dhikr.
 
 @li: • In the month: the middle days. Fasting the White Days, the 13th, 14th and 15th, is Sunnah.
@@ -318,15 +322,13 @@ The devil uses a person's weakness and his distraction from dhikr. The Shaykh na
 
 @li: • In the day: sunrise, sunset and high noon, the times when prayer is prohibited, when children are kept in, and when the midday rest is recommended.
 
-@fig: times
-
 ## Psychological illnesses
 
 The Shaykh describes excessive emotion as a doorway for the devil, who "only sets off on a nerve that is inflamed". For this reason a person is told not to sleep alone or travel alone.[^e13]
 
 @sub: Whispering in thought
 
-Its treatment is dhikr, ignoring the whispers and acting against them, seeking refuge in Allah and blowing lightly to the left, and keeping the mind busy with dhikr, useful work, the company of brothers and family ties.
+Its treatment is dhikr, ignoring the whispers and acting against them, seeking refuge in Allah and blowing lightly to the left with a little saliva, and keeping the mind busy with dhikr, useful work, the company of brothers and family ties.
 
 @sub: Whispering felt in the body
 
@@ -340,7 +342,7 @@ For the raqi, these illnesses are a reason to listen carefully before speaking o
 
 [^e1]: Qawa'id ar-Ruqyah, Rule 22; Kayfa Tu'alij Maridak, ch. 1.
 [^e2]: Qawa'id ar-Ruqyah, Rule 23; Kayfa Tu'alij Maridak, ch. 1.
-[^e3]: Qawa'id ar-Ruqyah, Rule 23. The gradings are as the Shaykh gives them; of the fourth he quotes al-Haythami: its chain contains Ibn Lahi'ah, in whom there is weakness, though his hadith is hasan, and the rest of its narrators are those of the Sahih.
+[^e3]: Qawa'id ar-Ruqyah, Rule 23. The source references are as the Shaykh gives them; of the fourth he quotes al-Haythami: its chain contains Ibn Lahi'ah, in whom there is weakness, though his hadith is hasan, and the rest of its narrators are those of the Sahih.
 [^e4]: Kayfa Tu'alij Maridak, ch. 6, question 22.
 [^e5]: Qawa'id ar-Ruqyah, Rule 24.
 [^e6]: Kayfa Tu'alij Maridak, ch. 1, "An important caution".
@@ -356,7 +358,7 @@ For the raqi, these illnesses are a reason to listen carefully before speaking o
 
 ## The commonest cause
 
-The Shaykh's twenty-sixth rule is that the evil eye is the illness that prevails among people and that everything else is the exception. His evidence is the hadith: "Most of those who die from my nation, after the decree of Allah, die from the eye." Sorcery exists, he says, but is not as widespread. The jinn's infatuation is rare. Harm for its own sake exists and is treated by ruqyah with time and patience.[^f1]
+The Shaykh's twenty-sixth rule is that the evil eye is the illness that prevails among people and that everything else is the exception. His evidence is the hadith: "Most of those who die from my nation, after the decree and destiny of Allah, die from the eye." Sorcery exists, he says, but is not as widespread. The jinn's infatuation is rare. Harm for its own sake exists and is treated by ruqyah with time and patience.[^f1]
 
 ## What the "eye" is
 
@@ -404,7 +406,7 @@ Some or all of these may be present, according to the strength of the eye and th
 
 ## Four kinds of envy
 
-@li: 1. Recommended: ghibtah, wishing to be like another or better without wishing that he lose it. This is competing in acts of worship.
+@li: 1. Recommended: ghibtah, wishing to be like another or better without wishing that he lose his blessing. This is competing in acts of worship.
 
 @li: 2. Permissible: in worldly matters, on two conditions, that one asks blessing and mentions Allah, and that one does not wish the blessing gone.
 
@@ -425,7 +427,7 @@ Why is it so common now? The pressures and temptations of life preoccupy people,
 [^f1]: Qawa'id ar-Ruqyah, Rule 26; Kayfa Tu'alij Maridak, ch. 1. He notes that Ibn Hajar and as-Sakhawi graded the hadith hasan and that al-Albani included it in as-Silsilah as-Sahihah.
 [^f2]: Kayfa Tu'alij Maridak, Preface and ch. 2. The first part is in al-Bukhari. Of the addition he cites Ahmad and al-Haythami's statement that its narrators are those of the Sahih.
 [^f3]: Kayfa Tu'alij Maridak, ch. 2; Qawa'id ar-Ruqyah, Rule 26.
-[^f4]: Kayfa Tu'alij Maridak, ch. 2, with his references to Ahmad, al-Hakim and 'Abdur-Razzaq.
+[^f4]: Kayfa Tu'alij Maridak, ch. 2, with his references to Ahmad, al-Hakim and Abdur-Razzaq.
 [^f5]: Kayfa Tu'alij Maridak, ch. 2; Qawa'id ar-Ruqyah, Rule 26.
 [^f6]: Kayfa Tu'alij Maridak, ch. 4.
 [^f7]: Kayfa Tu'alij Maridak, ch. 4.
@@ -434,11 +436,11 @@ Why is it so common now? The pressures and temptations of life preoccupy people,
 
 # Chapter Six: Suspicion and Taking the Trace
 
-This chapter describes the part of the Shaykh's method that is most particular to him and most discussed. He writes that he put it before Shaykh Ibn Jibrin, Shaykh Ibn Baz, Shaykh Ibn 'Uthaymin and Shaykh al-Mani', and he prints their responses.[^g1]
+This chapter describes the part of the Shaykh's method that is most particular to him and most discussed. Suspicion (ittiham) means identifying the person the eye may have come from, by the patient's own suspicion. The trace (athar) is something from that person's body, such as saliva or sweat. He writes that he put it before Shaykh Ibn Jibrin, Shaykh Ibn Baz, Shaykh Ibn 'Uthaymin and Shaykh al-Mani', and he prints their responses.[^g1]
 
 ## The basis
 
-The basis is the Prophet's question in the hadith of Sahl: "Whom do you suspect?" Shaykh Ibn Jibrin writes in his foreword that the stronger view in treating a person struck by the eye is to try to identify the one it came from, and that if he is not known, ruqyah is used.
+The basis is the Prophet's question in the hadith of Sahl: "Whom do you suspect?" Shaykh Ibn Jibrin writes in his foreword to Kayfa Tu'alij Maridak that the stronger view in treating a person struck by the eye is to try to identify the one it came from, and that if he is not known, ruqyah is used.
 
 ## What the patient is asked
 
@@ -470,7 +472,7 @@ The raqi therefore does not name anyone, and the patient is not told to conjure 
 
 ## How the trace is taken
 
-@li: • From anything the person touched, of saliva or sweat. What is wanted is his scent. Examples: what is left of his food or drink, or what his body touched of lawful things, such as wiping a door handle.[^g5]
+@li: • From anything the person touched that carries his saliva or sweat. What is wanted is his scent. Examples: what is left of his food or drink, or any lawful thing his body touched, for instance by wiping a door handle.[^g5]
 
 @li: • It is mixed with water and poured once over the patient's head, and some is drunk if the eye struck inside the body. Doing both is better. On drinking, Shaykh Ibn Baz first said the basis is washing, since that is what the text mentions, and then said, "Then let him wash and drink." The Shaykh cites the narration with the words "he took sips of it" as the evidence.[^g6]
 
@@ -507,12 +509,12 @@ Ruqyah is then recited over the patient, after he has been told of the three mat
 [^g1]: Kayfa Tu'alij Maridak, introduction to the fourth edition, and the fatwa of Shaykh Ibn Jibrin printed at its end.
 [^g2]: Kayfa Tu'alij Maridak, ch. 2.
 [^g3]: Kayfa Tu'alij Maridak, ch. 6, question 3.
-[^g4]: Kayfa Tu'alij Maridak, introduction and ch. 6, question 4.
+[^g4]: Kayfa Tu'alij Maridak, introduction to the fourth edition and ch. 6, question 4.
 [^g5]: Kayfa Tu'alij Maridak, ch. 6, question 2.
-[^g6]: Kayfa Tu'alij Maridak, introduction and ch. 6, questions 8, 9, 11, 18 and 24.
+[^g6]: Kayfa Tu'alij Maridak, introduction to the fourth edition; ch. 2; ch. 6, questions 8, 9, 11, 18 and 24.
 [^g7]: Kayfa Tu'alij Maridak, ch. 6, questions 2 and 6.
 [^g8]: Kayfa Tu'alij Maridak, ch. 6, question 30.
-[^g9]: Kayfa Tu'alij Maridak, ch. 2 and ch. 6, questions 6, 10 and 13.
+[^g9]: Kayfa Tu'alij Maridak, foreword of Shaykh Ibn Jibrin; ch. 2; ch. 6, questions 6, 10 and 13; ch. 7 (the case of the paralysed son).
 
 # Chapter Seven: The Verses and Supplications of Ruqyah
 
@@ -538,7 +540,9 @@ The Shaykh lists these for the one struck by the eye.[^h2]
 
 @li: • al-Baqarah 137: "Allah will suffice you against them, and He is the All-Hearing, the All-Knowing."
 
-@li: • al-Qalam 51; an-Nisa' 54; al-Mulk 3 ("Then look again: do you see any flaw?")
+@li: • al-Qalam 51; an-Nisa' 54
+
+@li: • al-Mulk 3: "Then look again: do you see any flaw?"
 
 @li: • al-Ahqaf 31: "O our people, respond to the caller of Allah and believe in him."
 
@@ -612,7 +616,7 @@ Some raqis grow tired during ruqyah, begin to yawn or belch, and then tell the p
 
 ## The daily portion
 
-The Shaykh gives the following selection, to be said after the dawn prayer and after the sunset prayer. If they are said after the afternoon prayer there is no harm. He states that all of it rests on authentic hadiths. Al-Fatihah is not in the list because it was reported as a treatment for need and not as a daily portion.[^i2]
+The Shaykh gives the following selection; the daily ones among them are said after the dawn prayer and after the sunset prayer. If they are said after the afternoon prayer there is no harm. He states that all of it rests on authentic hadiths. Al-Fatihah is not in the list because it was reported as a treatment for need and not as a daily portion.[^i2]
 
 @li: 1. **Ayat al-Kursi.** Once in the morning, once in the evening, on going to sleep and after each obligatory prayer. The angels guard the one who says it, and it drives the devils from the home.
 
@@ -652,7 +656,7 @@ Whoever is pleased by something in himself, his wealth or his brother asks bless
 
 ## Anger breaks the fortress
 
-Can a person who keeps his adhkar be struck? Yes, the Shaykh says, if he is overcome by strong emotion, and anger is the strongest. It is from the devil and it weakens the protection. Aban ibn 'Uthman narrated the hadith of "Bismillahilladhi la yadurru" while paralysed on one side. When his listener stared at him he said: "By Allah, I did not lie about the Prophet. But I became angry." Whoever is overcome by emotion renews his fortification.[^i4]
+Can a person who keeps his adhkar be struck? Yes, the Shaykh says, if he is overcome by strong emotion, and anger is the strongest. It is from the devil and it weakens the protection. Aban ibn 'Uthman narrated the hadith of "Bismillahilladhi la yadurru" from 'Uthman (may Allah be pleased with him) while paralysed on one side. When his listener stared at him he said: "By Allah, I did not lie about 'Uthman, nor did 'Uthman lie about the Prophet (peace and blessings be upon him). But on the day this struck me I had become angry, and I forgot to say it." Whoever is overcome by emotion renews his fortification.[^i4]
 
 ## Children at nightfall
 
@@ -665,7 +669,7 @@ The Shaykh ends his book on treatment with the tongue. By it a person succeeds a
 [^i1]: Kayfa Tu'alij Maridak, ch. 5.
 [^i2]: Kayfa Tu'alij Maridak, ch. 5, table of selected adhkar and its notes.
 [^i3]: Kayfa Tu'alij Maridak, ch. 6, question 19; al-Hisn al-Waqi, "Protection from the eye".
-[^i4]: Kayfa Tu'alij Maridak, ch. 6, question 12.
+[^i4]: Kayfa Tu'alij Maridak, ch. 6, question 12; the full wording of Aban's reply is as in al-Hisn al-Waqi.
 [^i5]: al-Hisn al-Waqi.
 [^i6]: Kayfa Tu'alij Maridak, Conclusion.
 
@@ -761,7 +765,7 @@ The Shaykh's official channel is at youtube.com/@sheikhsadhan, and its descripti
 
 @li: • Does repeating the taking of the trace harm the patient? (Chapter 6)
 
-@li: • Can the one who gave the eye be identified through the healer? (Chapter 6)
+@li: • Can the one who gave the eye be identified through the raqi? (Chapter 6)
 
 @li: • How is the patient treated when the one who gave the eye is not known? (Chapter 6)
 
