@@ -9,3 +9,4 @@ captures/
 *.jks
 .DS_Store
 keystore.properties
+.claude/

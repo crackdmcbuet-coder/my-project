@@ -313,8 +313,7 @@ class ReaderSession(
         }
         if (!isSite || theme == this.theme) return
         this.theme = theme
-        scriptHandler?.let { runCatching { it.remove() } }
-        scriptHandler = null
+        removeScriptHandler()
         if (WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) {
             scriptHandler = runCatching {
                 WebViewCompat.addDocumentStartJavaScript(webView, ReaderScripts.siteScript(theme), setOf(SITE_ORIGIN))
@@ -357,12 +356,18 @@ class ReaderSession(
         if (!destroyed) webView.onPause()
     }
 
+    /** A handler exists only where DOCUMENT_START_SCRIPT is supported; removing it needs the same check. */
+    private fun removeScriptHandler() {
+        val handler = scriptHandler ?: return
+        scriptHandler = null
+        if (WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) runCatching { handler.remove() }
+    }
+
     fun destroy() {
         if (destroyed) return
         destroyed = true
         mainHandler.removeCallbacksAndMessages(null)
-        scriptHandler?.let { runCatching { it.remove() } }
-        scriptHandler = null
+        removeScriptHandler()
         runCatching {
             webView.stopLoading()
             (webView.parent as? ViewGroup)?.removeView(webView)

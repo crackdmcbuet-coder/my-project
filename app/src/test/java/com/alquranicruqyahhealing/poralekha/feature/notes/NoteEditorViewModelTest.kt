@@ -84,6 +84,16 @@ class NoteEditorViewModelTest {
 
     private suspend fun NoteEditorViewModel.saved() = state.first { it.saveStatus == SaveStatus.SAVED }
 
+    /**
+     * The view model's collectors are started from the database thread that finishes loading, so
+     * the state can trail an edit by a moment. Waits in real time, without suspending (a suspended
+     * test body would skip the debounce delay).
+     */
+    private fun NoteEditorViewModel.awaitPending() {
+        val deadline = System.nanoTime() + 5_000_000_000L
+        while (state.value.saveStatus != SaveStatus.PENDING && System.nanoTime() < deadline) Thread.sleep(5)
+    }
+
     @Test
     fun `opened from a page it creates a note linked to that page once something is typed`() = runTest {
         val vm = editor(pageUrl = "$pageUrl#q5", pageTitle = null)
@@ -99,6 +109,7 @@ class NoteEditorViewModelTest {
         assertTrue(notes.getAll().isEmpty())
 
         vm.onBodyChange("সন্ধি: স্বরসন্ধি ও ব্যঞ্জনসন্ধি")
+        vm.awaitPending()
         assertEquals(SaveStatus.PENDING, vm.state.value.saveStatus)
         vm.flush().join()
 
@@ -130,6 +141,7 @@ class NoteEditorViewModelTest {
 
         vm.onTitleChange("অটোসেভ")
         vm.onBodyChange("লিখছি")
+        vm.awaitPending()
         advanceTimeBy(700)
         runCurrent()
         // Not yet: checked without suspending, because a suspended test body skips delays.

@@ -130,6 +130,8 @@ class TimerNotifier private constructor(private val context: Context) : TimerFee
         private const val LATE_MILLIS = 60_000L
         private val VIBRATION = longArrayOf(0, 300, 150, 300)
 
+        // Holds the application context only (see from), which lives as long as the process.
+        @SuppressLint("StaticFieldLeak")
         @Volatile
         private var instance: TimerNotifier? = null
 

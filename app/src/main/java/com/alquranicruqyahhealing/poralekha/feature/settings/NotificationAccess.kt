@@ -1,5 +1,6 @@
 package com.alquranicruqyahhealing.poralekha.feature.settings
 
+import android.annotation.SuppressLint
 import android.Manifest
 import android.app.Activity
 import android.content.ActivityNotFoundException
@@ -31,6 +32,8 @@ object NotificationAccess {
     /** The runtime permission exists from Android 13; before that there is nothing to ask. */
     val needsRuntimePermission: Boolean get() = Build.VERSION.SDK_INT >= 33
 
+    // A plain string constant; it is only requested when needsRuntimePermission is true.
+    @SuppressLint("InlinedApi")
     const val PERMISSION = Manifest.permission.POST_NOTIFICATIONS
 
     /** Pure decision, most fixable problem first. */

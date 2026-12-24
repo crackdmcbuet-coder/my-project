@@ -1,5 +1,6 @@
 package com.alquranicruqyahhealing.poralekha.feature.timer
 
+import android.annotation.SuppressLint
 import android.app.AlarmManager
 import android.app.PendingIntent
 import android.content.Context
@@ -19,6 +20,9 @@ object WakeAlarm {
         Build.VERSION.SDK_INT < Build.VERSION_CODES.S || runCatching { alarms.canScheduleExactAlarms() }.getOrDefault(false)
 
     /** Arms (or re-arms: the same [operation] replaces the earlier alarm) a wake-up at [triggerAtMillis]. */
+    // Exact alarms are only attempted when canUseExact says the platform allows them without the
+    // permission, and a SecurityException is handled below.
+    @SuppressLint("MissingPermission")
     fun set(context: Context, triggerAtMillis: Long, operation: PendingIntent): Mode {
         val alarms = context.getSystemService(Context.ALARM_SERVICE) as? AlarmManager ?: return Mode.NONE
         if (canUseExact(alarms)) {
