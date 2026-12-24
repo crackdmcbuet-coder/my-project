@@ -27,11 +27,11 @@ I: 69-70, Motijheel Commercial Area, Dhaka-1000 | সিক্সটি না�
 I: (All rights reserved by the publisher) | (অল রাইটস রিজার্ভড বাই দ্য পাবলিশার) | (প্রকাশক কর্তৃক সর্বস্বত্ব সংরক্ষিত)
 I: First Edition Writers and Compilers | ফার্স্ট এডিশন রাইটার্স অ্যান্ড কম্পাইলার্স | প্রথম সংস্করণের লেখক ও সংকলকগণ
 I: M S Hoque | এম এস হক | (লেখকের নাম)
-I: Dr. Md. Zulfeqar Haider | ড. মো. জুলফিকার হায়দার | (লেখকের নাম)
+I: Dr. Md. Zulfeqar Haider | ডক্টর মোহাম্মদ জুলফিকার হায়দার | (লেখকের নাম)
 I: Sofiqul Islam | সফিকুল ইসলাম | (লেখকের নাম)
-I: Md. Babul Akhter | মো. বাবুল আখতার | (লেখকের নাম)
+I: Md. Babul Akhter | মোহাম্মদ বাবুল আখতার | (লেখকের নাম)
 I: Naina Shahzadi | নায়না শাহজাদী | (লেখকের নাম)
-I: Mohd. Golam Mostafa | মোহা. গোলাম মোস্তফা | (লেখকের নাম)
+I: Mohd. Golam Mostafa | মোহাম্মদ গোলাম মোস্তফা | (লেখকের নাম)
 I: Art Direction | আর্ট ডিরেকশন | শিল্প নির্দেশনা
 I: Hashem Khan | হাশেম খান | (শিল্পীর নাম)
 I: Illustrators | ইলাস্ট্রেটরস | চিত্রকর (যাঁরা ছবি এঁকেছেন)
@@ -41,6 +41,7 @@ I: First edition : October 2022 | ফার্স্ট এডিশন : অক
 I: Revised edition : October 2024 | রিভাইজড এডিশন : অক্টোবর টু থাউজ্যান্ড টোয়েন্টি ফোর | পরিমার্জিত সংস্করণ : অক্টোবর ২০২৪
 I: Reprint : September 2025 | রিপ্রিন্ট : সেপ্টেম্বর টু থাউজ্যান্ড টোয়েন্টি ফাইভ | পুনর্মুদ্রণ : সেপ্টেম্বর ২০২৫
 I: Design | ডিজাইন | নকশা
+I: National Curriculum and Textbook Board, Bangladesh | ন্যাশনাল কারিকুলাম অ্যান্ড টেক্সটবুক বোর্ড, বাংলাদেশ | জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড, বাংলাদেশ
 I: For free distribution by the Government of the People's Republic of Bangladesh. | ফর ফ্রি ডিস্ট্রিবিউশন বাই দ্য গভর্নমেন্ট অব দ্য পিপলস রিপাবলিক অব বাংলাদেশ। | গণপ্রজাতন্ত্রী বাংলাদেশ সরকার কর্তৃক বিনামূল্যে বিতরণের জন্য।
 I: Printed by: | প্রিন্টেড বাই: | মুদ্রণে:
 
@@ -49,7 +50,7 @@ H: Preface | প্রিফেস | ভূমিকা / প্রসঙ্গ 
 P: Primary level constructs the foundation of education. | প্রাইমারি লেভেল কনস্ট্রাক্টস দ্য ফাউন্ডেশন অব এডুকেশন। | প্রাথমিক স্তর শিক্ষার ভিত্তি গড়ে তোলে।
 P: A set of well-defined targets and properly planned primary education provide strengths to the entire education system. | আ সেট অব ওয়েল-ডিফাইন্ড টার্গেটস অ্যান্ড প্রপারলি প্ল্যানড প্রাইমারি এডুকেশন প্রোভাইড স্ট্রেংথস টু দি এনটায়ার এডুকেশন সিস্টেম। | সুনির্দিষ্ট লক্ষ্য ও সঠিকভাবে পরিকল্পিত প্রাথমিক শিক্ষা পুরো শিক্ষাব্যবস্থাকে শক্তিশালী করে।
 P: Keeping this in mind, the primary level has been given supreme importance in the Education Policy, 2010. | কিপিং দিস ইন মাইন্ড, দ্য প্রাইমারি লেভেল হ্যাজ বিন গিভেন সুপ্রিম ইম্পর্ট্যান্স ইন দি এডুকেশন পলিসি, টু থাউজ্যান্ড টেন। | এ কথা মনে রেখে শিক্ষানীতি ২০১০-এ প্রাথমিক স্তরকে সর্বোচ্চ গুরুত্ব দেওয়া হয়েছে।
-P: Increasing the span and inclusiveness of primary education, in line with practices in developed countries, has been emphasised. | ইনক্রিজিং দ্য স্প্যান অ্যান্ড ইনক্লুসিভনেস অব প্রাইমারি এডুকেশন, ইন লাইন উইথ প্র্যাকটিসেস ইন ডেভেলপড কান্ট্রিজ, হ্যাজ বিন এমফাসাইজড। | উন্নত দেশগুলোর চর্চার সঙ্গে মিল রেখে প্রাথমিক শিক্ষার পরিসর ও অন্তর্ভুক্তি বাড়ানোর ওপর জোর দেওয়া হয়েছে।
+P: Increasing the span and inclusiveness of primary education, in line with practices in developed countries, has been emphasised. | ইনক্রিসিং দ্য স্প্যান অ্যান্ড ইনক্লুসিভনেস অব প্রাইমারি এডুকেশন, ইন লাইন উইথ প্র্যাকটিসেস ইন ডেভেলপড কান্ট্রিজ, হ্যাজ বিন এমফাসাইজড। | উন্নত দেশগুলোর চর্চার সঙ্গে মিল রেখে প্রাথমিক শিক্ষার পরিসর ও অন্তর্ভুক্তি বাড়ানোর ওপর জোর দেওয়া হয়েছে।
 P: Special attention has been given to ensure that no child's access to education is hindered by social and economic status, religion, ethnicity and or gender identity. | স্পেশাল অ্যাটেনশন হ্যাজ বিন গিভেন টু এনশিওর দ্যাট নো চাইল্ডস অ্যাকসেস টু এডুকেশন ইজ হিন্ডার্ড বাই সোশ্যাল অ্যান্ড ইকোনমিক স্ট্যাটাস, রিলিজিয়ন, এথনিসিটি অ্যান্ড অর জেন্ডার আইডেন্টিটি। | সামাজিক ও অর্থনৈতিক অবস্থা, ধর্ম, জাতিসত্তা বা লিঙ্গপরিচয়ের কারণে কোনো শিশুর শিক্ষার সুযোগ যেন বাধাগ্রস্ত না হয়, সেদিকে বিশেষ নজর দেওয়া হয়েছে।
 >>>
 P: The National Curriculum and Textbook Board (NCTB) has implemented an integrated curriculum to update primary education. | দ্য ন্যাশনাল কারিকুলাম অ্যান্ড টেক্সটবুক বোর্ড (এনসিটিবি) হ্যাজ ইমপ্লিমেন্টেড অ্যান ইন্টিগ্রেটেড কারিকুলাম টু আপডেট প্রাইমারি এডুকেশন। | জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি) প্রাথমিক শিক্ষাকে যুগোপযোগী করতে একটি সমন্বিত শিক্ষাক্রম বাস্তবায়ন করেছে।
