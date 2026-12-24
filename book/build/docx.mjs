@@ -134,6 +134,7 @@ function sanitize(tex) {
     .replace(/\\(color|textcolor|htmlClass|htmlId)\s*\{[^{}]*\}/g, '')
     .replace(/\\(mathllap|mathrlap|llap|rlap)(?![A-Za-z])/g, '')
     .replace(/\\hphantom(?![A-Za-z])/g, '\\phantom')
+    .replace(/\\(tiny|scriptsize|footnotesize|small|normalsize|large|Large|LARGE|huge|Huge)(?![A-Za-z])/g, '')
     .replace(/\\(kern|mkern|hskip|mskip)\s*(-?)[\d.]+\s*(em|ex|pt|mu|px)/g, (m, c, neg) => (neg ? '' : '\\;'))
     .replace(/\\def\s*\\arraystretch\s*\{[^{}]*\}/g, '')
     .replace(/\\renewcommand\s*\{?\\arraystretch\}?\s*\{[^{}]*\}/g, '')
@@ -143,6 +144,7 @@ function sanitize(tex) {
   t = replaceCommand(t, 'xleftrightarrow', (a) => `\\overset{${a}}{\\leftrightarrow}`);
   t = replaceCommand(t, 'xrightleftharpoons', (a) => `\\overset{${a}}{\\rightleftharpoons}`);
   t = replaceCommand(t, 'vphantom', () => '');
+  for (const c of ['textbf', 'textit']) t = replaceCommand(t, c, (a) => `\\${c}{${a.replace(/\\text\{([^{}]*)\}/g, '$1')}}`);
   for (const c of ['bcancel', 'xcancel', 'cancel', 'sout']) t = replaceCommand(t, c, strike);
   return t;
 }
