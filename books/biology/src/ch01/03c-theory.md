@@ -54,10 +54,8 @@
 :::
 
 ::: cards প্লানটির বৈশিষ্ট্য
-- **খাদ্য**
-  সালোকসংশ্লেষণের মাধ্যমে নিজের খাদ্য নিজে তৈরি করে।
-- **দেহগঠন**
-  উন্নত টিস্যুতন্ত্র বিদ্যমান।
+- **খাদ্য ও দেহগঠন**
+  সালোকসংশ্লেষণে নিজের খাদ্য নিজে তৈরি করে; দেহে উন্নত টিস্যুতন্ত্র বিদ্যমান।
 - **ভ্রূণ**
   সৃষ্টি হয় এবং তা থেকে ডিপ্লয়েড পর্যায় শুরু হয়।
 - **বাস**
@@ -123,10 +121,8 @@
   পরভোজী; খাদ্য গলাধঃকরণ করে।
 - **দেহগঠন**
   বহুকোষী; জটিল টিস্যুতন্ত্র বিদ্যমান।
-- **জনন**
-  প্রধানত যৌন। পরিণত ডিপ্লয়েড পুরুষ ও স্ত্রী প্রাণীর জননাঙ্গ থেকে হ্যাপ্লয়েড গ্যামেট উৎপন্ন হয়।
-- **ভ্রূণ**
-  ভ্রূণ বিকাশের সময় ভ্রূণীয় স্তর সৃষ্টি হয়।
+- **জনন ও ভ্রূণ**
+  প্রধানত যৌন। পরিণত ডিপ্লয়েড পুরুষ ও স্ত্রী প্রাণীর জননাঙ্গ থেকে হ্যাপ্লয়েড গ্যামেট উৎপন্ন হয়। ভ্রূণ বিকাশের সময় ভ্রূণীয় স্তর সৃষ্টি হয়।
 :::
 
 ::: tip হ্যাপ্লয়েড আর ডিপ্লয়েড
@@ -139,7 +135,7 @@
 <svg viewBox="0 0 620 272" width="610">
 <rect x="4" y="4" width="118" height="264" rx="10" class="fillR sR"/><text x="63" y="24" class="bn small" text-anchor="middle">রাজ্য 1</text><text x="63" y="45" class="bn b tR" text-anchor="middle">মনেরা</text>
 <g transform="translate(58 98) scale(0.8)"><path d="M36 4 C52 -8 50 20 62 10" class="" style="stroke:#2f7d4f;stroke-width:2"/><rect x="-38" y="-17" width="76" height="34" rx="17" class="" style="fill:#c94f4f;stroke:#7f2626"/><rect x="-32" y="-11" width="64" height="22" rx="11" class="" style="fill:#ffe48a;stroke:#e9a0a0"/><path d="M-18 2 C-12 -8 -4 6 2 -3 C8 -9 14 5 20 -2" class="" style="stroke:#a03a2c;stroke-width:3"/><circle cx="-24.0" cy="-3.0" r="1.3" class="" style="fill:#5b3fa0;stroke:none"/><circle cx="-10.0" cy="7.0" r="1.3" class="" style="fill:#5b3fa0;stroke:none"/><circle cx="0.0" cy="6.0" r="1.3" class="" style="fill:#5b3fa0;stroke:none"/><circle cx="10.0" cy="-7.0" r="1.3" class="" style="fill:#5b3fa0;stroke:none"/><circle cx="24.0" cy="4.0" r="1.3" class="" style="fill:#5b3fa0;stroke:none"/><circle cx="-14.0" cy="-7.0" r="1.3" class="" style="fill:#5b3fa0;stroke:none"/></g>
-<text x="63" y="160" class="bn small" text-anchor="middle">আদিকোষ</text><text x="63" y="181" class="bn small" text-anchor="middle">পর্দাঘেরা</text><text x="63" y="202" class="bn small" text-anchor="middle">নিউক্লিয়াস নেই</text><text x="63" y="223" class="bn small" text-anchor="middle">দ্বিবিভাজন</text>
+<text x="63" y="160" class="bn small" text-anchor="middle">আদিকোষ</text><text x="63" y="181" class="bn small" text-anchor="middle">নিউক্লিয়ার পর্দা নেই</text><text x="63" y="202" class="bn small" text-anchor="middle">রাইবোজোম আছে</text><text x="63" y="223" class="bn small" text-anchor="middle">দ্বিবিভাজন</text>
 <line x1="16" y1="234" x2="110" y2="234" class="thin sR"/><text x="63" y="254" class="bn small b" text-anchor="middle">ব্যাকটেরিয়া</text><rect x="127" y="4" width="118" height="264" rx="10" class="fillA sA"/><text x="186" y="24" class="bn small" text-anchor="middle">রাজ্য 2</text>
 <text x="186" y="45" class="bn b tA" text-anchor="middle">প্রোটিস্টা</text>
 <g transform="translate(186 98) scale(1)"><path d="M-34 -6 C-40 -20 -22 -26 -14 -20 C-8 -38 8 -38 8 -22 C18 -34 36 -28 28 -14 C44 -10 42 8 28 8 C32 24 14 28 8 18 C0 34 -18 30 -14 16 C-30 22 -42 8 -34 -6 Z" class="" style="fill:#cfe3f7;stroke:#3b6fa0"/><circle cx="-6.0" cy="-2.0" r="7" class="" style="fill:#b9a5e2;stroke:#5b3fa0"/><circle cx="14.0" cy="2.0" r="5" class="" style="fill:#fff;stroke:#3b6fa0"/><circle cx="4.0" cy="-14.0" r="2.5" class="" style="fill:#fff;stroke:#3b6fa0"/></g>
@@ -164,9 +160,9 @@
 | বৈশিষ্ট্য | মনেরা | প্রোটিস্টা | ফানজাই | প্লানটি | অ্যানিমেলিয়া |
 |---|---|---|---|---|---|
 | কোষের ধরন | আদিকোষ | প্রকৃতকোষ | প্রকৃতকোষ | প্রকৃতকোষ | প্রকৃতকোষ |
-| কোষসংখ্যা | এককোষী | এক বা বহু | এক বা বহু (মাইসেলিয়াম) | বহুকোষী | বহুকোষী |
+| কোষসংখ্যা | এককোষী (কেউ ফিলামেন্টাস, কলোনিয়াল) | এক বা বহু | এক বা বহু (মাইসেলিয়াম) | বহুকোষী | বহুকোষী |
 | নিউক্লিয়াস | সুগঠিত নয় | সুগঠিত | সুগঠিত | সুগঠিত | সুগঠিত |
-| কোষপ্রাচীর | ব্যাকটেরিয়ায় আছে | কারও আছে, কারও নেই | আছে, কাইটিনের | আছে, সেলুলোজের | নেই |
+| কোষপ্রাচীর | সাধারণত আছে | কারও আছে, কারও নেই | আছে, কাইটিনের | আছে, সেলুলোজের | নেই |
 | খাদ্যগ্রহণ | প্রধানত শোষণ, কেউ সালোকসংশ্লেষণ | শোষণ বা সালোকসংশ্লেষণ | শোষণ | সালোকসংশ্লেষণ | গলাধঃকরণ |
 | প্রজনন | দ্বিবিভাজন | মাইটোসিস, কনজুগেশন | হ্যাপ্লয়েড স্পোর | অ্যানাইসোগ্যামাস | প্রধানত যৌন |
 | ভ্রূণ | হয় না | হয় না | হয় না | হয় | হয়, ভ্রূণীয় স্তরসহ |
@@ -186,7 +182,7 @@
 <text x="300" y="178" class="bn small" text-anchor="middle">আলোর সাহায্যে নিজের</text><text x="300" y="196" class="bn small" text-anchor="middle">খাদ্য নিজে তৈরি করে</text><text x="300" y="219" class="bn small b" text-anchor="middle">প্লানটি; কিছু মনেরা, প্রোটিস্টা</text>
 <g transform="translate(476 98)"><circle cx="-20.0" cy="-22.0" r="9" class="" style="fill:#f2953b;stroke:#8a4a12"/><circle cx="20.0" cy="-22.0" r="9" class="" style="fill:#f2953b;stroke:#8a4a12"/><circle cx="-20.0" cy="-22.0" r="4.5" class="" style="fill:#fff;stroke:none"/><circle cx="20.0" cy="-22.0" r="4.5" class="" style="fill:#fff;stroke:none"/><ellipse cx="0" cy="0" rx="30" ry="27" class="" style="fill:#f2953b;stroke:#8a4a12"/><ellipse cx="-11" cy="-7" rx="7" ry="6" class="" style="fill:#fff;stroke:none"/><ellipse cx="11" cy="-7" rx="7" ry="6" class="" style="fill:#fff;stroke:none"/><circle cx="-10.0" cy="-6.0" r="3" class="" style="fill:#2b1b10;stroke:none"/><circle cx="10.0" cy="-6.0" r="3" class="" style="fill:#2b1b10;stroke:none"/><ellipse cx="-8" cy="12" rx="10" ry="8" class="" style="fill:#fff;stroke:none"/><ellipse cx="8" cy="12" rx="10" ry="8" class="" style="fill:#fff;stroke:none"/><path d="M-5 4 H5 L0 10 Z" class="" style="fill:#2b1b10;stroke:none"/><path d="M0 10 V14 M0 14 C-3 18 -7 18 -9 15 M0 14 C3 18 7 18 9 15" class="thin"/><path d="M-2.5 -27 H2.5 L0 -15 Z" class="" style="fill:#2b1b10;stroke:none"/><path d="M-11 -25 L-6 -26 L-6 -17 Z" class="" style="fill:#2b1b10;stroke:none"/><path d="M11 -25 L6 -26 L6 -17 Z" class="" style="fill:#2b1b10;stroke:none"/><path d="M-30 -3 L-19 0 L-29 3 Z" class="" style="fill:#2b1b10;stroke:none"/><path d="M30 -3 L19 0 L29 3 Z" class="" style="fill:#2b1b10;stroke:none"/><path d="M-27 9 L-19 8 L-25 14 Z" class="" style="fill:#2b1b10;stroke:none"/><path d="M27 9 L19 8 L25 14 Z" class="" style="fill:#2b1b10;stroke:none"/></g>
 <ellipse cx="550" cy="110" rx="16" ry="10" class="" style="fill:#e07a6a;stroke:#8f3528"/><circle cx="550.0" cy="110.0" r="4" class="" style="fill:#fff;stroke:#8f3528"/><line x1="531" y1="111" x2="498" y2="111" class="arrow sB"/><text x="500" y="178" class="bn small" text-anchor="middle">খাদ্য মুখ দিয়ে গিলে</text>
-<text x="500" y="196" class="bn small" text-anchor="middle">দেহের ভিতরে নেয়</text><text x="500" y="219" class="bn small b" text-anchor="middle">অ্যানিমেলিয়া</text>
+<text x="500" y="196" class="bn small" text-anchor="middle">দেহের ভেতরে নেয়</text><text x="500" y="219" class="bn small b" text-anchor="middle">অ্যানিমেলিয়া</text>
 </svg>
 :::
 
@@ -209,7 +205,7 @@ $2004$ সালে অক্সফোর্ড বিশ্ববিদ্য�
 <rect x="40" y="224" width="140" height="38" rx="8" class="fillC sC"/><text x="110" y="248" class="bn b" text-anchor="middle">প্লানটি</text><rect x="40" y="272" width="140" height="38" rx="8" class="fillY sN"/><text x="110" y="296" class="bn b" text-anchor="middle">অ্যানিমেলিয়া</text>
 <g class="s1"><line x1="180" y1="55" x2="338" y2="55" class="arrow sR"/><text x="258" y="47" class="bn small tR" text-anchor="middle">নতুন নাম</text><rect x="340" y="36" width="160" height="38" rx="8" class="fillR sR"/><text x="420" y="60" class="bn b" text-anchor="middle">ব্যাকটেরিয়া</text></g>
 <g class="s2"><path d="M180 125 C250 125 260 105 338 105" class="arrow sA"/><rect x="340" y="86" width="160" height="38" rx="8" class="fillA sA"/><text x="420" y="110" class="bn b" text-anchor="middle">প্রোটোজোয়া</text></g>
-<g class="s3"><path d="M180 125 C250 125 260 149 338 149" class="arrow sA"/><text x="238" y="164" class="bn small tA" text-anchor="middle">দুই ভাগ</text><rect x="340" y="130" width="160" height="38" rx="8" class="fillD sD"/><text x="420" y="154" class="bn b" text-anchor="middle">ক্রোমিস্টা</text></g>
+<g class="s3"><path d="M180 125 C250 125 260 149 338 149" class="arrow sA"/><text x="306" y="132" class="bn small tA" text-anchor="middle">দুই ভাগ</text><rect x="340" y="130" width="160" height="38" rx="8" class="fillD sD"/><text x="420" y="154" class="bn b" text-anchor="middle">ক্রোমিস্টা</text></g>
 <g class="s4"><line x1="180" y1="195" x2="338" y2="195" class="arrow sN"/><rect x="340" y="176" width="160" height="38" rx="8" class="fillN sN"/><text x="420" y="200" class="bn b" text-anchor="middle">ফানজাই</text><line x1="180" y1="243" x2="338" y2="243" class="arrow sC"/><rect x="340" y="224" width="160" height="38" rx="8" class="fillC sC"/><text x="420" y="248" class="bn b" text-anchor="middle">প্লানটি</text><line x1="180" y1="291" x2="338" y2="291" class="arrow sN"/><rect x="340" y="272" width="160" height="38" rx="8" class="fillY sN"/><text x="420" y="296" class="bn b" text-anchor="middle">অ্যানিমেলিয়া</text><text x="258" y="187" class="bn small" text-anchor="middle">একই থাকে</text><text x="258" y="235" class="bn small" text-anchor="middle">একই থাকে</text><text x="258" y="283" class="bn small" text-anchor="middle">একই থাকে</text></g>
 </svg>
 :::

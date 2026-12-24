@@ -17,7 +17,7 @@
 :::
 
 ::: fig চিত্র: শ্রেণিবিন্যাসের সাত ধাপের সিঁড়ি — উপর থেকে নিচে নামতে হয়
-<svg viewBox="0 0 520 340" width="520" class="anim">
+<svg viewBox="0 0 520 340" width="450" class="anim">
 <rect x="10" y="8" width="150" height="34" rx="8" class="fillA sA s1"/>
 <text x="85.0" y="30" class="bn b s1" text-anchor="middle">রাজ্য (Kingdom)</text>
 <text x="170" y="30" class="bn small s1" text-anchor="start">ধাপ ১</text>
@@ -137,7 +137,7 @@
 শর্ত যত বাড়ে, সব শর্ত পূরণ করতে পারে এমন জীব তত কমে যায়। তাই ধাপ যত নিচে, বৈশিষ্ট্য তত বেশি কিন্তু জীব তত কম।
 
 ::: fig চিত্র: উপরের ধাপ চওড়া (জীব বেশি), নিচের ধাপ সরু (জীব কম)
-<svg viewBox="0 0 520 340" width="520" class="anim">
+<svg viewBox="0 0 520 340" width="450" class="anim">
 <polygon points="124.0,30 396.0,30 384.6,67 135.4,67" class="fillA sA s1"/>
 <text x="260" y="54" class="bn b s1" text-anchor="middle">রাজ্য</text>
 <polygon points="136.3,70 383.7,70 372.4,107 147.7,107" class="fillC sC s2"/>

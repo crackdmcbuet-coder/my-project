@@ -18,7 +18,7 @@
 <circle cx="346.5" cy="30" r="13" class="fillW sN"/>
 <text x="346.5" y="35" text-anchor="middle" class="b tB" style="font-family:'Times New Roman',serif;font-size:16px" >c</text>
 <text x="346.5" y="66" class="bn b tB" text-anchor="middle">অনন্য</text>
-<text x="346.5" y="100" class="bn " text-anchor="middle">১ জীব = ১ নাম</text>
+<text x="346.5" y="100" class="bn " text-anchor="middle">১ নাম = ১ জীব</text>
 <rect x="419" y="10" width="129" height="112" rx="8" class="fillD sD"/>
 <circle cx="483.5" cy="30" r="13" class="fillW sD"/>
 <text x="483.5" y="35" text-anchor="middle" class="b tD" style="font-family:'Times New Roman',serif;font-size:16px" >d</text>
@@ -101,7 +101,7 @@
 #### নিয়ম (d), (e) ও (f): লেখার সঠিক রীতি
 
 ::: fig চিত্র: ছাপা ও হাতে লেখার সঠিক রীতি এবং তিনটি প্রচলিত ভুল
-<svg viewBox="0 0 550 264" width="550">
+<svg viewBox="0 0 550 264" width="450">
 <rect x="10" y="10" width="260" height="118" rx="8" class="fillA sA"/>
 <text x="140" y="34" class="bn b tA" text-anchor="middle">মুদ্রণে: ইটালিক</text>
 <text x="140" y="84" text-anchor="middle" class="" style="font-family:'Times New Roman',serif;font-size:32px;font-style:italic" >Oryza sativa</text>
@@ -132,8 +132,9 @@
 </svg>
 :::
 
-::: warn তিনটি প্রচলিত ভুল
+::: warn চারটি প্রচলিত ভুল
 - **প্রজাতিক পদের প্রথম অক্ষর বড় লেখা:** Oryza Sativa নয়, <i>Oryza sativa</i>। বড় অক্ষর হবে শুধু গণ নামের প্রথমটি।
+- **গণ নামের প্রথম অক্ষর ছোট লেখা:** oryza sativa নয়, <i>Oryza sativa</i>।
 - **দুই পদের নিচে একটানা দাগ:** খাতায় প্রতিটি পদের নিচে আলাদা দাগ দাও, মাঝখানে ফাঁক রাখো।
 - **ছাপায় ইটালিক না করা:** কম্পিউটারে লিখলে নামটি অবশ্যই ইটালিক করবে।
 :::
@@ -211,3 +212,5 @@
 :::
 
 মানুষ ও ধান, দুটির নামই লিনিয়াসের দেওয়া। তাই নামের শেষে L. বসে। দৈনন্দিন গবেষণা ও পাঠে এই অংশটুকু অনেক সময় লেখা হয় না। খেয়াল করো, L. ইটালিক নয়, কারণ এটি দ্বিপদ নামের অংশ নয়।
+
+নিয়মে সালের কথা থাকলেও পাঠ্যবইয়ের উদাহরণ দুটিতে সাল লেখা নেই। সালসহ লিখলে মানুষের নামটি হয় <i>Homo sapiens</i> Linnaeus, 1758 (এই সালটি পাঠ্যবইয়ের বাইরের বাড়তি তথ্য)।

@@ -1,10 +1,10 @@
 ::: q ২১
-দেওয়া আছে, $A=\{x: 2<x\leq 5,\ x\in\mathbb{R}\}$ এবং $B=\{x: 1\leq x<3,\ x\in\mathbb{R}\}$। নিম্নের সেটগুলো সেট গঠন পদ্ধতিতে প্রকাশ করো:
+দেওয়া আছে, $A=\{x: 2<x\leq 5,\ x\in R\}$ এবং $B=\{x: 1\leq x<3,\ x\in R\}$। নিম্নের সেটগুলো সেট গঠন পদ্ধতিতে প্রকাশ করো:
 
 (ক) $A\cap B$  (খ) $A'\cap B'$  (গ) $A'\cup B$
 :::
 ::: sol
-প্রশ্নে সার্বিক সেট আলাদা করে বলা নেই; $x\in\mathbb{R}$ বলে এখানে $U=\mathbb{R}$ ধরা হলো।
+প্রশ্নে সার্বিক সেট আলাদা করে বলা নেই; $x\in R$ বলে এখানে $U=R$ ধরা হলো।
 
 ::: fig চিত্র: সংখ্যারেখায় সেটগুলো (ভরাট বিন্দু = প্রান্তবিন্দু আছে, ফাঁকা বিন্দু = নেই)
 <svg viewBox="0 0 456 212" width="456" class="anim">
@@ -56,13 +56,13 @@
 
 বামপ্রান্তে $x>2$ ও $x\geq 1$ দুটিই মানতে হলে $x>2$; ডানপ্রান্তে $x\leq 5$ ও $x<3$ দুটিই মানতে হলে $x<3$।
 
-$$\therefore A\cap B=\{x: 2<x<3,\ x\in\mathbb{R}\}$$
+$$\therefore A\cap B=\{x: 2<x<3,\ x\in R\}$$
 
 **(খ)** প্রথমে পূরক সেট দুটি বের করি।
 
 $$\begin{aligned}
-A' &= \{x: x\leq 2 \text{ অথবা } x>5,\ x\in\mathbb{R}\} \\
-B' &= \{x: x<1 \text{ অথবা } x\geq 3,\ x\in\mathbb{R}\}
+A' &= \{x: x\leq 2 \text{ অথবা } x>5,\ x\in R\} \\
+B' &= \{x: x<1 \text{ অথবা } x\geq 3,\ x\in R\}
 \end{aligned}$$
 
 $x\in A'\cap B'$ হলে দুটি শর্তই মানতে হবে। $A'$ এর দুটি অংশ আলাদাভাবে দেখি।
@@ -70,7 +70,7 @@ $x\in A'\cap B'$ হলে দুটি শর্তই মানতে হব�
 - $x\leq 2$ অংশে $B'$ এর $x<1$ শর্ত মেলে, তাই পাই $x<1$। ($x\leq 2$ হলে $x\geq 3$ অসম্ভব।)
 - $x>5$ অংশে $B'$ এর $x\geq 3$ শর্ত আপনা থেকেই মেলে, তাই পাই $x>5$।
 
-$$\therefore A'\cap B'=\{x: x<1 \text{ অথবা } x>5,\ x\in\mathbb{R}\}$$
+$$\therefore A'\cap B'=\{x: x<1 \text{ অথবা } x>5,\ x\in R\}$$
 
 **যাচাই:** ডি মরগ্যানের সূত্রে $A'\cap B'=(A\cup B)'$। এখানে $A\cup B=\{x: 1\leq x\leq 5\}$, যার পূরক $x<1$ অথবা $x>5$; ফল মিলে গেল।
 
@@ -78,19 +78,19 @@ $$\therefore A'\cap B'=\{x: x<1 \text{ অথবা } x>5,\ x\in\mathbb{R}\}$$
 
 $x\leq 2$ ও $1\leq x<3$ অংশ দুটি জোড়া লেগে হয় $x<3$।
 
-$$\therefore A'\cup B=\{x: x<3 \text{ অথবা } x>5,\ x\in\mathbb{R}\}$$
+$$\therefore A'\cup B=\{x: x<3 \text{ অথবা } x>5,\ x\in R\}$$
 
 **উত্তর:**
 
-(ক) $\{x: 2<x<3,\ x\in\mathbb{R}\}$
+(ক) $\{x: 2<x<3,\ x\in R\}$
 
-(খ) $\{x: x<1 \text{ অথবা } x>5,\ x\in\mathbb{R}\}$
+(খ) $\{x: x<1 \text{ অথবা } x>5,\ x\in R\}$
 
-(গ) $\{x: x<3 \text{ অথবা } x>5,\ x\in\mathbb{R}\}$
+(গ) $\{x: x<3 \text{ অথবা } x>5,\ x\in R\}$
 :::
 
 ::: q ২২
-দেওয়া আছে $U=\{x: x<10,\ x\in\mathbb{R}\}$, $A=\{x: 1<x\leq 4\}$ এবং $B=\{x: 3\leq x<6\}$। নিচের সেটগুলো সেট গঠন পদ্ধতিতে প্রকাশ করো:
+দেওয়া আছে $U=\{x: x<10,\ x\in R\}$, $A=\{x: 1<x\leq 4\}$ এবং $B=\{x: 3\leq x<6\}$। নিচের সেটগুলো সেট গঠন পদ্ধতিতে প্রকাশ করো:
 
 (ক) $A\cap B$  (খ) $A'\cap B$  (গ) $A\cap B'$  (ঘ) $A'\cap B'$
 :::
@@ -98,12 +98,12 @@ $$\therefore A'\cup B=\{x: x<3 \text{ অথবা } x>5,\ x\in\mathbb{R}\}$$
 এখানে সার্বিক সেট $U$ তে কেবল $10$ এর ছোট বাস্তব সংখ্যা আছে। তাই পূরক সেট নেওয়ার সময় $x<10$ শর্তটি মনে রাখতে হবে।
 
 $$\begin{aligned}
-A' &= U\setminus A=\{x: x\leq 1 \text{ অথবা } 4<x<10,\ x\in\mathbb{R}\} \\
-B' &= U\setminus B=\{x: x<3 \text{ অথবা } 6\leq x<10,\ x\in\mathbb{R}\}
+A' &= U\setminus A=\{x: x\leq 1 \text{ অথবা } 4<x<10,\ x\in R\} \\
+B' &= U\setminus B=\{x: x<3 \text{ অথবা } 6\leq x<10,\ x\in R\}
 \end{aligned}$$
 
 ::: fig চিত্র: সংখ্যারেখায় সেটগুলো (ভরাট বিন্দু = প্রান্তবিন্দু আছে, ফাঁকা বিন্দু = নেই)
-<svg viewBox="0 0 536 272" width="520" class="anim">
+<svg viewBox="0 0 536 272" width="440" class="anim">
 <line x1="160" y1="14" x2="160" y2="240" class="grid"/>
 <line x1="232" y1="14" x2="232" y2="240" class="grid"/>
 <line x1="268" y1="14" x2="268" y2="240" class="grid"/>
@@ -166,38 +166,38 @@ B' &= U\setminus B=\{x: x<3 \text{ অথবা } 6\leq x<10,\ x\in\mathbb{R}\}
 
 **(ক)** $1<x\leq 4$ এবং $3\leq x<6$ একসাথে সত্য হলে $x\geq 3$ এবং $x\leq 4$।
 
-$$\therefore A\cap B=\{x: 3\leq x\leq 4,\ x\in\mathbb{R}\}$$
+$$\therefore A\cap B=\{x: 3\leq x\leq 4,\ x\in R\}$$
 
 **(খ)** $B$ এর যেসব $x$ এর জন্য $x\in A'$, সেগুলো নিই। $3\leq x<6$ এর মধ্যে $x\leq 1$ হতে পারে না, তাই $4<x<10$ হতে হবে। দুটি শর্ত মিলে $4<x<6$।
 
-$$\therefore A'\cap B=\{x: 4<x<6,\ x\in\mathbb{R}\}$$
+$$\therefore A'\cap B=\{x: 4<x<6,\ x\in R\}$$
 
 **(গ)** $A$ এর যেসব $x$ এর জন্য $x\in B'$, সেগুলো নিই। $1<x\leq 4$ এর মধ্যে $6\leq x<10$ হতে পারে না, তাই $x<3$ হতে হবে। দুটি শর্ত মিলে $1<x<3$।
 
-$$\therefore A\cap B'=\{x: 1<x<3,\ x\in\mathbb{R}\}$$
+$$\therefore A\cap B'=\{x: 1<x<3,\ x\in R\}$$
 
 **(ঘ)** $x\in A'$ এবং $x\in B'$ দুটিই সত্য হতে হবে।
 
 - $x\leq 1$ অংশে $x<3$ শর্তটি আপনা থেকেই সত্য, তাই পাই $x\leq 1$।
 - $4<x<10$ অংশে $B'$ এর $6\leq x<10$ শর্ত মেলে, তাই পাই $6\leq x<10$।
 
-$$\therefore A'\cap B'=\{x: x\leq 1 \text{ অথবা } 6\leq x<10,\ x\in\mathbb{R}\}$$
+$$\therefore A'\cap B'=\{x: x\leq 1 \text{ অথবা } 6\leq x<10,\ x\in R\}$$
 
 **যাচাই:** $A\cup B=\{x: 1<x<6\}$। ডি মরগ্যানের সূত্রে $A'\cap B'=(A\cup B)'=U\setminus(A\cup B)$, অর্থাৎ $x\leq 1$ অথবা $6\leq x<10$; ফল মিলে গেল।
 
 ::: warn
-(ঘ) এর উত্তরে "$x\geq 6$" লিখলে ভুল হবে। $U$ তে $10$ বা তার বড় কোনো সংখ্যা নেই, তাই লিখতে হবে $6\leq x<10$।
+(ঘ) এর উত্তরে “$x\geq 6$” লিখলে ভুল হবে। $U$ তে $10$ বা তার বড় কোনো সংখ্যা নেই, তাই লিখতে হবে $6\leq x<10$।
 :::
 
 **উত্তর:**
 
-(ক) $\{x: 3\leq x\leq 4,\ x\in\mathbb{R}\}$
+(ক) $\{x: 3\leq x\leq 4,\ x\in R\}$
 
-(খ) $\{x: 4<x<6,\ x\in\mathbb{R}\}$
+(খ) $\{x: 4<x<6,\ x\in R\}$
 
-(গ) $\{x: 1<x<3,\ x\in\mathbb{R}\}$
+(গ) $\{x: 1<x<3,\ x\in R\}$
 
-(ঘ) $\{x: x\leq 1 \text{ অথবা } 6\leq x<10,\ x\in\mathbb{R}\}$
+(ঘ) $\{x: x\leq 1 \text{ অথবা } 6\leq x<10,\ x\in R\}$
 :::
 
 ::: q ২৩
@@ -205,7 +205,7 @@ $$\therefore A'\cap B'=\{x: x\leq 1 \text{ অথবা } 6\leq x<10,\ x\in\math
 
 (ক) $A=\{-2,-1,0,1,2\}$ এবং $B=\{-3,0,3\}$
 
-(খ) $A=\{x: x\in\mathbb{N},\ x<10 \text{ এবং } x,\ 2 \text{ এর গুণিতক}\}$ এবং $B=\{x: x\in\mathbb{N},\ x<10 \text{ এবং } x,\ 3 \text{ এর গুণিতক}\}$
+(খ) $A=\{x: x\in N,\ x<10 \text{ এবং } x,\ 2 \text{ এর গুণিতক}\}$ এবং $B=\{x: x\in N,\ x<10 \text{ এবং } x,\ 3 \text{ এর গুণিতক}\}$
 :::
 ::: sol
 $X\subset Y$ (প্রকৃত উপসেট) যাচাই করতে দুটি জিনিস দেখাতে হয়: $X$ এর প্রতিটি উপাদান $Y$ তে আছে, এবং $Y$ তে অন্তত একটি উপাদান আছে যা $X$ এ নেই।

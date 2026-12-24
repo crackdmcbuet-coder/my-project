@@ -11,7 +11,7 @@
 :::
 
 ::: example উদাহরণ ১
-মান নির্ণয় করো: (ক) $\dfrac{5^2}{5^3}$ &emsp; (খ) $\left(\dfrac23\right)^5\times\left(\dfrac23\right)^{-5}$
+মান নির্ণয় করো: (ক) $\dfrac{5^2}{5^3}$ &emsp; (খ)&nbsp;$\left(\dfrac23\right)^5\times\left(\dfrac23\right)^{-5}$
 
 ::: sol
 **(ক)** ভিত্তি একই ($5$), ভাগ হচ্ছে — সূচক বিয়োগ হবে।
@@ -19,19 +19,19 @@
 $$\begin{aligned}
 \frac{5^2}{5^3} &= 5^{2-3} \\
 &= 5^{-1} \\
-&= \frac{1}{5^1} \qquad \left[\because a^{-n}=\frac{1}{a^n}\right] \\
+&= \frac{1}{5^1} \qquad \left[\because a^{-n}=\frac{1}{a^n}\right] \\[5pt]
 &= \frac15
 \end{aligned}$$
 
 **(খ)** ভিত্তি একই $\left(\dfrac23\right)$, গুণ হচ্ছে — সূচক যোগ হবে।
 
 $$\begin{aligned}
-\left(\frac23\right)^5\times\left(\frac23\right)^{-5} &= \left(\frac23\right)^{5+(-5)} \\
+\left(\frac23\right)^5\times\left(\frac23\right)^{-5} &= \left(\frac23\right)^{5+(-5)} \\[5pt]
 &= \left(\frac23\right)^0 \\
 &= 1 \qquad [\because a^0=1]
 \end{aligned}$$
 
-**উত্তর:** (ক) $\dfrac15$ &emsp; (খ) $1$
+**উত্তর:** (ক) $\dfrac15$ &emsp; (খ)&nbsp;$1$
 :::
 :::
 
@@ -40,14 +40,14 @@ $$\begin{aligned}
 :::
 
 ::: example উদাহরণ ২
-সরল করো: (ক) $\dfrac{5^4\times8\times16}{2^5\times125}$ &emsp; (খ) $\dfrac{3\cdot2^n-4\cdot2^{n-2}}{2^n-2^{n-1}}$
+সরল করো: (ক) $\dfrac{5^4\times8\times16}{2^5\times125}$ &emsp; (খ)&nbsp;$\dfrac{3\cdot2^n-4\cdot2^{n-2}}{2^n-2^{n-1}}$
 
 ::: sol
 **(ক)** $8=2^3$, $16=2^4$ এবং $125=5^3$ লিখে সব সংখ্যাকে $2$ ও $5$ ভিত্তিতে আনো।
 
 $$\begin{aligned}
-\frac{5^4\times8\times16}{2^5\times125} &= \frac{5^4\times2^3\times2^4}{2^5\times5^3} \\
-&= \frac{5^4\times2^{3+4}}{2^5\times5^3} \\
+\frac{5^4\times8\times16}{2^5\times125} &= \frac{5^4\times2^3\times2^4}{2^5\times5^3} \\[5pt]
+&= \frac{5^4\times2^{3+4}}{2^5\times5^3} \\[5pt]
 &= \frac{5^4}{5^3}\times\frac{2^7}{2^5} \\
 &= 5^{4-3}\times2^{7-5} \\
 &= 5^1\times2^2 \\
@@ -61,14 +61,14 @@ $$\begin{aligned}
 হরের দ্বিতীয় পদ: $2^{n-1}=2^n\cdot2^{-1}=\dfrac12\cdot2^n$
 
 $$\begin{aligned}
-\frac{3\cdot2^n-4\cdot2^{n-2}}{2^n-2^{n-1}} &= \frac{3\cdot2^n-2^n}{2^n-\dfrac12\cdot2^n} \\
-&= \frac{(3-1)\cdot2^n}{\left(1-\dfrac12\right)\cdot2^n} \\
-&= \frac{2\cdot2^n}{\dfrac12\cdot2^n} \\
+\frac{3\cdot2^n-4\cdot2^{n-2}}{2^n-2^{n-1}} &= \frac{3\cdot2^n-2^n}{2^n-\dfrac12\cdot2^n} \\[5pt]
+&= \frac{(3-1)\cdot2^n}{\left(1-\dfrac12\right)\cdot2^n} \\[5pt]
+&= \frac{2\cdot2^n}{\dfrac12\cdot2^n} \\[5pt]
 &= 2\div\frac12 \qquad [\text{লব ও হর থেকে } 2^n \text{ কেটে}] \\
 &= 2\times2 = 4
 \end{aligned}$$
 
-**উত্তর:** (ক) $20$ &emsp; (খ) $4$
+**উত্তর:** (ক) $20$ &emsp; (খ)&nbsp;$4$
 :::
 :::
 
@@ -80,7 +80,7 @@ $$\begin{aligned}
 দেখাও যে, $(a^p)^{q-r}\cdot(a^q)^{r-p}\cdot(a^r)^{p-q}=1$
 
 ::: sol
-প্রতিটি উৎপাদকে ঘাতের ঘাত আছে, তাই আগে সূত্র ৫: $(a^m)^n=a^{mn}$।
+এখানে $a\neq0$। প্রতিটি উৎপাদকে ঘাতের ঘাত আছে, তাই আগে সূত্র ৫: $(a^m)^n=a^{mn}$।
 
 $$\begin{aligned}
 \text{বামপক্ষ} &= (a^p)^{q-r}\cdot(a^q)^{r-p}\cdot(a^r)^{p-q} \\
@@ -98,7 +98,7 @@ $\therefore (a^p)^{q-r}\cdot(a^q)^{r-p}\cdot(a^r)^{p-q}=1$ **(দেখানো
 :::
 
 ::: tip
-"দেখাও যে … $=1$" ধরনের প্রশ্নে কৌশল একটাই: সব উৎপাদককে একই ভিত্তির একটি ঘাতে আনো, তারপর দেখাও সূচকগুলোর যোগফল $0$। তখন $a^0=1$ (এখানে $a\neq0$ ধরা হয়)। অনুশীলনী ৪.১-এর প্রমাণের প্রশ্নগুলো এই ছাঁচের।
+"দেখাও যে … $=1$" ধরনের প্রশ্নে কৌশল একটাই: সব উৎপাদককে একই ভিত্তির একটি ঘাতে আনো, তারপর দেখাও সূচকগুলোর যোগফল $0$। তখন $a^0=1$ (এখানে $a\neq0$ ধরা হয়)। অনুশীলনী ৪.১-এর ১১ থেকে ১৫ নম্বর প্রশ্ন এই ছাঁচের।
 :::
 
 ::: example বাড়তি উদাহরণ: ঋণাত্মক সূচকসহ সরলীকরণ
@@ -108,8 +108,8 @@ $\therefore (a^p)^{q-r}\cdot(a^q)^{r-p}\cdot(a^r)^{p-q}=1$ **(দেখানো
 **(ক)** $9=3^2$ এবং $27=3^3$, তাই সবকিছু $3$ ভিত্তিতে আনা যায়।
 
 $$\begin{aligned}
-\frac{3^{-2}\times9^2}{27} &= \frac{3^{-2}\times(3^2)^2}{3^3} \\
-&= \frac{3^{-2}\times3^4}{3^3} \\
+\frac{3^{-2}\times9^2}{27} &= \frac{3^{-2}\times(3^2)^2}{3^3} \\[5pt]
+&= \frac{3^{-2}\times3^4}{3^3} \\[5pt]
 &= \frac{3^{-2+4}}{3^3} \\
 &= 3^{2-3} = 3^{-1} \\
 &= \frac13
@@ -118,23 +118,23 @@ $$\begin{aligned}
 **(খ)** লবের বন্ধনী খুলে প্রতিটি ভিত্তির সূচক আলাদা করে বিয়োগ করো।
 
 $$\begin{aligned}
-\frac{(x^{-2}y^3)^2}{x^3y^{-1}} &= \frac{x^{-2\times2}\,y^{3\times2}}{x^3y^{-1}} \\
+\frac{(x^{-2}y^3)^2}{x^3y^{-1}} &= \frac{x^{-2\times2}\,y^{3\times2}}{x^3y^{-1}} \\[5pt]
 &= \frac{x^{-4}\,y^6}{x^3\,y^{-1}} \\
 &= x^{-4-3}\,y^{6-(-1)} \\
 &= x^{-7}\,y^7 \\
 &= \frac{y^7}{x^7}
 \end{aligned}$$
 
-**উত্তর:** (ক) $\dfrac13$ &emsp; (খ) $\dfrac{y^7}{x^7}$
+**উত্তর:** (ক) $\dfrac13$ &emsp; (খ)&nbsp;$\dfrac{y^7}{x^7}$
 :::
 :::
 
 ::: task কাজ (পাঠ্যবই পৃষ্ঠা ৭৮)
 খালি ঘর পূরণ করো:
 
-(ক) $3\times3\times3\times3=3^{\square}$ &emsp; (খ) $5^{\square}\times5^3=5^5$ &emsp; (গ) $a^2\times a^{\square}=a^{-3}$
+(ক) $3\times3\times3\times3=3^{\square}$ &emsp; (খ)&nbsp;$5^{\square}\times5^3=5^5$ &emsp; (গ)&nbsp;$a^2\times a^{\square}=a^{-3}$
 
-(ঘ) $(-5)^0=\square$ &emsp; (ঙ) $\dfrac{4}{4^{\square}}=1$
+(ঘ) $(-5)^0=\square$ &emsp; (ঙ)&nbsp;$\dfrac{4}{4^{\square}}=1$
 
 ::: sol
 **(ক)** এখানে $4$টি $3$-এর ক্রমিক গুণ, তাই $3\times3\times3\times3=3^4$। খালি ঘরে $\mathbf{4}$।
@@ -153,7 +153,7 @@ $$\begin{aligned}
 
 যাচাই: $\dfrac{4}{4^1}=\dfrac44=1$।
 
-**উত্তর:** (ক) $4$ &emsp; (খ) $2$ &emsp; (গ) $-5$ &emsp; (ঘ) $1$ &emsp; (ঙ) $1$
+**উত্তর:** (ক) $4$ &emsp; (খ)&nbsp;$2$ &emsp; (গ)&nbsp;$-5$ &emsp; (ঘ)&nbsp;$1$ &emsp; (ঙ)&nbsp;$1$
 :::
 :::
 

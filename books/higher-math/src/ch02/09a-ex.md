@@ -243,7 +243,11 @@ $A,\ B,\ C$ এর মান (1) এ বসিয়ে,
 
 $$\frac{x^2-9x-6}{x(x-2)(x+3)}\equiv\frac{1}{x}-\frac{2}{x-2}+\frac{2}{x+3}$$
 
+<div style="break-after:avoid">
+
 **যাচাই:**
+
+</div>
 
 $$\begin{aligned}
 &(x-2)(x+3)-2x(x+3)+2x(x-2) \\

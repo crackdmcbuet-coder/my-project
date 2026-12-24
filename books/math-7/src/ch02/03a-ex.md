@@ -3,7 +3,7 @@
 ::: tip এই অনুশীলনীতে যা যা লাগবে
 - **সমানুপাত:** ১ম রাশি $:$ ২য় রাশি $=$ ৩য় রাশি $:$ ৪র্থ রাশি। তখন ১ম রাশি $\times$ ৪র্থ রাশি $=$ ২য় রাশি $\times$ ৩য় রাশি।
 - **ক্রমিক সমানুপাত:** ১ম রাশি $\times$ ৩য় রাশি $=$ (মধ্য রাশি)$^2$।
-- **সমানুপাতিক ভাগ:** একটি অংশের পরিমাণ $=$ মোট পরিমাণ $\times\dfrac{\text{ঐ অংশের আনুপাতিক সংখ্যা}}{\text{আনুপাতিক সংখ্যাগুলোর যোগফল}}$।
+- **সমানুপাতিক ভাগ:** একটি অংশের পরিমাণ $=$ মোট পরিমাণ ${}\times\dfrac{\text{ঐ অংশের আনুপাতিক সংখ্যা}}{\text{আনুপাতিক সংখ্যাগুলোর যোগফল}}$।
 - **ধারাবাহিক অনুপাত:** দুই অনুপাতে যে রাশিটি সাধারণ, গুণ করে তার সংখ্যা দুটি সমান করো, তারপর একসাথে লেখো।
 :::
 
@@ -220,14 +220,14 @@ $$\begin{aligned}
 
 ::: fig চিত্র: তিন পুত্রের টাকার ভাগ
 <svg viewBox="0 0 430 166" width="460" class="anim">
-<text x="82" y="30" class="bn s1" text-anchor="end">৫ বছর</text>
+<text x="82" y="30" class="bn s1" text-anchor="end">5 বছর</text>
 <rect x="92" y="10" width="26" height="30" class="fillA sA s1"/>
 <rect x="118" y="10" width="26" height="30" class="fillA sA s1"/>
 <rect x="144" y="10" width="26" height="30" class="fillA sA s1"/>
 <rect x="170" y="10" width="26" height="30" class="fillA sA s1"/>
 <rect x="196" y="10" width="26" height="30" class="fillA sA s1"/>
 <text x="232" y="30" class="bn s4">1000 টাকা</text>
-<text x="82" y="74" class="bn s2" text-anchor="end">৭ বছর</text>
+<text x="82" y="74" class="bn s2" text-anchor="end">7 বছর</text>
 <rect x="92" y="54" width="26" height="30" class="fillB sB s2"/>
 <rect x="118" y="54" width="26" height="30" class="fillB sB s2"/>
 <rect x="144" y="54" width="26" height="30" class="fillB sB s2"/>
@@ -236,7 +236,7 @@ $$\begin{aligned}
 <rect x="222" y="54" width="26" height="30" class="fillB sB s2"/>
 <rect x="248" y="54" width="26" height="30" class="fillB sB s2"/>
 <text x="284" y="74" class="bn s4">1400 টাকা</text>
-<text x="82" y="118" class="bn s3" text-anchor="end">৯ বছর</text>
+<text x="82" y="118" class="bn s3" text-anchor="end">9 বছর</text>
 <rect x="92" y="98" width="26" height="30" class="fillC sC s3"/>
 <rect x="118" y="98" width="26" height="30" class="fillC sC s3"/>
 <rect x="144" y="98" width="26" height="30" class="fillC sC s3"/>

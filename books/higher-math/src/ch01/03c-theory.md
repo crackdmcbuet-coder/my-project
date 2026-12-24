@@ -3,8 +3,8 @@
 ::: formula উপসেট নিয়ে সাতটি প্রতিজ্ঞা
 | ক্রম | প্রতিজ্ঞা |
 |:---|:---|
-| (ক) | যেকোনো সেট $A$-এর জন্য $A\subseteq A$ |
-| (খ) | যেকোনো সেট $A$-এর জন্য $\varnothing\subseteq A$ |
+| (ক) | যেকোনো সেট $A$ এর জন্য $A\subseteq A$ |
+| (খ) | যেকোনো সেট $A$ এর জন্য $\varnothing\subseteq A$ |
 | (গ) | $A=B$ হবে যদি ও কেবল যদি $A\subseteq B$ এবং $B\subseteq A$ হয় |
 | (ঘ) | $A\subseteq\varnothing$ হলে $A=\varnothing$ |
 | (ঙ) | $A\subseteq B$ এবং $B\subseteq C$ হলে $A\subseteq C$ |
@@ -14,14 +14,11 @@
 
 পাঠ্যবইয়ে কেবল (ঘ) ও (ছ) প্রমাণ করা আছে। এখানে সাতটিরই প্রমাণ দেওয়া হলো।
 
-**(ক) $A\subseteq A$:** মনে করি, $x\in A$। তাহলে $x\in A$ অবশ্যই সত্য। অর্থাৎ $A$-এর প্রত্যেক উপাদান $A$-তে আছে। $\therefore A\subseteq A$ (প্রমাণিত)
+**(ক) $A\subseteq A$:** যেকোনো $x$ এর জন্য $x\in A\Rightarrow x\in A$ সত্য। $\therefore A\subseteq A$ (প্রমাণিত)
 
-**(খ) $\varnothing\subseteq A$:** ধরি, কথাটি মিথ্যা, অর্থাৎ $\varnothing\nsubseteq A$। তাহলে $\varnothing$-এ এমন অন্তত একটি উপাদান $x$ থাকতে হবে, যা $A$-তে নেই। কিন্তু $\varnothing$-এ কোনো উপাদানই নেই, তাই এমন $x$ পাওয়া অসম্ভব। অতএব ধরে নেওয়া কথাটি ভুল। $\therefore\varnothing\subseteq A$ (প্রমাণিত)
+**(খ) $\varnothing\subseteq A$:** বিরোধ দেখিয়ে এর প্রমাণ ১.১ অংশের “প্রকৃত উপসেট” শিরোনামের নিচে ধাপে ধাপে করা আছে। মূল যুক্তি: $\varnothing\nsubseteq A$ হতে হলে $\varnothing$ এ এমন একটি উপাদান লাগত যা $A$ তে নেই, অথচ $\varnothing$ এ কোনো উপাদানই নেই। $\therefore\varnothing\subseteq A$ (প্রমাণিত)
 
-**(গ) $A=B$ হবে যদি ও কেবল যদি $A\subseteq B$ এবং $B\subseteq A$:**
-
-- *প্রথম দিক:* ধরি $A=B$। তাহলে দুই সেটের উপাদান হুবহু এক। তাই $x\in A$ হলে $x\in B$, এবং $x\in B$ হলে $x\in A$। $\therefore A\subseteq B$ এবং $B\subseteq A$।
-- *উল্টো দিক:* ধরি $A\subseteq B$ এবং $B\subseteq A$। প্রথমটি থেকে $A$-এর সব উপাদান $B$-তে আছে, দ্বিতীয়টি থেকে $B$-এর সব উপাদান $A$-তে আছে। তাই এমন কোনো উপাদান নেই যা কেবল একটিতে আছে। $\therefore A=B$ (প্রমাণিত)
+**(গ) $A=B$ হবে যদি ও কেবল যদি $A\subseteq B$ এবং $B\subseteq A$:** $A=B$ হলে দুই সেটের উপাদান হুবহু এক, তাই $A\subseteq B$ এবং $B\subseteq A$। উল্টো দিকে, $A\subseteq B$ এবং $B\subseteq A$ হলে এমন কোনো উপাদান নেই যা কেবল একটি সেটে আছে। $\therefore A=B$ (প্রমাণিত)
 
 **(ঘ) $A\subseteq\varnothing$ হলে $A=\varnothing$:** দেওয়া আছে $A\subseteq\varnothing$, আর (খ) থেকে $\varnothing\subseteq A$। এখন (গ) অনুসারে $A=\varnothing$ (প্রমাণিত)
 
@@ -30,7 +27,7 @@ $$\begin{aligned}
 x\in A&\Rightarrow x\in B &&[\because A\subseteq B]\\
 &\Rightarrow x\in C &&[\because B\subseteq C]
 \end{aligned}$$
-$A$-এর যেকোনো উপাদান $C$-তে আছে। $\therefore A\subseteq C$ (প্রমাণিত)
+$A$ এর যেকোনো উপাদান $C$ তে আছে। $\therefore A\subseteq C$ (প্রমাণিত)
 
 ::: fig চিত্র: ছোট বৃত্ত মাঝারির ভেতরে, মাঝারি বড়র ভেতরে; তাই ছোটটি বড়র ভেতরে
 <svg viewBox="0 0 210 140" width="230" class="anim">
@@ -60,7 +57,7 @@ $A$-এর যেকোনো উপাদান $C$-তে আছে। $\there
 ### পাঠ্যবইয়ের কাজ: পৃষ্ঠা ১০
 
 ::: warn চিহ্ন নিয়ে একটি জরুরি কথা
-এই কাজে পাঠ্যবই $\subset$ চিহ্ন ছেপেছে। একে “প্রকৃত উপসেট” ধরলে কয়েকটি উক্তি সব সময় খাটে না। যেমন $A=B=\{1\}$ হলে $A\cap B=A$ সত্য, কিন্তু $A$ তখন $B$-এর প্রকৃত উপসেট নয়। তাই নিচের কাজে $\subset$ মানে **উপসেট** ধরা হয়েছে, অর্থাৎ $\subseteq$, যেখানে দুই সেট সমানও হতে পারে।
+এই কাজে পাঠ্যবই $\subset$ চিহ্ন ছেপেছে। একে “প্রকৃত উপসেট” ধরলে কয়েকটি উক্তি সব সময় খাটে না। যেমন $A=B=\{1\}$ হলে $A\cap B=A$ সত্য, কিন্তু $A$ তখন $B$ এর প্রকৃত উপসেট নয়। তাই নিচের কাজে $\subset$ মানে **উপসেট** ধরা হয়েছে, অর্থাৎ $\subseteq$, যেখানে দুই সেট সমানও হতে পারে। এই বইয়ের বাকি সব জায়গায় (অনুশীলনীতেও) $\subset$ মানে ১.১ অংশের সংজ্ঞা অনুযায়ী **প্রকৃত উপসেট**।
 :::
 
 ::: task কাজ (ক) (পাঠ্যবই পৃষ্ঠা ১০)
@@ -121,7 +118,7 @@ $\therefore A\cap(B\cap C)=(A\cap B)\cap(A\cap C)$ (দেখানো হলো
 
 **(১) $A\subseteq B\iff A\cap B=A$**
 
-- *প্রথম দিক:* ধরি $A\subseteq B$। $x\in A$ হলে $x\in B$-ও সত্য, তাই $x\in A\cap B$। $\therefore A\subseteq A\cap B$। আবার সব সময় $A\cap B\subseteq A$। $\therefore A\cap B=A$।
+- *প্রথম দিক:* ধরি $A\subseteq B$। $x\in A$ হলে $x\in B$ ও সত্য, তাই $x\in A\cap B$। $\therefore A\subseteq A\cap B$। আবার সব সময় $A\cap B\subseteq A$। $\therefore A\cap B=A$।
 - *উল্টো দিক:* ধরি $A\cap B=A$। $x\in A$ হলে $x\in A\cap B$, তাই $x\in B$। $\therefore A\subseteq B$।
 
 **(২) $A\subseteq B\iff A\cup B=B$**
@@ -132,19 +129,19 @@ $\therefore A\cap(B\cap C)=(A\cap B)\cap(A\cap C)$ (দেখানো হলো
 **(৩) $A\subseteq B\iff B'\subseteq A'$**
 
 - *প্রথম দিক:* ধরি $A\subseteq B$ এবং $x\in B'$, অর্থাৎ $x\notin B$। $x\in A$ হলে $x\in B$ হতো, যা সম্ভব নয়। তাই $x\notin A$, অর্থাৎ $x\in A'$। $\therefore B'\subseteq A'$।
-- *উল্টো দিক:* ধরি $B'\subseteq A'$ এবং $x\in A$। $x\notin B$ হলে $x\in B'$, ফলে $x\in A'$, অর্থাৎ $x\notin A$ হতো — এটি $x\in A$-এর বিরোধী। তাই $x\in B$। $\therefore A\subseteq B$।
+- *উল্টো দিক:* ধরি $B'\subseteq A'$ এবং $x\in A$। $x\notin B$ হলে $x\in B'$, ফলে $x\in A'$, অর্থাৎ $x\notin A$ হতো — এটি $x\in A$ এর বিরোধী। তাই $x\in B$। $\therefore A\subseteq B$।
 
 **(৪) $A\subseteq B\iff A\cap B'=\varnothing$**
 
-- *প্রথম দিক:* ধরি $A\subseteq B$। $A\cap B'$-এ কোনো $x$ থাকলে $x\in A$ এবং $x\notin B$ হতো। কিন্তু $x\in A$ হলে $x\in B$। এই বিরোধ থেকে বোঝা যায়, এমন কোনো $x$ নেই। $\therefore A\cap B'=\varnothing$।
+- *প্রথম দিক:* ধরি $A\subseteq B$। $A\cap B'$ এ কোনো $x$ থাকলে $x\in A$ এবং $x\notin B$ হতো। কিন্তু $x\in A$ হলে $x\in B$। এই বিরোধ থেকে বোঝা যায়, এমন কোনো $x$ নেই। $\therefore A\cap B'=\varnothing$।
 - *উল্টো দিক:* ধরি $A\cap B'=\varnothing$ এবং $x\in A$। $x\notin B$ হলে $x\in A\cap B'$ হতো, কিন্তু $A\cap B'$ ফাঁকা। তাই $x\in B$। $\therefore A\subseteq B$।
 
 **(৫) $A\subseteq B\iff B\cup A'=U$**
 
-- *প্রথম দিক:* ধরি $A\subseteq B$ এবং $x\in U$। হয় $x\in A$, নয়তো $x\in A'$। $x\in A$ হলে $x\in B$। তাই দুই ক্ষেত্রেই $x\in B\cup A'$। $\therefore U\subseteq B\cup A'$। আবার $B\cup A'\subseteq U$, কারণ সব সেটই $U$-এর উপসেট। $\therefore B\cup A'=U$।
+- *প্রথম দিক:* ধরি $A\subseteq B$ এবং $x\in U$। হয় $x\in A$, নয়তো $x\in A'$। $x\in A$ হলে $x\in B$। তাই দুই ক্ষেত্রেই $x\in B\cup A'$। $\therefore U\subseteq B\cup A'$। আবার $B\cup A'\subseteq U$, কারণ সব সেটই $U$ এর উপসেট। $\therefore B\cup A'=U$।
 - *উল্টো দিক:* ধরি $B\cup A'=U$ এবং $x\in A$। তাহলে $x\in U=B\cup A'$, অর্থাৎ $x\in B$ অথবা $x\in A'$। কিন্তু $x\in A$ বলে $x\notin A'$। তাই $x\in B$। $\therefore A\subseteq B$।
 
-সুতরাং পাঁচটি শর্তের প্রতিটিই $A\subset B$-এর সমতুল্য। (দেখানো হলো)
+সুতরাং পাঁচটি শর্তের প্রতিটিই $A\subset B$ এর সমতুল্য। (দেখানো হলো)
 :::
 :::
 
@@ -154,11 +151,11 @@ $\therefore A\cap(B\cap C)=(A\cap B)\cap(A\cap C)$ (দেখানো হলো
 - **$A\cup B=B$**
   $A$ যোগ করেও $B$ বদলায় না
 - **$B'\subseteq A'$**
-  $B$-এর বাইরে মানে $A$-এরও বাইরে
+  $B$ এর বাইরে মানে $A$ এরও বাইরে
 - **$A\cap B'=\varnothing$**
-  $A$-এর কেউ $B$-এর বাইরে নেই
+  $A$ এর কেউ $B$ এর বাইরে নেই
 - **$B\cup A'=U$**
-  সবাই হয় $B$-তে, নয় $A$-এর বাইরে
+  সবাই হয় $B$ তে, নয় $A$ এর বাইরে
 :::
 
 ::: task কাজ (গ) (পাঠ্যবই পৃষ্ঠা ১০)
@@ -202,7 +199,7 @@ A\cup(B\setminus A)&=A\cup(B\cap A') &&[\text{প্রতিজ্ঞা ২}]\
 
 **(৫)** দেওয়া আছে, $A\cap B=\varnothing$।
 
-::: fig চিত্র: $A$ ও $B$ নিশ্ছেদ হলে পুরো $A$ (নীল) পড়ে $B'$-এর ভেতরে (নীল ও সবুজ মিলে $B'$)
+::: fig চিত্র: $A$ ও $B$ নিশ্ছেদ হলে পুরো $A$ (নীল) পড়ে $B'$ এর ভেতরে (নীল ও সবুজ মিলে $B'$)
 <svg viewBox="0 0 400 152" width="440" class="anim">
 <rect x="4" y="4" width="180" height="120" class="fillW s1"/>
 <path d="M88.0 76.0A32 32 0 0 1 24.0 76.0A32 32 0 0 1 88.0 76.0z" fill-rule="evenodd" class="fillA nostroke s1"/>
@@ -227,11 +224,11 @@ A\cup(B\setminus A)&=A\cup(B\cap A') &&[\text{প্রতিজ্ঞা ২}]\
 </svg>
 :::
 
-*$A\subset B'$:* মনে করি, $x\in A$। $x\in B$-ও সত্য হলে $x\in A\cap B$ হতো, কিন্তু $A\cap B$ ফাঁকা। তাই $x\notin B$, অর্থাৎ $x\in B'$। $\therefore A\subset B'$।
+*$A\subset B'$:* মনে করি, $x\in A$। $x\in B$ ও সত্য হলে $x\in A\cap B$ হতো, কিন্তু $A\cap B$ ফাঁকা। তাই $x\notin B$, অর্থাৎ $x\in B'$। $\therefore A\subset B'$।
 
-*$A\cap B'=A$:* কাজ (খ)-এর (১)-এ $B$-এর জায়গায় $B'$ বসাই। $A\subset B'$ বলে $A\cap B'=A$।
+*$A\cap B'=A$:* কাজ (খ)-এর (১)-এ $B$ এর জায়গায় $B'$ বসাই। $A\subset B'$ বলে $A\cap B'=A$।
 
-*$A\cup B'=B'$:* কাজ (খ)-এর (২)-এ $B$-এর জায়গায় $B'$ বসাই। $A\subset B'$ বলে $A\cup B'=B'$। (দেখানো হলো)
+*$A\cup B'=B'$:* কাজ (খ)-এর (২)-এ $B$ এর জায়গায় $B'$ বসাই। $A\subset B'$ বলে $A\cup B'=B'$। (দেখানো হলো)
 :::
 :::
 
@@ -245,14 +242,14 @@ A\cup(B\setminus A)&=A\cup(B\cap A') &&[\text{প্রতিজ্ঞা ২}]\
 (৩) $(A\cap B\cap C)'=A'\cup B'\cup C'$
 
 ::: sol
-**(১)** উপাদান ধরে এর প্রমাণ প্রতিজ্ঞা ১ (খ)-তে দেওয়া হয়েছে। এখানে প্রতিজ্ঞা ১ (ক) ব্যবহার করে আরেকটি ছোট প্রমাণ দেখো। (ক)-তে $A$ ও $B$-এর জায়গায় $A'$ ও $B'$ বসিয়ে পাই,
+**(১)** উপাদান ধরে এর প্রমাণ প্রতিজ্ঞা ১ (খ)-তে দেওয়া হয়েছে। এখানে প্রতিজ্ঞা ১ (ক) ব্যবহার করে আরেকটি ছোট প্রমাণ দেখো। (ক)-তে $A$ ও $B$ এর জায়গায় $A'$ ও $B'$ বসিয়ে পাই,
 $$\begin{aligned}
 (A'\cup B')'&=(A')'\cap(B')' &&[\text{প্রতিজ্ঞা ১ (ক)}]\\
 &=A\cap B &&[\because (A')'=A,\ (B')'=B]
 \end{aligned}$$
 দুই পাশের পূরক নিলে, $\big((A'\cup B')'\big)'=(A\cap B)'$, অর্থাৎ $A'\cup B'=(A\cap B)'$। (দেখানো হলো)
 
-**(২)** $A\cup B$-কে একটি সেট ধরে ডি মরগ্যানের সূত্র দুবার লাগাই।
+**(২)** $A\cup B$ কে একটি সেট ধরে ডি মরগ্যানের সূত্র দুবার লাগাই।
 $$\begin{aligned}
 (A\cup B\cup C)'&=\big((A\cup B)\cup C\big)' &&[\text{সংযোগবিধি}]\\
 &=(A\cup B)'\cap C' &&[\text{প্রতিজ্ঞা ১ (ক)}]\\
@@ -262,7 +259,7 @@ $$\begin{aligned}
 
 (দেখানো হলো)
 
-**(৩)** একইভাবে $A\cap B$-কে একটি সেট ধরি।
+**(৩)** একইভাবে $A\cap B$ কে একটি সেট ধরি।
 $$\begin{aligned}
 (A\cap B\cap C)'&=\big((A\cap B)\cap C\big)' &&[\text{সংযোগবিধি}]\\
 &=(A\cap B)'\cup C' &&[\text{প্রতিজ্ঞা ১ (খ)}]\\

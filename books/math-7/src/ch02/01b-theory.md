@@ -191,7 +191,7 @@ $$\begin{aligned}
 <text x="368.0" y="87" class="num b s1" text-anchor="middle">9</text>
 <text x="306" y="87" class="num b s1" text-anchor="middle">:</text>
 <text x="308" y="41" class="bn tB small s2" text-anchor="start">× 8 (২য়-এর পূর্ব রাশি)</text>
-<text x="186" y="87" class="bn tB small s4" text-anchor="end">(১ম-এর উত্তর রাশি) × 5</text>
+<text x="186" y="87" class="bn tB small s4" text-anchor="end">× 5 (১ম-এর উত্তর রাশি)</text>
 <text x="60" y="153" class="bn s3" text-anchor="end">১ম</text>
 <rect x="70" y="130" width="100" height="34" rx="6" class="fillA sA s3"/>
 <text x="120.0" y="153" class="num b s3" text-anchor="middle">56</text>
