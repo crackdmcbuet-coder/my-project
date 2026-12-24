@@ -42,6 +42,34 @@ interface PlannerDao {
     @Query("DELETE FROM planner_tasks WHERE id = :id")
     suspend fun delete(id: Long): Int
 
+    /** One day's tasks, read once, in the order the screen shows them. */
+    @Query("SELECT * FROM planner_tasks WHERE date = :date ORDER BY done, createdAt, id")
+    suspend fun forDate(date: String): List<PlannerTaskEntity>
+
+    /** Unfinished tasks left behind on days before [today], oldest first. */
+    @Query("SELECT * FROM planner_tasks WHERE done = 0 AND date < :today ORDER BY date, createdAt, id")
+    fun observeOverdue(today: String): Flow<List<PlannerTaskEntity>>
+
+    @Query("SELECT * FROM planner_tasks WHERE done = 0 AND date < :today ORDER BY date, createdAt, id")
+    suspend fun overdue(today: String): List<PlannerTaskEntity>
+
+    /** Pages that already sit in the plan as unfinished tasks (any day). */
+    @Query("SELECT DISTINCT pageUrl FROM planner_tasks WHERE done = 0 AND pageUrl IS NOT NULL")
+    suspend fun pendingPageUrls(): List<String>
+
+    @Query("SELECT COUNT(*) FROM planner_tasks WHERE date = :date")
+    suspend fun countForDate(date: String): Int
+
+    @Insert
+    suspend fun insertAll(tasks: List<PlannerTaskEntity>): List<Long>
+
+    @Update
+    suspend fun updateAll(tasks: List<PlannerTaskEntity>): Int
+
+    /** Moves a task to another day; [createdAt] doubles as its position within the day. */
+    @Query("UPDATE planner_tasks SET date = :date, createdAt = :createdAt WHERE id = :id")
+    suspend fun move(id: Long, date: String, createdAt: Long): Int
+
     @Query("SELECT * FROM planner_tasks")
     suspend fun getAll(): List<PlannerTaskEntity>
 
