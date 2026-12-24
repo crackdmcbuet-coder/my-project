@@ -14,3 +14,12 @@ python3 merge.py source/Class_1_English.pdf    # মূল বইয়ের �
 ```
 
 মূল বইয়ের PDF `source/` ফোল্ডারে রাখতে হবে (রিপোজিটরিতে রাখা হয়নি)। Playwright (Chromium) ও `pypdf` লাগবে।
+
+## Class Two বই
+
+একই স্ক্রিপ্ট দিয়ে Class Two বইটিও তৈরি হয় (ডেটা `data2/`, ফলাফল `output2/`):
+
+```
+DATA_DIR=data2 OUT_DIR=output2 PAGE_W=552.332 PAGE_H=720 NODE_PATH=$(npm root -g) node build.mjs
+OUT_DIR=output2 BOOK_TITLE="English for Today — Class Two (উচ্চারণ ও অর্থসহ)" python3 merge.py source/book2.pdf output2/English_For_Today_Class_2_Uccharon_Ortho.pdf
+```

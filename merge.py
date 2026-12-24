@@ -12,13 +12,17 @@ from pathlib import Path
 
 from pypdf import PdfReader, PdfWriter
 
+import os
+
 root = Path(__file__).parent
+ann_dir = root / os.environ.get("OUT_DIR", "output")
 src = Path(sys.argv[1])
-out = Path(sys.argv[2]) if len(sys.argv) > 2 else root / "output" / "English_For_Today_Class_1_Uccharon_Ortho.pdf"
+out = Path(sys.argv[2]) if len(sys.argv) > 2 else ann_dir / "English_For_Today_Class_1_Uccharon_Ortho.pdf"
+title = os.environ.get("BOOK_TITLE", "English for Today — Class One (উচ্চারণ ও অর্থসহ)")
 
 orig = PdfReader(str(src))
-ann = PdfReader(str(root / "output" / "annotations.pdf"))
-manifest = json.loads((root / "output" / "annotations.json").read_text())
+ann = PdfReader(str(ann_dir / "annotations.pdf"))
+manifest = json.loads((ann_dir / "annotations.json").read_text())
 assert len(manifest) == len(ann.pages), (len(manifest), len(ann.pages))
 
 by_page = {}
@@ -35,7 +39,7 @@ for n in range(1, len(orig.pages) + 1):
     else:
         missing.append(n)
 
-w.add_metadata({"/Title": "English for Today — Class One (উচ্চারণ ও অর্থসহ)"})
+w.add_metadata({"/Title": title})
 w.compress_identical_objects()
 with open(out, "wb") as f:
     w.write(f)

@@ -10,9 +10,10 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const DATA = path.join(ROOT, 'data');
-const OUT = path.join(ROOT, 'output');
-const PAGE_W = 526.267, PAGE_H = 691.2; // pt, same as the original book
+// Defaults are for the Class One book; override with DATA_DIR / OUT_DIR / PAGE_W / PAGE_H for another book.
+const DATA = path.join(ROOT, process.env.DATA_DIR || 'data');
+const OUT = path.join(ROOT, process.env.OUT_DIR || 'output');
+const PAGE_W = Number(process.env.PAGE_W || 526.267), PAGE_H = Number(process.env.PAGE_H || 691.2); // pt, same as the original book
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // English cell: a trailing Bengali "(speaker)" tag becomes a small chip
