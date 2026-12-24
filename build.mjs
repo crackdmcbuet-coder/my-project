@@ -15,12 +15,15 @@ const DATA = path.join(ROOT, process.env.DATA_DIR || 'data');
 const OUT = path.join(ROOT, process.env.OUT_DIR || 'output');
 const PAGE_W = Number(process.env.PAGE_W || 526.267), PAGE_H = Number(process.env.PAGE_H || 691.2); // pt, same as the original book
 
+// MODE=math: companion pages are "solutions with easy explanations" (T/Q/E lines) instead of pronunciation + meaning.
+const MATH = process.env.MODE === 'math';
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // English cell: a trailing Bengali "(speaker)" tag becomes a small chip
 const enCell = (s) => {
   const m = s.match(/^(.*?)\s*\(([\u0980-\u09FF\s\d/,-]+)\)$/);
   return m && m[1] ? `${esc(m[1])} <span class="who">${esc(m[2])}</span>` : esc(s);
 };
+const br = (s) => esc(s).replace(/\s*↵\s*/g, '<br>');
 const bnDigits = (n) => String(n).replace(/\d/g, (d) => '০১২৩৪৫৬৭৮৯'[d]);
 
 // ---------- parse ----------
@@ -43,11 +46,11 @@ function parse() {
       }
       if (!cur) throw new Error(`${where}: content before first page`);
       if (line === '>>>') { cur.parts.push([]); return; }
-      const m = line.match(/^([HSIWPNC]):\s*(.*)$/);
+      const m = line.match(/^([HSIWPNCTQE]):\s*(.*)$/);
       if (!m) throw new Error(`${where}: unknown line: ${line}`);
       const type = m[1];
       const f2 = m[2].split(/ \|(?: |$)/).map((s) => s.trim());
-      const need = { H: 3, S: 4, I: 3, W: 3, P: 3, N: 1, C: 1 }[type];
+      const need = { H: 3, S: 4, I: 3, W: 3, P: 3, N: 1, C: 1, T: 1, Q: 4, E: 1 }[type];
       if (f2.length !== need) throw new Error(`${where}: ${type} needs ${need} fields, got ${f2.length}: ${line}`);
       cur.parts[cur.parts.length - 1].push({ type, f: f2 });
     });
@@ -99,6 +102,26 @@ function renderBlocks(blocks) {
     } else if (b.type === 'P') {
       html += `<div class="para">${triple(...b.f)}</div>`;
       i++;
+    } else if (b.type === 'T') {
+      html += `<div class="head"><div class="en">${esc(b.f[0])}</div></div>`;
+      i++;
+    } else if (b.type === 'Q') {
+      // label | question | answer | explanation ("↵" = line break). Runs of short items share a two-column grid.
+      let cards = '';
+      let short = true;
+      while (i < blocks.length && blocks[i].type === 'Q') {
+        const [label, q, a, x] = blocks[i].f;
+        if ((q + a + x).length > 62 || /↵/.test(q + a + x)) short = false;
+        cards += `<div class="qa">${label ? `<span class="badge">${esc(label)}</span>` : ''}<div class="qbody"><div class="qline">`
+          + (q ? `<span class="en">${br(q)}</span>` : '')
+          + (a ? `<span class="bn"><b>উত্তর:</b> ${br(a)}</span>` : '') + '</div>'
+          + (x ? `<div class="pr">${br(x)}</div>` : '') + '</div></div>';
+        i++;
+      }
+      html += `<div class="qgrid${short ? ' two' : ''}">${cards}</div>`;
+    } else if (b.type === 'E') {
+      html += `<div class="explain">${br(b.f[0])}</div>`;
+      i++;
     } else if (b.type === 'N') {
       html += `<div class="note">${esc(b.f[0])}</div>`;
       i++;
@@ -117,12 +140,12 @@ function renderHTML(pages) {
   for (const p of pages) {
     p.parts.forEach((blocks, k) => {
       const multi = p.parts.length > 1 ? ` (${bnDigits(k + 1)}/${bnDigits(p.parts.length)})` : '';
-      const label = !p.label ? 'মূল পৃষ্ঠা' : /^\d+$/.test(p.label) ? `বইয়ের পৃষ্ঠা ${esc(p.label)}` : esc(p.label);
+      const label = !p.label ? 'মূল পৃষ্ঠা' : /^[\d০-৯]+$/.test(p.label) ? `বইয়ের পৃষ্ঠা ${MATH ? bnDigits(p.label) : esc(p.label)}` : esc(p.label);
       body += `
 <div class="page" data-pdf="${p.pdf}">
   <div class="band">
-    <div class="tag">উচ্চারণ ও অর্থ</div>
-    <div class="legend"><span class="k en">English</span><span class="k pr">উচ্চারণ</span><span class="k bn">অর্থ</span></div>
+    <div class="tag">${MATH ? 'সমাধান ও সহজ ব্যাখ্যা' : 'উচ্চারণ ও অর্থ'}</div>
+    <div class="legend">${MATH ? '<span class="k en">প্রশ্ন</span><span class="k bn">উত্তর</span><span class="k pr">ব্যাখ্যা</span>' : '<span class="k en">English</span><span class="k pr">উচ্চারণ</span><span class="k bn">অর্থ</span>'}</div>
     <div class="pno">◀ ${label}${multi}</div>
   </div>
   <div class="content">${renderBlocks(blocks)}</div>
@@ -167,6 +190,15 @@ body { font-family: 'Hind Siliguri', sans-serif; color: #1d2540; -webkit-print-c
 .card .en { font-size: 1.12em; font-weight: 700; }
 .para { margin: 0 0 .55em; padding: .3em .6em; background: #fff; border: .6pt solid #e2e4ee; border-radius: 5pt; }
 .note { margin: .3em 0 .4em; padding: .25em .6em; font-size: .9em; color: #6a4a00; background: #fff4cf; border-radius: 5pt; border-left: 3pt solid #f2b100; }
+.qgrid { display: grid; grid-template-columns: 1fr; gap: .28em .5em; margin: .2em 0 .4em; }
+.qgrid.two { grid-template-columns: 1fr 1fr; }
+.qa { display: flex; gap: .45em; align-items: flex-start; padding: .2em .5em; background: #fff; border: .6pt solid #e2e4ee; border-radius: 6pt; line-height: 1.3; }
+.qa .badge { font-size: .78em; min-width: 1.6em; height: 1.6em; background: #0b79b8; margin-top: .12em; }
+.qa .qbody { flex: 1; min-width: 0; }
+.qa .qline { display: flex; flex-wrap: wrap; gap: 0 .8em; align-items: baseline; }
+.qa .bn { font-weight: 700; }
+.qa .pr { color: #7a3a8f; font-weight: 400; font-size: .92em; }
+.explain { margin: .3em 0 .45em; padding: .35em .7em; background: #eef6ff; border-left: 3pt solid #0b79b8; border-radius: 0 6pt 6pt 0; color: #1d3a5c; }
 .cap { margin: .6em 0 .15em; font-size: .88em; font-weight: 700; color: #0b79b8; }
 `;
   return { manifest, html: `<!doctype html><html lang="bn"><head><meta charset="utf-8">
