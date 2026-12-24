@@ -118,13 +118,13 @@ $1+2+3+\cdots+99$ ধারার মাঝখানে $\cdots$ আছে, ক�
 <line x1="20" y1="210" x2="470" y2="210" class="axis"/>
 <rect x="30" y="166" width="46" height="44" class="fillA sA s1"/>
 <text x="53" y="193" class="lbl s1" text-anchor="middle">a</text>
-<text x="53" y="228" class="bn small s1" text-anchor="middle">1ম পদ</text>
+<text x="53" y="228" class="bn small s1" text-anchor="middle">১ম পদ</text>
 <text x="53" y="157" class="lbl s1" text-anchor="middle">a</text>
 <rect x="106" y="166" width="46" height="44" class="fillA sA s2"/>
 <text x="129" y="193" class="lbl s2" text-anchor="middle">a</text>
 <rect x="106" y="142" width="46" height="24" class="fillB sB s2"/>
 <text x="129" y="159" class="lbl s2" text-anchor="middle">d</text>
-<text x="129" y="228" class="bn small s2" text-anchor="middle">2য় পদ</text>
+<text x="129" y="228" class="bn small s2" text-anchor="middle">২য় পদ</text>
 <text x="129" y="133" class="lbl s2" text-anchor="middle">a+d</text>
 <rect x="182" y="166" width="46" height="44" class="fillA sA s3"/>
 <text x="205" y="193" class="lbl s3" text-anchor="middle">a</text>
@@ -132,7 +132,7 @@ $1+2+3+\cdots+99$ ধারার মাঝখানে $\cdots$ আছে, ক�
 <text x="205" y="159" class="lbl s3" text-anchor="middle">d</text>
 <rect x="182" y="118" width="46" height="24" class="fillB sB s3"/>
 <text x="205" y="135" class="lbl s3" text-anchor="middle">d</text>
-<text x="205" y="228" class="bn small s3" text-anchor="middle">3য় পদ</text>
+<text x="205" y="228" class="bn small s3" text-anchor="middle">৩য় পদ</text>
 <text x="205" y="109" class="lbl s3" text-anchor="middle">a+<tspan class="num">2</tspan>d</text>
 <rect x="258" y="166" width="46" height="44" class="fillA sA s4"/>
 <text x="281" y="193" class="lbl s4" text-anchor="middle">a</text>
@@ -142,7 +142,7 @@ $1+2+3+\cdots+99$ ধারার মাঝখানে $\cdots$ আছে, ক�
 <text x="281" y="135" class="lbl s4" text-anchor="middle">d</text>
 <rect x="258" y="94" width="46" height="24" class="fillB sB s4"/>
 <text x="281" y="111" class="lbl s4" text-anchor="middle">d</text>
-<text x="281" y="228" class="bn small s4" text-anchor="middle">4র্থ পদ</text>
+<text x="281" y="228" class="bn small s4" text-anchor="middle">৪র্থ পদ</text>
 <text x="281" y="85" class="lbl s4" text-anchor="middle">a+<tspan class="num">3</tspan>d</text>
 <text x="342" y="190" class="num big s5" text-anchor="middle">…</text>
 <rect x="368" y="166" width="46" height="44" class="fillA sA s6"/>
@@ -257,7 +257,7 @@ a+(n-1)d &= 383 \\
 :::
 :::
 
-::: example বাড়তি উদাহরণ: সংখ্যাটি কি আদৌ ধারার পদ?
+::: example অতিরিক্ত উদাহরণ ৪: সংখ্যাটি কি আদৌ ধারার পদ?
 $5+8+11+14+\cdots$ ধারাটির কোনো পদ কি $201$ হতে পারে?
 
 ::: sol
@@ -269,7 +269,7 @@ $5+8+11+14+\cdots$ ধারাটির কোনো পদ কি $201$ হত
 :::
 :::
 
-::: example বাড়তি উদাহরণ: দুইটি পদ থেকে ধারা গঠন
+::: example অতিরিক্ত উদাহরণ ৫: দুইটি পদ থেকে ধারা গঠন
 একটি সমান্তর ধারার $5$ তম পদ $19$ এবং $12$ তম পদ $47$। ধারাটি নির্ণয় করো।
 
 ::: sol

@@ -16,6 +16,8 @@
 ::: sol
 প্রতিটি সংখ্যাকে মৌলিক সংখ্যা দিয়ে ভাগ করতে করতে ভেঙে ফেলি। তারপর যে মৌলিক গুণনীয়কগুলো সব সংখ্যায় আছে, সেগুলো গুণ করি।
 
+<div style="break-inside:avoid">
+
 **(ক)** $$\begin{array}{r|l}2 & 144 \\ \hline 2 & 72 \\ \hline 2 & 36 \\ \hline 2 & 18 \\ \hline 3 & 9 \\ \hline & 3\end{array}\qquad \begin{array}{r|l}2 & 240 \\ \hline 2 & 120 \\ \hline 2 & 60 \\ \hline 2 & 30 \\ \hline 3 & 15 \\ \hline & 5\end{array}\qquad \begin{array}{r|l}2 & 612 \\ \hline 2 & 306 \\ \hline 3 & 153 \\ \hline 3 & 51 \\ \hline & 17\end{array}$$
 $$\begin{aligned}
 144 &= 2\times 2\times 2\times 2\times 3\times 3 \\
@@ -24,7 +26,11 @@ $$\begin{aligned}
 \end{aligned}$$
 $2$ তিনটি সংখ্যাতেই আছে অন্তত দুইবার ($612$-এ ঠিক দুইবার), আর $3$ আছে অন্তত একবার ($240$-এ ঠিক একবার)।
 
+</div>
+
 $\therefore$ গ.সা.গু. $= 2\times 2\times 3 = 12$
+
+<div style="break-inside:avoid">
 
 **(খ)** $$\begin{array}{r|l}3 & 525 \\ \hline 5 & 175 \\ \hline 5 & 35 \\ \hline & 7\end{array}\qquad \begin{array}{r|l}3 & 495 \\ \hline 3 & 165 \\ \hline 5 & 55 \\ \hline & 11\end{array}\qquad \begin{array}{r|l}2 & 570 \\ \hline 3 & 285 \\ \hline 5 & 95 \\ \hline & 19\end{array}$$
 $$\begin{aligned}
@@ -34,7 +40,11 @@ $$\begin{aligned}
 \end{aligned}$$
 তিনটি সংখ্যাতেই আছে একটি $3$ ও একটি $5$।
 
+</div>
+
 $\therefore$ গ.সা.গু. $= 3\times 5 = 15$
+
+<div style="break-inside:avoid">
 
 **(গ)** $$\begin{array}{r|l}2 & 2666 \\ \hline 31 & 1333 \\ \hline & 43\end{array}\qquad \begin{array}{r|l}3 & 9699 \\ \hline 53 & 3233 \\ \hline & 61\end{array}$$
 $$\begin{aligned}
@@ -42,6 +52,8 @@ $$\begin{aligned}
 9699 &= 3\times 53\times 61
 \end{aligned}$$
 দুই সংখ্যার মধ্যে কোনো সাধারণ মৌলিক গুণনীয়ক নেই। তাই এদের সাধারণ গুণনীয়ক শুধু $1$, অর্থাৎ সংখ্যা দুইটি সহমৌলিক।
+
+</div>
 
 $\therefore$ গ.সা.গু. $= 1$
 
@@ -58,6 +70,9 @@ $1333$ কে ভাঙতে $3, 5, 7, 11, 13,\ldots$ এভাবে একে
 (ক) $105, 165$  (খ) $385, 286, 418$
 :::
 ::: sol
+
+<div style="break-inside:avoid">
+
 **(ক)** বড় সংখ্যা $165$ কে ছোট সংখ্যা $105$ দিয়ে ভাগ করি। এরপর প্রতিবার ভাগশেষ দিয়ে আগের ভাজককে ভাগ করি।
 
 ::: fig চিত্র: ভাগ প্রক্রিয়ায় $105$ ও $165$ এর গ.সা.গু. (শেষ ভাজক কমলা রঙে)
@@ -94,9 +109,13 @@ $1333$ কে ভাঙতে $3, 5, 7, 11, 13,\ldots$ এভাবে একে
 </svg>
 :::
 
+</div>
+
 শেষ ভাজক $15$।
 
 $\therefore$ $105$ ও $165$ এর গ.সা.গু. $15$
+
+<div style="break-inside:avoid">
 
 **(খ)** তিনটি সংখ্যা থাকলে আগে যেকোনো দুইটির গ.সা.গু. বের করি, তারপর সেই গ.সা.গু. দিয়ে তৃতীয় সংখ্যাকে ভাগ করি।
 
@@ -144,6 +163,8 @@ $\therefore$ $105$ ও $165$ এর গ.সা.গু. $15$
 </svg>
 :::
 
+</div>
+
 $385$ ও $286$ এর গ.সা.গু. $11$; আর $11$ দিয়ে $418$ নিঃশেষে বিভাজ্য।
 
 $\therefore$ $385, 286$ ও $418$ এর গ.সা.গু. $11$
@@ -159,11 +180,15 @@ $\therefore$ $385, 286$ ও $418$ এর গ.সা.গু. $11$
 ::: sol
 প্রতিটি সংখ্যা মৌলিক গুণনীয়কে ভেঙে দেখি, কোন মৌলিক সংখ্যা সর্বোচ্চ কতবার আছে। ঠিক ততবার নিয়ে গুণ করলেই ল.সা.গু.।
 
+<div style="break-inside:avoid">
+
 **(ক)** $$\begin{aligned}
 15 &= 3\times 5 \\
 25 &= 5\times 5 \\
 30 &= 2\times 3\times 5
 \end{aligned}$$
+
+</div>
 
 | সংখ্যা | $2$ আছে | $3$ আছে | $5$ আছে |
 |---|---|---|---|
@@ -174,12 +199,16 @@ $\therefore$ $385, 286$ ও $418$ এর গ.সা.গু. $11$
 
 $\therefore$ ল.সা.গু. $= 2\times 3\times 5\times 5 = 150$
 
+<div style="break-inside:avoid">
+
 **(খ)** $$\begin{aligned}
 22 &= 2\times 11 \\
 88 &= 2\times 2\times 2\times 11 \\
 132 &= 2\times 2\times 3\times 11 \\
 198 &= 2\times 3\times 3\times 11
 \end{aligned}$$
+
+</div>
 
 | সংখ্যা | $2$ আছে | $3$ আছে | $11$ আছে |
 |---|---|---|---|
@@ -191,6 +220,8 @@ $\therefore$ ল.সা.গু. $= 2\times 3\times 5\times 5 = 150$
 
 $\therefore$ ল.সা.গু. $= 2\times 2\times 2\times 3\times 3\times 11 = 792$
 
+<div style="break-inside:avoid">
+
 **(গ)** $$\begin{aligned}
 24 &= 2\times 2\times 2\times 3 \\
 36 &= 2\times 2\times 3\times 3 \\
@@ -198,6 +229,8 @@ $\therefore$ ল.সা.গু. $= 2\times 2\times 2\times 3\times 3\times 11 = 
 72 &= 2\times 2\times 2\times 3\times 3 \\
 96 &= 2\times 2\times 2\times 2\times 2\times 3
 \end{aligned}$$
+
+</div>
 
 | সংখ্যা | $2$ আছে | $3$ আছে |
 |---|---|---|
@@ -221,15 +254,27 @@ $\therefore$ ল.সা.গু. $= 2\times 2\times 2\times 2\times 2\times 3\tim
 ::: sol
 কমপক্ষে দুইটি সংখ্যাকে ভাগ করা যায় এমন মৌলিক সংখ্যা দিয়ে ভাগ করি। যে সংখ্যা বিভাজ্য নয়, সেটি নিচের সারিতে অপরিবর্তিত নামিয়ে লিখি। শেষ সারির সংখ্যাগুলো পরস্পর সহমৌলিক হলে থামি।
 
+<div style="break-inside:avoid">
+
 **(ক)** $$\begin{array}{r|l}2 & 96,\ 120 \\ \hline 2 & 48,\ 60 \\ \hline 2 & 24,\ 30 \\ \hline 3 & 12,\ 15 \\ \hline & 4,\ 5\end{array}$$
+
+</div>
 
 $\therefore$ ল.সা.গু. $= 2\times 2\times 2\times 3\times 4\times 5 = 480$
 
+<div style="break-inside:avoid">
+
 **(খ)** $$\begin{array}{r|l}7 & 35,\ 49,\ 91 \\ \hline & 5,\ 7,\ 13\end{array}$$
+
+</div>
 
 $\therefore$ ল.সা.গু. $= 7\times 5\times 7\times 13 = 3185$
 
+<div style="break-inside:avoid">
+
 **(গ)** $$\begin{array}{r|l}2 & 33,\ 55,\ 60,\ 80,\ 90 \\ \hline 2 & 33,\ 55,\ 30,\ 40,\ 45 \\ \hline 3 & 33,\ 55,\ 15,\ 20,\ 45 \\ \hline 5 & 11,\ 55,\ 5,\ 20,\ 15 \\ \hline 11 & 11,\ 11,\ 1,\ 4,\ 3 \\ \hline & 1,\ 1,\ 1,\ 4,\ 3\end{array}$$
+
+</div>
 
 $\therefore$ ল.সা.গু. $= 2\times 2\times 3\times 5\times 11\times 4\times 3 = 7920$
 

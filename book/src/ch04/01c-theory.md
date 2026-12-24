@@ -11,7 +11,7 @@
 :::
 
 ::: example উদাহরণ ১
-মান নির্ণয় করো: (ক) $\dfrac{5^2}{5^3}$ &emsp; (খ)&nbsp;$\left(\dfrac23\right)^5\times\left(\dfrac23\right)^{-5}$
+মান নির্ণয় করো: (ক) $\dfrac{5^2}{5^3}$ &emsp; (খ) $\left(\dfrac23\right)^5\times\left(\dfrac23\right)^{-5}$
 
 ::: sol
 **(ক)** ভিত্তি একই ($5$), ভাগ হচ্ছে — সূচক বিয়োগ হবে।
@@ -31,7 +31,7 @@ $$\begin{aligned}
 &= 1 \qquad [\because a^0=1]
 \end{aligned}$$
 
-**উত্তর:** (ক) $\dfrac15$ &emsp; (খ)&nbsp;$1$
+**উত্তর:** (ক) $\dfrac15$ &emsp; (খ) $1$
 :::
 :::
 
@@ -40,7 +40,7 @@ $$\begin{aligned}
 :::
 
 ::: example উদাহরণ ২
-সরল করো: (ক) $\dfrac{5^4\times8\times16}{2^5\times125}$ &emsp; (খ)&nbsp;$\dfrac{3\cdot2^n-4\cdot2^{n-2}}{2^n-2^{n-1}}$
+সরল করো: (ক) $\dfrac{5^4\times8\times16}{2^5\times125}$ &emsp; (খ) $\dfrac{3\cdot2^n-4\cdot2^{n-2}}{2^n-2^{n-1}}$
 
 ::: sol
 **(ক)** $8=2^3$, $16=2^4$ এবং $125=5^3$ লিখে সব সংখ্যাকে $2$ ও $5$ ভিত্তিতে আনো।
@@ -68,7 +68,7 @@ $$\begin{aligned}
 &= 2\times2 = 4
 \end{aligned}$$
 
-**উত্তর:** (ক) $20$ &emsp; (খ)&nbsp;$4$
+**উত্তর:** (ক) $20$ &emsp; (খ) $4$
 :::
 :::
 
@@ -125,16 +125,16 @@ $$\begin{aligned}
 &= \frac{y^7}{x^7}
 \end{aligned}$$
 
-**উত্তর:** (ক) $\dfrac13$ &emsp; (খ)&nbsp;$\dfrac{y^7}{x^7}$
+**উত্তর:** (ক) $\dfrac13$ &emsp; (খ) $\dfrac{y^7}{x^7}$
 :::
 :::
 
 ::: task কাজ (পাঠ্যবই পৃষ্ঠা ৭৮)
 খালি ঘর পূরণ করো:
 
-(ক) $3\times3\times3\times3=3^{\square}$ &emsp; (খ)&nbsp;$5^{\square}\times5^3=5^5$ &emsp; (গ)&nbsp;$a^2\times a^{\square}=a^{-3}$
+(ক) $3\times3\times3\times3=3^{\square}$ &emsp; (খ) $5^{\square}\times5^3=5^5$ &emsp; (গ) $a^2\times a^{\square}=a^{-3}$
 
-(ঘ) $(-5)^0=\square$ &emsp; (ঙ)&nbsp;$\dfrac{4}{4^{\square}}=1$
+(ঘ) $(-5)^0=\square$ &emsp; (ঙ) $\dfrac{4}{4^{\square}}=1$
 
 ::: sol
 **(ক)** এখানে $4$টি $3$-এর ক্রমিক গুণ, তাই $3\times3\times3\times3=3^4$। খালি ঘরে $\mathbf{4}$।
@@ -153,7 +153,7 @@ $$\begin{aligned}
 
 যাচাই: $\dfrac{4}{4^1}=\dfrac44=1$।
 
-**উত্তর:** (ক) $4$ &emsp; (খ)&nbsp;$2$ &emsp; (গ)&nbsp;$-5$ &emsp; (ঘ)&nbsp;$1$ &emsp; (ঙ)&nbsp;$1$
+**উত্তর:** (ক) $4$ &emsp; (খ) $2$ &emsp; (গ) $-5$ &emsp; (ঘ) $1$ &emsp; (ঙ) $1$
 :::
 :::
 

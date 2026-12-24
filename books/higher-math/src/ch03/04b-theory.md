@@ -2,12 +2,16 @@
 
 এই অধ্যায়ের অনেক প্রশ্নে $PA\cdot PB=PC\cdot PD$ ধরনের সমতা প্রমাণ করতে হয়। গুণফল দেখলে উল্টো দিক থেকে ভাবো: এটি আসলে দুটি সমান অনুপাতের আড়াআড়ি গুণ।
 
+<div style="break-inside:avoid">
+
 ::: steps গুণফলের সমতা প্রমাণের ধাপ
 1. **অনুপাতে ভাঙো:** $PA\cdot PB=PC\cdot PD$ থেকে $\dfrac{PA}{PD}=\dfrac{PC}{PB}$।
 2. **ত্রিভুজ খোঁজো:** লব দুটি ($PA,PC$) এক ত্রিভুজের, হর দুটি ($PD,PB$) অন্য ত্রিভুজের বাহু।
 3. **দুটি কোণ মেলাও:** সাধারণ কোণ, বিপ্রতীপ কোণ, একই চাপের বৃত্তস্থ কোণ, সমকোণ।
 4. **অনুপাত লিখে গুণ করো:** উপপাদ্য ৬ লাগিয়ে আড়াআড়ি গুণ।
 :::
+
+</div>
 
 ::: example উদাহরণ: বৃত্তের দুটি ছেদী জ্যা
 কোনো বৃত্তের $AB$ ও $CD$ জ্যা দুটি বৃত্তের ভেতরে $P$ বিন্দুতে ছেদ করে। প্রমাণ করো যে, $PA\cdot PB=PC\cdot PD$।
@@ -38,7 +42,11 @@
 
 **অঙ্কন:** $A,C$ এবং $B,D$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -87,7 +95,11 @@ $$\angle A=\angle D,\qquad \angle B=\angle E,\qquad \angle C=\angle F$$
 
 **অঙ্কন:** $AB$ ও $AC$ রেখায় (দরকার হলে বর্ধিত অংশে) $AP=DE$ ও $AQ=DF$ কেটে $P,Q$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -95,6 +107,15 @@ $$\angle A=\angle D,\qquad \angle B=\angle E,\qquad \angle C=\angle F$$
 | ২. $\therefore PQ\parallel BC$ (অনুপাত $1$ হলে $PQ$ ও $BC$ একই রেখাংশ) | রেখা দুই বাহুকে সমান অনুপাতে ভাগ করলে তা তৃতীয় বাহুর সমান্তরাল |
 | ৩. $\therefore \angle APQ=\angle B$, $\angle AQP=\angle C$ | অনুরূপ কোণ |
 | ৪. $\therefore \dfrac{AB}{AP}=\dfrac{BC}{PQ}$ | $\triangle ABC$, $\triangle APQ$ সদৃশকোণী; উপপাদ্য ৬ |
+
+<div style="break-after:avoid">
+
+এবার দেখাই, নকলটির তৃতীয় বাহু $PQ$ ও $EF$ সমান।
+
+</div>
+
+| ধাপ | যথার্থতা |
+|:---|:---|
 | ৫. আবার $\dfrac{AB}{AP}=\dfrac{AB}{DE}=\dfrac{BC}{EF}$ | দেওয়া আছে |
 | ৬. $\therefore \dfrac{BC}{PQ}=\dfrac{BC}{EF}$, অর্থাৎ $PQ=EF$ | ৪ ও ৫ থেকে |
 | ৭. $\therefore \triangle APQ\cong\triangle DEF$ | বাহু-বাহু-বাহু সর্বসমতা |
@@ -103,7 +124,9 @@ $$\angle A=\angle D,\qquad \angle B=\angle E,\qquad \angle C=\angle F$$
 ::: example উদাহরণ: শুধু বাহু জানা থাকলে
 $\triangle ABC$-এ $AB=4$, $BC=6$, $CA=8$। নিচের কোনটি $\triangle ABC$-এর সদৃশ? সদৃশ হলে সমান কোণগুলো লেখো।
 
-(ক) $\triangle PQR$: $PQ=12$, $QR=6$, $RP=9$  (খ) $\triangle XYZ$: $XY=6$, $YZ=9$, $ZX=11$
+(ক) $\triangle PQR$: $PQ=12$, $QR=6$, $RP=9$
+
+(খ) $\triangle XYZ$: $XY=6$, $YZ=9$, $ZX=11$
 
 ::: sol
 বাহুগুলো ছোট থেকে বড় সাজিয়ে জোড়া মেলাই। $\triangle ABC$-এর বাহু: $4,6,8$।
@@ -159,7 +182,11 @@ $$\angle A=\angle D\ \text{ এবং }\ \frac{AB}{DE}=\frac{AC}{DF}\ \text{ হ
 
 **অঙ্কন:** $AB$ ও $AC$ রেখায় (দরকার হলে বর্ধিত অংশে) $AP=DE$ ও $AQ=DF$ কেটে $P,Q$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -305,7 +332,11 @@ $$\frac{\triangle ABC}{\triangle DEF}=\frac{BC^2}{EF^2}=\frac{AB^2}{DE^2}=\frac{
 
 **অঙ্কন:** $BM\perp AC$ ও $EN\perp DF$ আঁকি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -390,8 +421,9 @@ $\triangle APQ=S$ হলে $\triangle ABC=4S$, আর চতুর্ভুজ 
   - **কীভাবে দেখাব**
     - **দুই কোণ সমান** — অনুসিদ্ধান্ত ১
     - **তিন বাহু সমানুপাতিক** — উপপাদ্য ৭
-    - **এক কোণ ও সংলগ্ন বাহু** — উপপাদ্য ৮
+    - **এক কোণ সমান ও সংলগ্ন বাহু সমানুপাতিক** — উপপাদ্য ৮
   - **কী পাব**
+    - **অনুরূপ কোণ সমান** — সংজ্ঞা থেকে
     - **বাহুর অনুপাত সমান** — উপপাদ্য ৬
     - **ক্ষেত্রফলের অনুপাত $k^2$** — উপপাদ্য ৯
 :::

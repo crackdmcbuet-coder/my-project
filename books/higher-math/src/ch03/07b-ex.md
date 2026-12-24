@@ -33,7 +33,11 @@ $ABC$ সমদ্বিবাহু ত্রিভুজের শীর্ষ
 
 **অঙ্কন:** $\triangle ABC$ এর পরিবৃত্ত আঁকি, যার কেন্দ্র $S$। $AD$ কে বর্ধিত করি; তা পরিবৃত্তকে $E$ বিন্দুতে ছেদ করে। $B,E$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -41,6 +45,15 @@ $ABC$ সমদ্বিবাহু ত্রিভুজের শীর্ষ
 | ২. পরিকেন্দ্র $S$ আছে $AD$ রেখার উপর | পরিকেন্দ্র প্রত্যেক বাহুর লম্বদ্বিখণ্ডকের উপর থাকে |
 | ৩. $\therefore AE$ পরিবৃত্তের ব্যাস, $AE=2R$ | $AE$ জ্যা কেন্দ্র $S$ দিয়ে যায় |
 | ৪. $\angle ABE=90^\circ$ | অর্ধবৃত্তস্থ কোণ |
+
+<div style="break-after:avoid">
+
+এবার দুটি সদৃশ ত্রিভুজ নিই।
+
+</div>
+
+| ধাপ | যথার্থতা |
+|:---|:---|
 | ৫. $\triangle ABD$ ও $\triangle AEB$ এ $\angle ADB=\angle ABE=90^\circ$ | $AD\perp BC$ এবং ধাপ ৪ |
 | ৬. $\angle BAD=\angle EAB$ | একই কোণ |
 | ৭. $\therefore \triangle ABD$ ও $\triangle AEB$ সদৃশ | দুই জোড়া কোণ সমান |
@@ -79,7 +92,11 @@ $ABC$ ত্রিভুজের $\angle A$ এর সমদ্বিখণ্�
 
 **অঙ্কন:** $C,E$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -131,7 +148,11 @@ $ABC$ ত্রিভুজের $AC$ ও $AB$ বাহুর উপর যথ
 
 **বিশেষ নির্বচন:** $\triangle ABC$ এ $BE\perp AC$ এবং $CF\perp AB$। $E,F$ যোগ করায় $\triangle AEF$ উৎপন্ন হয়েছে। দেখাতে হবে যে, $\triangle ABC:\triangle AEF=AB^2:AE^2$।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -165,7 +186,11 @@ $\triangle PQR$ এ $PM$, $QN$ ও $RS$ মধ্যমাত্রয় $O$ �
 (গ) দেখাও যে, $\triangle PQR$ এর বাহু তিনটির বর্গের সমষ্টি $O$ বিন্দু হতে শীর্ষবিন্দু তিনটির দূরত্বের বর্গের সমষ্টির তিনগুণ।
 :::
 ::: sol
+<div style="break-after:avoid">
+
 **(ক)**
+
+</div>
 
 ::: fig চিত্র: $\triangle PQR$ এর তিন মধ্যমা ও তাদের ছেদবিন্দু $O$
 <svg viewBox="0 0 316 238" width="330" class="anim">
@@ -208,7 +233,11 @@ $\triangle PQR$ এ $PM$, $QN$ ও $RS$ মধ্যমাত্রয় $O$ �
 
 **উত্তর:** ভরকেন্দ্র; $2:1$ অনুপাতে।
 
+<div style="break-after:avoid">
+
 **(খ)**
+
+</div>
 
 ::: fig চিত্র: মধ্যমা $PM$ এবং $QR$ এর উপর লম্ব $PD$
 <svg viewBox="0 0 316 238" width="330" class="anim">

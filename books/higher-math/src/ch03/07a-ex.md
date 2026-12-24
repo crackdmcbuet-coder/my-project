@@ -51,7 +51,11 @@ $ABC$ ত্রিভুজের পরিবৃত্তস্থ যেকো
 
 **অঙ্কন:** $P,A$; $P,C$ এবং $P,O$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -97,7 +101,11 @@ $\triangle ABC$ এর $\angle C$ সমকোণ। $C$ থেকে অতি�
 
 **বিশেষ নির্বচন:** $\triangle ABC$ এ $\angle ACB=90^\circ$ এবং অতিভুজ $AB$ এর উপর $CD$ লম্ব। প্রমাণ করতে হবে যে, $CD^2=AD\cdot BD$।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -148,7 +156,11 @@ $\triangle ABC$ এর শীর্ষত্রয় থেকে বিপর�
 
 **বিশেষ নির্বচন:** $\triangle ABC$ এ $AD\perp BC$, $BE\perp CA$ এবং $CF\perp AB$। লম্ব তিনটি $O$ বিন্দুতে ছেদ করে। প্রমাণ করতে হবে যে, $AO\cdot OD=BO\cdot OE=CO\cdot OF$।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -204,7 +216,11 @@ $AB$ ব্যাসের উপর অঙ্কিত অর্ধবৃত্
 
 **অঙ্কন:** $P$ থেকে $AB$ এর উপর $PE$ লম্ব আঁকি। $B,C$ এবং $A,D$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -212,6 +228,15 @@ $AB$ ব্যাসের উপর অঙ্কিত অর্ধবৃত্
 | ২. $\triangle APE$ ও $\triangle ABC$ এ $\angle AEP=\angle ACB=90^\circ$ এবং $\angle PAE=\angle BAC$ | $PE\perp AB$; একই কোণ |
 | ৩. $\therefore \triangle APE$ ও $\triangle ABC$ সদৃশ | দুই জোড়া কোণ সমান |
 | ৪. $\dfrac{AP}{AB}=\dfrac{AE}{AC}$, অর্থাৎ $AC\cdot AP=AB\cdot AE$ $\cdots(1)$ | অনুরূপ বাহুগুলো সমানুপাতিক |
+
+<div style="break-after:avoid">
+
+একইভাবে $B$ বিন্দুর দিকের ত্রিভুজ দুটি নিই।
+
+</div>
+
+| ধাপ | যথার্থতা |
+|:---|:---|
 | ৫. $\triangle BPE$ ও $\triangle BAD$ এ $\angle BEP=\angle BDA=90^\circ$ এবং $\angle PBE=\angle ABD$ | $PE\perp AB$, ধাপ ১; একই কোণ |
 | ৬. $\therefore \triangle BPE$ ও $\triangle BAD$ সদৃশ | দুই জোড়া কোণ সমান |
 | ৭. $\dfrac{BP}{BA}=\dfrac{BE}{BD}$, অর্থাৎ $BD\cdot BP=AB\cdot BE$ $\cdots(2)$ | অনুরূপ বাহুগুলো সমানুপাতিক |

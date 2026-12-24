@@ -10,6 +10,9 @@
 | কাঁঠাল | <i>Artocarpus heterophyllus</i> | উদ্ভিদ | <i>heterophyllus</i> = নানা রকম পাতা |
 | শাপলা | <i>Nymphaea nouchali</i> | উদ্ভিদ | Nymph = জলপরি |
 | জবা | <i>Hibiscus rosa-sinensis</i> | উদ্ভিদ | <i>rosa-sinensis</i> = চীনের গোলাপ |
+
+| সাধারণ নাম | বৈজ্ঞানিক নাম | জীবের ধরন | মনে রাখার সূত্র |
+|:---|:---|:---|:---|
 | কলেরা জীবাণু | <i>Vibrio cholerae</i> | ব্যাকটেরিয়া | কলেরা = <i>cholerae</i> |
 | ম্যালেরিয়া জীবাণু | <i>Plasmodium vivax</i> | এককোষী পরজীবী | «ম্যালেরিয়ার প্লাজমোডিয়াম» |
 | আরশোলা | <i>Periplaneta americana</i> | প্রাণী | America থেকে <i>americana</i> |
@@ -56,7 +59,7 @@
 | ৫. সঠিক রীতিতে লেখা | ছাপায় <i>Panthera tigris</i>, হাতে <u>Panthera</u> <u>tigris</u>। শেষে নামদাতার নাম সংক্ষেপে, সালসহ দেব। | একই রীতিতে লিখলে সবাই নামটি চিনতে পারে এবং নামদাতা স্বীকৃতি পান। |
 
 ::: fig চিত্র: রয়েল বেঙ্গল টাইগারের নামকরণ ধাপে ধাপে
-<svg viewBox="0 0 540 388" width="540" class="anim">
+<svg viewBox="0 0 540 388" width="370" class="anim">
 <rect x="10" y="8" width="300" height="56" rx="8" class="fillY sN s1"/>
 <circle cx="36" cy="36" r="14" class="fillW sN s1"/>
 <text x="36" y="41" class="bn b s1" text-anchor="middle">১</text>

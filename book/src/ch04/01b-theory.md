@@ -112,7 +112,7 @@ $$(a^m)^n=a^{mn}$$
 :::
 
 ::: example বাড়তি উদাহরণ: পাঁচ সূত্রের সরাসরি প্রয়োগ
-সরল করো: (ক) $x^4\times x^7$ &emsp; (খ)&nbsp;$\dfrac{y^9}{y^4}$ &emsp; (গ)&nbsp;$\dfrac{(2x^2y)^3\times x^4}{(xy)^2}$, যেখানে $x\neq0,\ y\neq0$
+সরল করো: (ক) $x^4\times x^7$ &emsp; (খ) $\dfrac{y^9}{y^4}$ &emsp; (গ) $\dfrac{(2x^2y)^3\times x^4}{(xy)^2}$, যেখানে $x\neq0,\ y\neq0$
 
 ::: sol
 **(ক)** ভিত্তি একই, গুণ হচ্ছে — সূত্র ১: $x^4\times x^7=x^{4+7}=x^{11}$
@@ -129,7 +129,7 @@ $$\begin{aligned}
 &= 8x^8y
 \end{aligned}$$
 
-**উত্তর:** (ক) $x^{11}$ &emsp; (খ)&nbsp;$y^5$ &emsp; (গ)&nbsp;$8x^8y$
+**উত্তর:** (ক) $x^{11}$ &emsp; (খ) $y^5$ &emsp; (গ) $8x^8y$
 :::
 :::
 

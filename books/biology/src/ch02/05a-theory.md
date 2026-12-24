@@ -2,7 +2,7 @@
 
 সরল টিস্যুর সব কোষ একই রকম। কিন্তু মাটির পানি পাতায় তোলা কিংবা পাতার খাদ্য সারা দেহে পৌঁছে দেওয়ার মতো বড় কাজে কয়েক রকম কোষকে একসাথে খাটতে হয়। সেই দলবদ্ধ টিস্যুই জটিল টিস্যু।
 
-::: concept গাছের ভেতরের দুই পাইপলাইন
+::: concept গাছের ভিতরের দুই পাইপলাইন
 একটি বহুতল ভবনের কথা ভাবো। এক পাইপে নিচের ট্যাংক থেকে পানি উপরে ওঠে। আরেক ব্যবস্থায় রান্নাঘরের খাবার প্রতিটি তলায় পৌঁছে যায়। গাছেও তাই: **জাইলেম** হলো পানির পাইপ, আর **ফ্লোয়েম** হলো খাবার পৌঁছানোর পথ। শুধু পাইপ থাকলেই চলে না, খুঁটি, গুদাম আর তদারকিও লাগে। এ জন্যই এই টিস্যুতে নানা ধরনের কোষ থাকে।
 :::
 
@@ -36,7 +36,7 @@
 | প্রধান কাজ | দেহ গঠন, খাদ্য তৈরি ও সঞ্চয়, দৃঢ়তা দান; পরিবহণেও কিছুটা অংশ নেয় | পানি, খনিজ লবণ ও খাদ্য পরিবহণ |
 | কাজের ধরন | একই রকম কোষ একই কাজ করে | নানা রকম কোষ মিলে কাজ ভাগ করে নেয় |
 | পরিবহণ টিস্যুগুচ্ছ | নিজে গঠন করে না | জাইলেম ও ফ্লোয়েম একত্রে গঠন করে |
-| পারস্পরিক সম্পর্ক | জটিল টিস্যুর উপাদান হতে পারে | এর ভেতরে প্যারেনকাইমা ও স্ক্লেরেনকাইমা কোষ থাকে |
+| পারস্পরিক সম্পর্ক | জটিল টিস্যুর উপাদান হতে পারে | এর ভিতরে প্যারেনকাইমা ও স্ক্লেরেনকাইমা কোষ থাকে |
 :::
 
 ### পরিবহণ টিস্যুগুচ্ছ
@@ -102,8 +102,8 @@
 ::: tree উৎপত্তি অনুসারে জাইলেম
 - **জাইলেম**
   - **প্রাথমিক জাইলেম** — প্রোক্যাম্বিয়াম থেকে সৃষ্টি
-    - **প্রোটোজাইলেম** — প্রাথমিক অবস্থা; ভেতরের গহ্বর ছোট
-    - **মেটাজাইলেম** — পরিণত অবস্থা; ভেতরের গহ্বর বড়
+    - **প্রোটোজাইলেম** — প্রাথমিক অবস্থা; ভিতরের গহ্বর ছোট
+    - **মেটাজাইলেম** — পরিণত অবস্থা; ভিতরের গহ্বর বড়
   - **গৌণ বা সেকেন্ডারি জাইলেম** — প্রাথমিক বৃদ্ধি শেষ হওয়ার পর যেখানে সেকেন্ডারি বৃদ্ধি ঘটে, সেখানে সৃষ্টি
 :::
 
@@ -112,7 +112,7 @@
 |---|---|---|
 | কোন অবস্থা | প্রাথমিক জাইলেমের প্রথম অবস্থা | প্রাথমিক জাইলেমের পরিণত অবস্থা |
 | কখন তৈরি | আগে | পরে |
-| ভেতরের গহ্বর | ছোট | বড় |
+| ভিতরের গহ্বর | ছোট | বড় |
 | উৎস | প্রোক্যাম্বিয়াম | প্রোক্যাম্বিয়াম |
 :::
 
@@ -151,10 +151,10 @@
 #### (i) ট্রাকিড (Tracheids)
 
 ::: formula ট্রাকিড
-জাইলেমের যে লম্বা কোষের দুই প্রান্ত সরু ও সুচালো, প্রাচীর লিগনিন জমে পুরু এবং যার ভেতর দিয়ে পানি পাশের জোড়া কূপের মাধ্যমে চলাচল করে, তাকে **ট্রাকিড** বলে।
+জাইলেমের যে লম্বা কোষের দুই প্রান্ত সরু ও সুচালো, প্রাচীর লিগনিন জমে পুরু এবং যার ভিতর দিয়ে পানি পাশের জোড়া কূপের মাধ্যমে চলাচল করে, তাকে **ট্রাকিড** বলে।
 :::
 
-প্রাচীরে লিগনিন জমতে জমতে ট্রাকিডের ভেতরের গহ্বর বন্ধ হয়ে যায়। দুই মাথাও খোলা নয়। তাহলে পানি এগোয় কীভাবে? পাশাপাশি দুই কোষের প্রাচীরে মুখোমুখি ছোট ছিদ্র থাকে, যেন লাগোয়া দুই ঘরের মাঝের জানালা। এর নাম **জোড়া কূপ (paired pits)**। এই পথে পানি এক কোষ থেকে পাশের কোষে যায়।
+প্রাচীরে লিগনিন জমতে জমতে ট্রাকিডের ভিতরের গহ্বর বন্ধ হয়ে যায়। দুই মাথাও খোলা নয়। তাহলে পানি এগোয় কীভাবে? পাশাপাশি দুই কোষের প্রাচীরে মুখোমুখি ছোট ছিদ্র থাকে, যেন লাগোয়া দুই ঘরের মাঝের জানালা। এর নাম **জোড়া কূপ (paired pits)**। এই পথে পানি এক কোষ থেকে পাশের কোষে যায়।
 
 ::: fig চিত্র: জোড়া কূপ দিয়ে এক ট্রাকিড থেকে পাশের ট্রাকিডে পানির চলাচল (সরলীকৃত)
 <svg viewBox="0 0 460 362" width="440" class="anim">
@@ -205,12 +205,12 @@
 ::: fig চিত্র: ভেসেল কীভাবে তৈরি হয়
 <svg viewBox="0 0 520 340" width="510" class="anim">
 <rect x="41" y="36" width="54" height="50" rx="6" class="s1" style="fill:#e8f3c4;stroke:#5c9a2f;stroke-width:2"/><circle cx="62" cy="61" r="8" class="s1" style="fill:#9a7fd0;stroke:#5b3fa0;stroke-width:1"/><rect x="41" y="94" width="54" height="50" rx="6" class="s1" style="fill:#e8f3c4;stroke:#5c9a2f;stroke-width:2"/><circle cx="62" cy="119" r="8" class="s1" style="fill:#9a7fd0;stroke:#5b3fa0;stroke-width:1"/><rect x="41" y="152" width="54" height="50" rx="6" class="s1" style="fill:#e8f3c4;stroke:#5c9a2f;stroke-width:2"/><circle cx="62" cy="177" r="8" class="s1" style="fill:#9a7fd0;stroke:#5b3fa0;stroke-width:1"/>
-<rect x="41" y="210" width="54" height="50" rx="6" class="s1" style="fill:#e8f3c4;stroke:#5c9a2f;stroke-width:2"/><circle cx="62" cy="235" r="8" class="s1" style="fill:#9a7fd0;stroke:#5b3fa0;stroke-width:1"/><text x="68" y="292" class="bn b s1" text-anchor="middle">১. খাটো কোষ</text><text x="68" y="311" class="bn small s1" text-anchor="middle">জীবিত, ভেতরে</text><text x="68" y="328" class="bn small s1" text-anchor="middle">প্রোটোপ্লাজম</text><rect x="169" y="36" width="54" height="224" rx="4" class="s3" style="fill:#f3f8dc;stroke:#5c9a2f;stroke-width:3.5"/>
+<rect x="41" y="210" width="54" height="50" rx="6" class="s1" style="fill:#e8f3c4;stroke:#5c9a2f;stroke-width:2"/><circle cx="62" cy="235" r="8" class="s1" style="fill:#9a7fd0;stroke:#5b3fa0;stroke-width:1"/><text x="68" y="292" class="bn b s1" text-anchor="middle">১. খাটো কোষ</text><text x="68" y="311" class="bn small s1" text-anchor="middle">জীবিত, ভিতরে</text><text x="68" y="328" class="bn small s1" text-anchor="middle">প্রোটোপ্লাজম</text><rect x="169" y="36" width="54" height="224" rx="4" class="s3" style="fill:#f3f8dc;stroke:#5c9a2f;stroke-width:3.5"/>
 <line x1="170" y1="92" x2="222" y2="92" class="s3 dash" style="stroke:#c2410c;stroke-width:3"/><line x1="170" y1="148" x2="222" y2="148" class="s3 dash" style="stroke:#c2410c;stroke-width:3"/><line x1="170" y1="204" x2="222" y2="204" class="s3 dash" style="stroke:#c2410c;stroke-width:3"/><text x="196" y="292" class="bn b s3" text-anchor="middle">২. প্রাচীর গলছে</text><text x="196" y="311" class="bn small s3" text-anchor="middle">মাথায় মাথায় জোড়া,</text><text x="196" y="328" class="bn small s3" text-anchor="middle">প্রান্তীয় প্রাচীর লোপ পায়</text>
 <rect x="297" y="36" width="54" height="224" rx="2" class="s5" style="fill:#fff;stroke:none"/><line x1="297" y1="36" x2="297" y2="260" class="s5" style="stroke:#a5521a;stroke-width:6"/><line x1="297" y1="92" x2="305" y2="92" class="s5" style="stroke:#a5521a;stroke-width:4"/><line x1="297" y1="148" x2="305" y2="148" class="s5" style="stroke:#a5521a;stroke-width:4"/><line x1="297" y1="204" x2="305" y2="204" class="s5" style="stroke:#a5521a;stroke-width:4"/><line x1="351" y1="36" x2="351" y2="260" class="s5" style="stroke:#a5521a;stroke-width:6"/>
 <line x1="351" y1="92" x2="343" y2="92" class="s5" style="stroke:#a5521a;stroke-width:4"/><line x1="351" y1="148" x2="343" y2="148" class="s5" style="stroke:#a5521a;stroke-width:4"/><line x1="351" y1="204" x2="343" y2="204" class="s5" style="stroke:#a5521a;stroke-width:4"/><rect x="425" y="36" width="54" height="224" rx="2" class="s7" style="fill:#dbeefe;stroke:none"/><line x1="425" y1="36" x2="425" y2="260" class="s7" style="stroke:#a5521a;stroke-width:6"/><line x1="425" y1="92" x2="433" y2="92" class="s7" style="stroke:#a5521a;stroke-width:4"/>
 <line x1="425" y1="148" x2="433" y2="148" class="s7" style="stroke:#a5521a;stroke-width:4"/><line x1="425" y1="204" x2="433" y2="204" class="s7" style="stroke:#a5521a;stroke-width:4"/><line x1="479" y1="36" x2="479" y2="260" class="s7" style="stroke:#a5521a;stroke-width:6"/><line x1="479" y1="92" x2="471" y2="92" class="s7" style="stroke:#a5521a;stroke-width:4"/><line x1="479" y1="148" x2="471" y2="148" class="s7" style="stroke:#a5521a;stroke-width:4"/><line x1="479" y1="204" x2="471" y2="204" class="s7" style="stroke:#a5521a;stroke-width:4"/>
-<text x="324" y="292" class="bn b s5" text-anchor="middle">৩. দীর্ঘ নল</text><text x="324" y="311" class="bn small s5" text-anchor="middle">কোষ মৃত, ভেতর</text><text x="324" y="328" class="bn small s5" text-anchor="middle">ফাঁপা, প্রাচীর পুরু</text><text x="452" y="292" class="bn b s7" text-anchor="middle">৪. পানি ওঠে</text><text x="452" y="311" class="bn small s7" text-anchor="middle">পানি ও খনিজ লবণ</text><text x="452" y="328" class="bn small s7" text-anchor="middle">সোজা উপরে যায়</text>
+<text x="324" y="292" class="bn b s5" text-anchor="middle">৩. দীর্ঘ নল</text><text x="324" y="311" class="bn small s5" text-anchor="middle">কোষ মৃত, ভিতর</text><text x="324" y="328" class="bn small s5" text-anchor="middle">ফাঁপা, প্রাচীর পুরু</text><text x="452" y="292" class="bn b s7" text-anchor="middle">৪. পানি ওঠে</text><text x="452" y="311" class="bn small s7" text-anchor="middle">পানি ও খনিজ লবণ</text><text x="452" y="328" class="bn small s7" text-anchor="middle">সোজা উপরে যায়</text>
 <line x1="452" y1="250" x2="452" y2="60" class="arrow sA thick s8"/><circle cx="438" cy="240" r="4" class="s8" style="fill:#3b82f6;stroke:#fff;stroke-width:.8"><animate attributeName="cy" values="240;60" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="466" cy="228" r="4" class="s8" style="fill:#3b82f6;stroke:#fff;stroke-width:.8"><animate attributeName="cy" values="228;60" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="440" cy="216" r="4" class="s8" style="fill:#3b82f6;stroke:#fff;stroke-width:.8"><animate attributeName="cy" values="216;60" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="464" cy="204" r="4" class="s8" style="fill:#3b82f6;stroke:#fff;stroke-width:.8"><animate attributeName="cy" values="204;60" dur="2.4s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle><line x1="110" y1="148" x2="154" y2="148" class="arrow hl thick s2"/>
 <line x1="238" y1="148" x2="282" y2="148" class="arrow hl thick s4"/><line x1="366" y1="148" x2="410" y2="148" class="arrow hl thick s6"/>
 </svg>
@@ -234,8 +234,8 @@
 | কোষের আকার | লম্বা, দুই প্রান্ত সরু ও সুচালো | খাটো চোঙের মতো |
 | গঠন | প্রতিটি কোষ আলাদা থাকে | অনেক কোষ জুড়ে একটি দীর্ঘ নল হয় |
 | প্রান্তীয় প্রাচীর | গলে যায় না | গলে যায় |
-| ভেতরের গহ্বর | লিগনিন জমে বন্ধ হয়ে যায় | সরু, টানা খোলা পথ |
-| পানির চলাচল | পাশের জোড়া কূপ দিয়ে | নলের ভেতর দিয়ে সোজা উপরে |
+| ভিতরের গহ্বর | লিগনিন জমে বন্ধ হয়ে যায় | সরু, টানা খোলা পথ |
+| পানির চলাচল | পাশের জোড়া কূপ দিয়ে | নলের ভিতর দিয়ে সোজা উপরে |
 | প্রধান অবস্থান | ফার্নবর্গ, নগ্নবীজী, আবৃতবীজী | প্রধানত গুপ্তবীজী; নগ্নবীজী <i>Gnetum</i>-এ প্রাথমিক পর্যায়ের |
 :::
 

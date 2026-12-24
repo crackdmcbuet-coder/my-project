@@ -47,15 +47,19 @@ $$AB^2+AC^2=2\left(AD^2+BD^2\right)$$
 
 **অঙ্কন:** $A$ থেকে $BC$ এর উপর (বাম চিত্র) অথবা $BC$ এর বর্ধিতাংশের উপর (ডান চিত্র) $AE$ লম্ব আঁকি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\angle ADB$ স্থূলকোণ; বর্ধিত $BD$ এর উপর $AD$ এর লম্ব অভিক্ষেপ $DE$ | $AE\perp BE$ এবং $E$ আছে $D$ এর ডানে |
+| ১. $\angle ADB$ স্থূলকোণ; বর্ধিত $BD$ এর<br>উপর $AD$ এর লম্ব অভিক্ষেপ $DE$ | $AE\perp BE$, $E$ আছে $D$ এর ডানে |
 | ২. $AB^2=AD^2+BD^2+2\cdot BD\cdot DE$ | $\triangle ABD$-এ উপপাদ্য ৩ |
-| ৩. $\angle ADC$ সূক্ষ্মকোণ; $DC$ বা বর্ধিত $DC$ এর উপর $AD$ এর লম্ব অভিক্ষেপ $DE$ | $\angle ADC=180^\circ-\angle ADB$ |
+| ৩. $\angle ADC$ সূক্ষ্মকোণ; $DC$ (বা বর্ধিত $DC$) এর<br>উপর $AD$ এর লম্ব অভিক্ষেপ $DE$ | $\angle ADC=180^\circ-\angle ADB$ |
 | ৪. $AC^2=AD^2+CD^2-2\cdot CD\cdot DE$ | $\triangle ACD$-এ উপপাদ্য ৪ |
-| ৫. $AB^2+AC^2=2AD^2+BD^2+CD^2$ $+\,2\cdot BD\cdot DE-2\cdot CD\cdot DE$ | ধাপ ২ ও ৪ যোগ করে |
+| ৫. $AB^2+AC^2=2AD^2+BD^2+CD^2$<br>$+\,2\cdot BD\cdot DE-2\cdot CD\cdot DE$ | ধাপ ২ ও ৪ যোগ করে |
 | ৬. $AB^2+AC^2=2AD^2+2BD^2$ | $BD=CD$; শেষ দুই পদ কেটে যায় |
 | ৭. $\therefore AB^2+AC^2=2(AD^2+BD^2)$ | **(প্রমাণিত)** |
 
@@ -65,7 +69,7 @@ $$AB^2+AC^2=2\left(AD^2+BD^2\right)$$
 
 ::: warn
 - ডানপক্ষে $BD^2$ আছে, $BC^2$ নয়। $BC=8$ হলে বসাতে হবে $BD=4$।
-- $AD$ **মধ্যমা** হতে হবে। উচ্চতা বা কোণের সমদ্বিখণ্ডকের জন্য সূত্রটি খাটে না।
+- $AD$ **মধ্যমা** হতে হবে। মধ্যমার বদলে উচ্চতা বা কোণের সমদ্বিখণ্ডক বসালে সূত্রটি সাধারণত খাটে না।
 - বন্ধনীর বাইরের $2$ দিয়ে দুটি পদই গুণ হবে।
 :::
 
@@ -138,7 +142,11 @@ $BC=2BD=14$। ($11+7=18>14$, তাই এমন ত্রিভুজ সম�
 
 **বিশেষ নির্বচন:** $ABCD$ সামান্তরিকের কর্ণ $AC$ ও $BD$ পরস্পর $O$ বিন্দুতে ছেদ করেছে। প্রমাণ করতে হবে, $AC^2+BD^2=AB^2+BC^2+CD^2+DA^2$।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -187,7 +195,11 @@ b^2+c^2 &= 2d^2+\frac{a^2}{2} \\
 \therefore d^2 &= \frac{2(b^2+c^2)-a^2}{4}
 \end{aligned}$$
 
+<div style="break-after:avoid">
+
 **$e$ ও $f$ নির্ণয়:** একই নিয়মে অপর দুই মধ্যমার জন্য লিখি।
+
+</div>
 
 | | মধ্যমা $BE=e$ | মধ্যমা $CF=f$ |
 |---|---|---|
@@ -222,7 +234,7 @@ $$3(a^2+b^2+c^2)=4(d^2+e^2+f^2)$$
 
 ### সমকোণী ত্রিভুজের বিশেষ ক্ষেত্র
 
-::: fig চিত্র: $\angle ACB=90^\circ$, অতিভুজ $AB=c$
+::: fig চিত্র: $\angle ACB=90^\circ$; $BC=a$, $CA=b$, অতিভুজ $AB=c$
 <svg viewBox="0 0 250 240" width="230" class="anim">
 <polygon points="50,32 176,200 50,200" class="fillA"/>
 <path d="M50 189 L61 189 L61 200" class="thin"/>
@@ -235,10 +247,12 @@ $$3(a^2+b^2+c^2)=4(d^2+e^2+f^2)$$
 <text x="113" y="218" class="lbl s1" text-anchor="middle">D</text>
 <text x="37" y="120" class="lbl s2" text-anchor="middle">E</text>
 <text x="124" y="110" class="lbl s3" text-anchor="middle">F</text>
-<text x="58.6" y="83" class="lbl tB s1" text-anchor="middle">d</text>
+<text x="117" y="186" class="lbl tB s1" text-anchor="middle">d</text>
 <text x="136.7" y="167.5" class="lbl tA s2" text-anchor="middle">e</text>
-<text x="94.2" y="128" class="lbl tC s3" text-anchor="middle">f</text>
-<text x="101.8" y="80.4" class="lbl b" text-anchor="middle">c</text>
+<text x="65" y="166" class="lbl tC s3" text-anchor="middle">f</text>
+<text x="122" y="84" class="lbl b" text-anchor="middle">c</text>
+<text x="113" y="236" class="lbl b" text-anchor="middle">a</text>
+<text x="18" y="120" class="lbl b" text-anchor="middle">b</text>
 </svg>
 :::
 
@@ -322,9 +336,13 @@ c &= 8
 :::
 :::
 
+<div style="break-inside:avoid">
+
 ::: steps কোন সূত্র কখন
 1. **দুই বাহু ও তাদের মাঝের কোণের ধরন:** উপপাদ্য ৩ বা ৪; অভিক্ষেপ বের করো।
 2. **মাত্র একটি মধ্যমা জড়িত:** উপপাদ্য ৫, $AB^2+AC^2=2(AD^2+BD^2)$।
 3. **তিনটি মধ্যমাই জড়িত:** $3(a^2+b^2+c^2)=4(d^2+e^2+f^2)$।
 4. **তিন মধ্যমা ও সমকোণ:** $2(d^2+e^2+f^2)=3c^2$, $c$ অতিভুজ।
 :::
+
+</div>

@@ -11,7 +11,7 @@
 :::
 
 ::: fig চিত্র: $P$ রেখার উপরের দিকে, $Q$ নিচের দিকে, $R$ রেখাতেই; তিনটিরই অভিক্ষেপ $XY$ রেখায়
-<svg viewBox="0 0 380 230" width="350" class="anim">
+<svg viewBox="0 0 380 230" width="308" class="anim">
 <line x1="30" y1="130" x2="350" y2="130" pathLength="1" class="draw s1"/>
 <text x="18" y="135" class="lbl s1" text-anchor="middle">X</text>
 <text x="363" y="135" class="lbl s1" text-anchor="middle">Y</text>
@@ -64,15 +64,19 @@ $AB$ রেখাংশের প্রান্তবিন্দু $A$ ও $B
 </svg>
 :::
 
+<div style="break-inside:avoid">
+
 ::: steps রেখাংশের অভিক্ষেপ আঁকার ধাপ
 1. **রেখা চিনে নাও:** কোন রেখার *উপর* অভিক্ষেপ চাওয়া হয়েছে? সেটিই $XY$; দরকার হলে রেখাটি বাড়িয়ে নাও।
 2. **দুটি লম্ব আঁকো:** রেখাংশের দুই প্রান্ত থেকে $XY$ এর উপর লম্ব টানো।
 3. **পাদবিন্দু জোড়া দাও:** দুই পাদবিন্দুর মাঝের অংশটুকুই অভিক্ষেপ।
 :::
 
+</div>
+
 #### অভিক্ষেপের দৈর্ঘ্য
 
-উপরের চিত্রে $A$ থেকে $BB'$ এর উপর $AC$ লম্ব। $AA'B'C$ একটি আয়ত, তাই $AC=A'B'$ এবং $CB'=AA'$। আর $\triangle ABC$-এ $\angle ACB=90^\circ$, অতএব $AB^2=AC^2+BC^2$। এখান থেকেই দৈর্ঘ্যের সূত্র মেলে।
+উপরের চিত্রে $A$ থেকে $BB'$ এর উপর $AC$ লম্ব। $AA'B'C$ একটি আয়ত, তাই $AC=A'B'$ এবং $CB'=AA'$। আর $\triangle ABC$-এ $\angle ACB=90^\circ$, অতএব $AB^2=AC^2+BC^2$। এখানে $BC$ হলো দুই লম্বের **বিয়োগফল**, $BB'-AA'$। আর $A$ ও $B$ রেখার দুই পাশে থাকলে লম্ব দুটি উল্টো দিকে যায়, তাই তখন $BC$ এর জায়গায় বসে লম্ব দুটির **যোগফল** (নিচের উদাহরণের (খ) চিত্র দেখো)। এখান থেকেই দৈর্ঘ্যের সূত্র মেলে।
 
 ::: formula অভিক্ষেপের দৈর্ঘ্য
 $A$ ও $B$ বিন্দু $XY$ রেখার **একই পাশে** থাকলে
@@ -83,11 +87,16 @@ $$A'B'^2=AB^2-(BB'+AA')^2$$
 
 দুই ক্ষেত্রেই $AB^2$ থেকে একটি অঋণাত্মক সংখ্যা বাদ যাচ্ছে। তাই অভিক্ষেপ কখনো মূল রেখাংশের চেয়ে বড় হয় না: $0\leq A'B'\leq AB$।
 
-::: fig চিত্র: একই দণ্ড যত খাড়া হয়, তার অভিক্ষেপ তত ছোট হয় (ওয়েব সংস্করণে দণ্ডটি ঘোরে)
+::: fig চিত্র: একই দণ্ড $AB$ খাড়া হয়ে $AB_1$ অবস্থানে গেলে অভিক্ষেপ $A'B'$ থেকে কমে $A'B_1'$ হয় (ওয়েব সংস্করণে দণ্ডটি ঘোরে)
 <svg viewBox="0 0 320 256" width="300">
 <line x1="30" y1="220" x2="290" y2="220"/>
 <text x="18" y="225" class="lbl" text-anchor="middle">X</text>
 <text x="302" y="225" class="lbl" text-anchor="middle">Y</text>
+<path d="M240 190 A170 170 0 0 0 70 20" class="arc"/>
+<line x1="70" y1="190" x2="141.8" y2="35.9" class="thin"/>
+<line x1="141.8" y1="35.9" x2="141.8" y2="220" class="dash aux"/>
+<text x="150" y="30" class="lbl">B₁</text>
+<text x="142" y="241" class="lbl" text-anchor="middle">B₁′</text>
 <line x1="70" y1="190" x2="70" y2="220" class="dash aux"/>
 <line x1="209.3" y1="92.5" x2="209.3" y2="220" class="dash aux"><animate attributeName="x1" values="240;234.2;217.2;190.2;155;114;70;114;155;190.2;217.2;234.2;240" dur="10s" repeatCount="indefinite"/><animate attributeName="x2" values="240;234.2;217.2;190.2;155;114;70;114;155;190.2;217.2;234.2;240" dur="10s" repeatCount="indefinite"/><animate attributeName="y1" values="190;146;105;69.8;42.8;25.8;20;25.8;42.8;69.8;105;146;190" dur="10s" repeatCount="indefinite"/></line>
 <line x1="70" y1="220" x2="209.3" y2="220" class="hl thick"><animate attributeName="x2" values="240;234.2;217.2;190.2;155;114;70;114;155;190.2;217.2;234.2;240" dur="10s" repeatCount="indefinite"/></line>
@@ -95,7 +104,8 @@ $$A'B'^2=AB^2-(BB'+AA')^2$$
 <text x="57" y="192" class="lbl" text-anchor="middle">A</text>
 <text x="70" y="241" class="lbl" text-anchor="middle">A′</text>
 <text x="217.3" y="88.5" class="lbl">B<animate attributeName="x" values="248;242.2;225.2;198.2;163;122;78;122;163;198.2;225.2;242.2;248" dur="10s" repeatCount="indefinite"/><animate attributeName="y" values="186;142;101;65.8;38.8;21.8;16;21.8;38.8;65.8;101;142;186" dur="10s" repeatCount="indefinite"/></text>
-<text x="140" y="241" class="bn tB" text-anchor="middle">অভিক্ষেপ</text>
+<circle cx="141.8" cy="220" r="2.5" class="dot"/>
+<text x="209.3" y="241" class="lbl tB" text-anchor="middle">B′<animate attributeName="opacity" values="0;0" dur="10s" repeatCount="indefinite"/></text>
 </svg>
 :::
 

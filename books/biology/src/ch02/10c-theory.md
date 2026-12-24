@@ -91,7 +91,7 @@
 ### পরীক্ষণ ২: মুখের আবরণী কোষ (প্রাণিকোষ) দেখা
 
 ::: task একক কাজ (পাঠ্যবই পৃষ্ঠা ৪৭-৪৮)
-**কাজ:** অণুবীক্ষণ যন্ত্রের সাহায্যে প্রাণিকোষ, অর্থাৎ মুখের ভেতরকার পার্শ্বীয় আবরণীর কোষ (buccal mucosa cell) পর্যবেক্ষণ করো।
+**কাজ:** অণুবীক্ষণ যন্ত্রের সাহায্যে প্রাণিকোষ, অর্থাৎ মুখের ভিতরকার পার্শ্বীয় আবরণীর কোষ (buccal mucosa cell) পর্যবেক্ষণ করো।
 
 **উপকরণ:** অণুবীক্ষণ যন্ত্র, স্লাইড, কভার স্লিপ, মিথাইলিন ব্লু দ্রবণ, গ্লিসারিন, ড্রপার, ব্লটিং পেপার ও তুলি।
 
@@ -100,7 +100,7 @@
 ::: fig চিত্র: মুখের আবরণী কোষের স্লাইড তৈরির ধাপ
 <svg viewBox="0 0 548 316" width="530" class="anim">
 <g class="s1"><g transform="translate(6 6)"><rect x="0" y="0" width="174" height="148" rx="10" class="fillA sA"/><circle cx="17" cy="18" r="11" class="fillW"/><text x="17" y="23" class="bn b small" text-anchor="middle">১</text><rect x="16" y="42" width="142" height="44" rx="2" class="fillW sA"/><ellipse cx="40" cy="64" rx="15" ry="12" class="fillA sA"/><path d="M40 25 C48 34 46 41 40 41 C34 41 32 34 40 25 Z" class="" style="fill:#cfe8fb;stroke:#4a5b78"/><text x="87.0" y="122" class="bn b" text-anchor="middle">পানি দাও</text><text x="87.0" y="140" class="bn small" text-anchor="middle">এক প্রান্তে ১-২ ফোঁটা</text></g></g>
-<g class="s2"><g transform="translate(188 6)"><rect x="0" y="0" width="174" height="148" rx="10" class="fillR sR"/><circle cx="17" cy="18" r="11" class="fillW"/><text x="17" y="23" class="bn b small" text-anchor="middle">২</text><path d="M34 34 C70 26 120 28 142 42 C150 60 146 80 136 92 C110 98 70 98 40 92 Z" class="" style="fill:#f7b6b6;stroke:#b54848"/><path d="M50 44 C84 38 118 40 130 50 C134 62 132 74 126 82 C104 86 76 86 54 82 Z" class="" style="fill:#fde3e0;stroke:#b54848"/><g transform="rotate(-90 88 64)"><path d="M80 60 C80 48 96 48 96 60 V104 H80 Z" class="" style="fill:#f3c9a5;stroke:#9a6236"/><path d="M83 59 C83 52 93 52 93 59 Z" class="thin" style="fill:#fbe3d0;stroke:#9a6236"/></g><path d="M72 50 q-10 14 0 28" class="sB arrow2"/><text x="87.0" y="122" class="bn b" text-anchor="middle">গালের ভেতর ঘষো</text><text x="87.0" y="140" class="bn small" text-anchor="middle">পরিষ্কার আঙুলে, আলতোভাবে</text></g></g>
+<g class="s2"><g transform="translate(188 6)"><rect x="0" y="0" width="174" height="148" rx="10" class="fillR sR"/><circle cx="17" cy="18" r="11" class="fillW"/><text x="17" y="23" class="bn b small" text-anchor="middle">২</text><path d="M34 34 C70 26 120 28 142 42 C150 60 146 80 136 92 C110 98 70 98 40 92 Z" class="" style="fill:#f7b6b6;stroke:#b54848"/><path d="M50 44 C84 38 118 40 130 50 C134 62 132 74 126 82 C104 86 76 86 54 82 Z" class="" style="fill:#fde3e0;stroke:#b54848"/><g transform="rotate(-90 88 64)"><path d="M80 60 C80 48 96 48 96 60 V104 H80 Z" class="" style="fill:#f3c9a5;stroke:#9a6236"/><path d="M83 59 C83 52 93 52 93 59 Z" class="thin" style="fill:#fbe3d0;stroke:#9a6236"/></g><path d="M72 50 q-10 14 0 28" class="sB arrow2"/><text x="87.0" y="122" class="bn b" text-anchor="middle">গালের ভিতর ঘষো</text><text x="87.0" y="140" class="bn small" text-anchor="middle">পরিষ্কার আঙুলে, আলতোভাবে</text></g></g>
 <g class="s3"><g transform="translate(370 6)"><rect x="0" y="0" width="174" height="148" rx="10" class="fillC sC"/><circle cx="17" cy="18" r="11" class="fillW"/><text x="17" y="23" class="bn b small" text-anchor="middle">৩</text><rect x="16" y="42" width="142" height="44" rx="2" class="fillW sA"/><rect x="24" y="48" width="106" height="32" rx="10" class="fillA nostroke"/><path d="M36 53 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#cfe2f7;stroke:#2f6fb3"/><path d="M54 69 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#cfe2f7;stroke:#2f6fb3"/><path d="M72 53 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#cfe2f7;stroke:#2f6fb3"/><path d="M88 69 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#cfe2f7;stroke:#2f6fb3"/><path d="M106 55 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#cfe2f7;stroke:#2f6fb3"/><line x1="24" y1="98" x2="128" y2="98" class="sB arrow"/><text x="87.0" y="122" class="bn b" text-anchor="middle">টেনে ছড়িয়ে দাও</text><text x="87.0" y="140" class="bn small" text-anchor="middle">দৈর্ঘ্যের তিন-চতুর্থাংশ</text></g></g>
 <g class="s4"><g transform="translate(6 162)"><rect x="0" y="0" width="174" height="148" rx="10" class="fillD sD"/><circle cx="17" cy="18" r="11" class="fillW"/><text x="17" y="23" class="bn b small" text-anchor="middle">৪</text><rect x="16" y="42" width="142" height="44" rx="2" class="fillW sA"/><rect x="24" y="48" width="106" height="32" rx="10" class="nostroke" style="fill:#b9d4f5;stroke:none"/><path d="M36 53 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#7fb0ea;stroke:#2f6fb3"/><path d="M54 69 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#7fb0ea;stroke:#2f6fb3"/><path d="M72 53 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#7fb0ea;stroke:#2f6fb3"/><path d="M88 69 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#7fb0ea;stroke:#2f6fb3"/><path d="M106 55 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#7fb0ea;stroke:#2f6fb3"/><rect x="84" y="16" width="8" height="24" class="" style="fill:#5b93dd;stroke:#4a5b78"/><path d="M84 40 L88 48 L92 40 Z" class="" style="fill:#5b93dd;stroke:#4a5b78"/><ellipse cx="88" cy="11" rx="8" ry="8" class="fillRed"/><text x="87.0" y="122" class="bn b" text-anchor="middle">মিথাইলিন ব্লু দাও</text><text x="87.0" y="140" class="bn small" text-anchor="middle">২-৩ মিনিট অপেক্ষা</text></g></g>
 <g class="s5"><g transform="translate(188 162)"><rect x="0" y="0" width="174" height="148" rx="10" class="fillY sN"/><circle cx="17" cy="18" r="11" class="fillW"/><text x="17" y="23" class="bn b small" text-anchor="middle">৫</text><rect x="16" y="42" width="142" height="44" rx="2" class="fillW sA"/><rect x="24" y="48" width="106" height="32" rx="10" class="nostroke" style="fill:#d5e5f8;stroke:none"/><path d="M36 53 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#7fb0ea;stroke:#2f6fb3"/><path d="M54 69 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#7fb0ea;stroke:#2f6fb3"/><path d="M72 53 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#7fb0ea;stroke:#2f6fb3"/><path d="M88 69 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#7fb0ea;stroke:#2f6fb3"/><path d="M106 55 l5 -4 l7 2 l1 6 l-6 4 l-6 -2 Z" class="thin" style="fill:#7fb0ea;stroke:#2f6fb3"/><ellipse cx="87" cy="64" rx="16" ry="12" class="" style="fill:#ffe9a3;fill-opacity:.75;stroke:#b88a1a"/><rect x="84" y="16" width="8" height="24" class="" style="fill:#ffe9a3;stroke:#4a5b78"/><path d="M84 40 L88 48 L92 40 Z" class="" style="fill:#ffe9a3;stroke:#4a5b78"/><ellipse cx="88" cy="11" rx="8" ry="8" class="fillRed"/><text x="87.0" y="122" class="bn b" text-anchor="middle">গ্লিসারিন দাও</text><text x="87.0" y="140" class="bn small" text-anchor="middle">মাঝামাঝি ২-৩ ফোঁটা</text></g></g>
@@ -112,7 +112,7 @@
 **পদ্ধতি**
 
 1. পরিষ্কার স্লাইডের এক প্রান্তে **১-২ ফোঁটা পানি** নাও।
-2. পরিষ্কার শুষ্ক আঙুল দিয়ে গালের ভেতরের চকচকে আবরণী আলতোভাবে ঘষো; কিছু কোষ আঙুলে লেগে যাবে। আঘাত এড়াতে শিক্ষকের সহায়তা নাও।
+2. পরিষ্কার শুষ্ক আঙুল দিয়ে গালের ভিতরের চকচকে আবরণী আলতোভাবে ঘষো; কিছু কোষ আঙুলে লেগে যাবে। আঘাত এড়াতে শিক্ষকের সহায়তা নাও।
 3. আঙুলটি স্লাইডের পানিতে ধরে সমানভাবে ঘষে অন্য প্রান্তের দিকে স্লাইডের প্রায় **তিন-চতুর্থাংশ** পর্যন্ত টেনে ছড়িয়ে দাও। বেশি জোরে ঘষলে কোষ ফেটে যেতে পারে।
 4. ড্রপার দিয়ে পানি লাগানো অংশে কয়েক ফোঁটা **মিথাইলিন ব্লু** ছড়িয়ে **২-৩ মিনিট** অপেক্ষা করো। স্লাইডটি যেন ভূমির সমান্তরাল থাকে।
 5. স্লাইডের মাঝামাঝি **২-৩ ফোঁটা গ্লিসারিন** ফেলো।
@@ -280,35 +280,4 @@ iii. নিউক্লিয়াস কোষের কেন্দ্রে 
 :::
 ::: sol
 সীমা তরঙ্গদৈর্ঘ্যের প্রায় অর্ধেক: $\dfrac{500}{2}=250$ ন্যানোমিটার। **উত্তর:** (খ)
-:::
-
-### এক নজরে পুরো অধ্যায়
-
-::: tree কোষ থেকে জীবদেহ
-- **জীবদেহ**
-  - **তন্ত্র** — কতগুলো অঙ্গের সমন্বয়
-    - **অঙ্গ** — এক বা একাধিক টিস্যুতে তৈরি, নির্দিষ্ট কাজ করে
-      - **টিস্যু** — একই উৎপত্তির, একই কাজে নিয়োজিত কোষগুচ্ছ
-        - **কোষ** — গঠন ও জীবজ ক্রিয়াকলাপের একক
-:::
-
-::: summary এক নজরে
-- **কোষের ধরন:** নিউক্লিয়াসের গঠন অনুসারে আদি কোষ ও প্রকৃত কোষ; কাজ অনুসারে প্রকৃত কোষ দেহকোষ ও জননকোষ।
-- **কোষপ্রাচীর** উদ্ভিদকোষে থাকে, প্রাণিকোষে থাকে না; **কোষঝিল্লি** (প্লাজমালেমা) দুই কোষেই থাকে।
-- **মাইটোকন্ড্রিয়া** কোষের শক্তি উৎপাদন কেন্দ্র; শ্বসনের প্রথম ধাপ বাদে বাকি তিনটি ধাপ এখানে ঘটে।
-- **প্লাস্টিড** তিন ধরনের: ক্লোরোপ্লাস্ট, ক্রোমোপ্লাস্ট, লিউকোপ্লাস্ট।
-- **রাইবোজোম** আদি ও প্রকৃত দুই কোষেই থাকে; প্রোটিন সংশ্লেষণ করে। **লাইসোজোম** জীবাণু ভক্ষণ করে।
-- **কোষগহ্বর** উদ্ভিদকোষে বড়, কোষরস ধারণ করে; **সেন্ট্রোজোম** প্রধানত প্রাণিকোষে থাকে।
-- **নিউক্লিয়াস:** নিউক্লিয়ার ঝিল্লি, নিউক্লিওপ্লাজম, নিউক্লিওলাস ও ক্রোমাটিন জালিকা।
-- **উদ্ভিদ টিস্যু** দুই ধরনের: ভাজক (কোষ বিভাজনে সক্ষম) ও স্থায়ী (বিভাজিত হয় না)।
-- **সরল স্থায়ী টিস্যু:** প্যারেনকাইমা, কোলেনকাইমা, স্ক্লেরেনকাইমা। **জটিল স্থায়ী টিস্যু:** জাইলেম ও ফ্লোয়েম।
-- **জাইলেম** (ট্রাকিড, ভেসেল, প্যারেনকাইমা, ফাইবার) পানি ও খনিজ লবণ বহন করে; **ফ্লোয়েম** (সিভনল, সঙ্গীকোষ, প্যারেনকাইমা, তন্তু) প্রস্তুত খাদ্য বহন করে।
-- **প্রাণিটিস্যু** চার ধরনের: আবরণী, যোজক, পেশি ও স্নায়ু।
-- **আবরণী টিস্যু** আকৃতিতে স্কোয়ামাস, কিউবয়ডাল, কলামনার; স্তরে সাধারণ, স্ট্র্যাটিফাইড, সিউডো-স্ট্র্যাটিফাইড।
-- **যোজক টিস্যু:** ফাইব্রাস, স্কেলিটাল (কোমলাস্থি, অস্থি), তরল (রক্ত, লসিকা)। রক্তে রক্তরস $55\%$, রক্তকোষ $45\%$।
-- **পেশি:** ঐচ্ছিক, অনৈচ্ছিক ও হৃৎপেশি। হৃৎপেশির গঠন ঐচ্ছিকের মতো, কাজ অনৈচ্ছিকের মতো।
-- **নিউরন** = কোষদেহ + প্রলম্বিত অংশ (অ্যাক্সন, ডেনড্রাইট); অ্যাক্সন ও পরের নিউরনের ডেনড্রাইটের সন্ধি সিন্যাপস।
-- **তন্ত্র:** পরিপাক, শ্বসন, স্নায়ু, রেচন, জনন, ত্বক ও অন্তঃক্ষরা গ্রন্থিতন্ত্র।
-- **অণুবীক্ষণ যন্ত্র:** আলোক (সরল, যৌগিক) ও ইলেকট্রন। আলোর সীমা $200$ ন্যানোমিটার।
-- **স্টেইন:** পেঁয়াজ কোষে স্যাফ্রানিন (৩০ সেকেন্ড), মুখের কোষে মিথাইলিন ব্লু (২-৩ মিনিট)।
 :::

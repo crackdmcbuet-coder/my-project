@@ -173,7 +173,7 @@ $$\frac{AB}{DE}=\frac{AC}{DF}=\frac{BC}{EF}$$
 পাঠ্যবইয়ে শুধু বিবৃতি ও চিত্র আছে। কেন সত্য, তা নিচের প্রমাণে দেখো। মূল কৌশল: ছোট ত্রিভুজটির হুবহু নকল বড়টির কোণায় বসানো।
 
 ::: fig চিত্র: $\triangle ABC$-এর $A$ কোণায় $\triangle DEF$-এর নকল $\triangle APQ$
-<svg viewBox="0 0 460 225" width="420" class="anim">
+<svg viewBox="0 0 460 225" width="357" class="anim">
 <polygon points="40,190 90,40 240,190" class="fillA"/>
 <polygon points="320,190 345,115 420,190" class="fillB"/>
 <text x="30" y="204" class="lbl" text-anchor="middle">A</text>
@@ -208,7 +208,11 @@ $$\frac{AB}{DE}=\frac{AC}{DF}=\frac{BC}{EF}$$
 
 **অঙ্কন:** $AB$ ও $AC$ রেখায় (দরকার হলে বর্ধিত অংশে) $AP=DE$ ও $AQ=DF$ কেটে নিই। $P,Q$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|

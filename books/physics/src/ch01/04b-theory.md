@@ -57,7 +57,7 @@ $$\text{পাঠ} = \text{রৈখিক স্কেলের পাঠ} + (\
 </svg>
 :::
 
-::: example বাড়তি উদাহরণ ১ — উপরের চিত্রের পাঠ
+::: example বাড়তি উদাহরণ ৫: উপরের চিত্রের পাঠ
 পিচ $1\,\mathrm{mm}$ এবং বৃত্তাকার স্কেলে $100$ ভাগ। রৈখিক স্কেলের পাঠ $5\,\mathrm{mm}$ এবং বৃত্তাকার স্কেলের $42$ নম্বর দাগ মিলেছে। বস্তুটির পুরুত্ব কত?
 
 ::: sol
@@ -71,7 +71,7 @@ $$\begin{aligned}
 :::
 :::
 
-::: example বাড়তি উদাহরণ ২ — ভিন্ন পিচ
+::: example বাড়তি উদাহরণ ৬: ভিন্ন পিচ
 একটি স্ক্রু-গেইজের পিচ $0.5\,\mathrm{mm}$, বৃত্তাকার স্কেলে $50$ ভাগ। (ক) ন্যূনাঙ্ক কত? (খ) স্ক্রু $3$ পাক এবং আরও $20$ ঘর ঘোরালে কতটুকু সরবে?
 
 ::: sol
@@ -123,18 +123,18 @@ $$\begin{aligned}
 | "$1\,\mathrm{kg}$" লিখলে | ঠিক আছে | বিজ্ঞানের ভাষায় ভুল |
 :::
 
-::: fig চিত্র ১.০৯ (নতুন করে আঁকা ও বাড়ানো): (ক) নিক্তি ও (খ) ডিজিটাল ব্যালেন্স
+::: fig চিত্র ১.০৯ (নতুন করে আঁকা ও বাড়ানো): (ক) নিক্তি ও (খ) ডিজিটাল ব্যালান্স
 <svg viewBox="0 0 530 256" width="520">
 <polygon points="118,210 142,210 134,62 126,62" class="fillN sN"/><rect x="84" y="210" width="92" height="12" rx="3" class="fillN sN"/><line x1="40" y1="68" x2="220" y2="68" class="thick sN"/><circle cx="130" cy="68" r="6" class="fillGold sN"/><line x1="130" y1="62" x2="130" y2="42" class="hl"/><line x1="46" y1="68" x2="16" y2="140" class="thin"/><line x1="46" y1="68" x2="76" y2="140" class="thin"/><path d="M10 140 H82 Q46 166 10 140 Z" class="fillGray"/><line x1="214" y1="68" x2="184" y2="140" class="thin"/><line x1="214" y1="68" x2="244" y2="140" class="thin"/>
 <path d="M178 140 H250 Q214 166 178 140 Z" class="fillGray"/><path d="M30 140 Q24 108 46 108 Q68 108 62 140 Z" class="fillRed sR"/><rect x="198" y="114" width="32" height="26" rx="2" class="fillGold sN"/><rect x="208" y="106" width="12" height="8" rx="2" class="fillGold sN"/><text x="46" y="190" class="bn b tR" text-anchor="middle">বস্তু</text><line x1="46" y1="176" x2="46" y2="130" class="lead"/><text x="222" y="190" class="bn b" text-anchor="middle">বাটখারা</text><line x1="218" y1="176" x2="216" y2="130" class="lead"/>
 <text x="130" y="34" class="bn" text-anchor="middle">কাঁটা মাঝখানে = দুই ভর সমান</text><text x="130" y="246" class="bn b tA" text-anchor="middle">(ক) নিক্তি</text><polygon points="330,150 490,150 508,212 312,212" class="fillBlue sA"/><rect x="330" y="112" width="160" height="12" rx="3" class="fillGray"/><rect x="396" y="124" width="28" height="26" class="fillGray"/><path d="M385 112 Q380 78 410 78 Q440 78 435 112 Z" class="fillRed sR"/><rect x="350" y="166" width="84" height="30" rx="3" class="fillW"/><text x="392" y="187" class="num b" text-anchor="middle">250.0 g</text>
 <circle cx="456" cy="181" r="7" class="fillGold sN"/><circle cx="478" cy="181" r="7" class="fillGreen"/><rect x="400" y="132" width="20" height="12" rx="2" class="fillGold sN"/><text x="326" y="82" class="bn b tR" text-anchor="middle">বস্তু</text><line x1="342" y1="79" x2="383" y2="95" class="lead"/><text x="490" y="72" class="bn" text-anchor="middle">পাত্র</text><line x1="484" y1="78" x2="470" y2="112" class="lead"/><text x="296" y="140" class="bn b tB" text-anchor="middle">সেন্সর</text><line x1="320" y1="137" x2="400" y2="138" class="lead"/>
-<text x="290" y="196" class="bn b" text-anchor="middle">ডিসপ্লে</text><line x1="316" y1="191" x2="350" y2="184" class="lead"/><text x="410" y="246" class="bn b tA" text-anchor="middle">(খ) ডিজিটাল ব্যালেন্স</text>
+<text x="290" y="196" class="bn b" text-anchor="middle">ডিসপ্লে</text><line x1="316" y1="191" x2="350" y2="184" class="lead"/><text x="410" y="246" class="bn b tA" text-anchor="middle">(খ) ডিজিটাল ব্যালান্স</text>
 </svg>
 :::
 
-::: compare নিক্তি বনাম ইলেকট্রনিক ব্যালেন্স
-| বিষয় | নিক্তি | ইলেকট্রনিক ব্যালেন্স |
+::: compare নিক্তি বনাম ইলেকট্রনিক ব্যালান্স
+| বিষয় | নিক্তি | ইলেকট্রনিক ব্যালান্স |
 |---|---|---|
 | যুগ | আগে ব্যবহার হতো | এখন ব্যবহার অনেক বেড়েছে |
 | কৌশল | বাটখারার জানা ভরের সাথে তুলনা | সেন্সর মেপে ভর বের করে |

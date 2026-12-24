@@ -179,7 +179,7 @@ $$a^{\frac mn}=\left(\sqrt[n]{a}\right)^m=\sqrt[n]{a^m}\qquad\qquad a^{-\frac mn
 :::
 
 ::: example বাড়তি উদাহরণ ক
-মান নির্ণয় করো: (ক) $27^{\frac23}$ &emsp; (খ)&nbsp;$16^{-\frac34}$ &emsp; (গ)&nbsp;$\left(\dfrac{25}{9}\right)^{\frac32}$
+মান নির্ণয় করো: (ক) $27^{\frac23}$ &emsp; (খ) $16^{-\frac34}$ &emsp; (গ) $\left(\dfrac{25}{9}\right)^{\frac32}$
 
 ::: sol
 প্রতিটিতে ভিত্তিকে ঘাত আকারে লিখে $(a^m)^n=a^{mn}$ সূত্র ব্যবহার করো।
@@ -193,7 +193,7 @@ $$16^{-\frac34}=(2^4)^{-\frac34}=2^{4\times\left(-\frac34\right)}=2^{-3}=\frac1{
 **(গ)** $\dfrac{25}{9}=\left(\dfrac53\right)^2$
 $$\left(\frac{25}{9}\right)^{\frac32}=\left\{\left(\frac53\right)^2\right\}^{\frac32}=\left(\frac53\right)^{2\times\frac32}=\left(\frac53\right)^3=\frac{125}{27}$$
 
-**উত্তর:** (ক) $9$ &emsp; (খ)&nbsp;$\dfrac18$ &emsp; (গ)&nbsp;$\dfrac{125}{27}$
+**উত্তর:** (ক) $9$ &emsp; (খ) $\dfrac18$ &emsp; (গ) $\dfrac{125}{27}$
 :::
 :::
 
@@ -226,7 +226,7 @@ $$\begin{aligned}
 :::
 
 ::: example উদাহরণ ৪
-সরল করো: (ক) $(12)^{-\frac12}\times\sqrt[3]{54}$ &emsp; (খ)&nbsp;$(-3)^3\times\left(-\dfrac12\right)^2$
+সরল করো: (ক) $(12)^{-\frac12}\times\sqrt[3]{54}$ &emsp; (খ) $(-3)^3\times\left(-\dfrac12\right)^2$
 
 ::: sol
 **(ক)** $12=2^2\times3$ এবং $54=2\times3^3$। আলাদা করে দুটি অংশ সাজাও:
@@ -254,7 +254,7 @@ $$\begin{aligned}
 &= -\frac{27}{4}
 \end{aligned}$$
 
-**উত্তর:** (ক) $\dfrac{\sqrt3}{\sqrt[3]{4}}$ &emsp; (খ)&nbsp;$-\dfrac{27}{4}$
+**উত্তর:** (ক) $\dfrac{\sqrt3}{\sqrt[3]{4}}$ &emsp; (খ) $-\dfrac{27}{4}$
 :::
 :::
 
@@ -265,7 +265,7 @@ $$\begin{aligned}
 :::
 
 ::: task কাজ (পাঠ্যবই পৃষ্ঠা ৮০)
-সরল করো: (ক) $\dfrac{2^4\cdot2^2}{32}$ &emsp; (খ)&nbsp;$\left(\dfrac23\right)^{\frac52}\times\left(\dfrac23\right)^{-\frac52}$ &emsp; (গ)&nbsp;$8^{\frac34}\div8^{\frac12}$
+সরল করো: (ক) $\dfrac{2^4\cdot2^2}{32}$ &emsp; (খ) $\left(\dfrac23\right)^{\frac52}\times\left(\dfrac23\right)^{-\frac52}$ &emsp; (গ) $8^{\frac34}\div8^{\frac12}$
 
 ::: sol
 **(ক)** $32=2^5$ লিখে নাও।
@@ -285,6 +285,6 @@ $$\begin{aligned}
 
 মূল আকারে $8^{\frac14}=\sqrt[4]{8}$।
 
-**উত্তর:** (ক) $2$ &emsp; (খ)&nbsp;$1$ &emsp; (গ)&nbsp;$\sqrt[4]{8}$ বা $2^{\frac34}$
+**উত্তর:** (ক) $2$ &emsp; (খ) $1$ &emsp; (গ) $\sqrt[4]{8}$ বা $2^{\frac34}$
 :::
 :::

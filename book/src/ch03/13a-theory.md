@@ -150,7 +150,7 @@ $$1=q\times12\times10 \quad\Rightarrow\quad q=\frac1{120}$$
 
 **এবার $n$ বের করি:** $W=1$, $q=\dfrac1{120}$, $x=8$ বসিয়ে
 
-$$1=\frac1{120}\times n\times 8 \quad\Rightarrow\quad n=\frac{120}{8}=15$$
+$$\begin{aligned}1&=q\times n\times 8\\ \therefore\ n&=\frac{1}{8q}=\frac{120}{8}=15\end{aligned}$$
 
 **উত্তর:** $15$ জন।
 :::

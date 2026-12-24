@@ -188,7 +188,7 @@ X অক্ষে সময় ও Y অক্ষে বেগ নিয়ে �
 <text x="62" y="160.4" class="num" text-anchor="end">36</text>
 <text x="62" y="95.6" class="num" text-anchor="end">54</text>
 <text x="300" y="325" class="bn" text-anchor="middle">সময় (মিনিট)</text>
-<text x="70" y="39.4" class="bn" text-anchor="middle">বেগ (km/h)</text>
+<text x="70" y="39.4" class="bn" text-anchor="middle">বেগ (km/hour)</text>
 <circle cx="70" cy="285" r="4" class="dot"/>
 <circle cx="127.5" cy="220.2" r="4" class="dot s1"/>
 <circle cx="185" cy="155.4" r="4" class="dot s2"/>

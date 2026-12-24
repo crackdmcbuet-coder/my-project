@@ -4,6 +4,8 @@
 //   node build.mjs --only 3 --part 02 -> only files of chapter 3 whose name starts with "02"
 //   node build.mjs --out /path.pdf -> custom output path
 //   node build.mjs --html-only     -> write the HTML and stop
+//   node build.mjs --split [--jobs 3] -> whole book, but each chapter is printed on its own and the parts are merged
+//                                      (same result; needed for very long books, and faster)
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
@@ -17,6 +19,8 @@ const opt = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1
 const only = opt('--only') ? Number(opt('--only')) : null;
 const htmlOnly = args.includes('--html-only');
 const part = opt('--part') || '';
+const split = args.includes('--split');
+const jobs = Number(opt('--jobs') || 2);
 const outPdf = opt('--out') || (only
   ? path.join(distDir, 'preview', `${chId(only)}.pdf`)
   : path.join(distDir, `${book.slug}.pdf`));
@@ -69,6 +73,7 @@ function chapterHtml({ ch, html, sections }, pages) {
   return `${opener}\n<section class="chapter ${chId(ch.n)}">\n${html}\n</section>`;
 }
 
+const tocHref = (id) => (split ? `https://toc.invalid/#${id}` : `#${id}`);
 function frontHtml(pages) {
   const fill = (t) => t.replace(/\{\{title\}\}/g, book.title).replace(/\{\{tagline\}\}/g, book.tagline)
     .replace(/\{\{subject\}\}/g, book.subject).replace(/\{\{band\}\}/g, book.band || 'নবম-দশম শ্রেণি · এসএসসি').replace(/\{\{classLabel\}\}/g, book.classLabel || 'নবম-দশম শ্রেণি').replace(/\{\{chips\}\}/g, book.chips.map((c) => `<span>${c}</span>`).join(''));
@@ -77,9 +82,9 @@ function frontHtml(pages) {
   let toc = '<div class="front"><h1>সূচিপত্র</h1><div class="toc">';
   for (const { ch, sections } of rendered) {
     const pg = (id) => `<span class="pg">${pages[id] ? bn(pages[id]) : ''}</span>`;
-    toc += `<div class="chblock"><div class="row chrow"><a href="#${chId(ch.n)}"><span class="no">অধ্যায় ${ch.bn}</span>${ch.title}</a><span class="dots"></span>${pg(chId(ch.n))}</div>`;
+    toc += `<div class="chblock"><div class="row chrow"><a href="${tocHref(chId(ch.n))}"><span class="no">অধ্যায় ${ch.bn}</span>${ch.title}</a><span class="dots"></span>${pg(chId(ch.n))}</div>`;
     for (const s of sections.filter((s) => s.isExercise)) {
-      toc += `<div class="row subrow"><a href="#${s.id}">${stripMath(s.title)}</a><span class="dots"></span>${pg(s.id)}</div>`;
+      toc += `<div class="row subrow"><a href="${tocHref(s.id)}">${stripMath(s.title)}</a><span class="dots"></span>${pg(s.id)}</div>`;
     }
     toc += '</div>';
   }
@@ -87,15 +92,18 @@ function frontHtml(pages) {
   return cover + intro + toc;
 }
 
-function fullHtml(pages) {
-  const body = (only ? '' : frontHtml(pages)) + rendered.map((r) => chapterHtml(r, pages)).join('\n');
+function wrapHtml(body, pageStart = 0) {
   return `<!doctype html><html lang="bn"><head><meta charset="utf-8">
 <title>${book.docTitle}</title>
 <link rel="stylesheet" href="${nm('katex/dist/katex.min.css')}">
 <link rel="stylesheet" href="${nm('markdown-it-texmath/css/texmath.css')}">
 <style>${fonts}</style>
 <link rel="stylesheet" href="${pathToFileURL(path.join(here, 'style.css')).href}">
+${pageStart ? `<style>html { counter-reset: page ${pageStart}; }</style>` : ''}
 </head><body>${fs.readFileSync(path.join(here, 'figdefs.html'), 'utf8')}${body}</body></html>`;
+}
+function fullHtml(pages) {
+  return wrapHtml((only ? '' : frontHtml(pages)) + rendered.map((r) => chapterHtml(r, pages)).join('\n'));
 }
 
 const htmlPath = outPdf.replace(/\.pdf$/, '.html');
@@ -115,6 +123,55 @@ function pageMap() {
   return JSON.parse(out);
 }
 
+async function splitBuild() {
+  const { chromium } = require('playwright');
+  const dir = outPdf.replace(/\.pdf$/, '.parts');
+  fs.rmSync(dir, { recursive: true, force: true });
+  fs.mkdirSync(dir, { recursive: true });
+  const print = async (name, html) => {
+    const h = path.join(dir, `${name}.html`), o = path.join(dir, `${name}.pdf`);
+    fs.writeFileSync(h, html);
+    const browser = await chromium.launch();
+    try {
+      const page = await browser.newPage();
+      await page.goto(pathToFileURL(h).href, { waitUntil: 'load', timeout: 600000 });
+      await page.evaluate(() => document.fonts.ready);
+      await page.pdf({ path: o, preferCSSPageSize: true, printBackground: true, outline: true, tagged: true, timeout: 1200000 });
+    } finally { await browser.close(); }
+    fs.rmSync(h, { force: true });
+    return JSON.parse(execFileSync('python3', [path.join(here, 'pagemap.py'), o], { encoding: 'utf8', maxBuffer: 1 << 26 }));
+  };
+  const pool = async (items, fn) => {
+    const out = new Array(items.length); let next = 0;
+    await Promise.all(Array.from({ length: Math.min(jobs, items.length) }, async () => {
+      while (next < items.length) { const i = next++; out[i] = await fn(items[i], i); }
+    }));
+    return out;
+  };
+  // pass 1: page counts and anchor pages of every part
+  const front = await print('00-front', wrapHtml(frontHtml({})));
+  const rel = await pool(rendered, (r) => print(chId(r.ch.n), wrapHtml(chapterHtml(r, {}))));
+  const pages = {}; const starts = []; let off = front.pages;
+  rendered.forEach((r, i) => {
+    starts[i] = off;
+    for (const [id, p] of Object.entries(rel[i].dests)) pages[id] = off + p;
+    off += rel[i].pages;
+  });
+  // pass 2: real page numbers in the footers, the chapter openers and the table of contents
+  const front2 = await print('00-front', wrapHtml(frontHtml(pages)));
+  if (front2.pages !== front.pages) throw new Error(`front matter changed length: ${front.pages} -> ${front2.pages}`);
+  const rel2 = await pool(rendered, (r, i) => print(chId(r.ch.n), wrapHtml(chapterHtml(r, pages), starts[i])));
+  rel2.forEach((m, i) => { if (m.pages !== rel[i].pages) throw new Error(`${chId(rendered[i].ch.n)} changed length: ${rel[i].pages} -> ${m.pages}`); });
+  const parts = [path.join(dir, '00-front.pdf'), ...rendered.map((r) => path.join(dir, `${chId(r.ch.n)}.pdf`))];
+  const out = execFileSync('python3', [path.join(here, 'merge.py'), outPdf, book.docTitle, ...parts], { encoding: 'utf8', maxBuffer: 1 << 26 });
+  console.log(out.trim());
+  fs.rmSync(dir, { recursive: true, force: true });
+  console.log(`wrote ${outPdf} (${(fs.statSync(outPdf).size / 1e6).toFixed(1)} MB)`);
+}
+
+if (split && !only && !htmlOnly) {
+  await splitBuild();
+} else {
 await pdf({});
 if (!htmlOnly) {
   if (!only) {
@@ -127,5 +184,6 @@ if (!htmlOnly) {
   }
   fs.rmSync(htmlPath, { force: true });
   console.log(`wrote ${outPdf} (${(fs.statSync(outPdf).size / 1e6).toFixed(1)} MB)`);
+}
 }
 if (totalErrors) console.log(`WARNING: ${totalErrors} math errors (run check.mjs)`);

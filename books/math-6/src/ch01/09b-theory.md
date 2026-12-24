@@ -109,6 +109,8 @@ $12\div3=4$, কারণ $12$ এর ভেতরে $3$ আছে $4$ বা�
 </svg>
 :::
 
+<div style="break-inside:avoid">
+
 এবার $\dfrac34\div\dfrac18$ দেখো। প্রশ্ন হলো, $\dfrac34$ এর ভেতরে $\dfrac18$ কয়টি আছে?
 
 ::: fig চিত্র: $\dfrac34$ এর ভেতরে $\dfrac18$ মাপের টুকরো ঠিক $6$টি
@@ -146,25 +148,39 @@ $12\div3=4$, কারণ $12$ এর ভেতরে $3$ আছে $4$ বা�
 </svg>
 :::
 
+</div>
+
 গুনে পাওয়া গেল $6$টি। উল্টে গুণ করেও তাই: $\dfrac34\times\dfrac81=\dfrac{24}4=6$।
 
 ::: formula ভগ্নাংশ ভাগের নিয়ম
+
+<div style="break-inside:avoid">
+
 কোনো ভগ্নাংশকে অন্য একটি ভগ্নাংশ দিয়ে ভাগ করতে হলে প্রথমটিকে দ্বিতীয়টির **বিপরীত ভগ্নাংশ** দিয়ে গুণ করতে হয়।
 
 $$\text{প্রথম ভগ্নাংশ}\div\text{দ্বিতীয় ভগ্নাংশ}=\text{প্রথম ভগ্নাংশ}\times\text{দ্বিতীয়টির বিপরীত ভগ্নাংশ}$$
+
+</div>
 
 ভাজক (দ্বিতীয়টি) $0$ হতে পারবে না।
 :::
 
 ::: tip নিয়মটি কেন সত্য?
+
+<div style="break-inside:avoid">
+
 $\dfrac35\div\dfrac27$ নাও। দুটিকে সমহর করলে
 
 $$\frac35=\frac{21}{35},\qquad \frac27=\frac{10}{35}$$
+
+</div>
 
 এখন টুকরোর মাপ একই। তাই প্রশ্নটি দাঁড়াল: $21$ টুকরোর ভেতরে $10$ টুকরো কতবার আছে? উত্তর $21\div10=\dfrac{21}{10}$।
 
 আবার, উল্টে গুণ করলে $\dfrac35\times\dfrac72=\dfrac{21}{10}$। দুটি ফল একই।
 :::
+
+<div style="break-inside:avoid">
 
 ::: steps ভগ্নাংশ ভাগের ধাপ
 1. **অপ্রকৃত করো:** মিশ্র ভগ্নাংশ থাকলে অপ্রকৃত করো। পূর্ণ সংখ্যাকে হর $1$ দিয়ে লেখো।
@@ -173,6 +189,8 @@ $$\frac35=\frac{21}{35},\qquad \frac27=\frac{10}{35}$$
 4. **দ্বিতীয়টি উল্টাও:** ভাজকের লব ও হর জায়গা বদল করবে।
 5. **গুণ করো:** কাটাকাটি করে গুণ করো।
 :::
+
+</div>
 
 ::: example উদাহরণ ৩ (পাঠ্যবই পৃষ্ঠা ২৬)
 $3\dfrac5{12}\div2\dfrac38=$ কত?
@@ -203,6 +221,9 @@ $$\begin{aligned}
 (খ) $\dfrac45$ কেজি চিনি $6$টি প্যাকেটে সমান ভাগে রাখলে প্রতি প্যাকেটে কত কেজি থাকবে?
 
 ::: sol
+
+<div style="break-inside:avoid">
+
 **(ক)** টুকরোর সংখ্যা
 
 $$\begin{aligned}
@@ -211,6 +232,10 @@ $$\begin{aligned}
 &= 8
 \end{aligned}$$
 
+</div>
+
+<div style="break-inside:avoid">
+
 **(খ)** প্রতি প্যাকেটে চিনি
 
 $$\begin{aligned}
@@ -218,6 +243,8 @@ $$\begin{aligned}
 &= \frac{\cancel{4}^{\,2}}{5}\times\frac{1}{\cancel{6}_{\,3}} \\[5pt]
 &= \frac{2}{15} \text{ কেজি}
 \end{aligned}$$
+
+</div>
 
 **উত্তর:** (ক) $8$টি; (খ) $\dfrac2{15}$ কেজি
 :::
@@ -243,11 +270,18 @@ $$\begin{aligned}
 $5\dfrac27$ এবং $1\dfrac3{14}$ ভগ্নাংশ দুইটির মধ্যে যোগ, বিয়োগ, গুণ, ভাগ এবং ‘এর’ চিহ্ন ব্যবহার করে মান নির্ণয় করো।
 
 ::: sol
+
+<div style="break-inside:avoid">
+
 আগে দুটিকে অপ্রকৃত ভগ্নাংশ করি।
 
 $$5\frac27=\frac{5\times7+2}{7}=\frac{37}{7} \qquad 1\frac3{14}=\frac{1\times14+3}{14}=\frac{17}{14}$$
 
+</div>
+
 যোগ ও বিয়োগের জন্য হর $7$ ও $14$ এর ল.সা.গু. $14$, তাই $\dfrac{37}7=\dfrac{37\times2}{7\times2}=\dfrac{74}{14}$।
+
+<div style="break-inside:avoid">
 
 **যোগ:**
 
@@ -257,6 +291,10 @@ $$\begin{aligned}
 &= \frac{13}{2} = 6\frac12 \qquad [\text{লব ও হরকে } 7 \text{ দিয়ে ভাগ করে}]
 \end{aligned}$$
 
+</div>
+
+<div style="break-inside:avoid">
+
 **বিয়োগ:**
 
 $$\begin{aligned}
@@ -264,6 +302,10 @@ $$\begin{aligned}
 &= \frac{74-17}{14} \\[5pt]
 &= \frac{57}{14} = 4\frac1{14}
 \end{aligned}$$
+
+</div>
+
+<div style="break-inside:avoid">
 
 **গুণ:**
 
@@ -273,6 +315,10 @@ $$\begin{aligned}
 &= \frac{629}{98} = 6\frac{41}{98}
 \end{aligned}$$
 
+</div>
+
+<div style="break-inside:avoid">
+
 **ভাগ:**
 
 $$\begin{aligned}
@@ -281,9 +327,15 @@ $$\begin{aligned}
 &= \frac{74}{17} = 4\frac6{17}
 \end{aligned}$$
 
+</div>
+
+<div style="break-inside:avoid">
+
 **‘এর’:** ‘এর’ মানে গুণ, তাই ফল গুণের সমান।
 
 $$5\frac27 \text{ এর } 1\frac3{14}=\frac{37}{7}\times\frac{17}{14}=\frac{629}{98}=6\frac{41}{98}$$
+
+</div>
 
 **উত্তর:** যোগফল $6\dfrac12$; বিয়োগফল $4\dfrac1{14}$; গুণফল $6\dfrac{41}{98}$; ভাগফল $4\dfrac6{17}$; ‘এর’ ব্যবহার করে $6\dfrac{41}{98}$
 :::
@@ -305,6 +357,9 @@ $$\text{সম্পূর্ণের মান}=\text{অংশের মা�
 কোনো ব্যক্তি তাঁর সম্পত্তির $\dfrac18$ অংশ স্ত্রীকে, $\dfrac12$ অংশ পুত্রকে ও $\dfrac14$ অংশ মেয়েকে দান করলেন। তাঁর অবশিষ্ট সম্পত্তির মূল্য $60{,}000$ টাকা। মোট সম্পত্তির মূল্য নির্ণয় করো।
 
 ::: sol
+
+<div style="break-inside:avoid">
+
 **ধাপ ১: মোট দান করা অংশ।** হর $8, 2, 4$ এর ল.সা.গু. $8$।
 
 $$\begin{aligned}
@@ -312,9 +367,17 @@ $$\begin{aligned}
 &= \frac78
 \end{aligned}$$
 
+</div>
+
+<div style="break-inside:avoid">
+
 **ধাপ ২: অবশিষ্ট অংশ।** সম্পূর্ণ সম্পত্তিকে $1$ ধরে
 
 $$1-\frac78=\frac{8-7}{8}=\frac18$$
+
+</div>
+
+<div style="break-inside:avoid">
 
 **ধাপ ৩: মোট মূল্য।** সম্পত্তির $\dfrac18$ অংশের মূল্য $60{,}000$ টাকা।
 
@@ -323,6 +386,8 @@ $$\begin{aligned}
 &= 60000\times\frac81 \text{ টাকা} \\[5pt]
 &= 4{,}80{,}000 \text{ টাকা}
 \end{aligned}$$
+
+</div>
 
 ::: fig চিত্র: সম্পত্তিকে সমান $8$ ভাগ করলে
 <svg viewBox="0 0 456 190" width="420" class="anim">

@@ -20,6 +20,8 @@
 
 প্রথম ভগ্নাংশের হর × দ্বিতীয় ভগ্নাংশের লব $=8\times 15=120$
 
+<div style="break-inside:avoid">
+
 গুণফল দুটি সমান। $\therefore \dfrac{5}{8}$ ও $\dfrac{15}{24}$ সমতুল ভগ্নাংশ।
 
 ::: fig চিত্র: একই মাপের দুটি ফিতা — $8$ ভাগের $5$ ভাগ আর $24$ ভাগের $15$ ভাগ সমান লম্বা
@@ -66,6 +68,8 @@
 </svg>
 :::
 
+</div>
+
 **(খ)** প্রথম ভগ্নাংশের লব × দ্বিতীয় ভগ্নাংশের হর $=7\times 33=231$
 
 প্রথম ভগ্নাংশের হর × দ্বিতীয় ভগ্নাংশের লব $=11\times 14=154$
@@ -89,6 +93,9 @@ $231\neq 154$, গুণফল দুটি সমান নয়। $\therefor
 (ক) $\dfrac{2}{5},\ \dfrac{7}{10},\ \dfrac{9}{40}$  (খ) $\dfrac{17}{25},\ \dfrac{23}{40},\ \dfrac{67}{120}$
 :::
 ::: sol
+
+<div style="break-inside:avoid">
+
 **(ক)** হর $5, 10, 40$ এর ল.সা.গু. $=40$ (কারণ $40$ সংখ্যাটি $5$ ও $10$ দ্বারা বিভাজ্য)।
 
 $$\begin{aligned}
@@ -97,9 +104,13 @@ $$\begin{aligned}
 \frac{9}{40} &= \frac{9\times 1}{40\times 1}=\frac{9}{40} && [\,40\div 40=1\,]
 \end{aligned}$$
 
+</div>
+
 **(খ)** আগে হর $25, 40, 120$ এর ল.সা.গু. বের করি।
 
 $25=5\times 5$, $\quad 40=2\times 2\times 2\times 5$, $\quad 120=2\times 2\times 2\times 3\times 5$
+
+<div style="break-inside:avoid">
 
 $\therefore$ ল.সা.গু. $=2\times 2\times 2\times 3\times 5\times 5=600$
 
@@ -108,6 +119,8 @@ $$\begin{aligned}
 \frac{23}{40} &= \frac{23\times 15}{40\times 15}=\frac{345}{600} && [\,600\div 40=15\,]\\[7pt]
 \frac{67}{120} &= \frac{67\times 5}{120\times 5}=\frac{335}{600} && [\,600\div 120=5\,]
 \end{aligned}$$
+
+</div>
 
 **উত্তর:** (ক) $\dfrac{16}{40},\ \dfrac{28}{40},\ \dfrac{9}{40}$;  (খ) $\dfrac{408}{600},\ \dfrac{345}{600},\ \dfrac{335}{600}$
 :::
@@ -120,6 +133,8 @@ $$\begin{aligned}
 ::: sol
 ঊর্ধ্বক্রম মানে ছোট থেকে বড়। প্রথমে সমহর করি, তারপর লব তুলনা করি।
 
+<div style="break-inside:avoid">
+
 **(ক)** হর $7, 9, 21, 63$ এর ল.সা.গু. $=63$ (কারণ $63$ সংখ্যাটি $7, 9$ ও $21$ দ্বারা বিভাজ্য)।
 
 $$\begin{aligned}
@@ -128,6 +143,8 @@ $$\begin{aligned}
 \frac{16}{21} &= \frac{16\times 3}{21\times 3}=\frac{48}{63} && [\,63\div 21=3\,]\\[7pt]
 \frac{50}{63} &= \frac{50}{63} && [\,63\div 63=1\,]
 \end{aligned}$$
+
+</div>
 
 লবগুলো তুলনা করে পাই, $48<49<50<54$
 
@@ -139,6 +156,8 @@ $72=2\times 2\times 2\times 3\times 3$, $\quad 36=2\times 2\times 3\times 3$
 
 $60=2\times 2\times 3\times 5$, $\quad 24=2\times 2\times 2\times 3$
 
+<div style="break-inside:avoid">
+
 $\therefore$ ল.সা.গু. $=2\times 2\times 2\times 3\times 3\times 5=360$
 
 $$\begin{aligned}
@@ -147,6 +166,8 @@ $$\begin{aligned}
 \frac{53}{60} &= \frac{53\times 6}{60\times 6}=\frac{318}{360} && [\,360\div 60=6\,]\\[7pt]
 \frac{17}{24} &= \frac{17\times 15}{24\times 15}=\frac{255}{360} && [\,360\div 24=15\,]
 \end{aligned}$$
+
+</div>
 
 লবগুলো তুলনা করে পাই, $255<310<318<325$
 
@@ -169,6 +190,8 @@ $\therefore \dfrac{255}{360}<\dfrac{310}{360}<\dfrac{318}{360}<\dfrac{325}{360}$
 
 $4=2\times 2$, $\quad 7=7$, $\quad 8=2\times 2\times 2$, $\quad 12=2\times 2\times 3$
 
+<div style="break-inside:avoid">
+
 $\therefore$ ল.সা.গু. $=2\times 2\times 2\times 3\times 7=168$
 
 $$\begin{aligned}
@@ -178,6 +201,8 @@ $$\begin{aligned}
 \frac{5}{12} &= \frac{5\times 14}{12\times 14}=\frac{70}{168} && [\,168\div 12=14\,]
 \end{aligned}$$
 
+</div>
+
 লবগুলো তুলনা করে পাই, $147>144>126>70$
 
 $\therefore \dfrac{147}{168}>\dfrac{144}{168}>\dfrac{126}{168}>\dfrac{70}{168}$, অর্থাৎ $\dfrac{7}{8}>\dfrac{6}{7}>\dfrac{3}{4}>\dfrac{5}{12}$
@@ -185,6 +210,8 @@ $\therefore \dfrac{147}{168}>\dfrac{144}{168}>\dfrac{126}{168}>\dfrac{70}{168}$,
 **(খ)** আগে হর $25, 40, 65, 130$ এর ল.সা.গু. বের করি।
 
 $25=5\times 5$, $\quad 40=2\times 2\times 2\times 5$, $\quad 65=5\times 13$, $\quad 130=2\times 5\times 13$
+
+<div style="break-inside:avoid">
 
 $\therefore$ ল.সা.গু. $=2\times 2\times 2\times 5\times 5\times 13=2600$
 
@@ -194,6 +221,8 @@ $$\begin{aligned}
 \frac{51}{65} &= \frac{51\times 40}{65\times 40}=\frac{2040}{2600} && [\,2600\div 65=40\,]\\[7pt]
 \frac{67}{130} &= \frac{67\times 20}{130\times 20}=\frac{1340}{2600} && [\,2600\div 130=20\,]
 \end{aligned}$$
+
+</div>
 
 লবগুলো তুলনা করে পাই, $2040>1768>1495>1340$
 
@@ -210,6 +239,9 @@ $\therefore \dfrac{2040}{2600}>\dfrac{1768}{2600}>\dfrac{1495}{2600}>\dfrac{1340
 (ঘ) $70$ মিটার $9\dfrac{7}{10}$ সেন্টিমিটার $+\ 80$ মিটার $17\dfrac{3}{50}$ সেন্টিমিটার $+\ 40$ মিটার $27\dfrac{9}{25}$ সেন্টিমিটার
 :::
 ::: sol
+
+<div style="break-inside:avoid">
+
 **(ক)** হর $8$ ও $16$ এর ল.সা.গু. $=16$
 
 $$\begin{aligned}
@@ -217,6 +249,8 @@ $$\begin{aligned}
 &= \frac{10+3}{16}\\[7pt]
 &= \frac{13}{16}
 \end{aligned}$$
+
+</div>
 
 ::: fig চিত্র: ফিতাটি সমান $16$ ভাগে ভাগ করা। $10$ ভাগ ও $3$ ভাগ মিলে $13$ ভাগ, অর্থাৎ $\dfrac{13}{16}$
 <svg viewBox="0 0 464 114" width="464" class="anim">
@@ -251,9 +285,15 @@ $$\begin{aligned}
 </svg>
 :::
 
+<div style="break-inside:avoid">
+
 **(খ)** পূর্ণসংখ্যার সাথে পূর্ণসংখ্যা যোগ করি; ভগ্নাংশ অংশটি যেমন আছে তেমনই থাকে।
 
 $$6+1\frac{6}{7}=6+1+\frac{6}{7}=7+\frac{6}{7}=7\frac{6}{7}$$
+
+</div>
+
+<div style="break-inside:avoid">
 
 **(গ)** পূর্ণসংখ্যা ও ভগ্নাংশ আলাদা করে যোগ করি। হর $13$ ও $26$ এর ল.সা.গু. $=26$
 
@@ -264,9 +304,13 @@ $$\begin{aligned}
 &= 20+\frac{17}{26}=20\frac{17}{26}
 \end{aligned}$$
 
+</div>
+
 **(ঘ)** মিটারের সাথে মিটার, সেন্টিমিটারের সাথে সেন্টিমিটার যোগ করি।
 
 মিটার অংশ: $70+80+40=190$ মিটার
+
+<div style="break-inside:avoid">
 
 সেন্টিমিটার অংশ: হর $10, 50, 25$ এর ল.সা.গু. $=50$
 
@@ -278,6 +322,8 @@ $$\begin{aligned}
 &= 53+\frac{28}{25} \qquad [\text{লব ও হরকে } 2 \text{ দিয়ে ভাগ করে}]\\[7pt]
 &= 53+1\frac{3}{25}=54\frac{3}{25}
 \end{aligned}$$
+
+</div>
 
 $54\dfrac{3}{25}$ সেন্টিমিটার $1$ মিটারের ($100$ সেন্টিমিটার) চেয়ে কম, তাই এখান থেকে মিটারে কিছু যাবে না।
 
@@ -292,6 +338,9 @@ $54\dfrac{3}{25}$ সেন্টিমিটার $1$ মিটারের ($
 (ঘ) $25$ কেজি $10\dfrac{1}{5}$ গ্রাম $-\ 17$ কেজি $7\dfrac{7}{25}$ গ্রাম
 :::
 ::: sol
+
+<div style="break-inside:avoid">
+
 **(ক)** $8$ ও $7$ সহমৌলিক, তাই ল.সা.গু. $=8\times 7=56$
 
 $$\begin{aligned}
@@ -299,6 +348,10 @@ $$\begin{aligned}
 &= \frac{21-8}{56}\\[7pt]
 &= \frac{13}{56}
 \end{aligned}$$
+
+</div>
+
+<div style="break-inside:avoid">
 
 **(খ)** মিশ্র ভগ্নাংশকে অপ্রকৃত ভগ্নাংশে বদলে নিই। হর $15$ ও $45$ এর ল.সা.গু. $=45$
 
@@ -310,6 +363,10 @@ $$\begin{aligned}
 &= \frac{44}{45}
 \end{aligned}$$
 
+</div>
+
+<div style="break-inside:avoid">
+
 **(গ)** $20=\dfrac{20}{1}$ ধরে সমহর করি; হর $1$ ও $21$ এর ল.সা.গু. $=21$
 
 $$\begin{aligned}
@@ -320,11 +377,15 @@ $$\begin{aligned}
 &= \frac{211}{21}=10\frac{1}{21}
 \end{aligned}$$
 
+</div>
+
 **যাচাই:** $9\dfrac{20}{21}$ হলো $10$ এর চেয়ে মাত্র $\dfrac{1}{21}$ কম। তাই বিয়োগফল $10$ এর চেয়ে $\dfrac{1}{21}$ বেশি হওয়ার কথা — মিলে গেল।
 
 **(ঘ)** কেজি থেকে কেজি, গ্রাম থেকে গ্রাম বিয়োগ করি।
 
 কেজি অংশ: $25-17=8$ কেজি
+
+<div style="break-inside:avoid">
 
 গ্রাম অংশ: হর $5$ ও $25$ এর ল.সা.গু. $=25$
 
@@ -334,6 +395,8 @@ $$\begin{aligned}
 &= \frac{255-182}{25}\\[7pt]
 &= \frac{73}{25}=2\frac{23}{25}
 \end{aligned}$$
+
+</div>
 
 **উত্তর:** (ক) $\dfrac{13}{56}$; (খ) $\dfrac{44}{45}$; (গ) $10\dfrac{1}{21}$; (ঘ) $8$ কেজি $2\dfrac{23}{25}$ গ্রাম
 :::
