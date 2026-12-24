@@ -24,7 +24,9 @@ const enCell = (s) => {
   return m && m[1] ? `${esc(m[1])} <span class="who">${esc(m[2])}</span>` : esc(s);
 };
 // maths text: "↵" = line break; "৩/৫" is drawn as a stacked fraction
-const frac = (h) => h.replace(/([০-৯]+)\/([০-৯]+)/g, '<span class="frac"><span>$1</span><span>$2</span></span>');
+// a stacked fraction stays on one line with a bracket or punctuation mark that touches it
+const frac = (h) => h.replace(/([(\[]\s?)?([০-৯]+)\/([০-৯]+)(\s?[)\]][।,.;:?]?|[।,.;:?])?/g, (m, pre = '', a, b, post = '') =>
+  `<span style="white-space:nowrap">${pre}<span class="frac"><span>${a}</span><span>${b}</span></span>${post}</span>`);
 const br = (s) => frac(esc(s)).replace(/\s*↵\s*/g, '<br>');
 const bnDigits = (n) => String(n).replace(/\d/g, (d) => '০১২৩৪৫৬৭৮৯'[d]);
 
@@ -137,6 +139,11 @@ function renderBlocks(blocks) {
 
 function renderHTML(pages) {
   const font = (w) => pathToFileURL(require.resolve(`@fontsource/hind-siliguri/${w}.css`)).href;
+  // Hind Siliguri's 400/500/600 weights draw the digit ১ wrongly (a small teardrop), so all Bengali digits
+  // (U+09E6-09EF) are taken from Noto Sans Bengali instead, at every weight, so that digits match each other.
+  const digitFont = (w) => pathToFileURL(require.resolve(`@fontsource/noto-sans-bengali/files/noto-sans-bengali-bengali-${w}-normal.woff2`)).href;
+  const digitFaces = [400, 500, 600, 700].map((w) =>
+    `@font-face { font-family: 'BnDigits'; font-weight: ${w}; font-style: normal; src: url('${digitFont(w)}') format('woff2'); unicode-range: U+09E6-09EF; }`).join('\n');
   let body = '';
   const manifest = [];
   for (const p of pages) {
@@ -159,7 +166,8 @@ function renderHTML(pages) {
 @page { size: ${PAGE_W}pt ${PAGE_H}pt; margin: 0; }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
-body { font-family: 'Hind Siliguri', sans-serif; color: #1d2540; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+${digitFaces}
+body { font-family: 'BnDigits', 'Hind Siliguri', sans-serif; color: #1d2540; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .page { width: ${PAGE_W}pt; height: ${PAGE_H}pt; position: relative; overflow: hidden; page-break-after: always; break-after: page;
   background: #fffdf6; padding: 0; --fs: 12pt; }
 .band { height: 34pt; display: flex; align-items: center; gap: 10pt; padding: 0 26pt; background: linear-gradient(90deg,#0a8f4d,#0b79b8); color: #fff; }
@@ -185,7 +193,7 @@ body { font-family: 'Hind Siliguri', sans-serif; color: #1d2540; -webkit-print-c
 .tbl td { width: 33.33%; padding: .22em .55em; vertical-align: top; border-top: .6pt solid #e6e8f0; border-left: .6pt solid #eef0f5; }
 .tbl tr:first-child td { border-top: 0; } .tbl td:first-child { border-left: 0; }
 .tbl tr:nth-child(even) td { background: #f7f8fc; }
-.who { font-size: .72em; font-weight: 600; color: #5b6079; background: #eceef6; border-radius: 1em; padding: .05em .55em; white-space: nowrap; vertical-align: .08em; }
+.who { font-size: .8em; font-weight: 600; color: #5b6079; background: #eceef6; border-radius: 1em; padding: .05em .55em; white-space: nowrap; vertical-align: .08em; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.6em, 1fr)); gap: .4em; margin: .3em 0 .4em; }
 .grid.tight { grid-template-columns: repeat(auto-fill, minmax(4.6em, 1fr)); }
 .card { border: .6pt solid #d8dbe6; border-radius: 6pt; background: #fff; padding: .25em .5em; text-align: center; line-height: 1.28; }
