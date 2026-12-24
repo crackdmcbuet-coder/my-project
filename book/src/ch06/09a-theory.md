@@ -119,8 +119,8 @@ $$\triangle ABC\text{-এ } \angle ABC>\angle ACB \;\Rightarrow\; AC>AB$$
 
 ::: steps প্রমাণের কৌশল: বাকি সব সম্ভাবনা বাতিল করা
 1. **সম্ভাবনা লেখো:** $AC$ ও $AB$-র মধ্যে ঠিক একটি সত্য: $AC>AB$, $AC=AB$ অথবা $AC<AB$।
-2. **প্রথমটি বাতিল:** $AC=AB$ ধরলে দেওয়া শর্তের সাথে বিরোধ হয়।
-3. **দ্বিতীয়টি বাতিল:** $AC<AB$ ধরলেও দেওয়া শর্তের সাথে বিরোধ হয়।
+2. **সমান হওয়া বাতিল:** $AC=AB$ ধরলে দেওয়া শর্তের সাথে বিরোধ হয়।
+3. **ছোট হওয়া বাতিল:** $AC<AB$ ধরলেও দেওয়া শর্তের সাথে বিরোধ হয়।
 4. **সিদ্ধান্ত:** বাকি থাকে একটিই, $AC>AB$।
 :::
 
@@ -375,7 +375,7 @@ $$8-5<x<8+5 \quad\text{বা,}\quad 3<x<13$$
 <text x="102" y="38" class="num tB s2" text-anchor="middle">8 − 5</text>
 <text x="342" y="38" class="num tB s2" text-anchor="middle">8 + 5</text>
 <text x="222" y="38" class="bn s3" text-anchor="middle">x এখানে</text>
-<text x="222" y="104" class="bn small" text-anchor="middle">দৈর্ঘ্য (একক)</text>
+<text x="222" y="104" class="bn small" text-anchor="middle">দৈর্ঘ্য (সেমি)</text>
 </svg>
 :::
 

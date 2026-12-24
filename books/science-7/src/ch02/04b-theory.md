@@ -16,7 +16,7 @@
 <ellipse cx="153.3" cy="48.4" rx="10.9" ry="10.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="146.7" cy="31.6" rx="10.9" ry="10.9" class="nostroke" style="fill:#fff8e3"/><path d="M34.0 86.0L150.0 40.0" class="" style="stroke:#fff8e3;stroke-width:15"/><path d="M250 24C248 44 224 62 224 74C224 84 238 84 248 86L256 108L266 108L266 24Z" class="" style="fill:#f8d9bd;stroke:#b98256;stroke-width:1.5"/><path d="M245 50C240 58 230 66 229 73C230 78 240 78 248 79C250 68 250 58 245 50Z" class="" style="fill:#9fd0f5;stroke:#1b6ca8;stroke-width:1.2"/><path d="M302 92C290 70 282 22 314 20C342 20 342 52 330 68C324 76 324 84 320 94C316 104 306 102 302 92Z" class="" style="fill:#f8d9bd;stroke:#b98256;stroke-width:1.5"/>
 <path d="M300 66C292 44 298 28 314 28C334 28 334 50 324 62C318 70 318 78 314 82C320 62 324 40 312 38C302 38 306 54 300 66Z" class="" style="fill:#9fd0f5;stroke:#1b6ca8;stroke-width:1.2"/><ellipse cx="495.4" cy="31.5" rx="9" ry="9" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="508.6" cy="28.5" rx="9" ry="9" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="509.4" cy="93.5" rx="9" ry="9" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="522.6" cy="90.5" rx="9" ry="9" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><path d="M502.0 30.0L516.0 92.0" class="" style="stroke:#a08a55;stroke-width:14.2;stroke-linecap:butt"/><ellipse cx="495.4" cy="31.5" rx="7.9" ry="7.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="508.6" cy="28.5" rx="7.9" ry="7.9" class="nostroke" style="fill:#fff8e3"/>
 <ellipse cx="509.4" cy="93.5" rx="7.9" ry="7.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="522.6" cy="90.5" rx="7.9" ry="7.9" class="nostroke" style="fill:#fff8e3"/><path d="M502.0 30.0L516.0 92.0" class="" style="stroke:#fff8e3;stroke-width:12"/><path d="M466 58C482 58 492 60 507 62" class="" style="stroke:#8d9aa8;stroke-width:11"/><path d="M466 58C482 58 492 60 507 62" class="" style="stroke:#f4f7fa;stroke-width:8.4"/><path d="M466 56C482 56 492 58 505 60M466 60C482 60 492 62 505 64" class="" style="stroke:#b3bfcb;stroke-width:.8"/><path d="M388.0 58.0C409.5 83.3 452.5 83.3 474.0 58.0C452.5 32.7 409.5 32.7 388.0 58.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M398.3 54.2C409.5 46.6 452.5 46.6 463.7 54.2" class="" style="stroke:#b9443f;stroke-width:.8"/>
-<path d="M398.3 58.0C409.5 58.0 452.5 58.0 463.7 58.0" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M398.3 61.8C409.5 69.4 452.5 69.4 463.7 61.8" class="" style="stroke:#b9443f;stroke-width:.8"/><text x="418" y="30" class="bn small" text-anchor="middle">পেশি</text><text x="474" y="34" class="bn small" text-anchor="middle">টেন্ডন</text><line x1="475.0" y1="38.0" x2="484.0" y2="55.0" class="lead"/><text x="486" y="102" class="bn small" text-anchor="middle">হাড়</text><ellipse cx="42.0" cy="212.0" rx="17" ry="17" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/><ellipse cx="54.2" cy="222.5" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="76.0" cy="206.0" rx="16" ry="16" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/>
+<path d="M398.3 58.0C409.5 58.0 452.5 58.0 463.7 58.0" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M398.3 61.8C409.5 69.4 452.5 69.4 463.7 61.8" class="" style="stroke:#b9443f;stroke-width:.8"/><text x="418" y="30" class="bn small" text-anchor="middle">পেশি</text><text x="464" y="34" class="bn small" text-anchor="middle">টেন্ডন</text><line x1="467.0" y1="38.0" x2="484.0" y2="55.0" class="lead"/><text x="486" y="102" class="bn small" text-anchor="middle">হাড়</text><ellipse cx="42.0" cy="212.0" rx="17" ry="17" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/><ellipse cx="54.2" cy="222.5" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="76.0" cy="206.0" rx="16" ry="16" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/>
 <ellipse cx="87.5" cy="215.9" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="110.0" cy="212.0" rx="17" ry="17" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/><ellipse cx="122.2" cy="222.5" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="144.0" cy="208.0" rx="16" ry="16" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/><ellipse cx="155.5" cy="217.9" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="58.0" cy="242.0" rx="17" ry="17" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/><ellipse cx="70.2" cy="252.5" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="93.0" cy="240.0" rx="17" ry="17" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/>
 <ellipse cx="105.2" cy="250.5" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="128.0" cy="243.0" rx="17" ry="17" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/><ellipse cx="140.2" cy="253.5" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="156.0" cy="240.0" rx="11" ry="11" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/><ellipse cx="163.9" cy="246.8" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="36.0" cy="270.0" rx="12" ry="12" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/><ellipse cx="44.6" cy="277.4" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="74.0" cy="272.0" rx="13" ry="13" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/>
 <ellipse cx="83.4" cy="280.1" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="110.0" cy="273.0" rx="13" ry="13" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/><ellipse cx="119.4" cy="281.1" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="145.0" cy="273.0" rx="13" ry="13" class="" style="fill:#ffd95e;stroke:#b98a14;stroke-width:1.4"/><ellipse cx="154.4" cy="281.1" rx="3.4" ry="2.4" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><path d="M200 200Q219 191 238 200T276 200T314 200T352 200" class="" style="stroke:#e0a04a;stroke-width:3"/><path d="M200 214Q219 205 238 214T276 214T314 214T352 214" class="" style="stroke:#d07b6a;stroke-width:3"/><path d="M200 228Q219 219 238 228T276 228T314 228T352 228" class="" style="stroke:#e0a04a;stroke-width:3"/>
@@ -47,10 +47,11 @@
   দেহের বর্জ্য সরিয়ে নিয়ে যায়।
 :::
 
+হাড় ও তরুণাস্থি দুটিই যোজক টিস্যু, তবু এদের মধ্যে পার্থক্য আছে।
+
 ::: compare হাড় বনাম তরুণাস্থি
 | বিষয় | হাড় | তরুণাস্থি |
 |---|---|---|
-| ধরন | যোজক টিস্যু | যোজক টিস্যু |
 | কাঠিন্য | কঠিন | হাড়ের চেয়ে নরম |
 | বাঁকানো যায়? | যায় না | কিছুটা যায় |
 | বিশেষ গুণ | ভার বহন করে, দৃঢ়তা দেয় | বেশি চাপ ও টান সহ্য করে |
@@ -75,7 +76,7 @@
 প্রাণিদেহের যে টিস্যু উদ্দীপনায় সাড়া দিয়ে উপযুক্ত প্রতিবেদন সৃষ্টি করতে পারে, তাকে **স্নায়ুটিস্যু** বা নার্ভটিস্যু বলে। এর একক হলো **স্নায়ুকোষ** বা **নিউরন**। মস্তিষ্ক অসংখ্য নিউরন দিয়ে তৈরি।
 :::
 
-দুটি শব্দ বুঝে নাও। **উদ্দীপনা** হলো এমন কিছু যা দেহকে সাড়া দিতে বাধ্য করে, যেমন আলো, শব্দ, গরম বা মশার কামড়। **প্রতিবেদন** হলো তার উত্তরে দেহের সাড়া, যেমন হাত সরিয়ে নেওয়া।
+দুটি শব্দ বুঝে নাও। **উদ্দীপনা** হলো এমন কিছু যার কারণে দেহ সাড়া দেয়, যেমন আলো, শব্দ, গরম বা মশার কামড়। **প্রতিবেদন** হলো তার উত্তরে দেহের সাড়া, যেমন হাত সরিয়ে নেওয়া।
 
 ::: fig চিত্র: একটি স্নায়ুকোষ বা নিউরন (পাঠ্যবইয়ের চিত্র-২.৮ অবলম্বনে)
 <svg viewBox="0 0 545 232" width="540" class="anim">
@@ -91,7 +92,7 @@
 
 ::: cards নিউরনের তিন অংশ
 - **কোষদেহ (cell body)**
-  নিউরনের প্রধান অংশ। এর ভিতরে নিউক্লিয়াস থাকে।
+  নিউরনের প্রধান অংশ। এর ভেতরে নিউক্লিয়াস থাকে।
 - **ডেনড্রন (dendron)**
   কোষদেহ থেকে বের হওয়া ছোট ছোট শাখা। এরা উদ্দীপনা গ্রহণ করে।
 - **অ্যাক্সন (axon)**
@@ -149,7 +150,7 @@
 **যা দেখবে:**
 
 - চোখ বন্ধ করলে কিছু দেখা যায় না। আলো চোখে ঢোকে না, তাই মস্তিষ্কে দেখার খবরও যায় না।
-- কান ভালোভাবে বন্ধ করলে শব্দ খুব কম শোনা যায়, কারণ কানের ভিতরে শব্দ ঠিকমতো পৌঁছায় না।
+- কান ভালোভাবে বন্ধ করলে শব্দ খুব কম শোনা যায়, কারণ কানের ভেতরে শব্দ ঠিকমতো পৌঁছায় না।
 - পড়ার সময় চোখ ও কান থেকে খবর মস্তিষ্কে যায়। মস্তিষ্কের স্নায়ুটিস্যু তা স্মৃতিতে ধরে রাখে। তাই পড়া মনে থাকে।
 
 **সিদ্ধান্ত:** দেখা, শোনা ও মনে রাখার কাজে সাহায্য করে **স্নায়ুটিস্যু**। এর কোষের নাম **নিউরন**।
@@ -165,7 +166,7 @@
 </svg>
 :::
 
-**আঁকার ক্রম:** আগে তারার মতো কোষদেহ ও তার ভিতরে নিউক্লিয়াস, তারপর চারপাশে ডেনড্রন, শেষে লম্বা অ্যাক্সন ও তার প্রান্তের শাখা।
+**আঁকার ক্রম:** আগে তারার মতো কোষদেহ ও তার ভেতরে নিউক্লিয়াস, তারপর চারপাশে ডেনড্রন, শেষে লম্বা অ্যাক্সন ও তার প্রান্তের শাখা।
 :::
 :::
 
@@ -187,7 +188,7 @@
 :::
 
 ::: warn "টিস্যু কয় প্রকার?"
-প্রশ্নটা ভালো করে পড়ো। **উদ্ভিদটিস্যু** প্রধানত **দুই** প্রকার (ভাজক ও স্থায়ী), আর **প্রাণিটিস্যু** সাধারণত **চার** ধরনের।
+প্রশ্নটা ভালো করে পড়ো। **উদ্ভিদটিস্যু** প্রধানত **দুই** প্রকার (ভাজক ও স্থায়ী), আর **প্রাণিটিস্যু** সাধারণত **চার** ধরনের। পাঠ্যবইয়ের অধ্যায়-শেষের সারসংক্ষেপে "টিস্যু প্রধানত দুই প্রকার" কথাটি উদ্ভিদটিস্যু নিয়েই বলা।
 :::
 
 ### নিজেকে যাচাই করো
@@ -198,7 +199,7 @@
 কঙ্কাল পেশি কাকে বলে? এ নাম কেন?
 :::
 ::: sol
-ঐচ্ছিক পেশির আরেক নাম কঙ্কাল পেশি। এই পেশি কঙ্কালের হাড়ের সাথে লেগে থেকে অঙ্গ নাড়াতে সাহায্য করে, তাই এ নাম।
+ঐচ্ছিক পেশির আরেক নাম কঙ্কাল পেশি। একে আমরা ইচ্ছামতো সংকুচিত ও প্রসারিত করতে পারি। এই পেশি কঙ্কালের হাড়ের সাথে লেগে থেকে অঙ্গ নাড়াতে সাহায্য করে, তাই এ নাম।
 :::
 
 ::: q ক্যু ২
@@ -303,20 +304,4 @@ i সঠিক: রক্ত তরল এবং যোজক টিস্যু
 ঊর্ধ্ব বাহুর সামনের পেশি সংকুচিত হয়ে নিম্ন বাহুকে টানে, তখন পেছনের পেশি প্রসারিত হয়। (গ) ঘটে হাত সোজা করার সময়।
 
 **উত্তর:** (খ)
-:::
-
-### এ অধ্যায়ে যা শিখলাম
-
-::: summary এক নজরে
-- **কোষ** জীবদেহের গঠন ও কাজের একক।
-- কোষের ভিতরের পুরো সজীব অংশের নাম **প্রোটোপ্লাজম**।
-- সাইটোপ্লাজমের সজীব অঙ্গাণুর মধ্যে আছে প্লাস্টিড, মাইটোকন্ড্রিয়া, গলজি বস্তু, সেন্ট্রিওল ইত্যাদি। পাঠ্যবইয়ের সারসংক্ষেপে এই তালিকায় নিউক্লিয়াসের নামও আছে।
-- **প্লাস্টিড** তিন প্রকার: ক্লোরোপ্লাস্টিড, ক্রোমোপ্লাস্টিড ও লিউকোপ্লাস্টিড।
-- **মাইটোকন্ড্রিয়া** শক্তির ঘর, কারণ শ্বসনে উৎপন্ন শক্তি এখানে সঞ্চিত থাকে।
-- **টিস্যু** হলো একই উৎস থেকে আসা একদল কোষ, যারা মিলে একই ধরনের কাজ করে। কোষগুলোর আকৃতি এক রকম হতে পারে, আলাদাও হতে পারে।
-- উদ্ভিদের **টিস্যু** প্রধানত দুই প্রকার: ভাজক ও স্থায়ী। ভাজক টিস্যু থেকেই স্থায়ী টিস্যু আসে।
-- **ভাজক টিস্যু**: কোষগুলো বারবার বিভাজিত হয়ে নতুন কোষ তৈরি করে।
-- **স্থায়ী টিস্যু**: ভাজক টিস্যু থেকে উৎপন্ন পরিণত টিস্যু; আকৃতি নির্দিষ্ট, বিভাজনের ক্ষমতা নেই।
-- **হৃদপেশি** একটি বিশেষ ধরনের অনৈচ্ছিক পেশি।
-- **রক্ত** এক ধরনের যোজক টিস্যু।
 :::

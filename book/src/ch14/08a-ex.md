@@ -28,13 +28,17 @@ $ABCD$ সামান্তরিকের $A$ শীর্ষ দিয়ে 
 
 **ভাবনা:** $BM$ ও $DN$ যে দুই ত্রিভুজের বাহু, সেই $\triangle ABM$ ও $\triangle NDA$ সদৃশকোণী দেখালেই অনুপাত থেকে গুণফলটি পাওয়া যাবে।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\triangle ABM$ ও $\triangle NDA$-এ $\angle ABM=\angle NDA$ | সামান্তরিকের বিপরীত কোণ $\angle ABC=\angle ADC$; $M$ আছে $BC$-তে, $N$ আছে বর্ধিত $DC$-তে |
+| ১. $\triangle ABM$ ও $\triangle NDA$-এ<br>$\angle ABM=\angle NDA$ | সামান্তরিকের বিপরীত কোণ $\angle ABC=\angle ADC$;<br>$M$ আছে $BC$-তে, $N$ আছে বর্ধিত $DC$-তে |
 | ২. $\angle BAM=\angle DNA$ | $AB\parallel DN$ এবং $AN$ ছেদক; একান্তর কোণ |
-| ৩. $\angle AMB=\angle NAD$ | ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ, তাই অবশিষ্ট কোণও সমান |
+| ৩. $\angle AMB=\angle NAD$ | তিন কোণের সমষ্টি দুই সমকোণ, তাই অবশিষ্ট কোণও সমান |
 | ৪. $\therefore \triangle ABM$ ও $\triangle NDA$ সদৃশকোণী | ধাপ ১, ২, ৩ |
 | ৫. $\dfrac{BM}{DA}=\dfrac{AB}{ND}$ | উপপাদ্য ৩২: সদৃশকোণী ত্রিভুজের অনুরূপ বাহু সমানুপাতিক |
 | ৬. $BM\times DN=AB\times AD$ | আড়গুণন |
@@ -73,7 +77,11 @@ $ABC$ ও $DEF$ সদৃশকোণী ত্রিভুজদ্বয়ে
 
 **বিশেষ নির্বচন:** $\triangle ABC$ ও $\triangle DEF$ সদৃশকোণী; $\angle A=\angle D$, $\angle B=\angle E$, $\angle C=\angle F$। $AM\perp BC$ এবং $DN\perp EF$। প্রমাণ করতে হবে যে, $AM:DN=AB:DE$।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -115,6 +123,8 @@ $\angle B$ ও $\angle E$ স্থূলকোণ হলে $M$ ও $N$ পড�
 :::
 :::
 ::: sol
+**বিশেষ নির্বচন:** $\triangle ABC$ এর $AB$ ও $AC$ বাহুতে যথাক্রমে $D$ ও $E$ বিন্দু এবং $DE\parallel BC$। $BE$ ও $CD$ পরস্পরকে $O$ বিন্দুতে ছেদ করেছে।
+
 ::: fig চিত্র: একই চিহ্নের কোণগুলো পরস্পর সমান
 <svg viewBox="0 0 300 235" width="300" class="anim">
 <polygon points="150,150 40,210 260,210" class="fillA s2"/>
@@ -138,8 +148,6 @@ $\angle B$ ও $\angle E$ স্থূলকোণ হলে $M$ ও $N$ পড�
 </svg>
 :::
 
-**বিশেষ নির্বচন:** $\triangle ABC$ এর $AB$ ও $AC$ বাহুতে যথাক্রমে $D$ ও $E$ বিন্দু এবং $DE\parallel BC$। $BE$ ও $CD$ পরস্পরকে $O$ বিন্দুতে ছেদ করেছে।
-
 **(ক)** প্রমাণ করতে হবে, $\triangle BOC$ ও $\triangle DOE$ সদৃশ।
 
 | ধাপ | যথার্থতা |
@@ -155,10 +163,10 @@ $\angle B$ ও $\angle E$ স্থূলকোণ হলে $M$ ও $N$ পড�
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\dfrac{\triangle ADE}{\triangle BDE}=\dfrac{AD}{BD}$ | $E$ থেকে $AB$ এর উপর লম্ব দুই ত্রিভুজেরই উচ্চতা; একই উচ্চতায় ক্ষেত্রফল ভূমির সমানুপাতিক |
+| ১. $\dfrac{\triangle ADE}{\triangle BDE}=\dfrac{AD}{BD}$ | $E$ থেকে $AB$ এর উপর লম্ব দুই ত্রিভুজেরই উচ্চতা;<br>একই উচ্চতায় ক্ষেত্রফল ভূমির সমানুপাতিক |
 | ২. $\dfrac{\triangle ADE}{\triangle CDE}=\dfrac{AE}{CE}$ | $D$ থেকে $AC$ এর উপর লম্ব দুই ত্রিভুজেরই উচ্চতা |
 | ৩. $\triangle BDE=\triangle CDE$ | একই ভূমি $DE$ এবং একই সমান্তরাল যুগল $DE$ ও $BC$ এর মধ্যে অবস্থিত |
-| ৪. ধাপ ১ ও ২ এর বামপক্ষ দুইটি সমান | লব একই ($\triangle ADE$) এবং হর দুইটি সমান (ধাপ ৩) |
+| ৪. ধাপ ১ ও ২ এর<br>বামপক্ষ দুইটি সমান | লব একই ($\triangle ADE$) এবং হর দুইটি সমান (ধাপ ৩) |
 | ৫. $\dfrac{AD}{BD}=\dfrac{AE}{CE}$ | ধাপ ১, ২ ও ৪ থেকে |
 
 $\therefore AD:BD=AE:CE$ **(প্রমাণিত)**

@@ -3,7 +3,7 @@
 মাইটোসিসে প্রথমে নিউক্লিয়াস ভাগ হয় (**ক্যারিওকাইনেসিস**), তারপর সাইটোপ্লাজম (**সাইটোকাইনেসিস**)। নিউক্লিয়াসের বিভাজন একটানা চলে, মাঝে কোথাও থামে না। শুধু বোঝার সুবিধার জন্য একে পাঁচটি পর্যায়ে ভাগ করা হয়: প্রোফেজ, প্রো-মেটাফেজ, মেটাফেজ, অ্যানাফেজ ও টেলোফেজ।
 
 ::: concept সুতার জট গুছিয়ে সমান ভাগ করা
-লম্বা লম্বা সুতা জট পাকিয়ে আছে, সেগুলো দুই বোনকে সমান ভাগ করে দিতে হবে। কী করবে? প্রথমে সুতা গুটিয়ে মোটা-খাটো করবে (**প্রোফেজ**), টানার দড়ি বাঁধবে (**প্রো-মেটাফেজ**), সব মাঝখানে এক সারিতে রাখবে (**মেটাফেজ**), দুই দিকে টেনে আলাদা করবে (**অ্যানাফেজ**), শেষে দুই ভাগ আলাদা বাক্সে রেখে সুতা আবার খুলে দেবে (**টেলোফেজ**)। কোষও ক্রোমোজোম নিয়ে ঠিক এই কাজটিই করে।
+কয়েকটি লম্বা জোড়া-সুতা জট পাকিয়ে আছে; প্রতিটিতে হুবহু একই রকম দুটি সুতা পাশাপাশি লেগে আছে। দুই বোনের প্রত্যেককে **প্রতিটি জোড়া থেকে একটি করে** সুতা দিতে হবে, যাতে দুজনের কাছে একই সেট থাকে। কী করবে? প্রথমে সুতা গুটিয়ে মোটা-খাটো করবে (**প্রোফেজ**), টানার দড়ি বাঁধবে (**প্রো-মেটাফেজ**), সব মাঝখানে এক সারিতে রাখবে (**মেটাফেজ**), জোড়া খুলে দুই দিকে টেনে নেবে (**অ্যানাফেজ**), শেষে দুই ভাগ আলাদা বাক্সে রেখে সুতা আবার খুলে দেবে (**টেলোফেজ**)। কোষও ক্রোমোজোম নিয়ে এমন কাজই করে; তাই দুই ভাগেই ক্রোমোজোম সংখ্যা মাতৃকোষের সমান থাকে।
 :::
 
 ::: fig চিত্র: এক ফিতায় পুরো মাইটোসিস (উদ্ভিদকোষ, পাঠ্যবইয়ের চিত্র ৩.০৭-এর সহজ রূপ)
@@ -89,11 +89,11 @@
 <g class="s3"><text x="540" y="211" class="bn b" text-anchor="middle">শেষ অবস্থা</text></g><line x1="458" y1="206" x2="488" y2="206" class="arrow hl s3"/>
 <g class="s1"><line x1="154" y1="68" x2="99.7" y2="93.9" class="lead"/><circle cx="99.7" cy="93.9" r="1.8" class="dot"/><text x="158" y="72" class="bn" text-anchor="start">নিউক্লিও পর্দা</text></g>
 <g class="s1"><line x1="154" y1="104" x2="89.8" y2="104.5" class="lead"/><circle cx="89.8" cy="104.5" r="1.8" class="dot"/><text x="158" y="108" class="bn" text-anchor="start">নিউক্লিওলাস</text></g>
-<g class="s1"><line x1="154" y1="146" x2="91.5" y2="127.5" class="lead"/><circle cx="91.5" cy="127.5" r="1.8" class="dot"/><text x="158" y="150" class="bn" text-anchor="start">ক্রোমাটিন</text></g>
+<g class="s1"><line x1="154" y1="146" x2="93.5" y2="118.7" class="lead"/><circle cx="93.5" cy="118.7" r="1.8" class="dot"/><text x="158" y="150" class="bn" text-anchor="start">ক্রোমাটিন</text></g>
 <g class="s2"><line x1="384" y1="68" x2="332.1" y2="91.8" class="lead"/><circle cx="332.1" cy="91.8" r="1.8" class="dot"/><text x="388" y="72" class="bn" text-anchor="start">নিউক্লিও পর্দা</text></g>
-<g class="s2"><line x1="384" y1="136" x2="328.9" y2="112.7" class="lead"/><circle cx="328.9" cy="112.7" r="1.8" class="dot"/><line x1="384" y1="136" x2="326.4" y2="127.5" class="lead"/><circle cx="326.4" cy="127.5" r="1.8" class="dot"/><text x="388" y="140" class="bn" text-anchor="start">ক্রোমোজোম</text></g>
-<g class="s3"><line x1="614" y1="60" x2="541.6" y2="114.4" class="lead"/><circle cx="541.6" cy="114.4" r="1.8" class="dot"/><text x="618" y="64" class="bn" text-anchor="start">নিউক্লিওলাস</text></g>
-<g class="s3"><line x1="614" y1="102" x2="559.7" y2="91.4" class="lead"/><circle cx="559.7" cy="91.4" r="1.8" class="dot"/><text x="618" y="106" class="bn" text-anchor="start">ক্রোমাটিড</text></g>
+<g class="s2"><line x1="384" y1="136" x2="326.4" y2="112.7" class="lead"/><circle cx="326.4" cy="112.7" r="1.8" class="dot"/><line x1="384" y1="136" x2="322.8" y2="134" class="lead"/><circle cx="322.8" cy="134" r="1.8" class="dot"/><text x="388" y="140" class="bn" text-anchor="start">ক্রোমোজোম</text></g>
+<g class="s3"><line x1="614" y1="102" x2="542" y2="115.5" class="lead"/><circle cx="542" cy="115.5" r="1.8" class="dot"/><text x="618" y="106" class="bn" text-anchor="start">নিউক্লিওলাস</text></g>
+<g class="s3"><line x1="614" y1="60" x2="562" y2="100.4" class="lead"/><circle cx="562" cy="100.4" r="1.8" class="dot"/><text x="618" y="64" class="bn" text-anchor="start">ক্রোমাটিড</text></g>
 <g class="s3"><line x1="614" y1="150" x2="552.3" y2="131.4" class="lead"/><circle cx="552.3" cy="131.4" r="1.8" class="dot"/><text x="618" y="154" class="bn" text-anchor="start">সেন্ট্রোমিয়ার</text></g><rect x="6" y="232" width="98" height="26" rx="6" class="fillB sB"/><text x="55" y="250" class="bn b" text-anchor="middle">প্রাণিকোষ</text>
 <g class="s1">
 <g transform="translate(80 344) scale(0.82)"><circle cx="0" cy="0" r="84" style="fill:#fde7d3;stroke:#c2410c;stroke-width:2.4"/><circle cx="0" cy="0" r="36" style="fill:#ece6f7;stroke:#5b3fa0;stroke-width:2.4"/><path d="M22.4 -11.7 Q-1.9 24.1 -4.9 9.3 Q-7.8 -5.5 4.1 -14.4 Q16.1 -23.4 17.5 -1.7 Q18.9 19.9 6 18.6 Q-6.8 17.3 -13.4 7.6 Q-20.1 -2 -9 -5.5 Q2 -9 8.3 -5.2" style="fill:none;stroke:#7c5cc4;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round"/><path d="M2.2 12.1 Q-11.6 -2.4 -3.7 -6.6 Q4.3 -10.8 15.3 -8 Q26.4 -5.2 16.5 3.3 Q6.6 11.7 -10.1 4.6 Q-26.8 -2.6 -15.2 -15.5 Q-3.7 -28.5 9.6 -14.8 Q22.9 -1.2 16.6 12.6" style="fill:none;stroke:#7c5cc4;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round"/><path d="M26.7 5.8 Q-0 16.4 -5.6 10.4 Q-11.2 4.3 -11.4 -2.8 Q-11.5 -9.9 -2.3 -7.9 Q6.9 -5.9 7 4.2 Q7.2 14.2 -6.6 15.1 Q-20.3 15.9 -14.9 1.9 Q-9.5 -12.2 4.6 -13.2" style="fill:none;stroke:#7c5cc4;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round"/><circle cx="12" cy="-14" r="7" style="fill:#5b3fa0;stroke:none"/><circle cx="0" cy="-58" r="9" style="fill:#fff3bf;stroke:#8a5a17;stroke-width:1"/><rect x="-5" y="-61" width="6" height="6" rx="1" style="fill:#f5b301;stroke:#8a5a17;stroke-width:1"/><rect x="0" y="-59" width="6" height="4" rx="1" style="fill:#f5b301;stroke:#8a5a17;stroke-width:1"/></g></g>
@@ -110,15 +110,15 @@
 <g class="s3"><text x="540" y="439" class="bn b" text-anchor="middle">শেষ অবস্থা</text></g><line x1="458" y1="434" x2="488" y2="434" class="arrow hl s3"/>
 <g class="s1"><line x1="154" y1="282" x2="84.1" y2="296.4" class="lead"/><circle cx="84.1" cy="296.4" r="1.8" class="dot"/><text x="158" y="286" class="bn" text-anchor="start">সেন্ট্রোজোম</text></g>
 <g class="s1"><line x1="154" y1="310" x2="89.8" y2="332.5" class="lead"/><circle cx="89.8" cy="332.5" r="1.8" class="dot"/><text x="158" y="314" class="bn" text-anchor="start">নিউক্লিওলাস</text></g>
-<g class="s1"><line x1="154" y1="340" x2="93.1" y2="350.6" class="lead"/><circle cx="93.1" cy="350.6" r="1.8" class="dot"/><text x="158" y="344" class="bn" text-anchor="start">ক্রোমাটিন</text></g>
+<g class="s1"><line x1="154" y1="340" x2="93.5" y2="346.7" class="lead"/><circle cx="93.5" cy="346.7" r="1.8" class="dot"/><text x="158" y="344" class="bn" text-anchor="start">ক্রোমাটিন</text></g>
 <g class="s1"><line x1="154" y1="370" x2="104.6" y2="360.4" class="lead"/><circle cx="104.6" cy="360.4" r="1.8" class="dot"/><text x="158" y="374" class="bn" text-anchor="start">নিউক্লিও পর্দা</text></g>
 <g class="s1"><line x1="154" y1="400" x2="112.8" y2="386.6" class="lead"/><circle cx="112.8" cy="386.6" r="1.8" class="dot"/><text x="158" y="404" class="bn" text-anchor="start">সাইটোপ্লাজম</text></g>
 <g class="s2"><line x1="284" y1="264" x2="269" y2="321" class="lead"/><circle cx="269" cy="321" r="1.8" class="dot"/><text x="288" y="268" class="bn" text-anchor="start">সেন্ট্রিওল</text></g>
-<g class="s2"><line x1="384" y1="364" x2="328.9" y2="340.7" class="lead"/><circle cx="328.9" cy="340.7" r="1.8" class="dot"/><line x1="384" y1="364" x2="326.4" y2="355.5" class="lead"/><circle cx="326.4" cy="355.5" r="1.8" class="dot"/><text x="388" y="368" class="bn" text-anchor="start">ক্রোমোজোম</text></g>
-<g class="s3"><line x1="614" y1="288" x2="541.6" y2="342.4" class="lead"/><circle cx="541.6" cy="342.4" r="1.8" class="dot"/><text x="618" y="292" class="bn" text-anchor="start">নিউক্লিওলাস</text></g>
-<g class="s3"><line x1="614" y1="326" x2="559.7" y2="319.4" class="lead"/><circle cx="559.7" cy="319.4" r="1.8" class="dot"/><text x="618" y="330" class="bn" text-anchor="start">ক্রোমাটিড</text></g>
+<g class="s2"><line x1="384" y1="364" x2="326.4" y2="340.7" class="lead"/><circle cx="326.4" cy="340.7" r="1.8" class="dot"/><line x1="384" y1="364" x2="322.8" y2="362" class="lead"/><circle cx="322.8" cy="362" r="1.8" class="dot"/><text x="388" y="368" class="bn" text-anchor="start">ক্রোমোজোম</text></g>
+<g class="s3"><line x1="614" y1="326" x2="542" y2="343.5" class="lead"/><circle cx="542" cy="343.5" r="1.8" class="dot"/><text x="618" y="330" class="bn" text-anchor="start">নিউক্লিওলাস</text></g>
+<g class="s3"><line x1="614" y1="288" x2="562" y2="328.4" class="lead"/><circle cx="562" cy="328.4" r="1.8" class="dot"/><text x="618" y="292" class="bn" text-anchor="start">ক্রোমাটিড</text></g>
 <g class="s3"><line x1="614" y1="358" x2="552.3" y2="359.4" class="lead"/><circle cx="552.3" cy="359.4" r="1.8" class="dot"/><text x="618" y="362" class="bn" text-anchor="start">সেন্ট্রোমিয়ার</text></g>
-<g class="s3"><line x1="614" y1="392" x2="590.8" y2="385" class="lead"/><circle cx="590.8" cy="385" r="1.8" class="dot"/><text x="618" y="396" class="bn" text-anchor="start">অ্যাস্টার রশ্মি</text></g>
+<g class="s3"><line x1="614" y1="392" x2="590.8" y2="380.7" class="lead"/><circle cx="590.8" cy="380.7" r="1.8" class="dot"/><text x="618" y="396" class="bn" text-anchor="start">অ্যাস্টার রশ্মি</text></g>
 </svg>
 :::
 
@@ -220,13 +220,13 @@
 <g transform="translate(30 -10) rotate(-25) scale(0.9)"><path d="M-4 -6 Q-2 -2.4 -1.6 0 Q-2 6 -7 15" style="fill:none;stroke:#2563eb;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/><path d="M4 -6 Q2 -2.4 1.6 0 Q2 6 7 15" style="fill:none;stroke:#2563eb;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/><circle cx="0" cy="0" r="2.6" style="fill:#ffe066;stroke:#17202e;stroke-width:.8"/></g></g></g><text x="80" y="212" class="bn b tC" text-anchor="middle">উদ্ভিদকোষ</text><text x="432" y="212" class="bn b tB" text-anchor="middle">প্রাণিকোষ</text>
 <g class="s2"><line x1="162" y1="28" x2="80" y2="28" class="lead"/><circle cx="80" cy="28" r="1.8" class="dot"/><text x="166" y="32" class="bn" text-anchor="start">মেরু</text></g>
 <g class="s2"><line x1="162" y1="56" x2="123.7" y2="71.2" class="lead"/><circle cx="123.7" cy="71.2" r="1.8" class="dot"/><text x="166" y="60" class="bn" text-anchor="start">স্পিন্ডল যন্ত্র</text></g>
-<g class="s4"><line x1="162" y1="86" x2="113" y2="84" class="lead"/><circle cx="113" cy="84" r="1.8" class="dot"/><text x="166" y="90" class="bn" text-anchor="start">ক্রোমোজোম</text></g>
-<g class="s1"><line x1="162" y1="114" x2="84" y2="74" class="lead"/><circle cx="84" cy="74" r="1.8" class="dot"/><text x="166" y="118" class="bn" text-anchor="start">লুপ্তপ্রায়</text><text x="166" y="135" class="bn" text-anchor="start">নিউক্লিওলাস</text></g>
+<g class="s4"><line x1="162" y1="126" x2="118" y2="96.9" class="lead"/><circle cx="118" cy="96.9" r="1.8" class="dot"/><text x="166" y="130" class="bn" text-anchor="start">ক্রোমোজোম</text></g>
+<g class="s1"><line x1="162" y1="84" x2="84" y2="74" class="lead"/><circle cx="84" cy="74" r="1.8" class="dot"/><text x="166" y="88" class="bn" text-anchor="start">লুপ্তপ্রায়</text><text x="166" y="105" class="bn" text-anchor="start">নিউক্লিওলাস</text></g>
 <g class="s1"><line x1="162" y1="158" x2="111" y2="131" class="lead"/><circle cx="111" cy="131" r="1.8" class="dot"/><text x="166" y="162" class="bn" text-anchor="start">লুপ্তপ্রায় নিউক্লিয়ার</text><text x="166" y="179" class="bn" text-anchor="start">মেমব্রেন</text></g>
 <g class="s2"><line x1="528" y1="34" x2="436" y2="40" class="lead"/><circle cx="436" cy="40" r="1.8" class="dot"/><text x="532" y="38" class="bn" text-anchor="start">সেন্ট্রিওল</text></g>
-<g class="s4"><line x1="528" y1="76" x2="465" y2="86" class="lead"/><circle cx="465" cy="86" r="1.8" class="dot"/><text x="532" y="80" class="bn" text-anchor="start">ক্রোমোজোম</text></g>
+<g class="s4"><line x1="528" y1="76" x2="462.9" y2="85.3" class="lead"/><circle cx="462.9" cy="85.3" r="1.8" class="dot"/><text x="532" y="80" class="bn" text-anchor="start">ক্রোমোজোম</text></g>
 <g class="s2"><line x1="528" y1="114" x2="483.5" y2="106" class="lead"/><circle cx="483.5" cy="106" r="1.8" class="dot"/><text x="532" y="118" class="bn" text-anchor="start">স্পিন্ডল যন্ত্র</text></g>
-<g class="s2"><line x1="528" y1="158" x2="446" y2="166" class="lead"/><circle cx="446" cy="166" r="1.8" class="dot"/><text x="532" y="162" class="bn" text-anchor="start">অ্যাস্টার রশ্মি</text></g>
+<g class="s2"><line x1="528" y1="158" x2="447" y2="164" class="lead"/><circle cx="447" cy="164" r="1.8" class="dot"/><text x="532" y="162" class="bn" text-anchor="start">অ্যাস্টার রশ্মি</text></g>
 </svg>
 :::
 
@@ -237,7 +237,7 @@
 4. **নিউক্লিয়াসের কাঠামো মিলিয়ে যায়:** নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তি ঘটতে থাকে।
 :::
 
-**প্রাণিকোষে বাড়তি যা হয়:** আগেই বিভক্ত হওয়া সেন্ট্রিওল দুটি দুই মেরুতে অবস্থান নেয়। প্রতিটি সেন্ট্রিওলের চারদিক থেকে রশ্মি ছড়িয়ে পড়ে; একে **অ্যাস্টার-রে** (aster ray) বা অ্যাস্টার রশ্মি বলে।
+**প্রাণিকোষে বাড়তি যা হয়:** স্পিন্ডল যন্ত্র তৈরির পাশাপাশি আগেই বিভক্ত হওয়া সেন্ট্রিওল দুটি দুই মেরুতে অবস্থান নেয়। প্রতিটি সেন্ট্রিওলের চারদিক থেকে রশ্মি ছড়িয়ে পড়ে; একে **অ্যাস্টার-রে** (aster ray) বা অ্যাস্টার রশ্মি বলে।
 
 ::: compare স্পিন্ডল তন্তু ও আকর্ষণ তন্তুর পার্থক্য
 | বিষয় | স্পিন্ডল তন্তু | আকর্ষণ তন্তু |
@@ -280,13 +280,13 @@
 <g class="s1"><line x1="162" y1="28" x2="80" y2="28" class="lead"/><circle cx="80" cy="28" r="1.8" class="dot"/><text x="166" y="32" class="bn" text-anchor="start">মেরু</text></g>
 <g class="s1"><line x1="162" y1="56" x2="123.7" y2="71.2" class="lead"/><circle cx="123.7" cy="71.2" r="1.8" class="dot"/><text x="166" y="60" class="bn" text-anchor="start">স্পিন্ডল তন্তু</text></g>
 <g class="s2"><line x1="162" y1="86" x2="136" y2="100" class="lead"/><circle cx="136" cy="100" r="1.8" class="dot"/><text x="166" y="90" class="bn" text-anchor="start">বিষুবীয় অঞ্চল</text></g>
-<g class="s3"><line x1="162" y1="118" x2="120" y2="110" class="lead"/><circle cx="120" cy="110" r="1.8" class="dot"/><line x1="162" y1="118" x2="97" y2="111" class="lead"/><circle cx="97" cy="111" r="1.8" class="dot"/><text x="166" y="122" class="bn" text-anchor="start">ক্রোমোজোম</text></g>
+<g class="s3"><line x1="162" y1="118" x2="120.8" y2="110.7" class="lead"/><circle cx="120.8" cy="110.7" r="1.8" class="dot"/><line x1="162" y1="118" x2="96.8" y2="110" class="lead"/><circle cx="96.8" cy="110" r="1.8" class="dot"/><text x="166" y="122" class="bn" text-anchor="start">ক্রোমোজোম</text></g>
 <g class="s4"><line x1="162" y1="152" x2="92" y2="148" class="lead"/><circle cx="92" cy="148" r="1.8" class="dot"/><text x="166" y="156" class="bn" text-anchor="start">ক্রোমোজোমাল তন্তু</text></g>
 <g class="s1"><line x1="528" y1="30" x2="435" y2="40" class="lead"/><circle cx="435" cy="40" r="1.8" class="dot"/><text x="532" y="34" class="bn" text-anchor="start">মেরু অঞ্চল</text></g>
 <g class="s1"><line x1="528" y1="58" x2="475.7" y2="76" class="lead"/><circle cx="475.7" cy="76" r="1.8" class="dot"/><text x="532" y="62" class="bn" text-anchor="start">স্পিন্ডল তন্তু</text></g>
-<g class="s3"><line x1="528" y1="88" x2="464" y2="109" class="lead"/><circle cx="464" cy="109" r="1.8" class="dot"/><line x1="528" y1="88" x2="472" y2="109" class="lead"/><circle cx="472" cy="109" r="1.8" class="dot"/><text x="532" y="92" class="bn" text-anchor="start">ক্রোমাটিডদ্বয়</text></g>
-<g class="s3"><line x1="528" y1="120" x2="468" y2="101" class="lead"/><circle cx="468" cy="101" r="1.8" class="dot"/><text x="532" y="124" class="bn" text-anchor="start">সেন্ট্রোমিয়ার</text></g>
-<g class="s1"><line x1="528" y1="158" x2="446" y2="166" class="lead"/><circle cx="446" cy="166" r="1.8" class="dot"/><text x="532" y="162" class="bn" text-anchor="start">অ্যাস্টার-রে</text></g>
+<g class="s3"><line x1="528" y1="120" x2="463.2" y2="110.7" class="lead"/><circle cx="463.2" cy="110.7" r="1.8" class="dot"/><line x1="528" y1="120" x2="472.8" y2="110.7" class="lead"/><circle cx="472.8" cy="110.7" r="1.8" class="dot"/><text x="532" y="124" class="bn" text-anchor="start">ক্রোমাটিডদ্বয়</text></g>
+<g class="s3"><line x1="528" y1="88" x2="468" y2="100" class="lead"/><circle cx="468" cy="100" r="1.8" class="dot"/><text x="532" y="92" class="bn" text-anchor="start">সেন্ট্রোমিয়ার</text></g>
+<g class="s1"><line x1="528" y1="158" x2="447" y2="164" class="lead"/><circle cx="447" cy="164" r="1.8" class="dot"/><text x="532" y="162" class="bn" text-anchor="start">অ্যাস্টার-রে</text></g>
 </svg>
 :::
 

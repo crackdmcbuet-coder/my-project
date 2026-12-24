@@ -111,21 +111,26 @@
 <g class="s4">
 <rect x="285" y="210" width="270" height="195" rx="8" class="fillD sD"/>
 <text x="420" y="234" class="bn b tD" text-anchor="middle">৪. সবল নিউক্লীয় বল</text>
-<circle cx="389.7" cy="316.4" r="13" class="" style="fill:#f28b82;stroke:#a83232"/><text x="389.702" y="320.875" class="num" text-anchor="middle">p</text>
-<circle cx="370.0" cy="327.8" r="13" class="" style="fill:#f28b82;stroke:#a83232"/><text x="370" y="332.25" class="num" text-anchor="middle">p</text>
-<circle cx="350.3" cy="316.4" r="13" class="" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="350.298" y="320.875" class="num" text-anchor="middle">n</text>
-<circle cx="350.3" cy="293.6" r="13" class="" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="350.298" y="298.125" class="num" text-anchor="middle">n</text>
-<circle cx="370.0" cy="282.2" r="13" class="" style="fill:#f28b82;stroke:#a83232"/><text x="370" y="286.75" class="num" text-anchor="middle">p</text>
-<circle cx="389.7" cy="293.6" r="13" class="" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="389.702" y="298.125" class="num" text-anchor="middle">n</text>
-<circle cx="370.0" cy="305.0" r="13" class="" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="370" y="309.5" class="num" text-anchor="middle">n</text>
-<line x1="296.0" y1="305.0" x2="331.0" y2="305.0" class="arrow thick sR"/>
-<line x1="444.0" y1="305.0" x2="409.0" y2="305.0" class="arrow thick sR"/>
-<line x1="370.0" y1="240.0" x2="370.0" y2="266.0" class="arrow thick sR"/>
-<line x1="370.0" y1="372.0" x2="370.0" y2="344.0" class="arrow thick sR"/>
-<text x="490" y="276" class="bn small" text-anchor="middle">নিউট্রন</text>
-<text x="490" y="336" class="bn small" text-anchor="middle">প্রোটন</text>
-<line x1="466.0" y1="272.0" x2="399.0" y2="291.0" class="lead"/>
-<line x1="464.0" y1="332.0" x2="399.0" y2="319.0" class="lead"/>
+<circle cx="366" cy="310" r="64" style="fill:#fff;fill-opacity:.6;stroke:#8a78b8;stroke-dasharray:4 3"/>
+<circle cx="366.0" cy="263.0" r="12" style="fill:#f28b82;stroke:#a83232"/><text x="366.0" y="267.5" class="num" text-anchor="middle">p</text>
+<line x1="366.0" y1="276.0" x2="366.0" y2="296.0" class="arrow2 sR"/>
+<circle cx="406.7" cy="286.5" r="12" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="406.7" y="291.0" class="num" text-anchor="middle">n</text>
+<line x1="395.4" y1="293.0" x2="378.1" y2="303.0" class="arrow2 sR"/>
+<circle cx="406.7" cy="333.5" r="12" style="fill:#f28b82;stroke:#a83232"/><text x="406.7" y="338.0" class="num" text-anchor="middle">p</text>
+<line x1="395.4" y1="327.0" x2="378.1" y2="317.0" class="arrow2 sR"/>
+<circle cx="366.0" cy="357.0" r="12" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="366.0" y="361.5" class="num" text-anchor="middle">n</text>
+<line x1="366.0" y1="344.0" x2="366.0" y2="324.0" class="arrow2 sR"/>
+<circle cx="325.3" cy="333.5" r="12" style="fill:#f28b82;stroke:#a83232"/><text x="325.3" y="338.0" class="num" text-anchor="middle">p</text>
+<line x1="336.6" y1="327.0" x2="353.9" y2="317.0" class="arrow2 sR"/>
+<circle cx="325.3" cy="286.5" r="12" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="325.3" y="291.0" class="num" text-anchor="middle">n</text>
+<line x1="336.6" y1="293.0" x2="353.9" y2="303.0" class="arrow2 sR"/>
+<circle cx="366.0" cy="310.0" r="12" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="366.0" y="314.5" class="num" text-anchor="middle">n</text>
+<text x="500" y="268" class="bn small" text-anchor="middle">নিউট্রন</text>
+<text x="500" y="318" class="bn small" text-anchor="middle">প্রোটন</text>
+<text x="494" y="348" class="bn small tR" text-anchor="middle">নিজেদের মাঝে</text>
+<text x="494" y="364" class="bn small tR" text-anchor="middle">আকর্ষণ</text>
+<line x1="476" y1="264" x2="415.7" y2="283.5" class="lead"/>
+<line x1="476" y1="314" x2="417.7" y2="331.5" class="lead"/>
 <text x="420" y="392" class="bn small b" text-anchor="middle">পাল্লা: 10<tspan dy="-5" font-size="0.76em">−15</tspan><tspan dy="5">​</tspan> m</text>
 </g>
 </svg>

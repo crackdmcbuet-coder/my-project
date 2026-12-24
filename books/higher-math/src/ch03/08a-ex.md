@@ -30,7 +30,7 @@
 <text x="134.0" y="120.0" class="num s1" text-anchor="end">3</text>
 <text x="82.0" y="102.0" class="lbl" text-anchor="end">a</text>
 <text x="198.0" y="102.0" class="lbl" text-anchor="start">a</text>
-<text x="95.0" y="178.0" class="num s2" text-anchor="middle">a/2</text>
+<text x="95.0" y="172.0" class="num s2" text-anchor="middle">a/2</text>
 </svg>
 :::
 
@@ -58,31 +58,31 @@ $\triangle ABC$ এর ক্ষেত্রে—
 :::
 ::: sol
 ::: fig চিত্র: $AC$ ও $BC$ একই রেখে $\angle ACB$ ছোট করলে বিপরীত বাহু $AB$-ও ছোট হয়
-<svg viewBox="0 0 480 210" width="480" class="anim">
+<svg viewBox="0 0 480 214" width="480" class="anim">
 <polygon points="35.0,80.7 160.0,150.0 75.0,150.0" class="fillB s1"/>
 <line x1="35.0" y1="80.7" x2="160.0" y2="150.0" pathLength="1" class="draw s1 thick hl"/>
 <path d="M 67.0 136.1 A 16 16 0 0 1 91.0 150.0" class="arc s1"/>
 <text x="35.0" y="72.7" class="lbl s1" text-anchor="middle">A</text>
 <text x="170.0" y="158.0" class="lbl s1" text-anchor="middle">B</text>
 <text x="66.0" y="163.0" class="lbl s1" text-anchor="middle">C</text>
-<text x="105.0" y="178.0" class="bn b s1" text-anchor="middle">স্থূলকোণ</text>
-<text x="105.0" y="198.0" class="num small s1" text-anchor="middle">AB² &gt; AC² + BC²</text>
+<text x="105.0" y="187.0" class="bn b s1" text-anchor="middle">স্থূলকোণ</text>
+<text x="105.0" y="206.0" class="num small s1" text-anchor="middle">AB² &gt; AC² + BC²</text>
 <polygon points="225.0,70.0 310.0,150.0 225.0,150.0" class="fillA s2"/>
 <line x1="225.0" y1="70.0" x2="310.0" y2="150.0" pathLength="1" class="draw s2 thick hl"/>
 <path d="M 225.0 141.0 L 234.0 141.0 L 234.0 150.0" class="thin s2"/>
 <text x="225.0" y="62.0" class="lbl s2" text-anchor="middle">A</text>
 <text x="320.0" y="158.0" class="lbl s2" text-anchor="middle">B</text>
 <text x="216.0" y="163.0" class="lbl s2" text-anchor="middle">C</text>
-<text x="255.0" y="178.0" class="bn b s2" text-anchor="middle">সমকোণ</text>
-<text x="255.0" y="198.0" class="num small s2" text-anchor="middle">AB² = AC² + BC²</text>
+<text x="255.0" y="187.0" class="bn b s2" text-anchor="middle">সমকোণ</text>
+<text x="255.0" y="206.0" class="num small s2" text-anchor="middle">AB² = AC² + BC²</text>
 <polygon points="405.0,80.7 450.0,150.0 365.0,150.0" class="fillC s3"/>
 <line x1="405.0" y1="80.7" x2="450.0" y2="150.0" pathLength="1" class="draw s3 thick hl"/>
 <path d="M 373.0 136.1 A 16 16 0 0 1 381.0 150.0" class="arc s3"/>
 <text x="405.0" y="72.7" class="lbl s3" text-anchor="middle">A</text>
 <text x="460.0" y="158.0" class="lbl s3" text-anchor="middle">B</text>
 <text x="356.0" y="163.0" class="lbl s3" text-anchor="middle">C</text>
-<text x="395.0" y="178.0" class="bn b s3" text-anchor="middle">সূক্ষ্মকোণ</text>
-<text x="395.0" y="198.0" class="num small s3" text-anchor="middle">AB² &lt; AC² + BC²</text>
+<text x="395.0" y="187.0" class="bn b s3" text-anchor="middle">সূক্ষ্মকোণ</text>
+<text x="395.0" y="206.0" class="num small s3" text-anchor="middle">AB² &lt; AC² + BC²</text>
 </svg>
 :::
 

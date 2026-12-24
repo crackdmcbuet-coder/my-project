@@ -19,7 +19,7 @@ $$\angle A=\angle D \ \text{ এবং } \ \frac{AB}{DE}=\frac{AC}{DF} \ \Righta
 :::
 
 ::: fig চিত্র: উপপাদ্য ৩৪ — $AP=DE$, $AQ=DF$ কেটে $P,Q$ যোগ করা হয়েছে
-<svg viewBox="0 0 480 220" width="460" class="anim">
+<svg viewBox="0 0 480 220" width="359" class="anim">
 <polygon points="105,30 59.5,134 202.5,134" class="fillA s4"/>
 <polygon points="345,60 299.5,164 442.5,164" class="fillA s4"/>
 <polygon points="105,30 35,190 255,190"/>
@@ -61,17 +61,21 @@ $$\angle A=\angle D \ \text{ এবং } \ \frac{AB}{DE}=\frac{AC}{DF} \ \Righta
 
 **অঙ্কন:** ত্রিভুজ দুইটির অনুরূপ বাহুগুলো অসমান ধরি এবং $\triangle ABC$-কে বড় ধরি। $AB$ বাহুতে $P$ এবং $AC$ বাহুতে $Q$ বিন্দু নিই যেন $AP=DE$ ও $AQ=DF$ হয়। $P,Q$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\triangle APQ$ ও $\triangle DEF$-এ $AP=DE$, $AQ=DF$ এবং অন্তর্ভুক্ত $\angle A=\angle D$ | অঙ্কন ও কল্পনা |
+| ১. $\triangle APQ$ ও $\triangle DEF$-এ $AP=DE$, $AQ=DF$<br>এবং অন্তর্ভুক্ত $\angle A=\angle D$ | অঙ্কন ও কল্পনা |
 | ২. $\therefore\ \triangle APQ\cong\triangle DEF$ | বাহু-কোণ-বাহু উপপাদ্য |
 | ৩. $\therefore\ \angle APQ=\angle E$ এবং $\angle AQP=\angle F$ | সর্বসম ত্রিভুজের অনুরূপ কোণ |
 | ৪. $\dfrac{AB}{DE}=\dfrac{AC}{DF}$, সুতরাং $\dfrac{AB}{AP}=\dfrac{AC}{AQ}$ | কল্পনা; $DE=AP$, $DF=AQ$ বসিয়ে |
 | ৫. $\therefore\ \dfrac{AB-AP}{AP}=\dfrac{AC-AQ}{AQ}$, অর্থাৎ $\dfrac{PB}{AP}=\dfrac{QC}{AQ}$ | বিয়োজন করে |
 | ৬. $\therefore\ PQ\parallel BC$ | উপপাদ্য ২৯ |
-| ৭. $\therefore\ \angle ABC=\angle APQ$ এবং $\angle ACB=\angle AQP$ | $PQ\parallel BC$; $AB$ ও $AC$ ছেদকের অনুরূপ কোণ |
+| ৭. $\therefore\ \angle ABC=\angle APQ$ এবং $\angle ACB=\angle AQP$ | অনুরূপ কোণ ($PQ\parallel BC$) |
 | ৮. $\therefore\ \angle A=\angle D$, $\angle B=\angle E$, $\angle C=\angle F$ | কল্পনা এবং ধাপ ৩ ও ৭ |
 | ৯. অর্থাৎ $\triangle ABC$ ও $\triangle DEF$ সদৃশকোণী, তাই সদৃশ | উপপাদ্য ৩২ **(প্রমাণিত)** |
 
@@ -87,7 +91,7 @@ $$\angle A=\angle D \ \text{ এবং } \ \frac{AB}{DE}=\frac{AC}{DF} \ \Righta
 4. **সিদ্ধান্ত লেখো:** অনুপাত সমান হলে সদৃশ; শীর্ষের ক্রম মিলিয়ে নাম লেখো।
 :::
 
-::: example উদাহরণ ক — সদৃশতা যাচাই ও তৃতীয় বাহু নির্ণয়
+::: example সদৃশতা যাচাই ও তৃতীয় বাহু নির্ণয়
 $\triangle ABC$-এ $AB=5$ সেমি, $AC=8$ সেমি, $BC=7$ সেমি, $\angle A=60^\circ$ এবং $\triangle DEF$-এ $DE=7.5$ সেমি, $DF=12$ সেমি, $\angle D=60^\circ$। দেখাও যে ত্রিভুজ দুইটি সদৃশ এবং $EF$ নির্ণয় করো।
 
 ::: sol
@@ -110,7 +114,7 @@ EF &= 10.5
 :::
 :::
 
-::: example উদাহরণ খ — সাধারণ কোণওয়ালা দুই ত্রিভুজ
+::: example সাধারণ কোণওয়ালা দুই ত্রিভুজ
 $\triangle ABC$-এ $AB=9$, $AC=12$, $BC=10.5$ সেমি। $AB$-এর উপর $D$ এবং $AC$-এর উপর $E$ এমন দুইটি বিন্দু যে $AD=8$ সেমি ও $AE=6$ সেমি। প্রমাণ করো যে $\angle ADE=\angle ACB$ এবং $DE$ নির্ণয় করো।
 
 ::: sol

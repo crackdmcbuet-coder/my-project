@@ -84,9 +84,9 @@ $5$ অণু গ্লুকোজের সবাত শ্বসনে কত
 $1$ অণু পাইরুভিক এসিড মাইটোকন্ড্রিয়ায় সম্পূর্ণ জারিত হলে কত অণু ATP ও $\mathrm{CO_2}$ পাওয়া যায়?
 
 ::: sol
-**অ্যাসিটাইল Co-A সৃষ্টি:** $1$ অণু $\mathrm{NADH+H^+}$ থেকে $3$ অণু ATP; সঙ্গে $1$ অণু $\mathrm{CO_2}$।
+**অ্যাসিটাইল Co-A সৃষ্টি:** $1$ অণু $\mathrm{NADH+H^+}$ থেকে $3$ অণু ATP; সাথে $1$ অণু $\mathrm{CO_2}$।
 
-**ক্রেবস চক্র:** $3\times3+1\times2+1\times1=12$ অণু ATP; সঙ্গে $2$ অণু $\mathrm{CO_2}$।
+**ক্রেবস চক্র:** $3\times3+1\times2+1\times1=12$ অণু ATP; সাথে $2$ অণু $\mathrm{CO_2}$।
 
 **মোট:** ATP $=3+12=15$; $\mathrm{CO_2}$ $=1+2=3$।
 
@@ -114,7 +114,7 @@ $1$ অণু পাইরুভিক এসিড মাইটোকন্ড�
 <rect x="20" y="70" width="90" height="40" rx="8" class="fillR sR s1"/>
 <text x="65.0" y="95.0" class="bn s1 b" text-anchor="middle">গ্লুকোজ</text>
 <line x1="110" y1="90" x2="196" y2="90" class="arrow s2"/>
-<text x="152" y="80" class="bn small b s2" text-anchor="middle">ধাপ ১</text>
+<text x="138" y="80" class="bn small b s2" text-anchor="middle">ধাপ ১</text>
 <rect x="200" y="64" width="150" height="52" rx="8" class="fillA sA s2"/>
 <text x="275.0" y="86.0" class="bn s2 b" text-anchor="middle">২ পাইরুভিক এসিড</text>
 <text x="275.0" y="104.0" class="bn s2 small" text-anchor="middle">অসম্পূর্ণ জারণ</text>
@@ -122,7 +122,7 @@ $1$ অণু পাইরুভিক এসিড মাইটোকন্ড�
 <rect x="20" y="152" width="136" height="46" rx="8" class="fillY sB s3"/>
 <text x="88.0" y="171.0" class="bn s3 b" text-anchor="middle">নিট 2 ATP</text>
 <text x="88.0" y="189.0" class="bn s3 small" text-anchor="middle">4 তৈরি − 2 খরচ</text>
-<path d="M350 90 H394" class="arrow s3"/>
+<path d="M174 90 V46 H468 V62" class="arrow s3"/>
 <rect x="398" y="66" width="140" height="48" rx="8" class="fillB sB s3"/>
 <text x="468.0" y="86.0" class="bn s3 b" text-anchor="middle">2 NADH+H⁺</text>
 <text x="468.0" y="104.0" class="bn s3 small" text-anchor="middle">বিজারিত NAD</text>
@@ -185,7 +185,7 @@ $1$ অণু পাইরুভিক এসিড মাইটোকন্ড�
 |:---|:---|:---|
 | অক্সিজেন | প্রয়োজন হয় | প্রয়োজন হয় না |
 | শ্বসনিক বস্তুর জারণ | সম্পূর্ণ | আংশিক বা অসম্পূর্ণ |
-| উৎপাদ | $\mathrm{CO_2}$, পানি ও শক্তি | ইথাইল অ্যালকোহল ও $\mathrm{CO_2}$, অথবা ল্যাকটিক এসিড; সঙ্গে সামান্য শক্তি |
+| উৎপাদ | $\mathrm{CO_2}$, পানি ও শক্তি | ইথাইল অ্যালকোহল ও $\mathrm{CO_2}$, অথবা ল্যাকটিক এসিড; সাথে সামান্য শক্তি |
 | শক্তি | $686$ k Cal / Mole | $56$ k Cal / Mole |
 | নিট ATP (১ অণু গ্লুকোজে) | $38$ অণু | $2$ অণু |
 | ধাপ | ৪টি | ২টি |
@@ -265,7 +265,7 @@ $\mathrm{NADH+H^+}$ ও $\mathrm{FADH_2}$ জারিত হলে উচ্চ
 (ক) $38$ k Cal  (খ) $56$ k Cal  (গ) $686$ k Cal  (ঘ) $2$ k Cal
 :::
 ::: sol
-অবাত শ্বসনে শক্তি $56$ k Cal / Mole। $686$ k Cal / Mole সবাত শ্বসনের মান; $38$ ও $2$ হলো ATP-র সংখ্যা।
+অবাত শ্বসনে শক্তি $56$ k Cal / Mole। $686$ k Cal / Mole সবাত শ্বসনের মান; $38$ ও $2$ হলো ATP-এর সংখ্যা।
 
 **উত্তর:** (খ)
 :::

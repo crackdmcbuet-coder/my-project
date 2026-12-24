@@ -8,7 +8,7 @@
 - ঘর্ষণের প্রকারভেদ, বেগের উপর ঘর্ষণের প্রভাব, ঘর্ষণ কমানো-বাড়ানোর উপায় এবং জীবনে ঘর্ষণের ইতিবাচক দিক ব্যাখ্যা করতে পারবে।
 :::
 
-## ৩.১ জড়তা এবং বলের ধারণা: নিউটনের প্রথম সূত্র
+## ৩.১ জড়তা এবং বলের ধারণা: নিউটনের প্রথম গতি সূত্র
 
 গোলের দিকে ছুটে আসা ফুটবল গোলরক্ষকের হাতে লেগে থেমে গেল। বলটির বেগ বদলাল কেন? কারণ গোলরক্ষকের হাত তার উপর **বল (force)** প্রয়োগ করেছে। আগের অধ্যায়ে তুমি বেগ আর বেগের পরিবর্তন মাপতে শিখেছ; এই অধ্যায়ে শিখবে সেই পরিবর্তনের *কারণ*। আইজ্যাক নিউটনের তিনটি সূত্র এই গল্পের মূল কাঠামো।
 
@@ -29,7 +29,7 @@
     - **নিয়ন্ত্রণ** — কমানো ও বাড়ানো
 :::
 
-### নিউটনের প্রথম সূত্র (Newton's First Law)
+### নিউটনের প্রথম সূত্র (Newton's First Law of Motion)
 
 ::: concept বস্তু নিজে থেকে কিছু বদলায় না
 টেবিলে রাখা বই নিজে থেকে হাঁটা শুরু করে না। একইভাবে, একটা চলন্ত বস্তুও নিজে থেকে থামে না, জোরে ছোটে না, বাঁকও নেয় না। বস্তুর বেগে কোনো পরিবর্তন দেখলেই বুঝবে, বাইরে থেকে কেউ বা কিছু তার উপর বল প্রয়োগ করেছে।
@@ -45,13 +45,15 @@
 ::: fig চিত্র: প্রথম সূত্রের দুটি অংশ (ওয়েব সংস্করণে ধাপে ধাপে দেখা যায়)
 <svg viewBox="0 0 560 244" width="520" class="anim">
 <text x="10" y="24" class="bn b tA" text-anchor="start">স্থির বস্তু</text>
-<line x1="120" y1="70" x2="500" y2="70" class=""/>
-<rect x="150" y="44" width="40" height="26" rx="4" class="fillA sA "/>
-<text x="170" y="90" class="bn small" text-anchor="middle">এখন</text>
-<line x1="210" y1="57" x2="330" y2="57" class="arrow aux s1"/>
-<text x="270" y="46" class="bn small tA s1" text-anchor="middle">বল নেই</text>
-<rect x="350" y="44" width="40" height="26" rx="4" class="fillA sA s2"/>
-<text x="370" y="90" class="bn small s2" text-anchor="middle">পরেও একই জায়গায়</text>
+<line x1="120" y1="70" x2="270" y2="70"/>
+<line x1="195" y1="70" x2="195" y2="78" class="hl"/>
+<rect x="175" y="44" width="40" height="26" rx="4" class="fillA sA"/>
+<text x="195" y="94" class="bn small" text-anchor="middle">এখন</text>
+<text x="315" y="62" class="bn small tA s1" text-anchor="middle">বল নেই</text>
+<line x1="360" y1="70" x2="510" y2="70" class="s2"/>
+<line x1="435" y1="70" x2="435" y2="78" class="hl s2"/>
+<rect x="415" y="44" width="40" height="26" rx="4" class="fillA sA s2"/>
+<text x="435" y="94" class="bn small s2" text-anchor="middle">পরেও একই জায়গায়</text>
 <text x="10" y="128" class="bn b tC" text-anchor="start">সমবেগে চলা বস্তু</text>
 <line x1="20" y1="185" x2="540" y2="185" class=""/>
 <rect x="40" y="159" width="40" height="26" rx="4" class="fillC sC s3"/>
@@ -182,8 +184,8 @@
 <circle cx="347" cy="194" r="4" class="dot s1"/>
 <circle cx="473" cy="194" r="13" class="fillGray s1"/>
 <circle cx="473" cy="194" r="4" class="dot s1"/>
-<line x1="394" y1="176" x2="400" y2="144" class="s3" style="stroke:#2f6fd0;stroke-width:7;stroke-linecap:round"/>
-<line x1="406" y1="176" x2="400" y2="144" class="s3" style="stroke:#2f6fd0;stroke-width:7;stroke-linecap:round"/>
+<line x1="394" y1="176" x2="400" y2="144" class="s2" style="stroke:#2f6fd0;stroke-width:7;stroke-linecap:round"/>
+<line x1="406" y1="176" x2="400" y2="144" class="s2" style="stroke:#2f6fd0;stroke-width:7;stroke-linecap:round"/>
 <line x1="400" y1="144" x2="385.972" y2="115.239" class="s3" style="stroke:#e8833a;stroke-width:14;stroke-linecap:round"/>
 <line x1="385.972" y1="115.239" x2="406.38" y2="131.988" class="s3" style="stroke:#c9682a;stroke-width:5;stroke-linecap:round"/>
 <circle cx="379.4" cy="101.8" r="9" class="s3" style="fill:#f3c9a0;stroke:#8a5a32"/>
@@ -193,9 +195,9 @@
 <text x="448" y="231" class="bn small tC s1" text-anchor="end">বাসের গতির দিক</text>
 <line x1="381.972" y1="109.239" x2="340" y2="56" class="lead s3"/>
 <text x="292" y="50" class="bn small tB s3" text-anchor="start">উপরের অংশ স্থির থাকতে চায়</text>
-<line x1="409" y1="166" x2="435" y2="150" class="lead s2"/>
-<text x="437" y="146" class="bn small tA s2" text-anchor="start">নিচের</text>
-<text x="437" y="161" class="bn small tA s2" text-anchor="start">অংশ চলে</text>
+<line x1="409" y1="166" x2="424" y2="152" class="lead s2"/>
+<text x="426" y="146" class="bn small tA s2" text-anchor="start">নিচের</text>
+<text x="426" y="161" class="bn small tA s2" text-anchor="start">অংশ চলে</text>
 <line x1="373.972" y1="137.239" x2="347.972" y2="137.239" class="arrow hl s4"/>
 <text x="410" y="252" class="bn small b s4" text-anchor="middle">ফল: যাত্রী পেছনে হেলে পড়ে</text>
 </svg>
@@ -287,7 +289,7 @@
 <text x="40" y="162" class="bn small" text-anchor="end">গ্লাস</text>
 <path d="M240 90 L250 190 H300 L310 90" class="fillA sA s1" style="fill-opacity:.55"/>
 <rect x="296" y="84" width="100" height="6" rx="1" class="fillRed s2"/>
-<ellipse cx="275" cy="79" rx="13" ry="4.5" class="fillGold s1"/>
+<ellipse cx="275" cy="79" rx="13" ry="4.5" class="fillGold s2"/>
 <line x1="190" y1="87" x2="226" y2="87" class="arrow hl s1"/>
 <text x="206" y="74" class="bn small tB s1" text-anchor="middle">টোকা</text>
 <line x1="325" y1="70" x2="368" y2="70" class="arrow sR s2"/>

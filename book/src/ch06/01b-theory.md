@@ -8,7 +8,7 @@
 
 Elements-এর প্রথম খণ্ডের শুরুতে ইউক্লিডও এগুলোর পরিচয় দিয়েছেন। আধুনিক দৃষ্টিতে সেগুলোও অসম্পূর্ণ সংজ্ঞা।
 
-::: formula ইউক্লিডের $7$টি বর্ণনা
+::: formula ইউক্লিডের দেওয়া কয়েকটি বর্ণনা (পাঠ্যবইয়ের $7$টি)
 ১. **বিন্দু:** যার কোনো অংশ নেই।
 
 ২. রেখার প্রান্তবিন্দু নেই।
@@ -170,7 +170,7 @@ $7$টি বর্ণনা মনে রাখো তিন ভাগে: ব�
 <line x1="230" y1="215" x2="417.9" y2="215" class="dash aux s4"/>
 <circle cx="417.9" cy="215" r="3" class="dot s5"/>
 <text x="423.9" y="235" class="lbl s5" text-anchor="middle">R</text>
-<text x="38" y="38" class="lbl s1" text-anchor="middle">A</text>
+<text x="54" y="42" class="lbl s1" text-anchor="middle">A</text>
 <text x="257.5" y="126.3" class="lbl s1" text-anchor="middle">B</text>
 <text x="20" y="206" class="lbl s1" text-anchor="middle">C</text>
 <text x="226" y="235" class="lbl s1" text-anchor="middle">D</text>
@@ -209,7 +209,7 @@ $AB$ ও $CD$ রেখাকে ছেদক $PQ$ ছেদ করেছে। 
 <line x1="230" y1="215" x2="417.9" y2="215" class="dash aux s4"/>
 <circle cx="417.9" cy="215" r="3" class="dot s5"/>
 <text x="423.9" y="235" class="lbl s5" text-anchor="middle">R</text>
-<text x="38" y="38" class="lbl s1" text-anchor="middle">A</text>
+<text x="54" y="42" class="lbl s1" text-anchor="middle">A</text>
 <text x="257.5" y="126.3" class="lbl s1" text-anchor="middle">B</text>
 <text x="20" y="206" class="lbl s1" text-anchor="middle">C</text>
 <text x="226" y="235" class="lbl s1" text-anchor="middle">D</text>
@@ -287,6 +287,8 @@ $$\angle PRQ = 180^\circ-155^\circ = 25^\circ$$
 | ২. $BC=AB$ | একই বৃত্তের ব্যাসার্ধ (কেন্দ্র $B$) |
 | ৩. $AC=BC$ | স্বতঃসিদ্ধ ১: দুটিই $AB$-এর সমান |
 | ৪. $AB=BC=AC$, অর্থাৎ $\triangle ABC$ সমবাহু | ধাপ ১, ২ ও ৩ **(প্রমাণিত)** |
+
+লক্ষ করো: বৃত্ত দুটি যে সত্যিই ছেদ করে, তা আমরা ছবি দেখে ধরে নিয়েছি। ইউক্লিডও তা-ই করেছিলেন; তাঁর $5$টি স্বীকার্যে কথাটি আলাদা করে বলা নেই।
 :::
 :::
 
@@ -294,7 +296,7 @@ $$\angle PRQ = 180^\circ-155^\circ = 25^\circ$$
 
 ::: cards লক্ষ করো
 - **স্বীকার্য ১ অসম্পূর্ণ**
-  দুটি ভিন্ন বিন্দু দিয়ে রেখা আঁকা যায় বলা আছে, কিন্তু রেখাটি যে **একটিই** (অনন্য), তা বলা নেই।
+  দুটি ভিন্ন বিন্দু দিয়ে রেখা আঁকা যায় বলা আছে, কিন্তু রেখাটি যে **একটিই** (অনন্য), তা বলা নেই। ৬.২-এর স্বীকার্য ২ এই ফাঁক পূরণ করে।
 - **স্বীকার্য ১–৪ সহজ**
   দেখলেই ‘স্পষ্টই সত্য’ মনে হয়, কিন্তু প্রমাণ করা যায় না। তাই ‘প্রমাণবিহীন সত্য’ বলে মেনে নেওয়া হয়।
 - **স্বীকার্য ৫ জটিল**

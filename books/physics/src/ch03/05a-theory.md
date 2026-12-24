@@ -22,7 +22,6 @@
 <text x="110" y="91" class="lbl tA" text-anchor="middle">m<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></text>
 <circle cx="410" cy="85" r="36" class="fillB sB"/>
 <text x="410" y="91" class="lbl tB" text-anchor="middle">m<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></text>
-<circle cx="110" cy="113" r="0.1" class="nostroke"/>
 <line x1="110" y1="121" x2="110" y2="158" class="thin dash sG s1"/>
 <line x1="410" y1="125" x2="410" y2="158" class="thin dash sG s1"/>
 <line x1="110" y1="150" x2="410" y2="150" class="arrow2 sG s1"/>
@@ -291,7 +290,7 @@ $$F=G\,\frac{mM}{R^2}=m\left(\frac{GM}{R^2}\right)=mg$$
 
 **নির্ণেয়:** স্পেস স্টেশনে মাধ্যাকর্ষণজনিত ত্বরণ $g'$
 
-**সূত্র:** কেন্দ্র থেকে স্টেশনের দূরত্ব $R+r$, তাই $g'=\dfrac{GM}{(R+r)^2}$
+**সূত্র:** কেন্দ্র থেকে স্টেশনের দূরত্ব $R+r$, তাই $g'=\dfrac{GM}{(R+r)^2}$ (এখানে $r$ পৃষ্ঠ থেকে উচ্চতা, মহাকর্ষ সূত্রের দুই ভরের মাঝের দূরত্ব নয়)
 
 হর থেকে $R^2$ বের করে নিলে পরিচিত $\dfrac{GM}{R^2}=g$ চলে আসে:
 
@@ -374,8 +373,8 @@ w' &= 50\times2.45 = 122.5\,\mathrm{N}
 <text x="370" y="207" class="num small s2" text-anchor="middle">0 N</text>
 <line x1="415" y1="107" x2="415" y2="164" class="sR thick arrow s3"/>
 <text x="423" y="142" class="lbl tR s3" text-anchor="start">mg</text>
-<line x1="485" y1="110" x2="485" y2="167" class="sC thick arrow s3"/>
-<text x="493" y="144" class="lbl tC s3" text-anchor="start">g</text>
+<line x1="485" y1="110" x2="485" y2="167" class="sA thick arrow s3"/>
+<text x="493" y="144" class="lbl tA s3" text-anchor="start">g</text>
 <text x="390" y="254" class="bn s4" text-anchor="middle">মেশিন ঠেলে না, N = 0</text>
 <text x="390" y="276" class="bn s4" text-anchor="middle">ওজনহীন মনে হয়</text>
 </svg>

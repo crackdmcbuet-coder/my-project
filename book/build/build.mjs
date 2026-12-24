@@ -154,6 +154,7 @@ async function splitBuild() {
   const pages = {}; const starts = []; let off = front.pages;
   rendered.forEach((r, i) => {
     starts[i] = off;
+    pages[chId(r.ch.n)] = off + 1; // the chapter opener is the part's first page
     for (const [id, p] of Object.entries(rel[i].dests)) pages[id] = off + p;
     off += rel[i].pages;
   });

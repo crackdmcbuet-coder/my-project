@@ -5,6 +5,7 @@ usage: merge.py OUT.pdf TITLE part1.pdf part2.pdf ...
 Keeps every part's outline, and turns the table-of-contents links (printed as
 https://toc.invalid/#anchor placeholders) into real links to the anchor's page.
 """
+import os
 import sys
 
 from pypdf import PdfReader, PdfWriter
@@ -30,6 +31,8 @@ for f in files:
         except Exception:
             pass
         dest.setdefault(name.lstrip("/"), (base + pn, top))
+    stem = os.path.splitext(os.path.basename(f))[0]
+    dest.setdefault(stem, (base, None))  # a part's own name (ch01, ...) means its first page
     w.append(r, import_outline=True)
     base += len(r.pages)
 
@@ -47,6 +50,7 @@ for page in w.pages:
         key = uri.split("#", 1)[1]
         if key not in dest:
             missing += 1
+            print('no target:', key, file=sys.stderr)
             continue
         pi, top = dest[key]
         a[NameObject("/Dest")] = ArrayObject([

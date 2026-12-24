@@ -37,6 +37,7 @@
 <g transform="translate(232 100) scale(0.5)"><path d="M-22 -10 L-30 -26 L-44 -32" style="fill:none;stroke:#6b3410;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/><path d="M-6 -14 L-2 -32 L-14 -42" style="fill:none;stroke:#6b3410;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/><path d="M8 -14 L24 -30 L40 -42" style="fill:none;stroke:#6b3410;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/><path d="M-44 4 C-60 8 -66 22 -72 40" style="fill:none;stroke:#6b3410;stroke-width:1.3"/><path d="M-22 10 L-30 26 L-44 32" style="fill:none;stroke:#6b3410;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/><path d="M-6 14 L-2 32 L-14 42" style="fill:none;stroke:#6b3410;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/><path d="M8 14 L24 30 L40 42" style="fill:none;stroke:#6b3410;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/><path d="M-44 -4 C-60 -8 -66 -22 -72 -40" style="fill:none;stroke:#6b3410;stroke-width:1.3"/><ellipse cx="-42" cy="0" rx="8" ry="8" style="fill:#7a3f14;stroke:#4a230a"/><ellipse cx="12" cy="0" rx="42" ry="17" style="fill:#a85a22;stroke:#4a230a"/><path d="M-22 0 L54 0" style="stroke:#4a230a;stroke-width:1.2"/><path d="M-20 3 C0 10 26 10 50 3" style="fill:none;stroke:#7a3f14;stroke-width:1"/><path d="M-20 -3 C0 -10 26 -10 50 -3" style="fill:none;stroke:#7a3f14;stroke-width:1"/><ellipse cx="-26" cy="0" rx="12" ry="15" style="fill:#e0a35c;stroke:#4a230a"/><ellipse cx="-26" cy="0" rx="6" ry="8" style="fill:#8a4a1a;stroke:none"/></g>
 <g transform="translate(400 92) scale(1.02)"><path d="M-92 6 C-88 -34 -20 -44 34 -22 C56 -14 74 -14 86 -20 L84 -44 C94 -40 100 -32 102 -24 C110 -30 118 -32 126 -30 C124 -16 108 -4 92 -2 C70 18 30 34 -20 34 C-66 34 -92 26 -92 6 Z" style="fill:#5f8db3;stroke:#24476a"/><path d="M-90 12 C-60 18 -30 14 -10 24 C-8 28 -12 32 -20 34 C-62 34 -88 26 -90 12 Z" style="fill:#dbe9f4;stroke:#24476a;stroke-width:1"/><path d="M-22 18 C-14 36 2 48 16 46 C16 34 6 22 -4 16 Z" style="fill:#4a7599;stroke:#24476a"/><circle cx="-56" cy="2" r="3.2" style="fill:#17202e;stroke:none"/><path d="M-44 -36 C-46 -48 -54 -52 -60 -50 M-42 -36 C-41 -50 -34 -54 -28 -51" style="fill:none;stroke:#3b82f6;stroke-width:2"/></g>
 <line x1="60" y1="196" x2="530" y2="196" class="arrow sB thick"/>
+<text x="262" y="184" class="bn small tB" text-anchor="middle">আকার বড় হচ্ছে</text>
 <text x="78" y="222" class="bn" text-anchor="middle">অ্যামিবা</text>
 <text x="78" y="240" class="bn small" text-anchor="middle">অণুবীক্ষণ যন্ত্রে দেখা যায়</text>
 <text x="232" y="222" class="bn" text-anchor="middle">আরশোলা</text>
@@ -69,8 +70,8 @@
 <text x="220" y="246" class="bn" text-anchor="start">মাটিতে: কেঁচো</text>
 <line x1="456" y1="180" x2="470" y2="130" class="thin"/>
 <text x="470" y="124" class="bn" text-anchor="middle">পানিতে: মাছ</text>
-<line x1="394" y1="224" x2="364" y2="260" class="thin"/>
-<text x="356" y="272" class="bn" text-anchor="start">পানির তলায়: ঝিনুক</text>
+<line x1="394" y1="224" x2="372" y2="251" class="thin"/>
+<text x="350" y="271" class="bn" text-anchor="start">পানির তলায়: ঝিনুক</text>
 </svg>
 :::
 
@@ -110,7 +111,7 @@
 | ২. সবার কি মেরুদণ্ড আছে? | না। কারও আছে, কারও নেই। | টিকটিকির আছে, আরশোলার নেই |
 | ৩. সবাই কি একই পরিবেশে থাকে? | না। কেউ মাটিতে, কেউ পানিতে, কেউ গাছে থাকে। | কেঁচো মাটিতে, মাছ পানিতে, বানর গাছে |
 | ৪. সবাই কি একই খাবার খায়? | না। একেক প্রাণীর খাদ্য একেক রকম। | গরু ঘাস খায়, বাঘ মাংস খায় |
-| ৫. সবাই কি একইভাবে চলে? | না। কেউ সিলিয়া, কেউ পা, কেউ উপাঙ্গ দিয়ে চলে। কারও আবার চলনশক্তিই নেই। | পাখির পা আছে; স্পঞ্জ এক জায়গায় আটকে থাকে |
+| ৫. সবাই কি একইভাবে চলে? | না। কেউ সিলিয়া, কেউ পা, কেউ উপাঙ্গ দিয়ে চলে। কারও আবার চলনশক্তিই নেই। | পাখি পায়ে হাঁটে; আরশোলা চলে সন্ধিযুক্ত উপাঙ্গ দিয়ে; স্পঞ্জ এক জায়গায় আটকে থাকে |
 
 **সিদ্ধান্ত:** প্রাণীদের আকৃতি, গঠন, বাসস্থান, খাদ্য ও চলন ভিন্ন ভিন্ন। এই মিল-অমিলগুলোই তাদের দলে ভাগ করতে সাহায্য করে।
 :::
@@ -141,11 +142,11 @@
 <text x="484" y="30" class="bn b" text-anchor="middle">চলন নেই</text>
 <g transform="translate(484 96) scale(0.95)"><path d="M-22 34 C-34 4 -28 -24 -20 -36 L20 -36 C28 -24 34 4 22 34 Z" style="fill:#fbe08a;stroke:#a67c00"/><ellipse cx="0" cy="-36" rx="20" ry="6" style="fill:#a67c00;stroke:#7a5b00"/><path d="M-40 36 C-20 30 20 30 40 36 L40 44 L-40 44 Z" style="fill:#c9b08a;stroke:#6b5434"/><circle cx="-14" cy="-20" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="2" cy="-18" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="16" cy="-22" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="-20" cy="-6" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="-6" cy="-5" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="10" cy="-6" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="22" cy="-4" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="-14" cy="8" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="2" cy="8" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="17" cy="10" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="-8" cy="22" r="2.5" style="fill:#a67c00;stroke:none"/><circle cx="9" cy="23" r="2.5" style="fill:#a67c00;stroke:none"/></g>
 <text x="484" y="168" class="bn" text-anchor="middle">স্পঞ্জ</text>
-<text x="484" y="187" class="bn small" text-anchor="middle">এক জায়গায় আটকে থাকে</text>
+<text x="484" y="187" class="bn small" text-anchor="middle">আটকে থাকে</text>
 </svg>
 :::
 
-- **সিলিয়া (cilia):** দেহের বাইরে চুলের মতো খুব সূক্ষ্ম অংশ। প্যারামেসিয়ামের মতো কিছু এককোষী জীব এগুলো নেড়ে পানিতে চলে।
+- **সিলিয়া (cilia):** দেহের বাইরে চুলের মতো খুব সূক্ষ্ম অংশ। প্যারামেসিয়ামের মতো কিছু এককোষী জীব এগুলো নেড়ে পানিতে চলে। (প্যারামেসিয়াম একটি প্রোটোজোয়া; প্রোটোজোয়ার অবস্থান একটু পরেই জানবে।)
 - **উপাঙ্গ (appendage):** দেহ থেকে বের হওয়া অংশ, যেমন আরশোলার পা ও শুঙ্গ।
 
 ### প্রায় ১৩ লক্ষ প্রজাতি!

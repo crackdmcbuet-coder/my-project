@@ -90,7 +90,7 @@ W &= \sqrt{T_1^2+T_2^2} \\
 **সিদ্ধান্ত:** দড়িতে ওজন ঝোলানো থাকলে কোনো বল দিয়েই তাকে সম্পূর্ণ সোজা করা সম্ভব নয়।
 :::
 
-::: fig চিত্র: দড়ি যত সোজা, টান তত বড় (কোণ = দড়ি ও অনুভূমিকের মাঝের কোণ; প্রথম তিনটিতে তিরগুলো একই স্কেলে)
+::: fig চিত্র: দড়ি যত সোজা, টান তত বড় (কোণ = দড়ি ও অনুভূমিকের মাঝের কোণ; টানের মানগুলো বাড়তি, নিচে হিসাব আছে)। বেগুনি ভাঙা রেখা = দুই টানের মিলিত উপরের দিকের বল, সব সময় W-এর সমান; প্রথম তিনটিতে তিরগুলো একই স্কেলে
 <svg viewBox="0 0 560 445" width="520" class="anim">
 <g class="s1">
 <rect x="5" y="5" width="270" height="212" rx="8" class="fillC sC"/>
@@ -102,6 +102,7 @@ W &= \sqrt{T_1^2+T_2^2} \\
 <rect x="120" y="147" width="40" height="22" rx="3" style="fill:#5b9bd5;stroke:#2b4a6b"/><rect x="124" y="160" width="36" height="6" style="fill:#fff6d8;stroke:#8a7a3a;stroke-width:.8"/><path d="M140 147 v22" style="stroke:#222;stroke-width:2"/>
 <line x1="140.0" y1="169.0" x2="140.0" y2="203.0" class="arrow thick sR"/>
 <text x="150" y="199" class="lbl tR" text-anchor="start">W</text>
+<line x1="140.0" y1="147.0" x2="140.0" y2="113.0" class="dash thick sD"/>
 <line x1="140.0" y1="147.0" x2="130.2" y2="130.0" class="arrow thick sA"/>
 <line x1="140.0" y1="147.0" x2="149.8" y2="130.0" class="arrow thick sA"/>
 <text x="106" y="125" class="lbl tA" text-anchor="middle">T</text>
@@ -121,7 +122,7 @@ W &= \sqrt{T_1^2+T_2^2} \\
 <line x1="420.0" y1="147.0" x2="449.4" y2="130.0" class="arrow thick sA"/>
 <text x="374" y="117" class="lbl tA" text-anchor="middle">T</text>
 <text x="466" y="117" class="lbl tA" text-anchor="middle">T</text>
-<line x1="420.0" y1="147.0" x2="420.0" y2="113.0" class="dash sD"/>
+<line x1="420.0" y1="147.0" x2="420.0" y2="113.0" class="dash thick sD"/>
 </g>
 <g class="s3">
 <rect x="5" y="227" width="270" height="212" rx="8" class="fillB sB"/>
@@ -137,7 +138,7 @@ W &= \sqrt{T_1^2+T_2^2} \\
 <line x1="140.0" y1="369.0" x2="236.4" y2="352.0" class="arrow thick sA"/>
 <text x="76" y="345" class="lbl tA" text-anchor="middle">T</text>
 <text x="204" y="345" class="lbl tA" text-anchor="middle">T</text>
-<line x1="140.0" y1="369.0" x2="140.0" y2="335.0" class="dash sD"/>
+<line x1="140.0" y1="369.0" x2="140.0" y2="335.0" class="dash thick sD"/>
 </g>
 <g class="s4">
 <rect x="285" y="227" width="270" height="212" rx="8" class="fillR sR"/>
@@ -169,7 +170,7 @@ T &= \frac{W}{2\sin\theta}
 $\theta$ কমলে $\sin\theta$ কমে, তাই $T$ বাড়ে। $\theta = 0^\circ$ হলে $\sin 0^\circ = 0$; তখন $T$ যত বড়ই হোক, উপরের দিকের বল $2T\sin 0^\circ = 0$।
 :::
 
-::: fig চিত্র: কোণ কমলে দড়ির টান কীভাবে বাড়ে
+::: fig চিত্র (বাড়তি জানা): কোণ কমলে দড়ির টান কীভাবে বাড়ে
 <svg viewBox="0 0 480 280" width="430" class="anim">
 <line x1="60.0" y1="230.0" x2="60.0" y2="30.0" class="grid"/>
 <text x="60" y="248" class="num" text-anchor="middle">0°</text>

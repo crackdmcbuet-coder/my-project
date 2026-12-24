@@ -35,7 +35,8 @@
 <g class="s1"><rect x="115.0" y="44" width="350" height="36" rx="8" class="fillD sD"/><text x="290" y="68" class="bn b" text-anchor="middle">১. জগৎ (Kingdom)</text></g>
 <g class="s2"><line x1="290" y1="80" x2="290" y2="92" class="arrow"/></g>
 <g class="s2"><rect x="129.0" y="94" width="322" height="36" rx="8" class="fillA sA"/><text x="290" y="118" class="bn b" text-anchor="middle">২. পর্ব (Phylum)</text></g>
-<g class="s9"><line x1="290" y1="130" x2="290" y2="139" class="arrow sA"/><rect x="178" y="141" width="224" height="26" rx="6" class="fillW sA dash"/><text x="290" y="159" class="bn small" text-anchor="middle">উপপর্ব (Sub Phylum), দরকার হলে</text><line x1="290" y1="167" x2="290" y2="176" class="arrow sA"/></g>
+<g class="s3"><line x1="290" y1="130" x2="290" y2="176" class="arrow"/></g>
+<g class="s9"><line x1="290" y1="130" x2="290" y2="139" class="arrow"/><rect x="178" y="141" width="224" height="26" rx="6" class="fillW sA dash"/><text x="290" y="159" class="bn small" text-anchor="middle">উপপর্ব (Sub Phylum), দরকার হলে</text></g>
 <g class="s3"><rect x="143.0" y="178" width="294" height="36" rx="8" class="fillC sC"/><text x="290" y="202" class="bn b" text-anchor="middle">৩. শ্রেণি (Class)</text></g>
 <g class="s4"><line x1="290" y1="214" x2="290" y2="226" class="arrow"/></g>
 <g class="s4"><rect x="157.0" y="228" width="266" height="36" rx="8" class="fillY sB"/><text x="290" y="252" class="bn b" text-anchor="middle">৪. বর্গ (Order)</text></g>
@@ -101,7 +102,7 @@
 </svg>
 :::
 
-বাঘ আর মানুষ একই **শ্রেণির** প্রাণী। দোয়েল আর মানুষ একই **উপপর্বের**, কিন্তু আলাদা শ্রেণির। আরশোলার সঙ্গে মানুষের মিল শুধু **জগতে**। তাই এই চার প্রাণীর মধ্যে মানুষের সঙ্গে বাঘের মিলই সবচেয়ে বেশি।
+বাঘ আর মানুষ একই **শ্রেণির** প্রাণী। দোয়েল আর মানুষ একই **উপপর্বের**, কিন্তু আলাদা শ্রেণির। <i>Branchiostoma</i> আর মানুষ একই **পর্বের**, কিন্তু আলাদা উপপর্বের। আরশোলার সঙ্গে মানুষের মিল শুধু **জগতে**। তাই এই চার প্রাণীর মধ্যে মানুষের সঙ্গে বাঘের মিলই সবচেয়ে বেশি।
 
 ### ধাপ মিলিয়ে একটি অচেনা প্রাণী চেনা
 
@@ -123,7 +124,7 @@
 </svg>
 :::
 
-প্রতিটি “না” অনেক প্রাণীকে একসঙ্গে বাদ দিয়ে দেয়। তাই লক্ষ লক্ষ প্রাণীর সঙ্গে একে একে মেলাতে হয় না।
+প্রতিটি উত্তর, “হ্যাঁ” হোক বা “না”, অনেক প্রাণীকে একসঙ্গে বাদ দিয়ে দেয়। যেমন, পালক আছে জানলেই ভার্টিব্রাটার বাকি ছয়টি শ্রেণি বাদ। তাই লক্ষ লক্ষ প্রাণীর সঙ্গে একে একে মেলাতে হয় না।
 
 ::: example নিজের উদাহরণ: তিনটি প্রাণীর অবস্থান
 রুই মাছ, কুনোব্যাঙ ও প্রজাপতিকে জগৎ থেকে যত দূর পারো সাজাও।

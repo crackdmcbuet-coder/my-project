@@ -19,7 +19,7 @@ $$\begin{aligned}
 | আয়তন | পুরো বস্তুটি যত জায়গা নেয় | ঘনমিটার |
 :::
 
-::: fig চিত্র: ১ ঘন সেমি ঘনক স্তরে স্তরে সাজিয়ে আয়তাকার ঘনবস্তু
+::: fig চিত্র: $1$ ঘন সেমি ঘনক স্তরে স্তরে সাজিয়ে আয়তাকার ঘনবস্তু
 <svg viewBox="0 0 560 278" width="500" class="anim">
 <polygon points="150.0,158.0 190.0,158.0 190.0,118.0 150.0,118.0" class="s1" style="fill:#cfe5fb;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="150.0,118.0 190.0,118.0 210.0,102.0 170.0,102.0" class="s1" style="fill:#e9f4ff;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="190.0,158.0 210.0,142.0 210.0,102.0 190.0,118.0" class="s1" style="fill:#9cc6ee;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="190.0,158.0 230.0,158.0 230.0,118.0 190.0,118.0" class="s1" style="fill:#cfe5fb;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="190.0,118.0 230.0,118.0 250.0,102.0 210.0,102.0" class="s1" style="fill:#e9f4ff;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="230.0,158.0 250.0,142.0 250.0,102.0 230.0,118.0" class="s1" style="fill:#9cc6ee;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="230.0,158.0 270.0,158.0 270.0,118.0 230.0,118.0" class="s1" style="fill:#cfe5fb;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="230.0,118.0 270.0,118.0 290.0,102.0 250.0,102.0" class="s1" style="fill:#e9f4ff;stroke:#1b6ca8;stroke-width:1.1"/>
 <polygon points="270.0,158.0 290.0,142.0 290.0,102.0 270.0,118.0" class="s1" style="fill:#9cc6ee;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="270.0,158.0 310.0,158.0 310.0,118.0 270.0,118.0" class="s1" style="fill:#cfe5fb;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="270.0,118.0 310.0,118.0 330.0,102.0 290.0,102.0" class="s1" style="fill:#e9f4ff;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="310.0,158.0 330.0,142.0 330.0,102.0 310.0,118.0" class="s1" style="fill:#9cc6ee;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="130.0,174.0 170.0,174.0 170.0,134.0 130.0,134.0" class="s2" style="fill:#cfe5fb;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="130.0,134.0 170.0,134.0 190.0,118.0 150.0,118.0" class="s2" style="fill:#e9f4ff;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="170.0,174.0 190.0,158.0 190.0,118.0 170.0,134.0" class="s2" style="fill:#9cc6ee;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="170.0,174.0 210.0,174.0 210.0,134.0 170.0,134.0" class="s2" style="fill:#cfe5fb;stroke:#1b6ca8;stroke-width:1.1"/>
@@ -38,7 +38,7 @@ $$\begin{aligned}
 
 সূত্রটি কেন ঠিক, ছবি থেকে বোঝা যায়। এক স্তরে ঘনক আছে $4 \times 3 = 12$টি। এটি আসলে নিচের তলের ক্ষেত্রফলের সংখ্যা। উচ্চতা $2$ সেমি, তাই স্তর $2$টি। মোট ঘনক $12 \times 2 = 24$টি।
 
-::: example নিজেদের উদাহরণ ৫: ইটের আয়তন
+::: example উদাহরণ ৯ (নিজেদের তৈরি): ইটের আয়তন
 একটি ইটের দৈর্ঘ্য $25$ সেমি, প্রস্থ $12$ সেমি ও উচ্চতা $7$ সেমি। এর আয়তন কত? এমন দুটি ইটের আয়তন কত? (নমুনা মাপ)
 
 ::: sol
@@ -56,7 +56,7 @@ $$\begin{aligned}
 :::
 :::
 
-::: example নিজেদের উদাহরণ ৬: ঘরের আয়তন
+::: example উদাহরণ ১০ (নিজেদের তৈরি): ঘরের আয়তন
 একটি ঘরের মেঝের ক্ষেত্রফল $20$ বর্গমিটার, উচ্চতা $3$ মিটার। ঘরটির আয়তন কত?
 
 ::: sol
@@ -78,7 +78,7 @@ $$\begin{aligned}
 - **ঘন সেন্টিমিটার বা সিসি**
   সিজিএস পদ্ধতির একক। সিসি এসেছে ইংরেজি cubic centimetre থেকে।
 - **লিটার**
-  তরল পদার্থ মাপার একক। পানি, দুধ, তেল লিটারে মাপা হয়। ছোট মাপে মিলিলিটার।
+  তরল পদার্থ মাপার একক। পানি, দুধ, তেল লিটারে মাপা হয়। ছোটো মাপে মিলিলিটার।
 :::
 
 ::: formula আয়তনের এককের সম্পর্ক
@@ -89,7 +89,7 @@ $$\begin{aligned}
 \end{aligned}$$
 :::
 
-::: fig চিত্র: ১ সিসি ও ১ লিটারের সম্পর্ক (কমলা ঘনক ১ সিসি; এমন ১০০০টি মিলে বড় ঘনক)
+::: fig চিত্র: $1$ সিসি ও $1$ লিটারের সম্পর্ক (কমলা ঘনক $1$ সিসি; এমন $1000$টি মিলে বড়ো ঘনক)
 <svg viewBox="0 0 590 272" width="520">
 <polygon points="50.0,150.0 66.0,150.0 66.0,134.0 50.0,134.0" class="" style="fill:#f2b57c;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="50.0,134.0 66.0,134.0 74.0,128.0 58.0,128.0" class="" style="fill:#ffeeda;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="66.0,150.0 74.0,144.0 74.0,128.0 66.0,134.0" class="" style="fill:#e58f3e;stroke:#1b6ca8;stroke-width:1.1"/><text x="62.0" y="176.0" class="bn b" text-anchor="middle">1 ঘন সেমি</text><text x="62.0" y="195.0" class="bn" text-anchor="middle">= 1 সিসি</text><text x="62.0" y="214.0" class="bn" text-anchor="middle">= 1 মিলিলিটার</text><polygon points="190.0,220.0 350.0,220.0 350.0,60.0 190.0,60.0" class="" style="fill:#cfe5fb;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="190.0,60.0 350.0,60.0 420.0,10.0 260.0,10.0" class="" style="fill:#e9f4ff;stroke:#1b6ca8;stroke-width:1.1"/>
 <polygon points="350.0,220.0 420.0,170.0 420.0,10.0 350.0,60.0" class="" style="fill:#9cc6ee;stroke:#1b6ca8;stroke-width:1.1"/><line x1="206.0" y1="220.0" x2="206.0" y2="60.0" class="thin" style="stroke:#6fa6d6;stroke-width:.6"/><line x1="190.0" y1="204.0" x2="350.0" y2="204.0" class="thin" style="stroke:#6fa6d6;stroke-width:.6"/><line x1="206.0" y1="60.0" x2="276.0" y2="10.0" class="thin" style="stroke:#6fa6d6;stroke-width:.6"/><line x1="197.0" y1="55.0" x2="357.0" y2="55.0" class="thin" style="stroke:#6fa6d6;stroke-width:.6"/><line x1="357.0" y1="215.0" x2="357.0" y2="55.0" class="thin" style="stroke:#6fa6d6;stroke-width:.6"/><line x1="350.0" y1="204.0" x2="420.0" y2="154.0" class="thin" style="stroke:#6fa6d6;stroke-width:.6"/><line x1="222.0" y1="220.0" x2="222.0" y2="60.0" class="thin" style="stroke:#6fa6d6;stroke-width:.6"/>
@@ -104,8 +104,8 @@ $$\begin{aligned}
 </svg>
 :::
 
-::: example নিজেদের উদাহরণ ৭: পাত্রে কত লিটার পানি ধরে?
-একটি আয়তাকার পাত্রের ভেতরের দৈর্ঘ্য $50$ সেমি, প্রস্থ $20$ সেমি ও উচ্চতা $30$ সেমি। এতে কত লিটার পানি ধরবে?
+::: example উদাহরণ ১১ (নিজেদের তৈরি): পাত্রে কত লিটার পানি ধরে?
+একটি আয়তাকার পাত্রের ভিতরের দৈর্ঘ্য $50$ সেমি, প্রস্থ $20$ সেমি ও উচ্চতা $30$ সেমি। এতে কত লিটার পানি ধরবে?
 
 ::: sol
 **দেওয়া আছে:** দৈর্ঘ্য $= 50$ সেমি, প্রস্থ $= 20$ সেমি, উচ্চতা $= 30$ সেমি।
@@ -122,7 +122,7 @@ $$\begin{aligned}
 :::
 :::
 
-::: fig চিত্র: ১ বর্গমিটার ও ১ ঘনমিটার
+::: fig চিত্র: $1$ বর্গমিটার ও $1$ ঘনমিটার
 <svg viewBox="0 0 580 226" width="460">
 <polygon points="60.0,150.0 180.0,150.0 220.0,110.0 100.0,110.0" class="fillB sB thick"/><text x="120.0" y="170.0" class="bn" text-anchor="middle">1 মিটার</text><text x="208.0" y="142.0" class="bn" text-anchor="start">1 মিটার</text><text x="140.0" y="197.0" class="bn b tB" text-anchor="middle">1 বর্গমিটার</text><text x="140.0" y="217.0" class="bn" text-anchor="middle">শুধু তল — উচ্চতা নেই</text><polygon points="360.0,150.0 460.0,150.0 460.0,50.0 360.0,50.0" class="" style="fill:#cfe5fb;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="360.0,50.0 460.0,50.0 500.0,16.0 400.0,16.0" class="" style="fill:#e9f4ff;stroke:#1b6ca8;stroke-width:1.1"/><polygon points="460.0,150.0 500.0,116.0 500.0,16.0 460.0,50.0" class="" style="fill:#9cc6ee;stroke:#1b6ca8;stroke-width:1.1"/>
 <text x="410.0" y="170.0" class="bn" text-anchor="middle">1 মিটার</text><text x="490.0" y="140.0" class="bn" text-anchor="start">1 মিটার</text><text x="352.0" y="104.0" class="bn" text-anchor="end">1 মিটার</text><text x="420.0" y="197.0" class="bn b tA" text-anchor="middle">1 ঘনমিটার</text><text x="420.0" y="217.0" class="bn" text-anchor="middle">জায়গা জুড়ে আছে — উচ্চতা আছে</text>

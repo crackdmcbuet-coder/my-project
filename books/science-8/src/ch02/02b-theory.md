@@ -54,12 +54,12 @@
 <g class="s3"><text x="434" y="39" class="bn" text-anchor="start">সেন্ট্রিওল</text><line x1="429" y1="34" x2="360" y2="40" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="360" cy="40" r="2" style="fill:#5f6b7a;stroke:none"/></g>
 <g class="s3"><text x="434" y="83" class="bn" text-anchor="start">ক্রোমোজোম</text><line x1="429" y1="78" x2="377" y2="81" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="377" cy="81" r="2" style="fill:#5f6b7a;stroke:none"/></g>
 <g class="s3"><text x="434" y="119" class="bn" text-anchor="start">স্পিন্ডল যন্ত্র</text><line x1="429" y1="114" x2="396.3" y2="102.4" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="396.3" cy="102.4" r="2" style="fill:#5f6b7a;stroke:none"/></g>
-<g class="s3"><text x="434" y="157" class="bn" text-anchor="start">অ্যাস্টার রশ্মি</text><line x1="429" y1="152" x2="368" y2="144" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="368" cy="144" r="2" style="fill:#5f6b7a;stroke:none"/></g>
+<g class="s3"><text x="434" y="157" class="bn" text-anchor="start">অ্যাস্টার রশ্মি</text><line x1="429" y1="152" x2="367" y2="146.3" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="367" cy="146.3" r="2" style="fill:#5f6b7a;stroke:none"/></g>
 </svg>
 :::
 
 ::: warn সব আকর্ষণ তন্তু স্পিন্ডল তন্তু, কিন্তু সব স্পিন্ডল তন্তু আকর্ষণ তন্তু নয়
-শুধু যে তন্তুগুলো **সেন্ট্রোমিয়ারে** লেগে থাকে, তারাই আকর্ষণ তন্তু। বাকিগুলো এক মেরু থেকে আরেক মেরুতে চলে যায়।
+শুধু যে তন্তুগুলো **সেন্ট্রোমিয়ারে** লেগে থাকে, তারাই আকর্ষণ তন্তু। বাকি তন্তুগুলো ক্রোমোজোমে না লেগে এক মেরু থেকে আরেক মেরু পর্যন্ত ছড়িয়ে থাকে।
 :::
 
 ### মেটাফেজ (Metaphase): মাঝখানে সারি বাঁধা
@@ -84,14 +84,14 @@
 <g class="s3"><text x="434" y="35" class="bn" text-anchor="start">মেরুঅঞ্চল</text><line x1="429" y1="30" x2="360" y2="40" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="360" cy="40" r="2" style="fill:#5f6b7a;stroke:none"/></g>
 <g class="s3"><text x="434" y="68" class="bn" text-anchor="start">ক্রোমাটিডদ্বয়</text><line x1="429" y1="63" x2="400" y2="86.5" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="400" cy="86.5" r="2" style="fill:#5f6b7a;stroke:none"/></g>
 <g class="s3"><text x="434" y="101" class="bn" text-anchor="start">বিষুবীয় অঞ্চল</text><line x1="429" y1="96" x2="408" y2="92" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="408" cy="92" r="2" style="fill:#5f6b7a;stroke:none"/></g>
-<g class="s3"><text x="434" y="133" class="bn" text-anchor="start">সেন্ট্রোমিয়ার</text><line x1="429" y1="128" x2="395" y2="94" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="395" cy="94" r="2" style="fill:#5f6b7a;stroke:none"/></g>
+<g class="s3"><text x="434" y="133" class="bn" text-anchor="start">সেন্ট্রোমিয়ার</text><line x1="429" y1="128" x2="370" y2="94" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="370" cy="94" r="2" style="fill:#5f6b7a;stroke:none"/></g>
 <g class="s3"><text x="434" y="165" class="bn" text-anchor="start">স্পিন্ডল তন্তু</text><line x1="429" y1="160" x2="377" y2="114.9" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="377" cy="114.9" r="2" style="fill:#5f6b7a;stroke:none"/></g>
 <g class="s3"><line x1="429" y1="63" x2="400" y2="97.5" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="400" cy="97.5" r="2" style="fill:#5f6b7a;stroke:none"/></g>
 </svg>
 :::
 
 ::: tip পরীক্ষায় চেনার উপায়
-প্রশ্নে "ক্রোমোজোম ঠিক মাঝ বরাবর" অথবা "সবচেয়ে খাটো ও মোটা" দেখলেই উত্তর **মেটাফেজ**। **মে**টাফেজ মানে **মা**ঝখানে।
+প্রশ্নে "ক্রোমোজোম ঠিক মাঝ বরাবর" অথবা "সবচেয়ে খাটো ও মোটা" দেখলেই উত্তর **মেটাফেজ**। মনে রাখো: **মে**টাফেজে **মা**ঝখানে।
 :::
 
 ### অ্যানাফেজ (Anaphase): দুই মেরুর দিকে যাত্রা

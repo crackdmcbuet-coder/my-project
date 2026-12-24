@@ -4,7 +4,7 @@
 
 ### শ্বসন কী
 
-চলন, ক্ষয়পূরণ, বৃদ্ধি, জনন: জীবের প্রতিটি কাজে শক্তি লাগে। এই শক্তির প্রধান উৎস সূর্যালোক, যা শর্করাজাতীয় খাদ্যে **স্থিতি শক্তি** (potential energy) হয়ে জমা থাকে। কিন্তু জীব খাদ্যের এ শক্তি সরাসরি ব্যবহার করতে পারে না। শ্বসনে তা ATP-র রাসায়নিক শক্তি ও তাপ হিসেবে মুক্ত হয়।
+চলন, ক্ষয়পূরণ, বৃদ্ধি, জনন: জীবের প্রতিটি কাজে শক্তি লাগে। এই শক্তির প্রধান উৎস সূর্যালোক, যা শর্করাজাতীয় খাদ্যে **স্থিতি শক্তি** (potential energy) হয়ে জমা থাকে। কিন্তু জীব খাদ্যের এ শক্তি সরাসরি ব্যবহার করতে পারে না। শ্বসনে তা ATP-এর রাসায়নিক শক্তি ও তাপ হিসেবে মুক্ত হয়।
 
 ::: concept খাদ্য যেন ব্যাংকের টাকা, ATP হাতের খুচরা
 ব্যাংকে জমা টাকা দিয়ে সরাসরি রিকশাভাড়া দেওয়া যায় না; আগে তুলে খুচরা করতে হয়। গ্লুকোজ হলো সেই জমা টাকা, ATP হলো খুচরা, আর শ্বসন হলো টাকা তোলার কাজ।
@@ -56,7 +56,7 @@
 - **কোথায় চলে?**
   প্রতিটি সজীব কোষের সাইটোপ্লাজম ও মাইটোকন্ড্রিয়াতে।
 - **কোথায় হার বেশি?**
-  উদ্ভিদের বর্ধিষ্ণু অঞ্চলে।
+  উদ্ভিদের বর্ধিষ্ণু অঞ্চলে: ফুল ও পাতার কুঁড়ি, অঙ্কুরিত বীজ, মূল ও কাণ্ডের অগ্রভাগ।
 :::
 
 ::: steps শ্বসনিক বস্তু থেকে শক্তি
@@ -78,18 +78,19 @@
 <circle cx="262" cy="302" r="7" class="fillRed s4"/>
 <circle cx="208" cy="288" r="5" class="fillRed s4"/>
 <circle cx="314" cy="284" r="5" class="fillRed s4"/>
-<path d="M263 68 C250 54 254 38 263 28 C272 38 276 54 263 68Z" class="s1" style="fill:#f08a8a;stroke:#b54848"/>
+<line x1="260" y1="92" x2="230" y2="60" class="sG"/>
+<path d="M230 62 C216 50 218 36 226 24 C238 36 242 50 230 62Z" class="s1" style="fill:#f08a8a;stroke:#b54848"/>
 <path d="M259 128 C240 124 228 108 230 94 C246 96 258 110 261 124Z" class="s2" style="fill:#f08a8a;stroke:#b54848"/>
 <line x1="261" y1="140" x2="259" y2="124" class="sG"/>
-<path d="M262 62 C274 66 284 64 292 54 C280 48 268 52 262 62Z" class="s3" style="fill:#f08a8a;stroke:#b54848"/>
+<path d="M256 70 C255 56 259 50 263 48 C267 50 271 56 270 70Z" class="s3" style="fill:#f08a8a;stroke:#b54848"/>
 <ellipse cx="358" cy="250" rx="13" ry="9" class="s5" style="fill:#f08a8a;stroke:#b54848"/>
 <path d="M350 256 C346 268 350 276 346 284" class="s5" style="stroke:#b54848"/>
 <path d="M364 242 C366 230 374 226 372 214" class="s5" style="stroke:#2f7d43"/>
-<line x1="116" y1="44" x2="256" y2="48" class="lead s1"/>
+<line x1="116" y1="44" x2="224" y2="46" class="lead s1"/>
 <text x="110" y="49" class="bn s1" text-anchor="end">ফুলের কুঁড়ি</text>
 <line x1="116" y1="100" x2="234" y2="102" class="lead s2"/>
 <text x="110" y="105" class="bn s2" text-anchor="end">পাতার কুঁড়ি</text>
-<line x1="404" y1="57" x2="284" y2="57" class="lead s3"/>
+<line x1="404" y1="57" x2="265" y2="59" class="lead s3"/>
 <text x="410" y="62" class="bn s3" text-anchor="start">কাণ্ডের অগ্রভাগ</text>
 <line x1="116" y1="300" x2="256" y2="302" class="lead s4"/>
 <text x="110" y="305" class="bn s4" text-anchor="end">মূলের অগ্রভাগ</text>
@@ -163,11 +164,11 @@ $$\underset{\text{গ্লুকোজ}}{\mathrm{C_6H_{12}O_6}} \xrightarrow{\t
 <rect x="310" y="168" width="142" height="44" rx="8" class="fillW sC s4"/>
 <text x="381.0" y="186.0" class="bn s4 b" text-anchor="middle">৩. ক্রেবস চক্র</text>
 <text x="381.0" y="204.0" class="bn s4 small" text-anchor="middle">মাইটোকন্ড্রিয়ায়</text>
-<line x1="381" y1="212" x2="381" y2="248" class="arrow s5"/>
-<text x="390" y="235" class="bn small s5" text-anchor="start">NADH₂, FADH₂</text>
-<rect x="290" y="252" width="182" height="44" rx="8" class="fillW sD s6"/>
-<text x="381.0" y="270.0" class="bn s6 b" text-anchor="middle">৪. ইলেকট্রন প্রবাহতন্ত্র</text>
-<text x="381.0" y="288.0" class="bn s6 small" text-anchor="middle">মাইটোকন্ড্রিয়ায়</text>
+<line x1="381" y1="212" x2="381" y2="276" class="arrow s5"/>
+<text x="390" y="248" class="bn small s5" text-anchor="start">NADH₂, FADH₂</text>
+<rect x="290" y="280" width="182" height="44" rx="8" class="fillW sD s6"/>
+<text x="381.0" y="298.0" class="bn s6 b" text-anchor="middle">৪. ইলেকট্রন প্রবাহতন্ত্র</text>
+<text x="381.0" y="316.0" class="bn s6 small" text-anchor="middle">ভিতরের ঝিল্লিতে</text>
 </svg>
 :::
 
@@ -192,7 +193,7 @@ $$\underset{\text{গ্লুকোজ}}{\mathrm{C_6H_{12}O_6}} \xrightarrow{\t
 <line x1="280" y1="100" x2="156" y2="136" class="arrow s2"/>
 <rect x="30" y="138" width="124" height="30" rx="8" class="fillA sA s2"/>
 <text x="92.0" y="158.0" class="bn s2" text-anchor="middle">পাইরুভিক এসিড</text>
-<line x1="92" y1="168" x2="92" y2="296" class="arrow s4"/>
+<line x1="92" y1="168" x2="92" y2="296" class="arrow s3"/>
 <line x1="92" y1="198" x2="52" y2="198" class="arrow s3"/>
 <text x="46" y="203" class="bn tR s3" text-anchor="end">CO₂</text>
 <line x1="92" y1="246" x2="158" y2="246" class="arrow s3"/>
@@ -219,7 +220,7 @@ $$\underset{\text{গ্লুকোজ}}{\mathrm{C_6H_{12}O_6}} \xrightarrow{\t
 <line x1="280" y1="100" x2="404" y2="136" class="arrow s2"/>
 <rect x="406" y="138" width="124" height="30" rx="8" class="fillA sA s2"/>
 <text x="468.0" y="158.0" class="bn s2" text-anchor="middle">পাইরুভিক এসিড</text>
-<line x1="468" y1="168" x2="468" y2="296" class="arrow s4"/>
+<line x1="468" y1="168" x2="468" y2="296" class="arrow s3"/>
 <line x1="468" y1="198" x2="508" y2="198" class="arrow s3"/>
 <text x="514" y="203" class="bn tR s3" text-anchor="start">CO₂</text>
 <line x1="468" y1="246" x2="402" y2="246" class="arrow s3"/>
@@ -294,7 +295,7 @@ $$\underset{\text{গ্লুকোজ}}{\mathrm{C_6H_{12}O_6}} \xrightarrow{\t
 **GTP** মানে গুয়ানোসিন ট্রাইফসফেট।
 
 ::: tip GTP, না ATP?
-প্রাণিকোষের ক্রেবস চক্রে কখনো কখনো GTP-র বদলে সরাসরি ATP হতে পারে। প্রায় সব উদ্ভিদে GTP-র বদলে সবসময় ATP-ই হয়। এতে মোট শক্তির হিসাব বদলায় না, কারণ $1$ অণু GTP-র সমতুল্য $1$ অণু ATP।
+প্রাণিকোষের ক্রেবস চক্রে কখনো কখনো GTP-এর বদলে সরাসরি ATP হতে পারে। প্রায় সব উদ্ভিদে GTP-এর বদলে সবসময় ATP-ই হয়। এতে মোট শক্তির হিসাব বদলায় না, কারণ $1$ অণু GTP-এর সমতুল্য $1$ অণু ATP।
 :::
 
 ::: fig চিত্র: গ্লুকোজের ৬টি কার্বন কোথায় যায় (প্রতিটি গোল = ১টি কার্বন; লাল = কার্বন ডাই-অক্সাইড হয়ে বেরিয়ে গেছে)

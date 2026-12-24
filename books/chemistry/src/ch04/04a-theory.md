@@ -126,7 +126,8 @@ $$\mathrm{Cl + e^- \longrightarrow Cl^-}$$
 <circle cx="106.0" cy="100.0" r="4.5" class="fillBlue sA thin"/>
 <circle cx="54.0" cy="100.0" r="4.5" class="fillBlue sA thin"/>
 <circle cx="80.0" cy="100.0" r="44" class="sG"/>
-<circle cx="111.1" cy="68.9" r="4.5" class="dash sA thin"/>
+<circle cx="111.1" cy="68.9" r="4.5" class="fillBlue sA thin"/>
+<circle cx="111.1" cy="68.9" r="5.5" class="fillW dash sA thin s1"/>
 <line x1="118" y1="64" x2="150" y2="46" class="hl arrow s1"/>
 <circle cx="160.0" cy="41.0" r="4.5" class="fillBlue sA thin s1"/>
 <text x="172" y="45" class="num tB s1" text-anchor="start">e⁻</text>
@@ -153,18 +154,18 @@ $$\mathrm{Cl + e^- \longrightarrow Cl^-}$$
 <text x="389" y="46" class="num tA s1" text-anchor="start">e⁻</text>
 <line x1="371" y1="46" x2="348.883" y2="58.5417" class="aux arrow s1"/>
 <circle cx="340.9" cy="62.5" r="4.5" class="dash sA thin"/>
-<line x1="388" y1="106" x2="412" y2="106" class="arrow s2"/>
+<line x1="386" y1="106" x2="409" y2="106" class="arrow s2"/>
 <circle cx="462.0" cy="106.0" r="16" class="fillD sD s2"/>
 <text x="462" y="111" class="num tD b s2" text-anchor="middle">Cl⁻</text>
-<circle cx="462.0" cy="106.0" r="40" class="sG s2"/>
-<circle cx="455.7" cy="66.5" r="4.5" class="fillBlue sA thin s2"/>
-<circle cx="468.3" cy="66.5" r="4.5" class="fillBlue sA thin s2"/>
-<circle cx="501.5" cy="99.7" r="4.5" class="fillBlue sA thin s2"/>
-<circle cx="501.5" cy="112.3" r="4.5" class="fillBlue sA thin s2"/>
-<circle cx="468.3" cy="145.5" r="4.5" class="fillBlue sA thin s2"/>
-<circle cx="455.7" cy="145.5" r="4.5" class="fillBlue sA thin s2"/>
-<circle cx="422.5" cy="112.3" r="4.5" class="fillBlue sA thin s2"/>
-<circle cx="422.5" cy="99.7" r="4.5" class="fillBlue sA thin s2"/>
+<circle cx="462.0" cy="106.0" r="44" class="sG s2"/>
+<circle cx="455.1" cy="62.5" r="4.5" class="fillBlue sA thin s2"/>
+<circle cx="468.9" cy="62.5" r="4.5" class="fillBlue sA thin s2"/>
+<circle cx="505.5" cy="99.1" r="4.5" class="fillBlue sA thin s2"/>
+<circle cx="505.5" cy="112.9" r="4.5" class="fillBlue sA thin s2"/>
+<circle cx="468.9" cy="149.5" r="4.5" class="fillBlue sA thin s2"/>
+<circle cx="455.1" cy="149.5" r="4.5" class="fillBlue sA thin s2"/>
+<circle cx="418.5" cy="112.9" r="4.5" class="fillBlue sA thin s2"/>
+<circle cx="418.5" cy="99.1" r="4.5" class="fillBlue sA thin s2"/>
 <text x="334" y="170" class="bn" text-anchor="middle">Cl পরমাণু</text>
 <text x="456" y="170" class="bn tA s2" text-anchor="middle">ঋণাত্মক আয়ন</text>
 <text x="390" y="193" class="num" text-anchor="middle">Cl + e⁻ → Cl⁻</text>

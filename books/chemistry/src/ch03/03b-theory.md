@@ -70,22 +70,10 @@ $n=1$, $2$ ও $3$ শক্তিস্তরে ইলেকট্রনের
 
 **সূত্র:** $mvr=\dfrac{nh}{2\pi}$
 
-K শেল, $n=1$:
 $$\begin{aligned}
-mvr &= \frac{1\times 6.626\times10^{-34}}{2\times3.1416} \\
-&\approx 1.055\times10^{-34}\,\mathrm{m^2\,kg/s}
-\end{aligned}$$
-
-L শেল, $n=2$:
-$$\begin{aligned}
-mvr &= \frac{2\times 6.626\times10^{-34}}{2\times3.1416} \\
-&\approx 2.109\times10^{-34}\,\mathrm{m^2\,kg/s}
-\end{aligned}$$
-
-M শেল, $n=3$:
-$$\begin{aligned}
-mvr &= \frac{3\times 6.626\times10^{-34}}{2\times3.1416} \\
-&\approx 3.164\times10^{-34}\,\mathrm{m^2\,kg/s}
+\text{K শেল }(n=1):\quad mvr &= \frac{1\times 6.626\times10^{-34}}{2\times3.1416} \approx 1.055\times10^{-34}\,\mathrm{m^2\,kg/s} \\[6pt]
+\text{L শেল }(n=2):\quad mvr &= \frac{2\times 6.626\times10^{-34}}{2\times3.1416} \approx 2.109\times10^{-34}\,\mathrm{m^2\,kg/s} \\[6pt]
+\text{M শেল }(n=3):\quad mvr &= \frac{3\times 6.626\times10^{-34}}{2\times3.1416} \approx 3.164\times10^{-34}\,\mathrm{m^2\,kg/s}
 \end{aligned}$$
 
 **উত্তর:** যথাক্রমে $1.055\times10^{-34}$, $2.109\times10^{-34}$ ও $3.164\times10^{-34}\,\mathrm{m^2\,kg/s}$; অনুপাত $1:2:3$।

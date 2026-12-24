@@ -49,8 +49,8 @@
 <line x1="368" y1="133" x2="368" y2="225" class="thick"><animate attributeName="y2" values="225;247;247;225" keyTimes="0;0.6;0.85;1" dur="5s" repeatCount="indefinite"/></line>
 <circle cx="352" cy="133" r="16" class="fillGold"/>
 <circle cx="352" cy="133" r="3" class="dot"/>
-<g class=""><animateTransform attributeName="transform" type="translate" values="0 0;22 0;22 0;0 0" keyTimes="0;0.6;0.85;1" dur="5s" repeatCount="indefinite"/><rect x="100" y="103" width="70" height="62" rx="3" class="fillY sN"/><text x="135" y="140" class="lbl" text-anchor="middle">m</text><line x1="170" y1="117" x2="222" y2="117" class="sB thick arrow s2"/><text x="200" y="107" class="lbl tB s2" text-anchor="middle">T</text><line x1="135" y1="103" x2="135" y2="55" class="sC thick arrow s4"/><text x="145" y="68" class="lbl tC s4" text-anchor="start">N</text><line x1="135" y1="165" x2="135" y2="213" class="sR thick arrow s4"/><text x="145" y="212" class="lbl tR s4" text-anchor="start">mg</text></g>
-<g class=""><animateTransform attributeName="transform" type="translate" values="0 0;0 22;0 22;0 0" keyTimes="0;0.6;0.85;1" dur="5s" repeatCount="indefinite"/><polygon points="343,225 393,225 400,267 336,267" class="fillGray"/><text x="368" y="252" class="lbl" text-anchor="middle">M</text><line x1="368" y1="225" x2="368" y2="173" class="sB thick arrow s3"/><text x="380" y="192" class="lbl tB s3" text-anchor="start">T</text><line x1="368" y1="267" x2="368" y2="335" class="sR thick arrow s1"/><text x="380" y="322" class="lbl tR s1" text-anchor="start">Mg</text></g>
+<g class=""><animateTransform attributeName="transform" type="translate" values="0 0;22 0;22 0;0 0" keyTimes="0;0.6;0.85;1" dur="5s" repeatCount="indefinite"/><rect x="100" y="103" width="70" height="62" rx="3" class="fillY sN"/><text x="135" y="140" class="lbl" text-anchor="middle">m</text><line x1="170" y1="117" x2="198" y2="117" class="sB thick arrow s2"/><text x="186" y="107" class="lbl tB s2" text-anchor="middle">T</text><line x1="135" y1="103" x2="135" y2="55" class="sC thick arrow s4"/><text x="145" y="68" class="lbl tC s4" text-anchor="start">N</text><line x1="135" y1="165" x2="135" y2="213" class="sR thick arrow s4"/><text x="145" y="212" class="lbl tR s4" text-anchor="start">mg</text></g>
+<g class=""><animateTransform attributeName="transform" type="translate" values="0 0;0 22;0 22;0 0" keyTimes="0;0.6;0.85;1" dur="5s" repeatCount="indefinite"/><polygon points="343,225 393,225 400,267 336,267" class="fillGray"/><text x="368" y="252" class="lbl" text-anchor="middle">M</text><line x1="368" y1="225" x2="368" y2="197" class="sB thick arrow s3"/><text x="380" y="210" class="lbl tB s3" text-anchor="start">T</text><line x1="368" y1="267" x2="368" y2="335" class="sR thick arrow s1"/><text x="380" y="322" class="lbl tR s1" text-anchor="start">Mg</text></g>
 <line x1="225" y1="60" x2="280" y2="60" class="sA thick arrow s5"/>
 <text x="252" y="50" class="lbl tA s5" text-anchor="middle">a</text>
 <line x1="425" y1="225" x2="425" y2="280" class="sA thick arrow s5"/>
@@ -76,8 +76,8 @@
 <text x="135" y="66" class="lbl tC s1" text-anchor="start">N</text>
 <line x1="125" y1="145" x2="125" y2="190" class="sR thick arrow s1"/>
 <text x="135" y="186" class="lbl tR s1" text-anchor="start">mg</text>
-<line x1="155" y1="120" x2="207" y2="120" class="sB thick arrow s2"/>
-<text x="216" y="126" class="lbl tB s2" text-anchor="start">T</text>
+<line x1="155" y1="120" x2="181.4" y2="120" class="sB thick arrow s2"/>
+<text x="190" y="126" class="lbl tB s2" text-anchor="start">T</text>
 <line x1="28" y1="80" x2="78" y2="80" class="sA thick arrow s3"/>
 <text x="52" y="70" class="lbl tA s3" text-anchor="middle">a</text>
 <text x="131" y="226" class="bn s3" text-anchor="middle">অনুভূমিক: T = ma</text>
@@ -86,9 +86,9 @@
 <text x="389" y="32" class="bn b tB" text-anchor="middle">ঝুলন্ত বস্তু M</text>
 <polygon points="364,105 414,105 421,147 357,147" class="fillGray"/>
 <text x="389" y="132" class="lbl" text-anchor="middle">M</text>
-<line x1="389" y1="105" x2="389" y2="53" class="sB thick arrow s4"/>
-<text x="400" y="72" class="lbl tB s4" text-anchor="start">T</text>
-<line x1="389" y1="147" x2="389" y2="202" class="sR thick arrow s4"/>
+<line x1="389" y1="105" x2="389" y2="78.6" class="sB thick arrow s4"/>
+<text x="400" y="90" class="lbl tB s4" text-anchor="start">T</text>
+<line x1="389" y1="147" x2="389" y2="211" class="sR thick arrow s4"/>
 <text x="400" y="192" class="lbl tR s4" text-anchor="start">Mg</text>
 <line x1="460" y1="100" x2="460" y2="150" class="sA thick arrow s5"/>
 <text x="471" y="130" class="lbl tA s5" text-anchor="start">a</text>
@@ -176,7 +176,7 @@ T &= 3\times3.92 = 11.76\,\mathrm{N}
 <circle cx="122" cy="98" r="3" class="dot"/>
 <circle cx="398" cy="98" r="15" class="fillGold"/>
 <circle cx="398" cy="98" r="3" class="dot"/>
-<g class=""><animateTransform attributeName="transform" type="translate" values="0 0;-16 0;-16 0;0 0" keyTimes="0;0.6;0.85;1" dur="5s" repeatCount="indefinite"/><rect x="230" y="70" width="60" height="60" rx="3" class="fillY sN"/><text x="260" y="106" class="lbl" text-anchor="middle">m</text><line x1="230" y1="83" x2="183" y2="83" class="sB thick arrow s2"/><text x="208" y="69" class="lbl tB s2" text-anchor="middle">T<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></text><line x1="290" y1="83" x2="325" y2="83" class="sD thick arrow s2"/><text x="304" y="69" class="lbl tD s2" text-anchor="middle">T<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></text><line x1="260" y1="70" x2="260" y2="28" class="sC thick arrow s4"/><text x="270" y="42" class="lbl tC s4" text-anchor="start">N</text><line x1="260" y1="130" x2="260" y2="182" class="sR thick arrow s4"/><text x="270" y="182" class="lbl tR s4" text-anchor="start">mg</text></g>
+<g class=""><animateTransform attributeName="transform" type="translate" values="0 0;-16 0;-16 0;0 0" keyTimes="0;0.6;0.85;1" dur="5s" repeatCount="indefinite"/><rect x="230" y="70" width="60" height="60" rx="3" class="fillY sN"/><text x="260" y="106" class="lbl" text-anchor="middle">m</text><line x1="230" y1="83" x2="183" y2="83" class="sB thick arrow s2"/><text x="208" y="69" class="lbl tB s2" text-anchor="middle">T<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></text><line x1="290" y1="83" x2="325" y2="83" class="sD thick arrow s2"/><text x="304" y="69" class="lbl tD s2" text-anchor="middle">T<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></text><line x1="260" y1="70" x2="260" y2="11" class="sC thick arrow s4"/><text x="270" y="26" class="lbl tC s4" text-anchor="start">N</text><line x1="260" y1="130" x2="260" y2="189" class="sR thick arrow s4"/><text x="270" y="186" class="lbl tR s4" text-anchor="start">mg</text></g>
 <g class=""><animateTransform attributeName="transform" type="translate" values="0 0;0 16;0 16;0 0" keyTimes="0;0.6;0.85;1" dur="5s" repeatCount="indefinite"/><polygon points="78,205 136,205 143,251 71,251" class="fillGray"/><text x="107" y="224" class="lbl" text-anchor="middle">m<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></text><text x="107" y="243" class="num small" text-anchor="middle">10 kg</text><line x1="107" y1="205" x2="107" y2="158" class="sB thick arrow s3"/><text x="97" y="178" class="lbl tB s3" text-anchor="end">T<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></text><line x1="107" y1="251" x2="107" y2="310" class="sR thick arrow s1"/><text x="117" y="300" class="lbl tR s1" text-anchor="start">m<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan>g</text></g>
 <g class=""><animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 -16;0 0" keyTimes="0;0.6;0.85;1" dur="5s" repeatCount="indefinite"/><polygon points="391,205 435,205 442,247 384,247" class="fillGray"/><text x="413" y="223" class="lbl" text-anchor="middle">m<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></text><text x="413" y="241" class="num small" text-anchor="middle">5 kg</text><line x1="413" y1="205" x2="413" y2="170" class="sD thick arrow s3"/><text x="423" y="184" class="lbl tD s3" text-anchor="start">T<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></text><line x1="413" y1="247" x2="413" y2="277" class="sR thick arrow s1"/><text x="423" y="272" class="lbl tR s1" text-anchor="start">m<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan>g</text></g>
 <line x1="205" y1="40" x2="155" y2="40" class="sA thick arrow s5"/>

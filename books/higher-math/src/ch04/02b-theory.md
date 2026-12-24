@@ -60,7 +60,7 @@ $\triangle ABD$ সমদ্বিবাহু, তাই $\angle ADB=\angle DAB
 </svg>
 :::
 
-**অঙ্কনের বিবরণ:**
+<p style="break-after:avoid"><strong>অঙ্কনের বিবরণ:</strong></p>
 
 1. যেকোনো রেখা থেকে পরিসীমা $p$-এর সমান $DE$ অংশ কেটে নাও।
 2. $DE$-এর একই পাশে $D$ বিন্দুতে $\angle EDL=\angle x$ এবং $E$ বিন্দুতে $\angle DEM=\angle y$ আঁকো।
@@ -68,7 +68,7 @@ $\triangle ABD$ সমদ্বিবাহু, তাই $\angle ADB=\angle DAB
 4. $\angle DAE$-এর ভেতরে $A$ বিন্দুতে $\angle ADE$-এর সমান $\angle DAB$ এবং $\angle AED$-এর সমান $\angle EAC$ আঁকো। $AB$ ও $AC$ রেখা $DE$-কে যথাক্রমে $B$ ও $C$ বিন্দুতে ছেদ করে।
 5. $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
 
-**প্রমাণ:**
+<p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -137,7 +137,7 @@ $D$ ও $E$ বিন্দুতে আঁকা রেখা $DL$ ও $EM$-এ
 </svg>
 :::
 
-**অঙ্কনের বিবরণ:**
+<p style="break-after:avoid"><strong>অঙ্কনের বিবরণ:</strong></p>
 
 1. $BX$ রেখা থেকে $BC=4.6$ সেমি কেটে নাও।
 2. $B$ বিন্দুতে $90^\circ$ কোণ এঁকে সমদ্বিখণ্ডিত করে $\angle CBY=45^\circ$ আঁকো।
@@ -192,7 +192,7 @@ $\therefore AC=5$ সেমি।
 </svg>
 :::
 
-**অঙ্কনের বিবরণ:**
+<p style="break-after:avoid"><strong>অঙ্কনের বিবরণ:</strong></p>
 
 1. $BX$ রেখা থেকে $BC=4$ সেমি কেটে নাও।
 2. $B$ বিন্দুতে $BC$-এর উপর $BY$ লম্ব আঁকো।
@@ -253,7 +253,7 @@ $\triangle ABC$-এ $BC=4.5$ সেমি, $\angle B=45^\circ$ এবং $AB-AC=
 </svg>
 :::
 
-**অঙ্কনের বিবরণ:**
+<p style="break-after:avoid"><strong>অঙ্কনের বিবরণ:</strong></p>
 
 1. $BX$ রেখা থেকে $BC=4.5$ সেমি কেটে নাও।
 2. $B$ বিন্দুতে $\angle CBY=45^\circ$ আঁকো। $BY$ রশ্মিটি লম্বা করে আঁকো, অন্তত $11$ সেমি।
@@ -323,7 +323,7 @@ $\triangle ABC$-এর পরিসীমা $12$ সেমি, $\angle B=60^\ci
 </svg>
 :::
 
-**অঙ্কনের বিবরণ:**
+<p style="break-after:avoid"><strong>অঙ্কনের বিবরণ:</strong></p>
 
 1. যেকোনো রেখা থেকে $DE=12$ সেমি কেটে নাও।
 2. $D$ বিন্দুতে $\angle EDL=60^\circ$ এবং $E$ বিন্দুতে $\angle DEM=45^\circ$ আঁকো।

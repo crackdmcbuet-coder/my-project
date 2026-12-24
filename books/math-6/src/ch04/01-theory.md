@@ -34,6 +34,8 @@
   $a, b, c, \ldots, p, q, r, \ldots, x, y, z$। এরা জানা বা অজানা সংখ্যা বোঝায়।
 :::
 
+পাটিগণিতে আমরা অঙ্কগুলো বাংলায় লিখি: ০, ১, ২, ৩, ৪, ৫, ৬, ৭, ৮, ৯। বীজগণিতে একই অঙ্ক লেখা হয় $0, 1, 2, \ldots, 9$ রূপে; মান একই, শুধু চেহারা আলাদা।
+
 অঙ্ক তো পাটিগণিতেও আছে। অক্ষরের ব্যবহারই বীজগণিতকে আলাদা করে চেনায়।
 
 ### মলির আম: অক্ষর দিয়ে অজানা সংখ্যা
@@ -169,8 +171,8 @@ $x$ মানে "আম" নয়, $x$ মানে আমের **সংখ�
 <text x="295" y="59" class="num big s4" text-anchor="middle">=</text>
 <rect x="320" y="25" width="160" height="55" rx="8" class="fillC sC s4"/>
 <text x="400" y="59" class="num big tC s4" text-anchor="middle">3<tspan font-style="italic">x</tspan></text>
-<text x="142" y="112" class="bn s3" text-anchor="middle">3টি প্যাকেট, প্রতিটিতে x টি চকলেট</text>
-<text x="400" y="112" class="bn s4" text-anchor="middle">x এর 3 গুণ</text>
+<text x="142" y="112" class="bn s3" text-anchor="middle">3টি প্যাকেট, প্রতিটিতে <tspan font-style="italic" font-family="KaTeX_Math, serif">x</tspan> টি চকলেট</text>
+<text x="400" y="112" class="bn s4" text-anchor="middle"><tspan font-style="italic" font-family="KaTeX_Math, serif">x</tspan> এর 3 গুণ</text>
 </svg>
 :::
 
@@ -178,7 +180,7 @@ $x$ মানে "আম" নয়, $x$ মানে আমের **সংখ�
 ১. দুটি প্রতীক কোনো চিহ্ন ছাড়া পাশাপাশি থাকলে মাঝে $\times$ আছে ধরে নিতে হয়:
 $$a\times b = a\cdot b = ab$$
 ২. সংখ্যা ও অক্ষরের গুণে **আগে সংখ্যা, পরে অক্ষর** লেখা হয়:
-$$x\times3 = 3x \qquad y\times5=5y \qquad a\times10=10a$$
+$$x\times3 = x\cdot3 = 3x \qquad y\times5=5y \qquad a\times10=10a$$
 :::
 
 আগে-পরে করলে মান বদলায় না, কারণ গুণে ক্রম বদলালেও ফল একই থাকে: $4\times3=3\times4=12$। তাই $x\times3$ আর $3\times x$ সমান, আর দুটিকেই $3x$ লেখা হয়।
@@ -205,9 +207,9 @@ $2$ আর $3$ এর গুণ লিখতে $2\times3$ লিখতেই �
 
 ::: fig চিত্র: $x$ থেকে $3x-2$ তৈরির ধাপ
 <svg viewBox="0 0 520 150" width="480" class="anim">
-<rect x="10" y="35" width="80" height="46" rx="8" class="fillA sA "/>
-<text x="50" y="64" class="num big " text-anchor="middle"><tspan font-style="italic">x</tspan></text>
-<text x="50" y="125" class="num " text-anchor="middle">4</text>
+<rect x="10" y="35" width="80" height="46" rx="8" class="fillA sA"/>
+<text x="50" y="64" class="num big" text-anchor="middle"><tspan font-style="italic">x</tspan></text>
+<text x="50" y="125" class="num" text-anchor="middle">4</text>
 <rect x="210" y="35" width="90" height="46" rx="8" class="fillB sB s2"/>
 <text x="255" y="64" class="num big s2" text-anchor="middle">3<tspan font-style="italic">x</tspan></text>
 <text x="255" y="125" class="num s2" text-anchor="middle">12</text>
@@ -259,7 +261,7 @@ $2$ আর $3$ এর গুণ লিখতে $2\times3$ লিখতেই �
 - **গুণ $\times$**
   গুণ, গুণফল, দ্বিগুণ ($2$ গুণ), তিনগুণ ($3$ গুণ)
 - **ভাগ $\div$**
-  ভাগ, ভাগফল, অর্ধেক ($2$ দিয়ে ভাগ)
+  ভাগ, ভাগফল, অর্ধেক মানে $2$ দিয়ে ভাগ
 :::
 
 ::: warn "থেকে" শব্দটি খেয়াল করো
@@ -320,7 +322,7 @@ $+,\ -,\ \times,\ \div$ চিহ্নের সাহায্যে লেখ
 
 **উত্তর:** $x$ এর $8$ গুণের সাথে $9$ যোগ।
 
-**(iv)** $\dfrac{2}{x}=2\div x$ এবং $\dfrac{3}{y}=3\div y$; এ দুটির যোগ হচ্ছে।
+**(iv)** $\dfrac{2}{x}=2\div x$ এবং $\dfrac{3}{y}=3\div y$; এ দুটির যোগ হচ্ছে। ($0$ দিয়ে ভাগ করা যায় না, তাই এখানে $x$ ও $y$ এর কোনোটির মান $0$ নয়।)
 
 **উত্তর:** $2$ কে $x$ দিয়ে ভাগ করে পাওয়া ভাগফলের সাথে, $3$ কে $y$ দিয়ে ভাগ করে পাওয়া ভাগফল যোগ।
 :::

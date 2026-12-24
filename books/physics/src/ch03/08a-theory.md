@@ -196,8 +196,8 @@
 </svg>
 :::
 
-::: formula পিছলে থামার দূরত্ব (আগের দুটি সূত্র মিলিয়ে পাওয়া)
-সমতল রাস্তায় চাকা আটকে পিছলালে গাড়ির ওপর একমাত্র অনুভূমিক বল গতি ঘর্ষণ $f_k=\mu_k N=\mu_k mg$।
+::: formula পিছলে থামার দূরত্ব (বাড়তি; আগের সূত্রগুলো মিলিয়ে পাওয়া)
+সমতল রাস্তায় চাকা আটকে পিছলালে গাড়ির ওপর একমাত্র অনুভূমিক বল গতি ঘর্ষণ $f_k=\mu_k N=\mu_k mg$। এর সাথে $F=ma$ ও গতির সমীকরণ $v^2=u^2-2as$ (শেষ বেগ $v=0$) মেলালে:
 
 $$\begin{aligned}
 ma &= \mu_k mg \\
@@ -266,15 +266,15 @@ $$\begin{aligned}
 <circle cx="212" cy="76" r="11" class="fillGold nostroke"/><text x="212" y="81" class="bn b" text-anchor="middle">২</text>
 </g>
 <g class="s3">
-<text x="236" y="222" class="bn tB" text-anchor="middle">‘সু’ বা প্যাড চেপে বসে</text>
+<text x="166" y="222" class="bn tB" text-anchor="start">‘সু’ বা প্যাড চেপে বসে</text>
 <line x1="290" y1="206" x2="345" y2="176" class="lead"/>
-<circle cx="174" cy="217" r="11" class="fillGold nostroke"/><text x="174" y="222" class="bn b" text-anchor="middle">৩</text>
+<circle cx="148" cy="217" r="11" class="fillGold nostroke"/><text x="148" y="222" class="bn b" text-anchor="middle">৩</text>
 </g>
 <g class="s4">
 <path d="M352 130 V190" class="arrow thick sR" style="stroke-width:3"/>
-<text x="236" y="262" class="bn tR" text-anchor="middle">প্যাড-চাকতির ঘর্ষণ</text>
+<text x="172" y="262" class="bn tR" text-anchor="start">প্যাড-চাকতির ঘর্ষণ</text>
 <line x1="302" y1="256" x2="354" y2="192" class="lead"/>
-<circle cx="180" cy="257" r="11" class="fillGold nostroke"/><text x="180" y="262" class="bn b" text-anchor="middle">৪</text>
+<circle cx="154" cy="257" r="11" class="fillGold nostroke"/><text x="154" y="262" class="bn b" text-anchor="middle">৪</text>
 </g>
 <text x="300" y="24" class="bn" text-anchor="middle">চাকতি</text>
 <line x1="316" y1="30" x2="372" y2="114" class="lead"/>
@@ -283,7 +283,7 @@ $$\begin{aligned}
 <g class="s5">
 <path d="M430 130 A 42 42 0 0 1 430 190" class="arrow thick sC"/>
 <text x="400" y="288" class="bn b tC" text-anchor="middle">চাকার বেগ কমে যায়</text>
-<circle cx="318" cy="283" r="11" class="fillGold nostroke"/><text x="318" y="288" class="bn b" text-anchor="middle">৫</text>
+<circle cx="308" cy="283" r="11" class="fillGold nostroke"/><text x="308" y="288" class="bn b" text-anchor="middle">৫</text>
 </g>
 </svg>
 :::

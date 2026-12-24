@@ -13,16 +13,16 @@
 <ellipse cx="180.2" cy="54.8" rx="7.0" ry="4.2" class="fillW nostroke"/>
 <text x="190" y="71" class="lbl" text-anchor="middle">m<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">&#8203;</tspan></text>
 </g>
-<line x1="222" y1="56" x2="282" y2="56" class="arrow thick sD "/>
-<text x="252" y="44" class="lbl" text-anchor="middle">u<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">&#8203;</tspan></text>
+<line x1="222" y1="56" x2="272" y2="56" class="arrow thick sD "/>
+<text x="247" y="44" class="lbl" text-anchor="middle">u<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">&#8203;</tspan></text>
 <g>
-<animateTransform attributeName="transform" type="translate" values="-18 0;0 0;0 0" keyTimes="0;0.7;1" dur="2s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="-21 0;0 0;0 0" keyTimes="0;0.7;1" dur="2s" repeatCount="indefinite"/>
 <circle cx="350" cy="76" r="18" class="fillA"/>
 <ellipse cx="343.7" cy="68.8" rx="4.5" ry="2.7" class="fillW nostroke"/>
 <text x="350" y="81" class="lbl" text-anchor="middle">m<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">&#8203;</tspan></text>
 </g>
-<line x1="372" y1="68" x2="404" y2="68" class="arrow thick sD "/>
-<text x="390" y="56" class="lbl" text-anchor="middle">u<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">&#8203;</tspan></text>
+<line x1="372" y1="68" x2="398" y2="68" class="arrow thick sD "/>
+<text x="386" y="56" class="lbl" text-anchor="middle">u<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">&#8203;</tspan></text>
 </g>
 <g class="s2">
 <text x="12" y="170" class="bn b tB" text-anchor="start">সংঘর্ষ</text>
@@ -32,28 +32,28 @@
 <text x="275" y="177" class="lbl" text-anchor="middle">m<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">&#8203;</tspan></text>
 <circle cx="320" cy="182" r="18" class="fillA"/>
 <ellipse cx="313.7" cy="174.8" rx="4.5" ry="2.7" class="fillW nostroke"/>
-<text x="322" y="187" class="lbl" text-anchor="middle">m<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">&#8203;</tspan></text>
-<polygon points="314.0,176.0 307.0,178.1 310.5,184.5 304.1,181.0 302.0,188.0 299.9,181.0 293.5,184.5 297.0,178.1 290.0,176.0 297.0,173.9 293.5,167.5 299.9,171.0 302.0,164.0 304.1,171.0 310.5,167.5 307.0,173.9" style="fill:#ffd34d;stroke:#d9822b"/>
+<text x="321" y="188" class="lbl" text-anchor="middle">m<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">&#8203;</tspan></text>
+<polygon transform="translate(0 -14)" points="314.0,176.0 307.0,178.1 310.5,184.5 304.1,181.0 302.0,188.0 299.9,181.0 293.5,184.5 297.0,178.1 290.0,176.0 297.0,173.9 293.5,167.5 299.9,171.0 302.0,164.0 304.1,171.0 310.5,167.5 307.0,173.9" style="fill:#ffd34d;stroke:#d9822b"/>
 </g>
 <g class="s3">
 <text x="12" y="276" class="bn b tC" text-anchor="start">পরে</text>
 <line x1="90" y1="306" x2="500" y2="306" class=""/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="-18 0;0 0;0 0" keyTimes="0;0.7;1" dur="2s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="-25 0;0 0;0 0" keyTimes="0;0.7;1" dur="2s" repeatCount="indefinite"/>
 <circle cx="300" cy="278" r="28" class="fillB"/>
 <ellipse cx="290.2" cy="266.8" rx="7.0" ry="4.2" class="fillW nostroke"/>
 <text x="300" y="283" class="lbl" text-anchor="middle">m<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">&#8203;</tspan></text>
 </g>
-<line x1="332" y1="266" x2="360" y2="266" class="arrow thick sC "/>
-<text x="346" y="254" class="lbl" text-anchor="middle">v<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">&#8203;</tspan></text>
+<line x1="332" y1="266" x2="372" y2="266" class="arrow thick sC "/>
+<text x="352" y="254" class="lbl" text-anchor="middle">v<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">&#8203;</tspan></text>
 <g>
 <animateTransform attributeName="transform" type="translate" values="-40 0;0 0;0 0" keyTimes="0;0.7;1" dur="2s" repeatCount="indefinite"/>
 <circle cx="400" cy="288" r="18" class="fillA"/>
 <ellipse cx="393.7" cy="280.8" rx="4.5" ry="2.7" class="fillW nostroke"/>
 <text x="400" y="293" class="lbl" text-anchor="middle">m<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">&#8203;</tspan></text>
 </g>
-<line x1="422" y1="280" x2="490" y2="280" class="arrow thick sC "/>
-<text x="456" y="268" class="lbl" text-anchor="middle">v<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">&#8203;</tspan></text>
+<line x1="422" y1="280" x2="486" y2="280" class="arrow thick sC "/>
+<text x="454" y="268" class="lbl" text-anchor="middle">v<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">&#8203;</tspan></text>
 </g>
 </svg>
 :::
@@ -235,7 +235,7 @@ v_1 &= \frac{(m-m)u_1+2mu_2}{m+m} = \frac{2mu_2}{2m} = u_2 \\[4pt]
 v_2 &= \frac{(m-m)u_2+2mu_1}{m+m} = \frac{2mu_1}{2m} = u_1
 \end{aligned}$$
 
-অর্থাৎ **সমান ভরের দুটি বস্তু সংঘর্ষে নিজেদের বেগ অদলবদল করে নেয়।** দ্বিতীয়টি স্থির থাকলে ($u_2=0$) প্রথমটি থেমে যায় ($v_1=0$) আর দ্বিতীয়টি প্রথমটির বেগ নিয়ে ছুটে যায় ($v_2=u_1$)।
+অর্থাৎ **গতিশক্তি সংরক্ষিত থাকলে সমান ভরের দুটি বস্তু সংঘর্ষে নিজেদের বেগ অদলবদল করে নেয়।** দ্বিতীয়টি স্থির থাকলে ($u_2=0$) প্রথমটি থেমে যায় ($v_1=0$) আর দ্বিতীয়টি প্রথমটির বেগ নিয়ে ছুটে যায় ($v_2=u_1$)।
 
 ::: fig চিত্র: সমান ভরের দুটি মারবেল; A থেমে যায়, B তার বেগ নিয়ে বের হয়
 <svg viewBox="0 0 520 250" width="520" class="anim">

@@ -31,7 +31,7 @@
 <circle cx="227.5" cy="109" r="3" style="fill:#2f6fb5;stroke:#1d4f86;stroke-width:1"/><circle cx="239" cy="108.4" r="3" style="fill:#2f6fb5;stroke:#1d4f86;stroke-width:1"/><line x1="150" y1="46" x2="154" y2="106" class="lead"/><circle cx="154" cy="106" r="2" class="dot"/>
 <text x="150" y="40" class="bn" text-anchor="middle">চোখ</text><line x1="236" y1="46" x2="205" y2="110" class="lead"/><circle cx="205" cy="110" r="2" class="dot"/><text x="236" y="40" class="bn" text-anchor="middle">ফুলকাছিদ্র</text><line x1="400" y1="46" x2="440" y2="88" class="lead"/>
 <circle cx="440" cy="88" r="2" class="dot"/><text x="400" y="40" class="bn" text-anchor="middle">পৃষ্ঠ পাখনা</text><line x1="388" y1="46" x2="368" y2="96" class="lead"/><circle cx="368" cy="96" r="2" class="dot"/><line x1="536" y1="46" x2="546" y2="94" class="lead"/><circle cx="546" cy="94" r="2" class="dot"/>
-<text x="536" y="40" class="bn" text-anchor="middle">লেজ পাখনা</text><line x1="70" y1="98" x2="120" y2="132" class="lead"/><circle cx="120" cy="132" r="2" class="dot"/><text x="4" y="100" class="bn">গোলাকার মুখ</text><line x1="330" y1="185" x2="320" y2="146" class="lead"/><circle cx="320" cy="146" r="2" class="dot"/>
+<text x="536" y="40" class="bn" text-anchor="middle">লেজ পাখনা</text><line x1="88" y1="98" x2="120" y2="132" class="lead"/><circle cx="120" cy="132" r="2" class="dot"/><text x="4" y="100" class="bn">গোলাকার মুখ</text><line x1="330" y1="185" x2="320" y2="146" class="lead"/><circle cx="320" cy="146" r="2" class="dot"/>
 <text x="330" y="200" class="bn" text-anchor="middle">লম্বাটে, আঁইশহীন দেহ</text><path d="M118,148 L118,176" class="lead dash"/><circle cx="120" cy="232" r="52" style="fill:#e0b9a5;stroke:#8c4b3b;stroke-width:2"/><circle cx="120" cy="232" r="13" style="fill:#5a1d1d;stroke:#3a1010"/>
 <circle cx="142" cy="232" r="2.6" style="fill:#fff3cf;stroke:#8a5a17;stroke-width:.8"/><circle cx="137.8" cy="244.9" r="2.6" style="fill:#fff3cf;stroke:#8a5a17;stroke-width:.8"/><circle cx="126.8" cy="252.9" r="2.6" style="fill:#fff3cf;stroke:#8a5a17;stroke-width:.8"/>
 <circle cx="113.2" cy="252.9" r="2.6" style="fill:#fff3cf;stroke:#8a5a17;stroke-width:.8"/><circle cx="102.2" cy="244.9" r="2.6" style="fill:#fff3cf;stroke:#8a5a17;stroke-width:.8"/><circle cx="98" cy="232" r="2.6" style="fill:#fff3cf;stroke:#8a5a17;stroke-width:.8"/>
@@ -129,7 +129,7 @@
 <path d="M280,356 L268,360" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/><path d="M220,356 L232,360" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/><path d="M280,367 L268,371" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/>
 <path d="M220,367 L232,371" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/><path d="M280,378 L268,382" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/><path d="M220,378 L232,382" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/>
 <path d="M280,389 L268,393" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/><path d="M220,389 L232,393" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/><path d="M280,400 L268,404" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/>
-<path d="M220,400 L232,404" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/><line x1="386" y1="318" x2="264" y2="324" class="lead"/><circle cx="264" cy="324" r="2" class="dot"/><text x="390" y="322" class="bn b">মুখছিদ্র: অঙ্কীয় দেশে</text><line x1="386" y1="380" x2="274" y2="380" class="lead"/>
+<path d="M220,400 L232,404" style="stroke:#1d4f86;stroke-width:2.6;stroke-linecap:round"/><line x1="386" y1="318" x2="258" y2="327" class="lead"/><circle cx="258" cy="327" r="2" class="dot"/><text x="390" y="322" class="bn b">মুখছিদ্র: অঙ্কীয় দেশে</text><line x1="386" y1="380" x2="274" y2="380" class="lead"/>
 <circle cx="274" cy="380" r="2" class="dot"/><text x="390" y="384" class="bn">দুই পাশে ফুলকাছিদ্র</text><text x="10" y="350" class="bn b tA">নিচ (পেটের দিক)</text><text x="10" y="370" class="bn b tA">থেকে দেখা মাথা</text>
 </svg>
 :::
@@ -239,5 +239,5 @@
 :::
 
 ::: warn সি-হর্সও মাছ!
-সি-হর্সের মুখ ঘোড়ার মতো, দাঁড়িয়ে সাঁতার কাটে। তবু এটি **অসটিকথিস** শ্রেণির মাছ। আবার চিংড়ি ও তারামাছ নামে «মাছ» হলেও মাছ নয়, এদের মেরুদণ্ড নেই।
+সি-হর্সের মাথা দেখতে ঘোড়ার মতো, আর এরা খাড়া হয়ে সাঁতার কাটে। তবু এটি **অসটিকথিস** শ্রেণির মাছ। আবার চিংড়ি ও তারামাছ নামে «মাছ» হলেও মাছ নয়, এদের মেরুদণ্ড নেই।
 :::

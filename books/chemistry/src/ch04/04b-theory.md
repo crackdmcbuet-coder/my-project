@@ -81,7 +81,7 @@
 <circle cx="371.4" cy="179.5" r="4.5" class="fillBlue sA thin s2"/>
 <circle cx="335.7" cy="134.7" r="4.5" class="fillBlue sA thin s2"/>
 <circle cx="348.4" cy="78.8" r="4.5" class="fillBlue sA thin s2"/>
-<line x1="228" y1="120" x2="322" y2="120" class="arrow thick s2"/>
+<line x1="238" y1="120" x2="322" y2="120" class="arrow thick s2"/>
 <text x="275" y="108" class="bn small s2" text-anchor="middle">প্রোটন বাড়ে</text>
 <text x="275" y="142" class="bn small s2" text-anchor="middle">স্তর একই: 3টি</text>
 <line x1="470.7" y1="190.7" x2="452.3" y2="172.3" class="hl arrow s3"/>
@@ -246,7 +246,8 @@ $$\mathrm{Li(g)} + \text{শক্তি} \longrightarrow \mathrm{Li^+(g) + e^-}
 <circle cx="110.0" cy="75.0" r="4.5" class="fillBlue sA thin"/>
 <circle cx="110.0" cy="155.0" r="4.5" class="fillBlue sA thin"/>
 <circle cx="110.0" cy="115.0" r="78" class="sG"/>
-<circle cx="188.0" cy="115.0" r="4.5" class="dash sA thin"/>
+<circle cx="188.0" cy="115.0" r="4.5" class="fillBlue sA thin"/>
+<circle cx="188.0" cy="115.0" r="5.5" class="fillW dash sA thin s2"/>
 <line x1="194" y1="109" x2="220" y2="80" class="hl arrow s2"/>
 <circle cx="227.0" cy="72.0" r="4.5" class="fillBlue sA thin s2"/>
 <text x="238" y="66" class="bn tB s2" text-anchor="start">1টি ইলেকট্রন অপসারণ</text>

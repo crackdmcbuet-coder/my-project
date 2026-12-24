@@ -56,8 +56,7 @@ $\angle ACD+\angle ACB=180^\circ$ (রৈখিক সন্নিহিত ক�
 <text x="95.5" y="125" class="lbl s1" text-anchor="middle">D</text>
 <line x1="162.9" y1="89.4" x2="156.6" y2="81.7" class="s1"/>
 <line x1="234.9" y1="109" x2="225.1" y2="111" class="s1"/>
-<line x1="104.5" y1="131" x2="245" y2="180" class="dash aux s2"/>
-<line x1="45" y1="180" x2="104.5" y2="131" pathLength="1" class="hl thick draw s3"/>
+<line x1="45" y1="180" x2="104.5" y2="131" pathLength="1" class="hl thick draw s2"/>
 </svg>
 :::
 

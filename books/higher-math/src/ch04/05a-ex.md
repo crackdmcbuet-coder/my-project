@@ -77,7 +77,7 @@
 </svg>
 :::
 
-**অঙ্কনের বিবরণ:**
+<p style="break-after:avoid"><strong>অঙ্কনের বিবরণ:</strong></p>
 
 1. যেকোনো রশ্মি $CX$ থেকে $CD=d$ কেটে নিই।
 2. $C$ বিন্দুতে $\angle y$-এর সমান $\angle XCY$ আঁকি।
@@ -86,7 +86,7 @@
 
 তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
 
-**প্রমাণ:**
+<p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -151,6 +151,15 @@ $$\begin{aligned}
 
 অর্থাৎ $\angle BCD$ আগে থেকেই জানা, আর $BC=a$ ও $BD=s$ থেকে $D$ বিন্দু পাওয়া যায়।
 
+<p style="break-after:avoid"><strong>অঙ্কনের বিবরণ:</strong></p>
+
+1. যেকোনো রেখা থেকে $BC=a$ কেটে নিই।
+2. $C$ বিন্দুতে $BC$-এর উপর $CF$ লম্ব আঁকি।
+3. $\angle x$-কে সমদ্বিখণ্ডিত করি। $\angle BCF$-এর ভিতরে $\angle FCE=\frac12\angle x$ আঁকি। তাহলে $\angle BCE=90^\circ-\frac12\angle x$।
+4. $B$-কে কেন্দ্র করে $s$-এর সমান ব্যাসার্ধ নিয়ে একটি বৃত্তচাপ আঁকি, যা $CE$ রেখাকে $D$ বিন্দুতে ছেদ করে।
+5. $B$, $D$ যোগ করি।
+6. $\angle BCD$-এর ভিতরে $C$ বিন্দুতে $\angle BDC$-এর সমান $\angle DCA$ আঁকি। $CA$ রেখা $BD$-কে $A$ বিন্দুতে ছেদ করে।
+
 ::: fig চিত্র: $BD=s$, $\angle DCA=\angle BDC$ এঁকে $\triangle ABC$
 <svg viewBox="0 0 280 315" width="290" class="anim">
 <polygon points="70.7,189.1 45,285 185,285" class="fillA s7"/>
@@ -181,18 +190,9 @@ $$\begin{aligned}
 </svg>
 :::
 
-**অঙ্কনের বিবরণ:**
-
-1. যেকোনো রেখা থেকে $BC=a$ কেটে নিই।
-2. $C$ বিন্দুতে $BC$-এর উপর $CF$ লম্ব আঁকি।
-3. $\angle x$-কে সমদ্বিখণ্ডিত করি। $\angle BCF$-এর ভিতরে $\angle FCE=\frac12\angle x$ আঁকি। তাহলে $\angle BCE=90^\circ-\frac12\angle x$।
-4. $B$-কে কেন্দ্র করে $s$-এর সমান ব্যাসার্ধ নিয়ে একটি বৃত্তচাপ আঁকি, যা $CE$ রেখাকে $D$ বিন্দুতে ছেদ করে।
-5. $B$, $D$ যোগ করি।
-6. $\angle BCD$-এর ভিতরে $C$ বিন্দুতে $\angle BDC$-এর সমান $\angle DCA$ আঁকি। $CA$ রেখা $BD$-কে $A$ বিন্দুতে ছেদ করে।
-
 তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
 
-**প্রমাণ:**
+<p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
 | ধাপ | যথার্থতা |
 |:---|:---|

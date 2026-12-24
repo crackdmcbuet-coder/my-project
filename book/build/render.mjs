@@ -121,6 +121,10 @@ export function preprocess(text) {
   lines.forEach((ln, i) => {
     if (/^```/.test(ln)) inFence = !inFence;
     if (inFence) return;
+    // answer options written on one line: "(ক) ...  (খ) ..." — keep a wide gap (plain double spaces collapse)
+    if (ln.includes('(ক)') && !ln.trimStart().startsWith('<') && !ln.trimStart().startsWith('|')) {
+      lines[i] = ln = ln.replace(/(?:[ \t]{2,}|[ \t]*(?:&emsp;|\u2003)+[ \t]*)\((খ|গ|ঘ)\)/g, ' &emsp;&ensp;($1)');
+    }
     const m = ln.match(/^:{3,}\s*(.*)$/);
     if (!m) return;
     if (m[1].trim()) {

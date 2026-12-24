@@ -17,9 +17,9 @@
 <svg viewBox="0 0 590 200" width="540" class="anim">
 <text x="8" y="44" class="bn tA b">4 এর</text><text x="8" y="62" class="bn tA">গুণিতক</text>
 <text x="8" y="134" class="bn tB b">6 এর</text><text x="8" y="152" class="bn tB">গুণিতক</text>
-<line x1="218" y1="66" x2="218" y2="124" class="dash sC s4"/>
-<line x1="386" y1="66" x2="386" y2="124" class="dash sC s5"/>
-<line x1="554" y1="66" x2="554" y2="124" class="dash sC s6"/>
+<line x1="218" y1="66" x2="218" y2="124" class="dash sC s3"/>
+<line x1="386" y1="66" x2="386" y2="124" class="dash sC s4"/>
+<line x1="554" y1="66" x2="554" y2="124" class="dash sC s5"/>
 <rect x="88" y="34" width="36" height="32" rx="6" class="fillA sA s1"/><text x="106" y="55" class="num s1" text-anchor="middle">4</text>
 <rect x="144" y="34" width="36" height="32" rx="6" class="fillA sA s1"/><text x="162" y="55" class="num s1" text-anchor="middle">8</text>
 <rect x="200" y="34" width="36" height="32" rx="6" class="fillC sC s1"/><text x="218" y="55" class="num s1" text-anchor="middle">12</text>
@@ -35,9 +35,9 @@
 <rect x="368" y="124" width="36" height="32" rx="6" class="fillC sC s2"/><text x="386" y="145" class="num s2" text-anchor="middle">24</text>
 <rect x="452" y="124" width="36" height="32" rx="6" class="fillB sB s2"/><text x="470" y="145" class="num s2" text-anchor="middle">30</text>
 <rect x="536" y="124" width="36" height="32" rx="6" class="fillC sC s2"/><text x="554" y="145" class="num s2" text-anchor="middle">36</text>
-<text x="218" y="182" class="bn tC b s4" text-anchor="middle">সবচেয়ে ছোট মিল</text>
-<text x="386" y="182" class="bn tC s5" text-anchor="middle">আবার মিল</text>
-<text x="554" y="182" class="bn tC s6" text-anchor="middle">আবার মিল</text></svg>
+<text x="218" y="182" class="bn tC b s3" text-anchor="middle">সবচেয়ে ছোট মিল</text>
+<text x="386" y="182" class="bn tC s4" text-anchor="middle">আবার মিল</text>
+<text x="554" y="182" class="bn tC s5" text-anchor="middle">আবার মিল</text></svg>
 :::
 
 ছবি থেকে পাই,

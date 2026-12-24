@@ -63,7 +63,7 @@ $BC$ ভূমি স্থির রেখে $A$ শীর্ষকে $BC$ �
 #### (ক) রেখাংশকে সমদ্বিখণ্ডিত করা
 
 ::: fig চিত্র: $BC$ এর মধ্যবিন্দু $E$ নির্ণয়
-<svg viewBox="0 0 280 200" width="250" class="anim">
+<svg viewBox="0 5 280 190" width="215" class="anim">
 <line x1="50" y1="105" x2="230" y2="105" class=""/>
 <text x="36" y="110" class="lbl" text-anchor="middle">B</text>
 <text x="244" y="110" class="lbl" text-anchor="middle">C</text>
@@ -85,7 +85,7 @@ $BC$ ভূমি স্থির রেখে $A$ শীর্ষকে $BC$ �
 #### (খ) একটি কোণের সমান কোণ আঁকা
 
 ::: fig চিত্র: $E$ বিন্দুতে $\angle x$ এর সমান কোণ
-<svg viewBox="0 0 440 170" width="400" class="anim">
+<svg viewBox="0 25 440 145" width="370" class="anim">
 <line x1="30" y1="140" x2="190" y2="140" class=""/>
 <line x1="30" y1="140" x2="101.7" y2="37.6" class=""/>
 <line x1="230" y1="140" x2="410" y2="140" pathLength="1" class="draw  s1"/>
@@ -94,15 +94,15 @@ $BC$ ভূমি স্থির রেখে $A$ শীর্ষকে $BC$ �
 <text x="18" y="154" class="lbl" text-anchor="middle">O</text>
 <circle cx="85" cy="140" r="2.5" class="dot s2"/>
 <circle cx="61.5" cy="94.9" r="2.5" class="dot s2"/>
-<text x="85" y="157" class="lbl s2" text-anchor="middle">P</text>
+<text x="85" y="162" class="lbl s2" text-anchor="middle">P</text>
 <text x="48.5" y="91.9" class="lbl s2" text-anchor="middle">Q</text>
 <path d="M 285 140 A 55 55 0 0 0 250.6 89" pathLength="1" class="arc draw s3"/>
 <circle cx="285" cy="140" r="2.5" class="dot s3"/>
-<text x="285" y="157" class="lbl s3" text-anchor="middle">P′</text>
+<text x="287" y="162" class="lbl s3" text-anchor="middle">P′</text>
 <line x1="85" y1="140" x2="61.5" y2="94.9" class="dash aux s4"/>
 <path d="M 271.8 91 A 50.8 50.8 0 0 0 252.4 101" pathLength="1" class="arc draw s5"/>
 <circle cx="261.5" cy="94.9" r="2.5" class="dot s5"/>
-<text x="245.5" y="91.9" class="lbl s5" text-anchor="middle">Q′</text>
+<text x="240" y="88" class="lbl s5" text-anchor="middle">Q′</text>
 <line x1="230" y1="140" x2="301.7" y2="37.6" pathLength="1" class="draw hl s6"/>
 <text x="258" y="130" class="lbl s6" text-anchor="middle">x</text>
 <text x="218" y="154" class="lbl s1" text-anchor="middle">E</text>
@@ -118,7 +118,7 @@ $BC$ ভূমি স্থির রেখে $A$ শীর্ষকে $BC$ �
 #### (গ) একটি বিন্দু দিয়ে সমান্তরাল রেখা আঁকা
 
 ::: fig চিত্র: $A$ দিয়ে $BC$ এর সমান্তরাল $AG$ ($\angle 1=\angle 2$)
-<svg viewBox="0 0 400 190" width="360" class="anim">
+<svg viewBox="0 8 400 174" width="320" class="anim">
 <line x1="50" y1="150" x2="350" y2="150" class=""/>
 <circle cx="90" cy="40" r="2.5" class="dot"/>
 <text x="90" y="28" class="lbl" text-anchor="middle">A</text>
@@ -158,7 +158,7 @@ $$\frac12\times b\times h=\frac b2\times h$$
 **বিশেষ নির্বচন:** $ABC$ একটি নির্দিষ্ট ত্রিভুজ এবং $\angle x$ একটি নির্দিষ্ট কোণ। এমন সামান্তরিক আঁকতে হবে, যার একটি কোণ $=\angle x$ এবং ক্ষেত্রফল $=\triangle ABC$ এর ক্ষেত্রফল।
 
 ::: fig চিত্র: সম্পাদ্য ১৩ এর অঙ্কন — সামান্তরিক $ECGF$
-<svg viewBox="0 0 600 295" width="540" class="anim">
+<svg viewBox="0 52 600 235" width="500" class="anim">
 <polygon points="200,230 290,230 370.8,90 280.8,90" class="fillC s14"/>
 <polygon points="60,90 110,230 290,230" class=""/>
 <line x1="290" y1="230" x2="345" y2="230" pathLength="1" class="draw thin s1"/>
@@ -243,11 +243,11 @@ $$\frac12\times b\times h=\frac b2\times h$$
 
 ::: warn যে ভুলগুলো বেশি হয়
 - পুরো $BC$ কে ভূমি ধরে সামান্তরিক আঁকলে ক্ষেত্রফল **দ্বিগুণ** হয়ে যায়। ভূমি হবে $EC=\dfrac12BC$।
-- $\angle x$ আঁকতে হবে $E$ বিন্দুতে, $B$ বিন্দুতে নয়।
+- সামান্তরিকের ভূমি $EC$ নিলে $\angle x$ আঁকতে হবে মধ্যবিন্দু $E$ তে; $\angle ABC$ বা $\angle ACB$ কে $\angle x$ ধরে নেওয়া যাবে না।
 - $F$ বিন্দু $AC$ বাহুর উপর নয়; $F$ হলো $EF$ রশ্মি ও **সমান্তরাল রেখা $AG$** এর ছেদবিন্দু।
 :::
 
-::: example উদাহরণ (নিজস্ব) ১: মাপ দিয়ে যাচাই
+::: example উদাহরণ ১৩: মাপ দিয়ে যাচাই
 $\triangle ABC$ এ $AB=AC=5$ সেমি এবং $BC=6$ সেমি। সম্পাদ্য ১৩ অনুসারে এর সমান ক্ষেত্রফলের সামান্তরিক $ECGF$ আঁকা হলো।
 
 (ক) $\angle x=60^\circ$ হলে সামান্তরিকের বাহু দুটির দৈর্ঘ্য ও ক্ষেত্রফল নির্ণয় করো।

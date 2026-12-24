@@ -102,7 +102,7 @@
 <text x="116" y="304" class="bn small " text-anchor="end">মূল</text>
 <line x1="120" y1="300" x2="219" y2="288" class="lead "/>
 <rect x="344" y="124" width="212" height="180" rx="10" class="fillW sN s5"/>
-<text x="450" y="146" class="bn b s5" text-anchor="middle">বীজের ভেতরে (ভ্রূণ)</text>
+<text x="450" y="146" class="bn b s5" text-anchor="middle">বীজের ভিতরে (ভ্রূণ)</text>
 <g class="s5"><path d="M392 160 Q360 176 362 218 Q366 266 402 272 Q428 270 420 238 Q416 222 424 206 Q434 164 392 160 Z" style="fill:#f3e3b5;stroke:#a8812f"/><path d="M408 206 Q402 222 408 240" style="fill:none;stroke:#5d9c4d;stroke-width:7"/><path d="M408 208 Q388 200 392 184 Q402 188 407 196 Q408 184 418 180 Q422 196 408 208 Z" style="fill:#ff8fa3;stroke:#c2304a"/><path d="M403 238 Q408 264 416 256 Q414 246 412 237 Z" style="fill:#ff8fa3;stroke:#c2304a"/></g>
 <text x="462" y="196" class="bn b s5" text-anchor="start">ভ্রূণমুকুল</text>
 <line x1="458" y1="192" x2="414" y2="192" class="lead s5"/>

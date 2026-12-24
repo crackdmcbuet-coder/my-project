@@ -38,9 +38,9 @@ $10$টি একই রকম মুদ্রা একটির উপর এ�
 <line x1="102" y1="60" x2="116" y2="60"/>
 <line x1="108" y1="135" x2="116" y2="135" class="thin"/>
 <line x1="108" y1="85" x2="116" y2="85" class="thin"/>
-<text x="82" y="164" class="bn" text-anchor="end">০</text>
-<text x="82" y="115" class="bn" text-anchor="end">১</text>
-<text x="82" y="65" class="bn" text-anchor="end">২</text>
+<text x="82" y="164" class="bn" text-anchor="end">0</text>
+<text x="82" y="115" class="bn" text-anchor="end">1</text>
+<text x="82" y="65" class="bn" text-anchor="end">2</text>
 <text x="103" y="20" class="bn" text-anchor="middle">সেমি</text>
 <rect x="130" y="60" width="70" height="10" rx="3" class="fillGray"/>
 <rect x="130" y="70" width="70" height="10" rx="3" class="fillGray"/>
@@ -53,15 +53,15 @@ $10$টি একই রকম মুদ্রা একটির উপর এ�
 <rect x="130" y="140" width="70" height="10" rx="3" class="fillGray"/>
 <rect x="130" y="150" width="70" height="10" rx="3" class="fillGray"/>
 <line x1="116" y1="60" x2="130" y2="60" class="dash aux"/>
-<text x="212" y="114" class="bn">১০টি মুদ্রা</text>
+<text x="212" y="114" class="bn">10টি মুদ্রা</text>
 </svg>
 :::
 
 $1$ সেন্টিমিটার $= 10$ মিলিমিটার, তাই মোট উচ্চতা $= (2\times 10)$ মিলিমিটার $= 20$ মিলিমিটার।
 
 $$\begin{aligned}
-\text{একটি মুদ্রার পুরুত্ব} &= \dfrac{\text{মোট উচ্চতা}}{\text{মুদ্রার সংখ্যা}} \\
-&= \dfrac{20}{10} \text{ মিলিমিটার} \\
+\text{একটি মুদ্রার পুরুত্ব} &= \dfrac{\text{মোট উচ্চতা}}{\text{মুদ্রার সংখ্যা}} \\[8pt]
+&= \dfrac{20}{10} \text{ মিলিমিটার} \\[8pt]
 &= 2 \text{ মিলিমিটার}
 \end{aligned}$$
 
@@ -110,8 +110,8 @@ $1$ মিনিট $= 60$ সেকেন্ড। তাই $45$ মিনি�
 :::
 ::: sol
 $$\begin{aligned}
-\text{টেবিলের ক্ষেত্রফল} &= (120\times 60) \text{ বর্গসেমি} = 7200 \text{ বর্গসেমি} \\
-\text{একটি বইয়ের ক্ষেত্রফল} &= (24\times 20) \text{ বর্গসেমি} = 480 \text{ বর্গসেমি} \\
+\text{টেবিলের ক্ষেত্রফল} &= (120\times 60) \text{ বর্গ সেমি} = 7200 \text{ বর্গ সেমি} \\
+\text{একটি বইয়ের ক্ষেত্রফল} &= (24\times 20) \text{ বর্গ সেমি} = 480 \text{ বর্গ সেমি} \\
 \text{বইয়ের সংখ্যা} &= \dfrac{7200}{480} = 15
 \end{aligned}$$
 
@@ -235,13 +235,13 @@ iii. তাপমাত্রা বাড়লে পারদস্তম্�
 <path d="M50 45 V200 H120 V45"/>
 <line x1="50" y1="144" x2="120" y2="144" class="sA"/>
 <path d="M50 172 h10 M50 144 h10 M50 116 h10 M50 88 h10 M50 60 h10" class="thin"/>
-<text x="44" y="205" class="bn small" text-anchor="end">০</text>
-<text x="44" y="177" class="bn small" text-anchor="end">২০</text>
-<text x="44" y="149" class="bn small" text-anchor="end">৪০</text>
-<text x="44" y="121" class="bn small" text-anchor="end">৬০</text>
-<text x="44" y="93" class="bn small" text-anchor="end">৮০</text>
-<text x="44" y="65" class="bn small" text-anchor="end">১০০</text>
-<text x="128" y="149" class="bn b tA">৪০</text>
+<text x="44" y="205" class="bn small" text-anchor="end">0</text>
+<text x="44" y="177" class="bn small" text-anchor="end">20</text>
+<text x="44" y="149" class="bn small" text-anchor="end">40</text>
+<text x="44" y="121" class="bn small" text-anchor="end">60</text>
+<text x="44" y="93" class="bn small" text-anchor="end">80</text>
+<text x="44" y="65" class="bn small" text-anchor="end">100</text>
+<text x="128" y="149" class="bn b tA">40</text>
 <text x="85" y="228" class="bn" text-anchor="middle">শুধু পানি</text>
 <rect x="240" y="110.4" width="70" height="89.6" class="fillA nostroke"/>
 <path d="M240 45 V200 H310 V45"/>
@@ -249,13 +249,13 @@ iii. তাপমাত্রা বাড়লে পারদস্তম্�
 <path d="M240 172 h10 M240 144 h10 M240 116 h10 M240 88 h10 M240 60 h10" class="thin"/>
 <line x1="277" y1="20" x2="277" y2="150" class="thin"/>
 <rect x="258" y="150" width="38" height="24" class="fillB sB"/>
-<text x="234" y="205" class="bn small" text-anchor="end">০</text>
-<text x="234" y="177" class="bn small" text-anchor="end">২০</text>
-<text x="234" y="149" class="bn small" text-anchor="end">৪০</text>
-<text x="234" y="121" class="bn small" text-anchor="end">৬০</text>
-<text x="234" y="93" class="bn small" text-anchor="end">৮০</text>
-<text x="234" y="65" class="bn small" text-anchor="end">১০০</text>
-<text x="318" y="115" class="bn b tA">৬৪</text>
+<text x="234" y="205" class="bn small" text-anchor="end">0</text>
+<text x="234" y="177" class="bn small" text-anchor="end">20</text>
+<text x="234" y="149" class="bn small" text-anchor="end">40</text>
+<text x="234" y="121" class="bn small" text-anchor="end">60</text>
+<text x="234" y="93" class="bn small" text-anchor="end">80</text>
+<text x="234" y="65" class="bn small" text-anchor="end">100</text>
+<text x="318" y="115" class="bn b tA">64</text>
 <text x="275" y="228" class="bn" text-anchor="middle">ইটের টুকরা ডুবানো</text>
 <rect x="430" y="118.8" width="70" height="81.2" class="fillA nostroke"/>
 <path d="M430 45 V200 H500 V45"/>
@@ -263,13 +263,13 @@ iii. তাপমাত্রা বাড়লে পারদস্তম্�
 <path d="M430 172 h10 M430 144 h10 M430 116 h10 M430 88 h10 M430 60 h10" class="thin"/>
 <line x1="467" y1="20" x2="467" y2="152" class="thin"/>
 <path d="M452 164 L458 153 L472 151 L484 158 L486 169 L474 176 L459 174 Z" class="fillGray"/>
-<text x="424" y="205" class="bn small" text-anchor="end">০</text>
-<text x="424" y="177" class="bn small" text-anchor="end">২০</text>
-<text x="424" y="149" class="bn small" text-anchor="end">৪০</text>
-<text x="424" y="121" class="bn small" text-anchor="end">৬০</text>
-<text x="424" y="93" class="bn small" text-anchor="end">৮০</text>
-<text x="424" y="65" class="bn small" text-anchor="end">১০০</text>
-<text x="508" y="124" class="bn b tA">৫৮</text>
+<text x="424" y="205" class="bn small" text-anchor="end">0</text>
+<text x="424" y="177" class="bn small" text-anchor="end">20</text>
+<text x="424" y="149" class="bn small" text-anchor="end">40</text>
+<text x="424" y="121" class="bn small" text-anchor="end">60</text>
+<text x="424" y="93" class="bn small" text-anchor="end">80</text>
+<text x="424" y="65" class="bn small" text-anchor="end">100</text>
+<text x="508" y="124" class="bn b tA">58</text>
 <text x="465" y="228" class="bn" text-anchor="middle">পাথর ডুবানো</text>
 </svg>
 :::

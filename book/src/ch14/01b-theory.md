@@ -64,13 +64,17 @@ $$DE\parallel BC \;\Rightarrow\; AD:DB=AE:EC$$
 
 **অঙ্কন:** $B,E$ এবং $C,D$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
-| ১. $\triangle ADE$ ও $\triangle BDE$ এর উচ্চতা একই, $\therefore \dfrac{\triangle ADE}{\triangle BDE}=\dfrac{AD}{DB}$ | শীর্ষ $E$ সাধারণ, ভূমি $AD$ ও $DB$ একই রেখায়; উচ্চতা একই হলে ক্ষেত্রফল ভূমির সমানুপাতিক |
-| ২. $\triangle ADE$ ও $\triangle DEC$ এর উচ্চতা একই, $\therefore \dfrac{\triangle ADE}{\triangle DEC}=\dfrac{AE}{EC}$ | শীর্ষ $D$ সাধারণ, ভূমি $AE$ ও $EC$ একই রেখায়; একই কারণ |
-| ৩. $\triangle BDE=\triangle DEC$, $\therefore \dfrac{\triangle ADE}{\triangle BDE}=\dfrac{\triangle ADE}{\triangle DEC}$ | একই ভূমি $DE$ এবং একই সমান্তরাল রেখাযুগল $DE$ ও $BC$ এর মধ্যে অবস্থিত |
+| ১. $\triangle ADE$ ও $\triangle BDE$ এর উচ্চতা একই,<br>$\therefore \dfrac{\triangle ADE}{\triangle BDE}=\dfrac{AD}{DB}$ | শীর্ষ $E$ সাধারণ, ভূমি $AD$ ও $DB$ একই রেখায়;<br>একই উচ্চতায় ক্ষেত্রফল ভূমির সমানুপাতিক |
+| ২. $\triangle ADE$ ও $\triangle DEC$ এর উচ্চতা একই,<br>$\therefore \dfrac{\triangle ADE}{\triangle DEC}=\dfrac{AE}{EC}$ | শীর্ষ $D$ সাধারণ, ভূমি $AE$ ও $EC$ একই রেখায়; একই কারণ |
+| ৩. $\triangle BDE=\triangle DEC$,<br>$\therefore \dfrac{\triangle ADE}{\triangle BDE}=\dfrac{\triangle ADE}{\triangle DEC}$ | একই ভূমি $DE$ এবং একই সমান্তরাল<br>রেখাযুগল $DE$ ও $BC$ এর মধ্যে অবস্থিত |
 | ৪. $\therefore \dfrac{AD}{DB}=\dfrac{AE}{EC}$, অর্থাৎ $AD:DB=AE:EC$ | ধাপ ১, ২ ও ৩ থেকে **(প্রমাণিত)** |
 
 ::: fig চিত্র: প্রমাণের তিন ধাপ: কোন দুটি ত্রিভুজের তুলনা হচ্ছে
@@ -170,7 +174,7 @@ $$\frac{AD-DB}{AD}=\frac{AE-EC}{AE} \;\Rightarrow\; \frac{AB}{AD}=\frac{AC}{AE}$
 4. **আড়গুণন করো:** সমীকরণ সমাধান করে মান বসিয়ে মিলিয়ে নাও।
 :::
 
-::: example উদাহরণ: বাহুর অংশ নির্ণয়
+::: example বাহুর অংশ নির্ণয়
 $\triangle ABC$-এ $DE\parallel BC$; $D$ ও $E$ যথাক্রমে $AB$ ও $AC$ এর ওপর।
 
 (ক) $AD=4$ সেমি, $DB=6$ সেমি, $AE=5$ সেমি হলে $EC$ কত?
@@ -209,7 +213,7 @@ x&=4
 :::
 :::
 
-::: example উদাহরণ: বর্ধিত বাহুর ক্ষেত্রে
+::: example বর্ধিত বাহুর ক্ষেত্রে
 $\triangle ABC$-এ $AB=6$ সেমি, $AC=9$ সেমি। $AB$ কে $D$ পর্যন্ত বাড়ানো হলো যেন $BD=4$ সেমি। $D$ দিয়ে $BC$ এর সমান্তরাল রেখা বর্ধিত $AC$ কে $E$ বিন্দুতে ছেদ করে। $CE$ কত?
 
 ::: sol
@@ -277,14 +281,18 @@ $$AD:DB=AE:EC \;\Rightarrow\; DE\parallel BC$$
 
 **অঙ্কন:** $B,E$ এবং $C,D$ যোগ করি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
 | ১. $\dfrac{\triangle ADE}{\triangle BDE}=\dfrac{AD}{DB}$ এবং $\dfrac{\triangle ADE}{\triangle DEC}=\dfrac{AE}{EC}$ | প্রতি জোড়া ত্রিভুজের উচ্চতা একই |
 | ২. কিন্তু $\dfrac{AD}{DB}=\dfrac{AE}{EC}$ | দেওয়া আছে |
 | ৩. $\therefore \dfrac{\triangle ADE}{\triangle BDE}=\dfrac{\triangle ADE}{\triangle DEC}$, অতএব $\triangle BDE=\triangle DEC$ | ধাপ ১ ও ২ থেকে; লব একই, তাই হরও সমান |
-| ৪. $\triangle BDE$ ও $\triangle DEC$ একই ভূমি $DE$ এর একই পাশে অবস্থিত এবং ক্ষেত্রফলে সমান, তাই এরা একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত। $\therefore DE\parallel BC$ | ভূমি ও ক্ষেত্রফল সমান, তাই উচ্চতা সমান; অর্থাৎ $B$ ও $C$ রেখা $DE$ থেকে সমান দূরে **(প্রমাণিত)** |
+| ৪. $\triangle BDE$ ও $\triangle DEC$ একই ভূমি $DE$ এর একই পাশে<br>অবস্থিত এবং ক্ষেত্রফলে সমান, তাই এরা একই<br>সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত।<br>$\therefore DE\parallel BC$ | ভূমি ও ক্ষেত্রফল সমান, তাই উচ্চতা সমান;<br>অর্থাৎ $B$ ও $C$ রেখা $DE$ থেকে সমান দূরে **(প্রমাণিত)** |
 
 ::: compare উপপাদ্য ২৮ বনাম উপপাদ্য ২৯
 | বিষয় | উপপাদ্য ২৮ | উপপাদ্য ২৯ |
@@ -295,7 +303,7 @@ $$AD:DB=AE:EC \;\Rightarrow\; DE\parallel BC$$
 | কাজে লাগে | অজানা দৈর্ঘ্য বের করতে | রেখা সমান্তরাল কি না যাচাই করতে |
 :::
 
-::: example উদাহরণ: রেখাটি কি সমান্তরাল?
+::: example রেখাটি কি সমান্তরাল?
 $\triangle ABC$ এর $AB$ ও $AC$ বাহুর ওপর যথাক্রমে $D$ ও $E$ দুটি বিন্দু। নিচের কোন ক্ষেত্রে $DE\parallel BC$?
 
 (ক) $AB=12$ সেমি, $AD=4.5$ সেমি, $AC=16$ সেমি, $AE=6$ সেমি

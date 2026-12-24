@@ -178,15 +178,17 @@ $7a^2bx$ ও $8a^2bx$ পদ দুটি পাশাপাশি রেখে 
 **ক্রম বদল:** $2\times 5$ আর $5\times 2$ সমান। তেমনি $a\times x^2$ আর $x^2\times a$ সমান। তাই $3ax^2$ ও $3x^2a$ **সদৃশ**।
 
 **ঘাত বদল:** $ab^2$ মানে $a\times b\times b$, আর $a^2b$ মানে $a\times a\times b$। দুটিতে একই অক্ষর $a$ ও $b$ আছে, কিন্তু সমান সংখ্যক বার নেই। তাই $5ab^2$ ও $5a^2b$ **বিসদৃশ**, যদিও দুটিরই সহগ $5$।
+
+(পাঠ্যবইয়ের «লক্ষ করি» অংশের কথাটির অর্থ এটিই: প্রতীক ও সহগ এক হলেও **ঘাত আলাদা হলে** পদগুলো বিসদৃশ।)
 :::
 
-::: fig চিত্র: $5ab^2$ ও $5a^2b$ কে গুণ আকারে ভেঙে দেখা
+::: fig চিত্র: $5ab^2$ ও $5a^2b$-কে গুণ আকারে ভেঙে দেখা
 <svg viewBox="0 0 440 190" width="410" class="anim">
 <text x="50" y="40" class="lbl big s1" text-anchor="middle">5ab²</text>
 <text x="92" y="40" class="num s1" text-anchor="middle">=</text>
 <rect x="112" y="16" width="44" height="36" rx="6" class="fillW s1"/>
 <text x="134" y="40" class="num s1" text-anchor="middle">5</text>
-<text x="164" y="39" class="num s1" text-anchor="middle">×</text>
+<text x="168" y="39" class="num s1" text-anchor="middle">×</text>
 <rect x="180" y="16" width="44" height="36" rx="6" class="fillA sA s1"/>
 <text x="202" y="40" class="lbl tA s1" text-anchor="middle">a</text>
 <text x="240" y="39" class="num s1" text-anchor="middle">×</text>
@@ -199,7 +201,7 @@ $7a^2bx$ ও $8a^2bx$ পদ দুটি পাশাপাশি রেখে 
 <text x="92" y="96" class="num s2" text-anchor="middle">=</text>
 <rect x="112" y="72" width="44" height="36" rx="6" class="fillW s2"/>
 <text x="134" y="96" class="num s2" text-anchor="middle">5</text>
-<text x="164" y="95" class="num s2" text-anchor="middle">×</text>
+<text x="168" y="95" class="num s2" text-anchor="middle">×</text>
 <rect x="180" y="72" width="44" height="36" rx="6" class="fillA sA s2"/>
 <text x="202" y="96" class="lbl tA s2" text-anchor="middle">a</text>
 <text x="240" y="95" class="num s2" text-anchor="middle">×</text>

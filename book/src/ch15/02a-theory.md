@@ -64,7 +64,7 @@ $$AB^2=BC^2+AC^2$$
 
 ::: steps প্রমাণের মূল পরিকল্পনা
 1. **বড় বর্গকে কাটো:** $C$ থেকে নামানো $CL$ রেখা বড় বর্গ $ABED$-কে দুটি আয়তে ভাগ করে।
-2. **বাঁ আয়ত = বাঁ বর্গ:** দুটিই একজোড়া সর্বসম ত্রিভুজের দ্বিগুণ, তাই $ADLM=ACGF$।
+2. **বাঁ আয়ত = বাঁ বর্গ:** সর্বসম ত্রিভুজ দিয়ে $ADLM=2\triangle CAD=2\triangle BAF=ACGF$।
 3. **ডান আয়ত = ডান বর্গ:** একই যুক্তিতে $BELM=BCHK$।
 4. **যোগ করো:** দুই আয়ত মিলে বড় বর্গ, তাই বড় বর্গ = ছোট দুই বর্গের যোগফল।
 :::
@@ -88,7 +88,7 @@ $$AB^2=BC^2+AC^2$$
 <line x1="170.6" y1="117.3" x2="170.6" y2="356" pathLength="1" class="aux draw s5"/>
 <text x="181.6" y="211" class="lbl s5" text-anchor="middle">M</text>
 <text x="170.6" y="373" class="lbl s5" text-anchor="middle">L</text>
-<path d="M177.6 196 L177.6 203 L170.6 203" class="thin s5"/>
+<path d="M177.6 196 L177.6 189 L170.6 189" class="thin s5"/>
 <line x1="170.6" y1="117.3" x2="105" y2="356" pathLength="1" class="hl draw s6"/>
 <line x1="265" y1="196" x2="26.3" y2="130.4" pathLength="1" class="hl draw s7"/>
 </svg>
@@ -118,8 +118,10 @@ $$AB^2=BC^2+AC^2$$
 <polygon points="105,196 265,196 170.6,117.3" class="thick"/>
 <line x1="170.6" y1="117.3" x2="170.6" y2="356" class="aux"/>
 <polygon points="170.6,117.3 105,196 105,356" class="fillB sB s1"/>
-<polygon points="170.6,117.3 105,196 105,356" class="hl s2"><animateTransform attributeName="transform" type="rotate" values="0 105 196;0 105 196;-90 105 196;-90 105 196;0 105 196" keyTimes="0;0.15;0.45;0.75;1" dur="6s" repeatCount="indefinite"/></polygon>
 <polygon points="265,196 105,196 26.3,130.4" class="fillC sC s2"/>
+<polygon points="170.6,117.3 105,196 105,356" class="hl s2"><animateTransform attributeName="transform" type="rotate" values="0 105 196;0 105 196;-90 105 196;-90 105 196;0 105 196" keyTimes="0;0.15;0.45;0.75;1" dur="6s" repeatCount="indefinite"/></polygon>
+<polygon points="105,196 265,196 170.6,117.3" class="thick"/>
+<polygon points="170.6,117.3 105,196 105,356" class="hl s1"/>
 <text x="93" y="210" class="lbl" text-anchor="middle">A</text>
 <text x="278" y="210" class="lbl" text-anchor="middle">B</text>
 <text x="93" y="369" class="lbl" text-anchor="middle">D</text>
@@ -135,8 +137,8 @@ $$AB^2=BC^2+AC^2$$
 <line x1="68.9" y1="159.4" x2="62.5" y2="167.1" class="thin s1"/>
 <line x1="100" y1="274" x2="110" y2="274" class="thin s1"/>
 <line x1="100" y1="278" x2="110" y2="278" class="thin s1"/>
-<line x1="183" y1="201" x2="183" y2="191" class="thin s1"/>
-<line x1="187" y1="201" x2="187" y2="191" class="thin s1"/>
+<line x1="223" y1="201" x2="223" y2="191" class="thin s1"/>
+<line x1="227" y1="201" x2="227" y2="191" class="thin s1"/>
 </svg>
 :::
 
@@ -148,6 +150,9 @@ $$AB^2=BC^2+AC^2$$
 | $AD=AB$ | একই বর্গ $ABED$-এর বাহু |
 | অন্তর্ভুক্ত $\angle CAD=\angle CAB+\angle BAD$ $=\angle CAB+\angle CAF=$ অন্তর্ভুক্ত $\angle BAF$ | $\angle BAD=\angle CAF=1$ সমকোণ |
 | $\therefore \triangle CAD\cong\triangle BAF$ | বাহু-কোণ-বাহু সর্বসমতা |
+
+| ধাপ | যথার্থতা |
+|:---|:---|
 | **ধাপ ২.** আয়তক্ষেত্র $ADLM=2\triangle CAD$ | একই ভূমি $AD$ এবং একই সমান্তরাল রেখাযুগল $AD$ ও $CL$ [অনুসিদ্ধান্ত ২] |
 | **ধাপ ৩.** $B$, $C$, $G$ একই সরলরেখায় | $\angle ACB+\angle ACG=2$ সমকোণ |
 | বর্গক্ষেত্র $ACGF=2\triangle BAF$ | একই ভূমি $AF$ এবং একই সমান্তরাল রেখাযুগল $AF$ ও $BG$ [অনুসিদ্ধান্ত ২] |
@@ -167,12 +172,14 @@ $$AB^2=BC^2+AC^2$$
 <line x1="170.6" y1="117.3" x2="170.6" y2="356" class="aux"/>
 <polygon points="170.6,117.3 265,196 265,356" class="fillB sB s1"/>
 <polygon points="343.7,101.6 265,196 105,196" class="fillC sC s2"/>
+<polygon points="105,196 265,196 170.6,117.3" class="thick"/>
+<polygon points="170.6,117.3 265,196 265,356" class="hl s1"/>
 <line x1="221" y1="152.8" x2="214.6" y2="160.5" class="thin s1"/>
 <line x1="308.2" y1="152" x2="300.5" y2="145.6" class="thin s1"/>
 <line x1="260" y1="274" x2="270" y2="274" class="thin s1"/>
 <line x1="260" y1="278" x2="270" y2="278" class="thin s1"/>
-<line x1="183" y1="201" x2="183" y2="191" class="thin s1"/>
-<line x1="187" y1="201" x2="187" y2="191" class="thin s1"/>
+<line x1="135" y1="201" x2="135" y2="191" class="thin s1"/>
+<line x1="139" y1="201" x2="139" y2="191" class="thin s1"/>
 <text x="93" y="210" class="lbl" text-anchor="middle">A</text>
 <text x="278" y="210" class="lbl" text-anchor="middle">B</text>
 <text x="93" y="369" class="lbl" text-anchor="middle">D</text>
@@ -193,7 +200,8 @@ $$AB^2=BC^2+AC^2$$
 | অন্তর্ভুক্ত $\angle CBE=\angle CBA+\angle ABE$ $=\angle CBA+\angle CBK=$ অন্তর্ভুক্ত $\angle KBA$ | $\angle ABE=\angle CBK=1$ সমকোণ |
 | $\therefore \triangle CBE\cong\triangle KBA$ | বাহু-কোণ-বাহু সর্বসমতা |
 | আয়তক্ষেত্র $BELM=2\triangle CBE$ | একই ভূমি $BE$; $BE\parallel CL$ [অনুসিদ্ধান্ত ২] |
-| বর্গক্ষেত্র $BCHK=2\triangle KBA$ | একই ভূমি $BK$; $A$, $C$, $H$ সমরেখ এবং $BK\parallel AH$ [অনুসিদ্ধান্ত ২] |
+| $A$, $C$, $H$ একই সরলরেখায় | $\angle ACB+\angle BCH=2$ সমকোণ |
+| বর্গক্ষেত্র $BCHK=2\triangle KBA$ | একই ভূমি $BK$; $BK\parallel AH$ [অনুসিদ্ধান্ত ২] |
 | $\therefore$ আয়তক্ষেত্র $BELM=$ বর্গক্ষেত্র $BCHK$ | সর্বসম ত্রিভুজের ক্ষেত্রফল সমান |
 | **ধাপ ৬.** $ADLM+BELM=ACGF+BCHK$ | ধাপ ৪ ও ধাপ ৫ যোগ করে |
 | বা, বর্গক্ষেত্র $ABED=$ বর্গক্ষেত্র $ACGF+$ বর্গক্ষেত্র $BCHK$ | আয়ত দুটি মিলে $ABED$ বর্গ |
@@ -214,7 +222,7 @@ $\triangle CAD$-কে $A$ বিন্দুর চারদিকে $90^\circ
 
 $$AC^2=AM\cdot AB \qquad\qquad BC^2=BM\cdot AB$$
 
-::: example নিজস্ব উদাহরণ ১: আয়ত দুটির মাপ দিয়ে যাচাই
+::: example উদাহরণ ৮: আয়ত দুটির মাপ দিয়ে যাচাই
 $\triangle ABC$-এ $\angle C=90^\circ$, $AC=6$ সেমি, $BC=8$ সেমি এবং $CM\perp AB$। $AB$, $AM$, $BM$ ও $CM$ নির্ণয় করো।
 
 ::: sol
@@ -253,165 +261,5 @@ CM^2&=AC^2-AM^2\\
 $\therefore CM=\sqrt{23.04}=4.8$ সেমি।
 
 **উত্তর:** $AB=10$ সেমি, $AM=3.6$ সেমি, $BM=6.4$ সেমি, $CM=4.8$ সেমি
-:::
-:::
-
-### উপপাদ্যটির ব্যবহার
-
-অতিভুজ $c$ এবং অন্য দুই বাহু $a$, $b$ হলে একটি সূত্র থেকেই তিনটি কাজ হয়।
-
-::: cards এক সূত্র, তিন কাজ
-- **অতিভুজ বের করা**
-  দুই বাহুর বর্গ যোগ করো: $c=\sqrt{a^2+b^2}$
-- **অন্য বাহু বের করা**
-  অতিভুজের বর্গ থেকে বিয়োগ করো: $a=\sqrt{c^2-b^2}$
-- **সমকোণী কি না পরীক্ষা**
-  বৃহত্তম বাহুর বর্গ = বাকি দুই বাহুর বর্গের যোগফল কি না দেখো।
-:::
-
-::: example নিজস্ব উদাহরণ ২: অতিভুজ নির্ণয়
-একটি আয়তাকার জমির দৈর্ঘ্য $15$ মিটার ও প্রস্থ $8$ মিটার। জমিটির কর্ণের দৈর্ঘ্য কত?
-
-::: sol
-আয়তের কর্ণ জমিটিকে দুটি সমকোণী ত্রিভুজে ভাগ করে, আর কর্ণটিই অতিভুজ। কর্ণ $d$ মিটার হলে
-$$\begin{aligned}
-d^2&=15^2+8^2\\
-&=225+64\\
-&=289
-\end{aligned}$$
-$\therefore d=\sqrt{289}=17$ (দৈর্ঘ্য ধনাত্মক)।
-
-**উত্তর:** $17$ মিটার
-:::
-:::
-
-::: example নিজস্ব উদাহরণ ৩: অন্য বাহু নির্ণয়
-$6.5$ মিটার লম্বা একটি মই খাড়া দেয়ালে ঠেস দেওয়া আছে। মইয়ের গোড়া দেয়াল থেকে $2.5$ মিটার দূরে। মইটি দেয়ালের কত উঁচুতে ঠেকেছে?
-
-::: sol
-::: fig চিত্র: দেয়ালে ঠেস দেওয়া মই
-<svg viewBox="0 0 230 235" width="210" class="anim">
-<rect x="150" y="20" width="16" height="185" class="fillA s1"/>
-<line x1="50" y1="205" x2="200" y2="205" class="thick s1"/>
-<line x1="80" y1="205" x2="150" y2="37" pathLength="1" class="hl thick draw s2"/>
-<path d="M141 205 L141 196 L150 196" class="thin s1"/>
-<text x="74" y="222" class="lbl s2" text-anchor="middle">B</text>
-<text x="152" y="222" class="lbl s1" text-anchor="middle">C</text>
-<text x="140" y="34" class="lbl s2" text-anchor="middle">A</text>
-<text x="115" y="222" class="bn s3" text-anchor="middle">2.5 মি</text>
-<text x="105" y="121" class="bn s3" text-anchor="end">6.5 মি</text>
-<text x="174" y="126" class="bn tB s4" text-anchor="start">? মি</text>
-</svg>
-:::
-
-দেয়াল ভূমির উপর লম্ব, তাই $\angle C=90^\circ$ এবং মই $AB$ অতিভুজ।
-$$\begin{aligned}
-AC^2&=AB^2-BC^2\\
-&=(6.5)^2-(2.5)^2\\
-&=42.25-6.25\\
-&=36
-\end{aligned}$$
-$\therefore AC=6$ মিটার।
-
-**উত্তর:** $6$ মিটার উঁচুতে
-:::
-:::
-
-::: warn
-- অতিভুজ জানা থাকলে বর্গ দুটি **বিয়োগ** করতে হয়, যোগ নয়। আগে সমকোণটি চিহ্নিত করো; তার বিপরীত বাহুই অতিভুজ।
-- $\sqrt{a^2+b^2}\neq a+b$। যেমন $\sqrt{3^2+4^2}=5$, কিন্তু $3+4=7$।
-:::
-
-### সমকোণী ত্রিভুজ কি না পরীক্ষা
-
-উপপাদ্যটির উল্টো কথাটিও সত্য। আগের শ্রেণিতে এটি **পিথাগোরাসের বিপরীত উপপাদ্য** নামে পড়েছ।
-
-::: formula বিপরীত উপপাদ্য
-কোনো ত্রিভুজের এক বাহুর বর্গ অন্য দুই বাহুর বর্গের যোগফলের সমান হলে, ওই দুই বাহুর অন্তর্ভুক্ত কোণটি সমকোণ।
-
-$c^2=a^2+b^2$ হলে $c$ বাহুর বিপরীত কোণ $=90^\circ$
-:::
-
-::: fig চিত্র: বিপরীত উপপাদ্যের যুক্তি
-<svg viewBox="0 0 345 180" width="300" class="anim">
-<polygon points="40,150 152,150 40,54" class="fillA s1"/>
-<text x="30" y="164" class="lbl s1" text-anchor="middle">C</text>
-<text x="162" y="164" class="lbl s1" text-anchor="middle">B</text>
-<text x="32" y="50" class="lbl s1" text-anchor="middle">A</text>
-<text x="96" y="168" class="lbl s1" text-anchor="middle">a</text>
-<text x="28" y="105" class="lbl s1" text-anchor="middle">b</text>
-<polygon points="210,150 322,150 210,54" class="fillC s2"/>
-<text x="200" y="164" class="lbl s2" text-anchor="middle">F</text>
-<text x="332" y="164" class="lbl s2" text-anchor="middle">E</text>
-<text x="202" y="50" class="lbl s2" text-anchor="middle">D</text>
-<text x="266" y="168" class="lbl s2" text-anchor="middle">a</text>
-<text x="198" y="105" class="lbl s2" text-anchor="middle">b</text>
-<text x="108" y="96" class="lbl s1" text-anchor="start">c</text>
-<text x="278" y="96" class="num tB s2" text-anchor="start">?</text>
-<path d="M219 150 L219 141 L210 141" class="thin s2"/>
-<text x="56" y="144" class="num tB s1" text-anchor="middle">?</text>
-</svg>
-:::
-
-**কেন সত্য:** $\triangle ABC$-এ $BC=a$, $CA=b$, $AB=c$ এবং $c^2=a^2+b^2$। আলাদা করে একটি সমকোণী $\triangle DEF$ আঁকো, যার $\angle F=90^\circ$, $EF=a$, $FD=b$। উপপাদ্য ৩৮ থেকে $DE^2=a^2+b^2=c^2$, অর্থাৎ $DE=c$। তাহলে দুই ত্রিভুজের তিন বাহুই সমান, তাই ওরা সর্বসম (বাহু-বাহু-বাহু)। অতএব $\angle C=\angle F=90^\circ$।
-
-::: steps তিন বাহু দেওয়া থাকলে পরীক্ষার নিয়ম
-1. **বৃহত্তম বাহু বেছে নাও:** সমকোণী হলে এটিই অতিভুজ হবে।
-2. **দুই পাশ আলাদা হিসাব করো:** একদিকে বৃহত্তম বাহুর বর্গ, অন্যদিকে বাকি দুই বাহুর বর্গের যোগফল।
-3. **তুলনা করো:** সমান হলে সমকোণী, সমান না হলে সমকোণী নয়।
-:::
-
-::: example নিজস্ব উদাহরণ ৪: সমকোণী কি না পরীক্ষা
-কোন ত্রিভুজটি সমকোণী? (ক) বাহু $7$, $24$, $25$ সেমি  (খ) বাহু $4$, $5$, $6$ সেমি
-
-::: sol
-**(ক)** বৃহত্তম বাহু $25$; $25^2=625$ এবং $7^2+24^2=49+576=625$। দুই পাশ সমান, তাই ত্রিভুজটি সমকোণী।
-
-**(খ)** বৃহত্তম বাহু $6$; $6^2=36$ কিন্তু $4^2+5^2=16+25=41$। দুই পাশ সমান নয়, তাই ত্রিভুজটি সমকোণী নয়।
-
-**উত্তর:** (ক) সমকোণী, (খ) সমকোণী নয়
-:::
-:::
-
-::: tip গুণিতক দিয়ে দ্রুত চেনা
-$3$-$4$-$5$ সমকোণী হলে তিন বাহুকে একই সংখ্যা দিয়ে গুণ করলেও সমকোণী থাকে, কারণ $(3k)^2+(4k)^2=25k^2=(5k)^2$। যেমন $9$-$12$-$15$ বা $1.5$-$2$-$2.5$। এমন আরও কয়েকটি ত্রয়ী: $5$-$12$-$13$, $8$-$15$-$17$, $7$-$24$-$25$।
-:::
-
-### প্রমাণের প্রশ্নে উপপাদ্যটি লাগানো
-
-বাহুর **বর্গ** নিয়ে সম্পর্ক প্রমাণ করতে বললে প্রায় সব সময় উপপাদ্য ৩৮ লাগে।
-
-::: steps বর্গের সম্পর্ক প্রমাণের কৌশল
-1. **সমকোণ খোঁজো:** চিত্রে সমকোণ না থাকলে উপযুক্ত শীর্ষ থেকে লম্ব আঁকো।
-2. **প্রতিটি সমকোণী ত্রিভুজে সূত্র লেখো:** কোনটি অতিভুজ, আগে ঠিক করে নাও।
-3. **সাধারণ বাহু সরাও:** দুই সমীকরণে একই বাহুর বর্গ থাকলে যোগ, বিয়োগ বা প্রতিস্থাপন করো।
-4. **গুছিয়ে লেখো:** যা প্রমাণ করতে হবে, সেই আকারে পদগুলো সাজাও।
-:::
-
-::: example নিজস্ব উদাহরণ ৫: সাধারণ লম্ব বাদ দেওয়া
-$\triangle ABC$-এ $AD\perp BC$ এবং $D$ বিন্দু $BC$-এর উপর। প্রমাণ করো যে, $AB^2-AC^2=BD^2-CD^2$।
-
-::: sol
-::: fig চিত্র: $AD$ দুই সমকোণী ত্রিভুজের সাধারণ বাহু
-<svg viewBox="0 0 320 190" width="270" class="anim">
-<polygon points="120,30 40,155 280,155" pathLength="1" class="thick draw s1"/>
-<line x1="120" y1="30" x2="120" y2="155" pathLength="1" class="aux draw s2"/>
-<path d="M120 145 h10 v10" class="thin s2"/>
-<text x="120" y="20" class="lbl s1" text-anchor="middle">A</text>
-<text x="28" y="168" class="lbl s1" text-anchor="middle">B</text>
-<text x="292" y="168" class="lbl s1" text-anchor="middle">C</text>
-<text x="120" y="173" class="lbl s2" text-anchor="middle">D</text>
-</svg>
-:::
-
-**বিশেষ নির্বচন:** $\triangle ABC$-এ $AD\perp BC$। প্রমাণ করতে হবে, $AB^2-AC^2=BD^2-CD^2$।
-
-**প্রমাণ:**
-
-| ধাপ | যথার্থতা |
-|:---|:---|
-| ১. $AB^2=AD^2+BD^2$ | $\triangle ABD$-এ $\angle ADB=90^\circ$, অতিভুজ $AB$ |
-| ২. $AC^2=AD^2+CD^2$ | $\triangle ACD$-এ $\angle ADC=90^\circ$, অতিভুজ $AC$ |
-| ৩. $AB^2-AC^2=BD^2-CD^2$ | ধাপ ১ থেকে ধাপ ২ বিয়োগ; $AD^2$ কেটে যায় **(প্রমাণিত)** |
 :::
 :::

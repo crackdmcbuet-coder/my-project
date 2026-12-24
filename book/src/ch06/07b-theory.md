@@ -28,7 +28,7 @@ $\triangle ABC$-এর $BC$ বাহুকে $D$ পর্যন্ত বর�
 <path d="M 120 35 L 108 58.1 A 26 26 0 0 0 136.4 55.2 Z" class="fillC sC s4"/>
 <path d="M 50 170 L 62 146.9 A 26 26 0 0 1 76 170 Z" class="fillC sC s4"/>
 <line x1="180" y1="45" x2="145" y2="55" class="aux arrow s4"/>
-<text x="184" y="42" class="bn tC s4" text-anchor="start">বিপরীত অন্তঃস্থ</text>
+<text x="184" y="42" class="bn tC small s4" text-anchor="start">বিপরীত অন্তঃস্থ</text>
 <line x1="22" y1="114" x2="54" y2="148" class="aux arrow s4"/>
 <text x="-32" y="106" class="bn tC small s4" text-anchor="start">বিপরীত অন্তঃস্থ</text>
 </svg>
@@ -108,7 +108,7 @@ $$\angle BAC+\angle ABC+\angle ACB=180^\circ$$
 |:---|:---|
 | ১. $\angle ABC=\angle ECD$ | $BA\parallel CE$, ছেদক $BD$; অনুরূপ কোণ |
 | ২. $\angle BAC=\angle ACE$ | $BA\parallel CE$, ছেদক $AC$; একান্তর কোণ |
-| ৩. $\angle ABC+\angle BAC=\angle ECD+\angle ACE=\angle ACD$ | ধাপ ১ ও ২ যোগ করে |
+| ৩. $\angle ABC+\angle BAC=\angle ECD+\angle ACE=\angle ACD$ | ধাপ ১ ও ২ যোগ করে; $CE$ রেখা $\angle ACD$-এর ভিতরে |
 | ৪. $\angle ABC+\angle BAC+\angle ACB=\angle ACD+\angle ACB$ | উভয়পক্ষে $\angle ACB$ যোগ করে |
 | ৫. $\angle ACD+\angle ACB=$ দুই সমকোণ | $BCD$ সরলরেখা; রৈখিক যুগল কোণ |
 | ৬. $\therefore \angle BAC+\angle ABC+\angle ACB=$ দুই সমকোণ | ধাপ ৪ ও ৫ থেকে **(প্রমাণিত)** |
@@ -201,7 +201,7 @@ $$\angle ACD>\angle BAC \qquad \angle ACD>\angle ABC$$
 </svg>
 :::
 
-**কেন সত্য:** $\triangle DEF$-এ $\angle DFE=90^\circ$ হলে
+**কেন সত্য:** চিত্রে $\angle x=\angle EDF$ ও $\angle y=\angle DEF$। $\triangle DEF$-এ $\angle DFE=90^\circ$, তাই
 
 $$\begin{aligned}
 \angle EDF+\angle DEF+\angle DFE &= 180^\circ && \text{[উপপাদ্য ৪]} \\

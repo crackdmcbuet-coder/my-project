@@ -51,7 +51,7 @@
 এই পর্বগুলোর বর্ণনায় কিছু শব্দ বারবার আসবে। আগে সেগুলো বুঝে নিলে বাকিটা সহজ হয়ে যায়।
 
 ::: concept পরজীবী মানে কী?
-ধরো, একজন লোক অন্যের বাড়িতে থাকে, তারই খাবার খায়, কিন্তু উপকারের বদলে ক্ষতি করে। প্রাণিজগতেও এমন আছে। যে জীব অন্য জীবের দেহে থেকে তার কাছ থেকেই খাদ্য নেয় এবং তার ক্ষতি করে, সে **পরজীবী**। যার দেহে সে থাকে, তাকে বলে **পোষক**।
+ধরো, একজন লোক অন্যের বাড়িতে থাকে, তারই খাবার খায়, কিন্তু উপকারের বদলে ক্ষতি করে। প্রাণিজগতেও এমন আছে। যে জীব অন্য জীবের দেহের উপরে বা ভিতরে থেকে তার কাছ থেকেই খাদ্য নেয় এবং তার ক্ষতি করে, সে **পরজীবী**। যার দেহে সে থাকে, তাকে বলে **পোষক**।
 :::
 
 ::: fig চিত্র: বহিঃপরজীবী, অন্তঃপরজীবী ও মুক্তজীবী
@@ -87,7 +87,7 @@
 <polygon points="212.6,98.6 214.6,98.6 216.2,97.6 217.8,96.2 219.6,94.6 221.3,92.9 223.2,91.1 225.0,89.3 226.9,87.6 228.7,86.1 230.5,84.8 232.0,84.0 233.3,83.5 234.1,83.4 234.3,83.5 234.4,83.7 235.1,84.3 236.3,85.6 237.8,87.4 239.5,89.6 241.3,92.1 243.1,94.8 245.1,97.6 247.1,100.4 249.3,103.1 251.6,105.6 254.3,107.8 257.5,109.7 261.5,110.6 265.6,110.3 269.1,108.9 272.1,107.0 274.6,104.8 276.9,102.5 279.1,100.1 281.1,97.6 283.1,95.3 285.0,93.2 286.7,91.3 288.2,89.9 289.4,89.1 290.0,88.7 290.0,88.7 290.1,88.7 290.8,88.9 292.0,89.7 293.6,91.0 295.3,92.7 297.2,94.7 299.3,97.0 301.4,99.3 303.6,101.6 305.9,103.8 308.3,105.9 311.1,107.7 314.2,109.0 317.7,109.5 321.1,109.1 324.1,108.1 326.9,106.6 329.5,104.9 332.0,102.9 334.3,100.8 336.6,98.6 338.7,96.4 340.7,94.2 342.5,92.0 344.1,90.0 345.4,88.2 346.4,86.6 346.5,84.6 345.5,83.4 343.4,83.2 341.5,84.1 339.6,85.4 337.6,86.9 335.4,88.6 333.2,90.4 330.9,92.1 328.6,93.8 326.3,95.3 324.1,96.6 322.1,97.6 320.4,98.3 319.0,98.5 318.3,98.5 317.8,98.3 316.9,97.7 315.7,96.7 314.1,95.2 312.4,93.3 310.6,91.1 308.7,88.8 306.8,86.4 304.7,83.9 302.4,81.6 300.0,79.4 297.2,77.5 293.9,76.0 290.0,75.3 286.0,75.9 282.6,77.4 279.8,79.4 277.2,81.6 275.0,84.0 272.8,86.4 270.7,88.9 268.8,91.2 267.0,93.3 265.3,95.0 263.8,96.3 262.8,97.1 262.3,97.3 262.5,97.4 262.5,97.4 261.8,97.0 260.5,96.0 258.9,94.4 257.1,92.4 255.2,90.0 253.2,87.4 251.2,84.8 249.1,82.1 246.9,79.6 244.7,77.2 242.2,75.1 239.2,73.4 235.7,72.5 232.3,72.7 229.3,73.8 226.8,75.3 224.5,77.0 222.4,79.1 220.4,81.2 218.6,83.5 216.9,85.8 215.4,88.0 214.0,90.2 212.8,92.2 211.9,94.0 211.2,95.5 211.4,97.4" style="fill:#f6cfc0;stroke:#a5553a"/>
 <text x="280" y="40" class="bn small" text-anchor="middle">অন্ত্রের দেয়াল</text>
 <line x1="280" y1="43" x2="280" y2="54" class="lead"/>
-<text x="280" y="120" class="bn small" text-anchor="middle">কৃমি</text>
+<text x="290" y="119" class="bn small" text-anchor="middle">কৃমি</text>
 <rect x="391" y="50" width="152" height="55" style="fill:#cfe8fb;stroke:none"/>
 <path d="M391,50 q13,-7 25,0 t25,0 t25,0 t25,0 t25,0 t27,0" style="fill:none;stroke:#1c7ed6"/>
 <rect x="391" y="105" width="152" height="42" style="fill:#c9a97c;stroke:none"/>
@@ -184,25 +184,24 @@ Porus (ছিদ্র) + ferre (বহন করা) → **Porifera**, অর�
 <line x1="120" y1="197" x2="240" y2="197" class="arrow s1" style="stroke:#1c7ed6;stroke-width:2.2"/>
 <line x1="400" y1="197" x2="280" y2="197" class="arrow s1" style="stroke:#1c7ed6;stroke-width:2.2"/>
 <line x1="260" y1="215" x2="260" y2="14" class="arrow s3" style="stroke:#1c7ed6;stroke-width:2.2"/>
-<circle cx="155" cy="92" r="5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="112;232" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
-<circle cx="177" cy="110" r="5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="112;232" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></circle>
-<circle cx="365" cy="92" r="5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="408;288" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
-<circle cx="343" cy="110" r="5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="408;288" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></circle>
-<circle cx="155" cy="140" r="5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="112;232" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle>
-<circle cx="177" cy="158" r="5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="112;232" dur="3.6s" begin="0.4s" repeatCount="indefinite"/></circle>
-<circle cx="365" cy="140" r="5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="408;288" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle>
-<circle cx="343" cy="158" r="5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="408;288" dur="3.6s" begin="0.4s" repeatCount="indefinite"/></circle>
-<circle cx="155" cy="188" r="5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="112;232" dur="3s" begin="1.0s" repeatCount="indefinite"/></circle>
-<circle cx="177" cy="206" r="5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="112;232" dur="3.6s" begin="0.8s" repeatCount="indefinite"/></circle>
-<circle cx="365" cy="188" r="5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="408;288" dur="3s" begin="1.0s" repeatCount="indefinite"/></circle>
-<circle cx="343" cy="206" r="5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="408;288" dur="3.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="145" cy="101" r="4.5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="112;232" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="183" cy="101" r="4.5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="112;232" dur="3s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="375" cy="101" r="4.5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="408;288" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="337" cy="101" r="4.5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="408;288" dur="3s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="145" cy="149" r="4.5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="112;232" dur="3s" begin="0.4s" repeatCount="indefinite"/></circle>
+<circle cx="183" cy="149" r="4.5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="112;232" dur="3s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="375" cy="149" r="4.5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="408;288" dur="3s" begin="0.4s" repeatCount="indefinite"/></circle>
+<circle cx="337" cy="149" r="4.5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="408;288" dur="3s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="145" cy="197" r="4.5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="112;232" dur="3s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="183" cy="197" r="4.5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="112;232" dur="3s" begin="2.0s" repeatCount="indefinite"/></circle>
+<circle cx="375" cy="197" r="4.5" class="s2" style="fill:#e5484d;stroke:none"><animate attributeName="cx" values="408;288" dur="3s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="337" cy="197" r="4.5" class="s2" style="fill:#2f9e44;stroke:none"><animate attributeName="cx" values="408;288" dur="3s" begin="2.0s" repeatCount="indefinite"/></circle>
 <text x="272" y="22" class="bn tA s3" text-anchor="start">পানি বেরিয়ে যায়</text>
 <line x1="462" y1="75" x2="318" y2="75" class="lead"/>
 <text x="466" y="80" class="bn" text-anchor="start">দেহপ্রাচীর</text>
-<line x1="462" y1="125" x2="340" y2="149" class="lead"/>
-<line x1="340" y1="149" x2="322" y2="149" class="lead"/>
+<line x1="462" y1="124" x2="322" y2="145" class="lead"/>
 <text x="466" y="128" class="bn" text-anchor="start">ছিদ্র</text>
-<line x1="462" y1="228" x2="275" y2="228" class="lead"/>
+<line x1="462" y1="236" x2="272" y2="236" class="lead"/>
 <text x="466" y="226" class="bn" text-anchor="start">ভিতরের</text>
 <text x="466" y="244" class="bn" text-anchor="start">ফাঁকা অংশ</text>
 <text x="62" y="130" class="bn tA s1" text-anchor="end">পানি</text>

@@ -9,7 +9,7 @@
 ### পর্যায় ও গ্রুপ
 
 ::: formula পর্যায় ও গ্রুপ
-- **পর্যায় (Period):** পর্যায় সারণির বাম থেকে ডান পর্যন্ত বিস্তৃত আনুভূমিক সারি। মোট $7$টি।
+- **পর্যায় (Period):** পর্যায় সারণির বাম থেকে ডান পর্যন্ত বিস্তৃত অনুভূমিক সারি। মোট $7$টি।
 - **গ্রুপ বা শ্রেণি (Group):** পর্যায় সারণির উপর থেকে নিচে নেমে যাওয়া খাড়া কলাম বা স্তম্ভ। মোট $18$টি।
 :::
 
@@ -57,7 +57,7 @@
 ::: compare পর্যায় বনাম গ্রুপ
 | বৈশিষ্ট্য | পর্যায় (Period) | গ্রুপ (Group) |
 |---|---|---|
-| কেমন দেখতে | আনুভূমিক সারি | খাড়া কলাম |
+| কেমন দেখতে | অনুভূমিক সারি | খাড়া কলাম |
 | মোট সংখ্যা | $7$টি | $18$টি |
 | ভেতরে মৌল | $2$ থেকে $32$টি | $4$ থেকে $32$টি |
 | ধর্ম | বাম থেকে ডানে ক্রমান্বয়ে বদলায় | প্রায় একই রকম |
@@ -127,7 +127,7 @@
 | **সর্বমোট** | | $18$ | $118$ |
 
 ::: warn গ্রুপ ৩-এ ৪টি নয়, ৩২টি
-ছবিতে গ্রুপ $3$-এ মাত্র $4$টি ঘর দেখা যায়। কিন্তু নিচের দুটি ঘরের প্রতিটিতে $15$টি করে মৌল আছে: ল্যান্থানাইড $15$ আর অ্যাকটিনাইড $15$। তাই মোট $\mathrm{Sc}$ ও $\mathrm{Y}$ মিলে $2+15+15=32$টি।
+ছবিতে গ্রুপ $3$-এ মাত্র $4$টি ঘর দেখা যায়। কিন্তু নিচের দুটি ঘরের প্রতিটিতে $15$টি করে মৌল আছে: ল্যান্থানাইড $15$ আর অ্যাকটিনাইড $15$। এদের সঙ্গে উপরের $\mathrm{Sc}$ ও $\mathrm{Y}$ যোগ করলে মোট $2+15+15=32$টি।
 :::
 
 ### ল্যান্থানাইড ও অ্যাকটিনাইড সারি
@@ -197,8 +197,8 @@
 <rect x="170" y="58" width="50" height="50" rx="5" class="s1" style="fill:#cfe3fb;stroke:#556"/><text x="195" y="75" class="num s1" text-anchor="middle" style="font-size:11px">11</text><text x="195" y="97" class="num b s1" text-anchor="middle" style="font-size:18px">Na</text><rect x="222" y="58" width="50" height="50" rx="5" class="s2" style="fill:#d3e6ee;stroke:#556"/><text x="247" y="75" class="num s2" text-anchor="middle" style="font-size:11px">12</text><text x="247" y="97" class="num b s2" text-anchor="middle" style="font-size:18px">Mg</text><rect x="274" y="58" width="50" height="50" rx="5" class="s3" style="fill:#d9eadd;stroke:#556"/><text x="299" y="75" class="num s3" text-anchor="middle" style="font-size:11px">13</text>
 <text x="299" y="97" class="num b s3" text-anchor="middle" style="font-size:18px">Al</text><rect x="326" y="58" width="50" height="50" rx="5" class="s4" style="fill:#e6ecc4;stroke:#556"/><text x="351" y="75" class="num s4" text-anchor="middle" style="font-size:11px">14</text><text x="351" y="97" class="num b s4" text-anchor="middle" style="font-size:18px">Si</text><rect x="378" y="58" width="50" height="50" rx="5" class="s5" style="fill:#f8eaa8;stroke:#556"/><text x="403" y="75" class="num s5" text-anchor="middle" style="font-size:11px">15</text><text x="403" y="97" class="num b s5" text-anchor="middle" style="font-size:18px">P</text><rect x="430" y="58" width="50" height="50" rx="5" class="s6" style="fill:#fbd99a;stroke:#556"/>
 <text x="455" y="75" class="num s6" text-anchor="middle" style="font-size:11px">16</text><text x="455" y="97" class="num b s6" text-anchor="middle" style="font-size:18px">S</text><rect x="482" y="58" width="50" height="50" rx="5" class="s7" style="fill:#fbc48b;stroke:#556"/><text x="507" y="75" class="num s7" text-anchor="middle" style="font-size:11px">17</text><text x="507" y="97" class="num b s7" text-anchor="middle" style="font-size:18px">Cl</text><rect x="534" y="58" width="50" height="50" rx="5" class="s8" style="fill:#f6ab86;stroke:#556"/><text x="559" y="75" class="num s8" text-anchor="middle" style="font-size:11px">18</text><text x="559" y="97" class="num b s8" text-anchor="middle" style="font-size:18px">Ar</text>
-<line x1="175" y1="44" x2="582" y2="44" class="hl arrow s8"/><text x="378" y="30" class="bn tB s8" text-anchor="middle" style="font-size:14px">পর্যায় 3: বাম থেকে ডানে ধর্ম ক্রমান্বয়ে বদলায়</text><text x="195" y="128" class="bn s3" text-anchor="middle" style="font-size:12.5px">ধাতু</text><text x="247" y="128" class="bn s3" text-anchor="middle" style="font-size:12.5px">ধাতু</text><text x="299" y="128" class="bn s3" text-anchor="middle" style="font-size:12.5px">ধাতু</text><text x="351" y="128" class="bn s4" text-anchor="middle" style="font-size:12.5px">অপধাতু</text><text x="403" y="128" class="bn s8" text-anchor="middle" style="font-size:12.5px">অধাতু</text><text x="455" y="128" class="bn s8" text-anchor="middle" style="font-size:12.5px">অধাতু</text>
-<text x="507" y="128" class="bn s8" text-anchor="middle" style="font-size:12.5px">অধাতু</text><text x="559" y="128" class="bn s8" text-anchor="middle" style="font-size:12.5px">অধাতু</text><rect x="62" y="22" width="50" height="50" rx="5" class="fillC sC s9"/><text x="87" y="39" class="num s9" text-anchor="middle" style="font-size:11px">3</text><text x="87" y="61" class="num b s9" text-anchor="middle" style="font-size:18px">Li</text><rect x="62" y="76" width="50" height="50" rx="5" class="fillC sC s10"/><text x="87" y="93" class="num s10" text-anchor="middle" style="font-size:11px">11</text><text x="87" y="115" class="num b s10" text-anchor="middle" style="font-size:18px">Na</text>
+<line x1="175" y1="44" x2="582" y2="44" class="hl arrow s8"/><text x="378" y="30" class="bn tB s8" text-anchor="middle" style="font-size:14px">পর্যায় 3: বাম থেকে ডানে ধর্ম ক্রমান্বয়ে বদলায়</text><text x="195" y="128" class="bn s1" text-anchor="middle" style="font-size:12.5px">ধাতু</text><text x="247" y="128" class="bn s2" text-anchor="middle" style="font-size:12.5px">ধাতু</text><text x="299" y="128" class="bn s3" text-anchor="middle" style="font-size:12.5px">ধাতু</text><text x="351" y="128" class="bn s4" text-anchor="middle" style="font-size:12.5px">অপধাতু</text><text x="403" y="128" class="bn s5" text-anchor="middle" style="font-size:12.5px">অধাতু</text><text x="455" y="128" class="bn s6" text-anchor="middle" style="font-size:12.5px">অধাতু</text>
+<text x="507" y="128" class="bn s7" text-anchor="middle" style="font-size:12.5px">অধাতু</text><text x="559" y="128" class="bn s8" text-anchor="middle" style="font-size:12.5px">অধাতু</text><rect x="62" y="22" width="50" height="50" rx="5" class="fillC sC s9"/><text x="87" y="39" class="num s9" text-anchor="middle" style="font-size:11px">3</text><text x="87" y="61" class="num b s9" text-anchor="middle" style="font-size:18px">Li</text><rect x="62" y="76" width="50" height="50" rx="5" class="fillC sC s10"/><text x="87" y="93" class="num s10" text-anchor="middle" style="font-size:11px">11</text><text x="87" y="115" class="num b s10" text-anchor="middle" style="font-size:18px">Na</text>
 <rect x="62" y="130" width="50" height="50" rx="5" class="fillC sC s11"/><text x="87" y="147" class="num s11" text-anchor="middle" style="font-size:11px">19</text><text x="87" y="169" class="num b s11" text-anchor="middle" style="font-size:18px">K</text><rect x="62" y="184" width="50" height="50" rx="5" class="fillC sC s12"/><text x="87" y="201" class="num s12" text-anchor="middle" style="font-size:11px">37</text><text x="87" y="223" class="num b s12" text-anchor="middle" style="font-size:18px">Rb</text><line x1="44" y1="28" x2="44" y2="232" class="arrow s13 sC"/><rect x="170" y="164" width="416" height="62" rx="8" class="fillC sC s13"/>
 <text x="378" y="189" class="bn s13" text-anchor="middle" style="font-size:14px">গ্রুপ 1: Li, Na, K, Rb – একই গ্রুপ,</text><text x="378" y="212" class="bn b tC s13" text-anchor="middle" style="font-size:14px">তাই ভৌত ও রাসায়নিক ধর্ম প্রায় একই রকম</text>
 </svg>

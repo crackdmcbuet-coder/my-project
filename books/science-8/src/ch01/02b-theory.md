@@ -90,7 +90,7 @@
 <text x="426" y="368" class="bn small s3" text-anchor="start">(দেহগহ্বর)</text>
 <line x1="260" y1="34" x2="260" y2="107" class="lead s4"/>
 <text x="260" y="26" class="bn b s4" text-anchor="middle">মুখছিদ্র</text>
-<line x1="100" y1="100" x2="155" y2="100" class="lead s5"/>
+<line x1="100" y1="100" x2="145" y2="88" class="lead s5"/>
 <text x="94" y="105" class="bn b s5" text-anchor="end">কর্ষিকা</text>
 <line x1="100" y1="215" x2="217" y2="215" class="lead s6"/>
 <text x="94" y="220" class="bn tD b s6" text-anchor="end">নিডোসাইট</text>

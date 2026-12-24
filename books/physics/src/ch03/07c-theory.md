@@ -39,8 +39,8 @@
 
 ::: fig চিত্র: লম্ব বল $11$ গুণ হলে সর্বোচ্চ স্থিতি ঘর্ষণও $11$ গুণ (তির স্কেলে আঁকা নয়)
 <svg viewBox="0 0 510 226" width="460" class="anim">
-<g class="s1"><line x1="10.0" y1="160.0" x2="235.0" y2="160.0" class="thick sN"/><rect x="75.0" y="125.0" width="90.0" height="35.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><text x="120.0" y="148.0" class="num" text-anchor="middle">10 kg</text><line x1="165.0" y1="140.0" x2="189.0" y2="140.0" class="arrow aux thick"/><line x1="75.0" y1="155.0" x2="51.0" y2="155.0" class="arrow sR thick"/><text x="120.0" y="30.0" class="bn b" text-anchor="middle">শুধু কাঠ</text><text x="120.0" y="190.0" class="bn" text-anchor="middle">লম্ব বল 98 N</text><text x="120.0" y="214.0" class="bn tR" text-anchor="middle">সর্বোচ্চ ঘর্ষণ 0.98 N</text></g>
-<g class="s2"><line x1="270.0" y1="160.0" x2="495.0" y2="160.0" class="thick sN"/><rect x="335.0" y="125.0" width="90.0" height="35.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><text x="380.0" y="148.0" class="num" text-anchor="middle">10 kg</text><path d="M342 125 L338 100 L352 72 L384 62 L410 74 L421 104 L416 125 Z" class="fillGray"/><text x="380.0" y="102.0" class="num" text-anchor="middle">100 kg</text><line x1="425.0" y1="140.0" x2="487.0" y2="140.0" class="arrow aux thick"/><line x1="335.0" y1="155.0" x2="273.0" y2="155.0" class="arrow sR thick"/><text x="380.0" y="30.0" class="bn b" text-anchor="middle">কাঠের ওপর পাথর</text><text x="380.0" y="190.0" class="bn" text-anchor="middle">লম্ব বল 1078 N</text><text x="380.0" y="214.0" class="bn tR" text-anchor="middle">সর্বোচ্চ ঘর্ষণ 10.78 N</text></g>
+<g class="s1"><line x1="10.0" y1="160.0" x2="235.0" y2="160.0" class="thick sN"/><rect x="75.0" y="125.0" width="90.0" height="35.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><text x="120.0" y="148.0" class="num" text-anchor="middle">10 kg</text><line x1="165.0" y1="140.0" x2="189.0" y2="140.0" class="arrow aux thick"/><line x1="75.0" y1="155.0" x2="51.0" y2="155.0" class="arrow sR thick"/><text x="177.0" y="130.0" class="lbl tA" text-anchor="middle">F</text><text x="63.0" y="141.0" class="lbl tR" text-anchor="middle">f</text><text x="120.0" y="30.0" class="bn b" text-anchor="middle">শুধু কাঠ</text><text x="120.0" y="190.0" class="bn" text-anchor="middle">লম্ব বল 98 N</text><text x="120.0" y="214.0" class="bn tR" text-anchor="middle">সর্বোচ্চ ঘর্ষণ 0.98 N</text></g>
+<g class="s2"><line x1="270.0" y1="160.0" x2="495.0" y2="160.0" class="thick sN"/><rect x="335.0" y="125.0" width="90.0" height="35.0" class="" style="fill:#e8c98f;stroke:#8a5a17"/><text x="380.0" y="148.0" class="num" text-anchor="middle">10 kg</text><path d="M342 125 L338 100 L352 72 L384 62 L410 74 L421 104 L416 125 Z" class="fillGray"/><text x="380.0" y="102.0" class="num" text-anchor="middle">100 kg</text><line x1="425.0" y1="140.0" x2="487.0" y2="140.0" class="arrow aux thick"/><line x1="335.0" y1="155.0" x2="273.0" y2="155.0" class="arrow sR thick"/><text x="456.0" y="130.0" class="lbl tA" text-anchor="middle">F</text><text x="304.0" y="141.0" class="lbl tR" text-anchor="middle">f</text><text x="380.0" y="30.0" class="bn b" text-anchor="middle">কাঠের ওপর পাথর</text><text x="380.0" y="190.0" class="bn" text-anchor="middle">লম্ব বল 1078 N</text><text x="380.0" y="214.0" class="bn tR" text-anchor="middle">সর্বোচ্চ ঘর্ষণ 10.78 N</text></g>
 </svg>
 :::
 
@@ -179,7 +179,7 @@ s_2 &= \tfrac12\times0.5\times8 = 2\,\mathrm{m}
 - একটি **নির্দিষ্ট কোণে** পৌঁছালেই বাক্সটি নড়তে শুরু করে। তখন ঢাল বরাবর বল সর্বোচ্চ স্থিতি ঘর্ষণ ছাড়িয়ে গেছে।
 - একাধিক বাক্স রাখলেও কোণটি **একই** থাকে।
 
-**কেন একই কোণ:** বাক্স বাড়ালে লম্ব বল বাড়ে, তাই ঘর্ষণও বাড়ে। কিন্তু ওজন বাড়ায় ঢাল বরাবর টানও ঠিক একই হারে বাড়ে। দুটির তুলনা একই থাকে, তাই কোণ বদলায় না।
+**কেন একই কোণ:** বাক্স বাড়ালে লম্ব বল বাড়ে, তাই ঘর্ষণও বাড়ে। কিন্তু ওজন বাড়ায় ঢাল বরাবর টানও ঠিক একই হারে বাড়ে। দুটির অনুপাত একই থাকে, তাই কোণ বদলায় না।
 
 **সিদ্ধান্ত:** ঐ কোণ $\theta$ মাপলেই স্থিতি ঘর্ষণ সহগ পাওয়া যায়: $\mu_s=\tan\theta$।
 :::
@@ -187,11 +187,11 @@ s_2 &= \tfrac12\times0.5\times8 = 2\,\mathrm{m}
 
 ::: fig চিত্র: ঢালু বইয়ে ম্যাচ বাক্সের ওপর বল (পাঠ্যবইয়ের চিত্র 3.18-এর বিশ্লেষণ)
 <svg viewBox="0 0 560 350" width="500" class="anim">
-<line x1="60.0" y1="301.0" x2="500.0" y2="301.0" class="thick sN"/>
+<line x1="60.0" y1="313.0" x2="500.0" y2="313.0" class="thick sN"/>
 <g transform="rotate(28 440 300)"><rect x="60" y="300" width="380" height="14" class="fillD sD" style="fill-opacity:.7"/></g>
 <g transform="rotate(28 201.6 173.2)"><rect x="177.6" y="141.2" width="48" height="32" class="fillGold"/></g>
-<path d="M370 300 A70 70 0 0 1 378.2 267.1" class="arc"/>
-<text x="354.0" y="286.0" class="lbl tB" text-anchor="middle">θ</text>
+<path d="M363.4 312.4 A70 70 0 0 1 371.6 279.5" class="arc"/>
+<text x="349.0" y="297.0" class="lbl tB" text-anchor="middle">θ</text>
 <circle cx="209.1" cy="159.1" r="3" class="dot"/>
 <g class="s1"><line x1="209.1" y1="159.1" x2="209.1" y2="289.1" class="arrow thick sD"/><text x="203.1" y="251.1" class="lbl tD" text-anchor="end">mg</text></g>
 <g class="s2"><line x1="209.1" y1="159.1" x2="263.0" y2="187.8" class="arrow thick hl"/><text x="271.0" y="181.8" class="lbl tB" text-anchor="start">mg sinθ</text><line x1="209.1" y1="159.1" x2="155.2" y2="260.5" class="arrow thick aux"/><text x="147.2" y="266.5" class="lbl tA" text-anchor="end">mg cosθ</text><line x1="263.0" y1="187.8" x2="209.1" y2="289.1" class="dash thin sG"/><line x1="155.2" y1="260.5" x2="209.1" y2="289.1" class="dash thin sG"/></g>
@@ -284,7 +284,7 @@ f_s &= \mu_s mg \\
 :::
 
 ::: q ক্যু ৫
-একটি $15\,\mathrm{kg}$ বাক্স নাড়াতে কমপক্ষে $29.4\,\mathrm{N}$ বল অতিক্রম করতে হয়। $\mu_s$ কত?
+অনুভূমিক মেঝেতে রাখা $15\,\mathrm{kg}$ ভরের বাক্সের সর্বোচ্চ স্থিতি ঘর্ষণ $29.4\,\mathrm{N}$। $\mu_s$ কত? ($g=9.8\,\mathrm{m\,s^{-2}}$)
 :::
 ::: sol
 $$\begin{aligned}

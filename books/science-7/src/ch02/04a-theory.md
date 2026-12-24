@@ -1,23 +1,21 @@
 ## ২.৪ প্রাণিটিস্যুর বৈশিষ্ট্য ও কাজ
 
-আমরা পা দিয়ে হাঁটি, হাত দিয়ে লিখি, দাঁত দিয়ে খাবার চিবাই। একেক কাজের জন্য একেক অঙ্গ। অঙ্গগুলো আলাদা, কারণ যে কোষ দিয়ে তারা তৈরি, সেই কোষের গঠন আর কাজও আলাদা। হাড়, মাংস ও মস্তিষ্কের কোষ তাই এক রকম নয়।
+আমরা পা দিয়ে হাঁটি, হাত দিয়ে লিখি, দাঁত দিয়ে খাবার চিবাই। একেক কাজের জন্য একেক অঙ্গ। অঙ্গগুলো আলাদা, কারণ যে কোষ দিয়ে তারা তৈরি, সেই কোষের গঠন আর কাজও আলাদা। হাড়, মাংস ও মস্তিষ্কের কোষ তাই এক রকম নয়। (পাঠ ৮-১১, পাঠ্যবই পৃষ্ঠা ১৫-১৭)
 
-::: concept ফুটবল দলের মতো ভাবো
-একজন খেলোয়াড় একা ম্যাচ জেতাতে পারে না। আবার গোলরক্ষকের কাজ আর স্ট্রাইকারের কাজ এক নয়। আমাদের দেহেও অনেকগুলো কোষ দল বেঁধে একটি নির্দিষ্ট কাজ করে। কোষের এমন একেকটি দলই **টিস্যু**।
-:::
+টিস্যু কাকে বলে, তা ২.৩ অংশে উদ্ভিদের বেলায় জেনেছ। প্রাণীর বেলায়ও মূল কথা একই: অনেক কোষ দল বেঁধে একটি কাজ করে।
 
 ::: formula টিস্যু (tissue) বা কলা
 বহুকোষী প্রাণীর দেহে অনেকগুলো কোষ একসাথে মিলে যখন কোনো নির্দিষ্ট কাজ করে, তখন সেই কোষগুলোকে একত্রে **টিস্যু** বা **কলা** বলে।
 :::
 
-একই টিস্যুর কোষগুলোর উদ্দেশ্য এক। তবু তাদের **আকার, আয়তন ও গঠন** আলাদা হতে পারে। কোষ কেমন হবে, তা নির্ভর করে তার কাজের ধরনের উপর। যেমন, খবর পাঠানোর কোষ লম্বা, আর ঢেকে রাখার কোষ পাশাপাশি ঘন হয়ে সাজানো।
+একই টিস্যুর কোষগুলোর উদ্দেশ্য এক। তবু তাদের **আকার, আয়তন ও গঠন** আলাদা হতে পারে। কোষ কেমন হবে, তা নির্ভর করে তার কাজের ধরনের উপর। তাই এক টিস্যুর কোষ আরেক টিস্যুর কোষের মতো নয়: খবর পাঠানোর কোষ লম্বা, আর ঢেকে রাখার কোষ পাশাপাশি ঘন হয়ে সাজানো।
 
 ### প্রাণিটিস্যুর চার ধরন
 
 ::: fig চিত্র: চার ধরনের প্রাণিটিস্যু — চেহারা আলাদা, কাজও আলাদা
 <svg viewBox="0 0 560 170" width="560">
 <rect x="6" y="6" width="128" height="158" rx="10" class="fillY sN"/><rect x="14" y="14" width="112" height="88" rx="7" class="fillW nostroke"/><text x="70" y="126" class="bn b tB" text-anchor="middle">আবরণী টিস্যু</text><text x="70" y="150" class="bn" text-anchor="middle">ঢেকে রাখে</text><rect x="144" y="6" width="128" height="158" rx="10" class="fillR sR"/><rect x="152" y="14" width="112" height="88" rx="7" class="fillW nostroke"/><text x="208" y="126" class="bn b tR" text-anchor="middle">পেশি টিস্যু</text><text x="208" y="150" class="bn" text-anchor="middle">নাড়ায়</text><rect x="282" y="6" width="128" height="158" rx="10" class="fillC sC"/><rect x="290" y="14" width="112" height="88" rx="7" class="fillW nostroke"/><text x="346" y="126" class="bn b tC" text-anchor="middle">যোজক টিস্যু</text><text x="346" y="150" class="bn" text-anchor="middle">জোড়া দেয়</text>
-<rect x="420" y="6" width="128" height="158" rx="10" class="fillA sA"/><rect x="428" y="14" width="112" height="88" rx="7" class="fillW nostroke"/><text x="484" y="126" class="bn b tA" text-anchor="middle">স্নায়ু টিস্যু</text><text x="484" y="150" class="bn" text-anchor="middle">খবর পাঠায়</text><rect x="20" y="38" width="20" height="34" rx="3" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.2"/><ellipse cx="30.0" cy="57.0" rx="4.5" ry="5.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="40" y="38" width="20" height="34" rx="3" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.2"/><ellipse cx="50.0" cy="57.0" rx="4.5" ry="5.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="60" y="38" width="20" height="34" rx="3" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.2"/>
+<rect x="420" y="6" width="128" height="158" rx="10" class="fillA sA"/><rect x="428" y="14" width="112" height="88" rx="7" class="fillW nostroke"/><text x="484" y="126" class="bn b tA" text-anchor="middle">স্নায়ুটিস্যু</text><text x="484" y="150" class="bn" text-anchor="middle">খবর পাঠায়</text><rect x="20" y="38" width="20" height="34" rx="3" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.2"/><ellipse cx="30.0" cy="57.0" rx="4.5" ry="5.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="40" y="38" width="20" height="34" rx="3" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.2"/><ellipse cx="50.0" cy="57.0" rx="4.5" ry="5.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="60" y="38" width="20" height="34" rx="3" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.2"/>
 <ellipse cx="70.0" cy="57.0" rx="4.5" ry="5.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="80" y="38" width="20" height="34" rx="3" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.2"/><ellipse cx="90.0" cy="57.0" rx="4.5" ry="5.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="100" y="38" width="20" height="34" rx="3" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.2"/><ellipse cx="110.0" cy="57.0" rx="4.5" ry="5.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><line x1="18.0" y1="76.0" x2="122.0" y2="76.0" class="" style="stroke:#1b6ca8;stroke-width:4"/><path d="M158.0 34.0C183.0 46.0 233.0 46.0 258.0 34.0C233.0 22.0 183.0 22.0 158.0 34.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/>
 <path d="M170.0 32.2C183.0 28.6 233.0 28.6 246.0 32.2" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M170.0 35.8C183.0 39.4 233.0 39.4 246.0 35.8" class="" style="stroke:#b9443f;stroke-width:.8"/><ellipse cx="208.0" cy="34.0" rx="7" ry="3" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><path d="M158.0 57.0C183.0 69.0 233.0 69.0 258.0 57.0C233.0 45.0 183.0 45.0 158.0 57.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M170.0 55.2C183.0 51.6 233.0 51.6 246.0 55.2" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M170.0 58.8C183.0 62.4 233.0 62.4 246.0 58.8" class="" style="stroke:#b9443f;stroke-width:.8"/><ellipse cx="208.0" cy="57.0" rx="7" ry="3" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/>
 <path d="M158.0 80.0C183.0 92.0 233.0 92.0 258.0 80.0C233.0 68.0 183.0 68.0 158.0 80.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M170.0 78.2C183.0 74.6 233.0 74.6 246.0 78.2" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M170.0 81.8C183.0 85.4 233.0 85.4 246.0 81.8" class="" style="stroke:#b9443f;stroke-width:.8"/><ellipse cx="208.0" cy="80.0" rx="7" ry="3" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><ellipse cx="308.0" cy="34.0" rx="9" ry="7" class="" style="fill:#f2938c;stroke:#b23a34;stroke-width:1.1"/><ellipse cx="308.0" cy="34.0" rx="3.4" ry="2.4" class="nostroke" style="fill:#f9c6c1"/><ellipse cx="338.0" cy="28.0" rx="9" ry="7" class="" style="fill:#f2938c;stroke:#b23a34;stroke-width:1.1"/><ellipse cx="338.0" cy="28.0" rx="3.4" ry="2.4" class="nostroke" style="fill:#f9c6c1"/>
@@ -31,6 +29,10 @@
 </svg>
 :::
 
+::: tip মনে রাখার কৌশল: "আপেল যোগাই স্নেহে"
+**আ** = আবরণী, **পে** = পেশি, **যো** = যোজক, **স্নে** = স্নায়ু। বাক্যটি একবার মুখস্থ করলে চার ধরনের নাম আর ক্রম দুটোই মনে থাকবে।
+:::
+
 ::: tree প্রাণিটিস্যুর শ্রেণিবিন্যাস
 - **প্রাণিটিস্যু**
   - **ক. আবরণী টিস্যু** — ঢেকে রাখে; ত্বক, মুখগহ্বর, গ্রন্থি
@@ -40,15 +42,11 @@
     - **ঐচ্ছিক পেশি** — হাত ও পায়ের পেশি
     - **অনৈচ্ছিক পেশি** — পাকস্থলি ও অন্ত্রের পেশি
     - **হৃদপেশি** — শুধু হৃৎপিণ্ডে
-  - **গ. যোজক টিস্যু** — সংযোগ ঘটায়
+  - **গ. যোজক টিস্যু** — সংযোগ ঘটায়; হাড়, রক্ত ও মেদ ছাড়াও আছে তরুণাস্থি, টেন্ডন, তন্তুময় টিস্যু
     - **কঠিন** — হাড়
     - **তরল** — রক্ত
     - **মেদময়** — মেদ টিস্যু
-  - **ঘ. স্নায়ু টিস্যু** — উদ্দীপনায় সাড়া দেয়; একক হলো নিউরন
-:::
-
-::: tip মনে রাখার কৌশল: "আপেল যোগাই স্নেহে"
-**আ** = আবরণী, **পে** = পেশি, **যো** = যোজক, **স্নে** = স্নায়ু। বাক্যটি একবার মুখস্থ করলে চার ধরনের নাম আর ক্রম দুটোই মনে থাকবে।
+  - **ঘ. স্নায়ুটিস্যু** — উদ্দীপনায় সাড়া দেয়; একক হলো নিউরন
 :::
 
 ### ক. আবরণী টিস্যু বা এপিথেলিয়াল টিস্যু
@@ -58,14 +56,14 @@
 :::
 
 ::: formula আবরণী টিস্যু (epithelial tissue)
-যে টিস্যু দেহের খোলা অংশ ঢেকে রাখে এবং দেহের ভিতরের আবরণ তৈরি করে, তাকে **আবরণী টিস্যু** বা এপিথেলিয়াল টিস্যু বলে।
+যে টিস্যু দেহের খোলা অংশ ঢেকে রাখে এবং দেহের ভেতরের আবরণ তৈরি করে, তাকে **আবরণী টিস্যু** বা এপিথেলিয়াল টিস্যু বলে।
 :::
 
 ::: cards আবরণী টিস্যু কোথায় আছে?
 - **ত্বক**
   ত্বকের বাইরের আবরণটি এই টিস্যুর তৈরি।
 - **মুখগহ্বর**
-  মুখের ভিতরের নরম আবরণও এই টিস্যু।
+  মুখের ভেতরের নরম আবরণও এই টিস্যু।
 - **গ্রন্থি**
   দেহের বিভিন্ন গ্রন্থি এই টিস্যু দিয়ে তৈরি।
 :::
@@ -100,12 +98,12 @@
 
 **আবরণী টিস্যুর কাজ**
 
-- দেহের ভিতরের ও বাইরের অঙ্গগুলোকে আঘাত থেকে রক্ষা করে।
+- দেহের ভেতরের ও বাইরের অঙ্গগুলোকে আঘাত থেকে রক্ষা করে।
 - পাকস্থলি ও অন্ত্রের আবরণী টিস্যু **পাচকরস ক্ষরণ** করে। এই রস খাবার হজমে সাহায্য করে।
 
 ::: fig চিত্র: পাকস্থলির আবরণী টিস্যু পাচকরস ক্ষরণ করছে
 <svg viewBox="0 0 440 164" width="400">
-<rect x="110" y="14" width="220" height="82" rx="0" class="nostroke" style="fill:#fff7e0"/><text x="220" y="34" class="bn small" text-anchor="middle">পাকস্থলির ভিতরের ফাঁকা জায়গা</text><rect x="115" y="96" width="30" height="46" rx="4" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.3"/><ellipse cx="130.0" cy="124.0" rx="6.5" ry="7.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="145" y="96" width="30" height="46" rx="4" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.3"/><ellipse cx="160.0" cy="124.0" rx="6.5" ry="7.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="175" y="96" width="30" height="46" rx="4" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.3"/><ellipse cx="190.0" cy="124.0" rx="6.5" ry="7.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/>
+<rect x="110" y="14" width="220" height="82" rx="0" class="nostroke" style="fill:#fff7e0"/><text x="220" y="34" class="bn small" text-anchor="middle">পাকস্থলির ভেতরের ফাঁকা জায়গা</text><rect x="115" y="96" width="30" height="46" rx="4" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.3"/><ellipse cx="130.0" cy="124.0" rx="6.5" ry="7.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="145" y="96" width="30" height="46" rx="4" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.3"/><ellipse cx="160.0" cy="124.0" rx="6.5" ry="7.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="175" y="96" width="30" height="46" rx="4" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.3"/><ellipse cx="190.0" cy="124.0" rx="6.5" ry="7.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/>
 <rect x="205" y="96" width="30" height="46" rx="4" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.3"/><ellipse cx="220.0" cy="124.0" rx="6.5" ry="7.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="235" y="96" width="30" height="46" rx="4" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.3"/><ellipse cx="250.0" cy="124.0" rx="6.5" ry="7.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="265" y="96" width="30" height="46" rx="4" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.3"/><ellipse cx="280.0" cy="124.0" rx="6.5" ry="7.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/><rect x="295" y="96" width="30" height="46" rx="4" class="" style="fill:#ffe3b0;stroke:#b5761d;stroke-width:1.3"/><ellipse cx="310.0" cy="124.0" rx="6.5" ry="7.5" class="" style="fill:#7c5cc4;stroke:#4b3391;stroke-width:1"/>
 <line x1="112.0" y1="148.0" x2="328.0" y2="148.0" class="" style="stroke:#1b6ca8;stroke-width:6"/><path d="M130 67C133 73 136 76 136 80A6 6 0 0 1 124 80C124 76 127 73 130 67Z" style="fill:#5fb4e8;stroke:#1b6ca8;stroke-width:1"><animateTransform attributeName="transform" type="translate" values="0 16;0 0;0 -6" dur="2.4s" repeatCount="indefinite"/></path><path d="M160 51C163 57 166 60 166 64A6 6 0 0 1 154 64C154 60 157 57 160 51Z" style="fill:#5fb4e8;stroke:#1b6ca8;stroke-width:1"><animateTransform attributeName="transform" type="translate" values="0 32;0 0;0 -6" dur="2.6s" repeatCount="indefinite"/></path><path d="M190 71C193 77 196 80 196 84A6 6 0 0 1 184 84C184 80 187 77 190 71Z" style="fill:#5fb4e8;stroke:#1b6ca8;stroke-width:1"><animateTransform attributeName="transform" type="translate" values="0 12;0 0;0 -6" dur="2.8s" repeatCount="indefinite"/></path>
 <path d="M220 55C223 61 226 64 226 68A6 6 0 0 1 214 68C214 64 217 61 220 55Z" style="fill:#5fb4e8;stroke:#1b6ca8;stroke-width:1"><animateTransform attributeName="transform" type="translate" values="0 28;0 0;0 -6" dur="3s" repeatCount="indefinite"/></path><path d="M250 69C253 75 256 78 256 82A6 6 0 0 1 244 82C244 78 247 75 250 69Z" style="fill:#5fb4e8;stroke:#1b6ca8;stroke-width:1"><animateTransform attributeName="transform" type="translate" values="0 14;0 0;0 -6" dur="3.2s" repeatCount="indefinite"/></path><path d="M280 49C283 55 286 58 286 62A6 6 0 0 1 274 62C274 58 277 55 280 49Z" style="fill:#5fb4e8;stroke:#1b6ca8;stroke-width:1"><animateTransform attributeName="transform" type="translate" values="0 34;0 0;0 -6" dur="3.4s" repeatCount="indefinite"/></path>
@@ -119,7 +117,11 @@
 এখনই ডান হাতটা উপরে তোলো। পারলে তো? এবার চেষ্টা করো পাকস্থলিকে থামিয়ে রাখতে। পারবে না! হাতের পেশি তোমার কথা শোনে, পাকস্থলির পেশি চলে নিজের মতো। পেশির ভাগ এই পার্থক্য থেকেই শুরু।
 :::
 
-পেশি (muscular tissue) দুটি কাজ পারে। **সংকোচন** মানে খাটো ও মোটা হওয়া। **প্রসারণ** মানে আবার লম্বা ও সরু হওয়া। এভাবেই পেশি দেহের অংশকে নাড়ায়।
+::: formula পেশি টিস্যু (muscular tissue)
+যে টিস্যু সংকুচিত ও প্রসারিত হয়ে দেহের বিভিন্ন অংশকে নাড়ায়, তাকে **পেশি টিস্যু** বা মাসকুলার টিস্যু বলে। পেশি তিন প্রকার: ঐচ্ছিক, অনৈচ্ছিক ও হৃদপেশি।
+:::
+
+**সংকোচন** মানে খাটো ও মোটা হওয়া। **প্রসারণ** মানে আবার লম্বা ও সরু হওয়া।
 
 ::: fig চিত্র: তিন ধরনের পেশি — উপরে কোথায় থাকে, নিচে কোষগুলো দেখতে কেমন (বেগুনি অংশ নিউক্লিয়াস)
 <svg viewBox="0 0 560 298" width="560">
@@ -128,7 +130,7 @@
 <path d="M212 128L239.8 112.1" class="" style="stroke:#f8d9bd;stroke-width:8"/><path d="M212 128L243.5 122.3" class="" style="stroke:#b98256;stroke-width:10.6"/><path d="M212 128L243.5 122.3" class="" style="stroke:#f8d9bd;stroke-width:8"/><path d="M212 128L243.6 132.8" class="" style="stroke:#b98256;stroke-width:10.6"/><path d="M212 128L243.6 132.8" class="" style="stroke:#f8d9bd;stroke-width:8"/><path d="M90 50L90 170" class="" style="stroke:#f8d9bd;stroke-width:64"/><path d="M90 170L190 136" class="" style="stroke:#f8d9bd;stroke-width:40"/><ellipse cx="212.0" cy="128.0" rx="15.8" ry="15.8" class="nostroke" style="fill:#f8d9bd"/><ellipse cx="115.0" cy="108.0" rx="24" ry="42.6" class="nostroke" style="fill:#f8d9bd"/><ellipse cx="85.5" cy="52.0" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/>
 <ellipse cx="94.5" cy="52.0" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="85.5" cy="162.0" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="94.5" cy="162.0" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><path d="M90.0 52.0L90.0 162.0" class="" style="stroke:#a08a55;stroke-width:10.2;stroke-linecap:butt"/><ellipse cx="85.5" cy="52.0" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="94.5" cy="52.0" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="85.5" cy="162.0" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="94.5" cy="162.0" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><path d="M90.0 52.0L90.0 162.0" class="" style="stroke:#fff8e3;stroke-width:8"/>
 <ellipse cx="98.8" cy="172.8" rx="5" ry="5" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="96.2" cy="165.7" rx="5" ry="5" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="191.3" cy="139.5" rx="5" ry="5" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="188.7" cy="132.5" rx="5" ry="5" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><path d="M97.5 169.3L190.0 136.0" class="" style="stroke:#a08a55;stroke-width:9.2;stroke-linecap:butt"/><ellipse cx="98.8" cy="172.8" rx="3.9" ry="3.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="96.2" cy="165.7" rx="3.9" ry="3.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="191.3" cy="139.5" rx="3.9" ry="3.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="188.7" cy="132.5" rx="3.9" ry="3.9" class="nostroke" style="fill:#fff8e3"/>
-<path d="M97.5 169.3L190.0 136.0" class="" style="stroke:#fff8e3;stroke-width:7"/><path d="M80 46L72 62M72 156L84 178" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M80 46L72 62M72 156L84 178" class="" style="stroke:#f4f7fa;stroke-width:3.4"/><path d="M72.0 60.0C62.7 84.5 62.7 133.5 72.0 158.0C81.3 133.5 81.3 84.5 72.0 60.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M73.4 71.8C76.2 84.5 76.2 133.5 73.4 146.2" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M70.6 71.8C67.8 84.5 67.8 133.5 70.6 146.2" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M100 46L112 66M116 146L120 159" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M100 46L112 66M116 146L120 159" class="" style="stroke:#f4f7fa;stroke-width:3.4"/>
+<path d="M97.5 169.3L190.0 136.0" class="" style="stroke:#fff8e3;stroke-width:7"/><path d="M80 46L72 62M72 156Q74 176 96 173" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M80 46L72 62M72 156Q74 176 96 173" class="" style="stroke:#f4f7fa;stroke-width:3.4"/><path d="M72.0 60.0C62.7 84.5 62.7 133.5 72.0 158.0C81.3 133.5 81.3 84.5 72.0 60.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M73.4 71.8C76.2 84.5 76.2 133.5 73.4 146.2" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M70.6 71.8C67.8 84.5 67.8 133.5 70.6 146.2" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M100 46L112 66M116 146L120 159" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M100 46L112 66M116 146L120 159" class="" style="stroke:#f4f7fa;stroke-width:3.4"/>
 <path d="M112.0 64.0C90.4 86.1 92.4 128.1 116.0 148.0C137.6 125.9 135.6 83.9 112.0 64.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M115.9 73.9C123.2 84.5 125.2 126.5 119.0 137.8" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M112.5 74.1C113.0 85.0 115.0 127.0 115.5 137.9" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M109.0 74.2C102.8 85.5 104.8 127.5 112.1 138.1" class="" style="stroke:#b9443f;stroke-width:.8"/></g><path d="M262 44L262 66" class="" style="fill:none;stroke:#9c2f2b;stroke-width:13.6"/><path d="M262 44L262 66" class="" style="fill:none;stroke:#f3a79f;stroke-width:11"/><path d="M256 121C234 122 226 128 228 140C232 160 310 158 312 146C312 134 256 140 256 148" class="" style="fill:none;stroke:#9c2f2b;stroke-width:11.6"/>
 <path d="M256 121C234 122 226 128 228 140C232 160 310 158 312 146C312 134 256 140 256 148" class="" style="fill:none;stroke:#f3a79f;stroke-width:9"/><path d="M256 62C256 72 266 74 270 62C282 44 318 54 314 88C311 118 282 130 252 126L252 115C272 112 276 100 270 88C266 80 256 76 256 62Z" class="" style="fill:#f3a79f;stroke:#9c2f2b;stroke-width:1.4"/><path d="M284 72C292 88 288 104 278 112" class="" style="stroke:#c65b52;stroke-width:1"/><path d="M292 69C298 88 293 104 282 109" class="" style="stroke:#c65b52;stroke-width:1"/><path d="M300 66C304 88 298 104 286 106" class="" style="stroke:#c65b52;stroke-width:1"/><text x="210" y="74" class="bn small" text-anchor="start">পাকস্থলি</text><line x1="256.0" y1="75.0" x2="276.0" y2="84.0" class="lead"/><text x="320" y="130" class="bn small" text-anchor="start">অন্ত্র</text><line x1="328.0" y1="134.0" x2="314.0" y2="144.0" class="lead"/>
 <path d="M465 80C463 50 489 48 491 68" class="" style="fill:none;stroke:#8f1d20;stroke-width:12.6"/><path d="M465 80C463 50 489 48 491 68" class="" style="fill:none;stroke:#e5484d;stroke-width:10"/><path d="M441 82L441 54" class="" style="fill:none;stroke:#274b93;stroke-width:11.6"/><path d="M441 82L441 54" class="" style="fill:none;stroke:#5b8def;stroke-width:9"/><path d="M459 82C441 62 411 78 417 108C421 132 451 152 473 162C495 144 509 118 503 98C497 72 473 70 459 82Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.6"/><path d="M459 82C469 108 465 132 473 160" class="" style="stroke:#9c2f2b;stroke-width:1"/><rect x="18" y="204" width="150" height="19" rx="3" class="" style="fill:#f3a79f;stroke:#9c2f2b;stroke-width:1.2"/>
@@ -197,7 +199,7 @@
 | ইচ্ছামতো চলে? | হ্যাঁ | না | না |
 | কীভাবে চলে | আমরা যেমন চালাই | নিজে নিজে | নিজ ছন্দে, পর্যায়ক্রমে |
 | প্রধান কাজ | অঙ্গ নাড়ানো | খাদ্যনালিতে খাদ্য পরিবহন | রক্ত সঞ্চালন |
-| দেখতে | লম্বা, আড়াআড়ি দাগযুক্ত | মাকুর মতো, দাগহীন | অনেকটা ঐচ্ছিক পেশির মতো |
+| দেখতে | লম্বা, আড়াআড়ি দাগযুক্ত | মাঝে মোটা, দুই প্রান্ত সরু; দাগহীন | অনেকটা ঐচ্ছিক পেশির মতো |
 | অন্য নাম বা পরিচয় | কঙ্কাল পেশি | — | বিশেষ ধরনের অনৈচ্ছিক পেশি |
 :::
 
@@ -207,7 +209,7 @@
 - **নড়াচড়া ও চলাচল**
   হাঁটা, দৌড়ানো, লেখা — সবই পেশির সাহায্যে।
 - **অঙ্গ রক্ষা**
-  দেহের ভিতরের অঙ্গগুলোকে রক্ষা করে।
+  দেহের ভেতরের অঙ্গগুলোকে রক্ষা করে।
 - **রক্ত সঞ্চালন**
   হৃদপেশি সারা দেহে রক্ত চলাচলে সাহায্য করে।
 :::
@@ -217,6 +219,15 @@
 
 ::: sol
 **যা করবে:** এক হাতের কনুই ভাঁজ করো। অন্য হাত দিয়ে ঊর্ধ্ব বাহুর সামনের দিকটা ধরো। এবার কনুই সোজা করে আবার ধরে দেখো।
+
+| অবস্থা | সামনের পেশি | পেছনের পেশি |
+|---|---|---|
+| কনুই বাঁকালে | সংকুচিত: খাটো, মোটা, শক্ত | প্রসারিত: লম্বা, সরু |
+| কনুই সোজা করলে | প্রসারিত: লম্বা, সরু, নরম | সংকুচিত: খাটো, মোটা |
+
+**কেন হয়:** পেশি কেবল টানতে পারে, ঠেলতে পারে না। তাই বাঁকাতে এক পেশি আর সোজা করতে অন্য পেশি লাগে।
+
+**কীভাবে হয়:** সামনের পেশি সংকুচিত হয়ে নিম্ন বাহুকে টেনে উপরে তোলে, কনুই বাঁকে। পরে পেছনের পেশি সংকুচিত হয়ে নিম্ন বাহুকে উল্টো দিকে টানে, হাত সোজা হয়।
 
 ::: fig চিত্র: কনুই সোজা ও বাঁকানো অবস্থায় ঊর্ধ্ব বাহুর দুই পেশি
 <svg viewBox="0 0 560 358" width="540" class="anim">
@@ -231,19 +242,12 @@
 <ellipse cx="385.5" cy="70.0" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="394.5" cy="70.0" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="385.5" cy="180.0" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="394.5" cy="180.0" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><path d="M390.0 70.0L390.0 180.0" class="" style="stroke:#a08a55;stroke-width:10.2;stroke-linecap:butt"/><ellipse cx="385.5" cy="70.0" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="394.5" cy="70.0" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="385.5" cy="180.0" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="394.5" cy="180.0" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/>
 <path d="M390.0 70.0L390.0 180.0" class="" style="stroke:#fff8e3;stroke-width:8"/><ellipse cx="398.8" cy="190.8" rx="5" ry="5" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="396.2" cy="183.7" rx="5" ry="5" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="491.3" cy="157.5" rx="5" ry="5" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="488.7" cy="150.5" rx="5" ry="5" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><path d="M397.5 187.3L490.0 154.0" class="" style="stroke:#a08a55;stroke-width:9.2;stroke-linecap:butt"/><ellipse cx="398.8" cy="190.8" rx="3.9" ry="3.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="396.2" cy="183.7" rx="3.9" ry="3.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="491.3" cy="157.5" rx="3.9" ry="3.9" class="nostroke" style="fill:#fff8e3"/>
 <ellipse cx="488.7" cy="150.5" rx="3.9" ry="3.9" class="nostroke" style="fill:#fff8e3"/><path d="M397.5 187.3L490.0 154.0" class="" style="stroke:#fff8e3;stroke-width:7"/></g><g class="s4"><path d="M400 64L412 84M416 164L420 177" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M400 64L412 84M416 164L420 177" class="" style="stroke:#f4f7fa;stroke-width:3.4"/><path d="M412.0 82.0C390.4 104.1 392.4 146.1 416.0 166.0C437.6 143.9 435.6 101.9 412.0 82.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M415.9 91.9C423.2 102.5 425.2 144.5 419.0 155.8" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M412.5 92.1C413.0 103.0 415.0 145.0 415.5 155.9" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M409.0 92.2C402.8 103.5 404.8 145.5 412.1 156.1" class="" style="stroke:#b9443f;stroke-width:.8"/>
-<text x="456" y="66" class="bn" text-anchor="start">সামনের পেশি</text><text x="456" y="84" class="bn b tR" text-anchor="start">সংকুচিত</text><line x1="453.0" y1="71.0" x2="430.0" y2="112.0" class="lead"/></g><g class="s5"><path d="M452 304A134 134 0 0 0 522 204" class="arrow" style="stroke:#c2410c;stroke-width:2.6"/><text x="470" y="322" class="bn tB" text-anchor="middle">নিম্ন বাহু উপরে ওঠে</text></g><g class="s6"><path d="M380 64L372 80M372 174L384 196" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M380 64L372 80M372 174L384 196" class="" style="stroke:#f4f7fa;stroke-width:3.4"/><path d="M372.0 78.0C362.7 102.5 362.7 151.5 372.0 176.0C381.3 151.5 381.3 102.5 372.0 78.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M373.4 89.8C376.2 102.5 376.2 151.5 373.4 164.2" class="" style="stroke:#b9443f;stroke-width:.8"/>
-<path d="M370.6 89.8C367.8 102.5 367.8 151.5 370.6 164.2" class="" style="stroke:#b9443f;stroke-width:.8"/><text x="306" y="232" class="bn" text-anchor="start">পেছনের পেশি</text><text x="306" y="250" class="bn b tA" text-anchor="start">প্রসারিত</text><line x1="352.0" y1="218.0" x2="371.0" y2="170.0" class="lead"/></g>
+<text x="456" y="66" class="bn" text-anchor="start">সামনের পেশি</text><text x="456" y="84" class="bn b tR" text-anchor="start">সংকুচিত</text><line x1="453.0" y1="71.0" x2="430.0" y2="112.0" class="lead"/></g><g class="s5"><path d="M452 304A134 134 0 0 0 522 204" class="arrow" style="stroke:#c2410c;stroke-width:2.6"/><text x="470" y="322" class="bn tB" text-anchor="middle">নিম্ন বাহু উপরে ওঠে</text></g><g class="s6"><path d="M380 64L372 80M372 174Q374 194 396 191" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M380 64L372 80M372 174Q374 194 396 191" class="" style="stroke:#f4f7fa;stroke-width:3.4"/><path d="M372.0 78.0C362.7 102.5 362.7 151.5 372.0 176.0C381.3 151.5 381.3 102.5 372.0 78.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M373.4 89.8C376.2 102.5 376.2 151.5 373.4 164.2" class="" style="stroke:#b9443f;stroke-width:.8"/>
+<path d="M370.6 89.8C367.8 102.5 367.8 151.5 370.6 164.2" class="" style="stroke:#b9443f;stroke-width:.8"/><text x="290" y="242" class="bn" text-anchor="start">পেছনের পেশি</text><text x="290" y="260" class="bn b tA" text-anchor="start">প্রসারিত</text><line x1="340.0" y1="228.0" x2="371.0" y2="166.0" class="lead"/></g>
 </svg>
 :::
 
-| অবস্থা | সামনের পেশি | পেছনের পেশি |
-|---|---|---|
-| কনুই বাঁকালে | সংকুচিত: খাটো, মোটা, শক্ত | প্রসারিত: লম্বা, সরু |
-| কনুই সোজা করলে | প্রসারিত: লম্বা, সরু, নরম | সংকুচিত: খাটো, মোটা |
-
-**কেন হয়:** পেশি কেবল টানতে পারে, ঠেলতে পারে না। তাই বাঁকাতে এক পেশি আর সোজা করতে অন্য পেশি লাগে।
-
-**কীভাবে হয়:** সামনের পেশি সংকুচিত হয়ে নিম্ন বাহুকে টেনে উপরে তোলে, কনুই বাঁকে। পরে পেছনের পেশি সংকুচিত হয়ে নিম্ন বাহুকে উল্টো দিকে টানে, হাত সোজা হয়।
+**খেয়াল রেখো:** হাত ঝুলিয়ে ঢিলা করে দিলে নিজের ভারেই সোজা হয়ে যায়, তখন পেছনের পেশি তেমন শক্ত লাগে না। তাই একটু জোর দিয়ে হাত সোজা করে দেখো।
 
 **সিদ্ধান্ত:** ইচ্ছামতো সংকোচন ও প্রসারণ করা যায়, তাই এরা ঐচ্ছিক পেশি। দুটি পেশি জোড়ায় কাজ করে: একটি সংকুচিত হলে অন্যটি প্রসারিত হয়।
 :::
@@ -265,9 +269,9 @@
 <text x="40" y="186" class="bn" text-anchor="start">পেছনের পেশি</text><text x="40" y="204" class="bn b tA" text-anchor="start">প্রসারিত</text><line x1="76.0" y1="173.0" x2="88.0" y2="132.0" class="lead"/></g><g class="s4"><rect x="304" y="146" width="118" height="10" rx="2" class="" style="fill:#c89a63;stroke:#7d5426;stroke-width:1.2"/><rect x="312" y="156" width="9" height="82" rx="0" class="" style="fill:#c89a63;stroke:#7d5426;stroke-width:1.2"/><path d="M334 112L442 112" class="" style="stroke:#b98256;stroke-width:66.6"/><path d="M442 112L436 216" class="" style="stroke:#b98256;stroke-width:42.6"/><path d="M436 220L464 224" class="" style="stroke:#b98256;stroke-width:24.6"/><path d="M334 112L442 112" class="" style="stroke:#f8d9bd;stroke-width:64"/><path d="M442 112L436 216" class="" style="stroke:#f8d9bd;stroke-width:40"/>
 <path d="M436 220L464 224" class="" style="stroke:#f8d9bd;stroke-width:22"/><ellipse cx="334.0" cy="116.5" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="334.0" cy="107.5" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="432.0" cy="116.5" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="432.0" cy="107.5" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><path d="M334.0 112.0L432.0 112.0" class="" style="stroke:#a08a55;stroke-width:10.2;stroke-linecap:butt"/><ellipse cx="334.0" cy="116.5" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="334.0" cy="107.5" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="432.0" cy="116.5" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/>
 <ellipse cx="432.0" cy="107.5" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><path d="M334.0 112.0L432.0 112.0" class="" style="stroke:#fff8e3;stroke-width:8"/><ellipse cx="436.5" cy="127.7" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="445.5" cy="128.3" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="431.5" cy="209.7" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><ellipse cx="440.5" cy="210.3" rx="6" ry="6" class="" style="stroke:#a08a55;stroke-width:1.1;fill:#fff8e3"/><path d="M441.0 128.0L436.0 210.0" class="" style="stroke:#a08a55;stroke-width:10.2;stroke-linecap:butt"/><ellipse cx="436.5" cy="127.7" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="445.5" cy="128.3" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/>
-<ellipse cx="431.5" cy="209.7" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="440.5" cy="210.3" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><path d="M441.0 128.0L436.0 210.0" class="" style="stroke:#fff8e3;stroke-width:8"/></g><g class="s5"><path d="M330 102L348 94M434 93Q462 96 450 140" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M330 102L348 94M434 93Q462 96 450 140" class="" style="stroke:#f4f7fa;stroke-width:3.4"/><path d="M342.0 94.0C366.1 102.4 414.1 101.9 438.0 93.0C413.9 84.6 365.9 85.1 342.0 94.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M353.5 92.6C366.0 89.9 414.0 89.4 426.5 91.8" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M353.5 95.2C366.0 97.6 414.0 97.1 426.5 94.4" class="" style="stroke:#b9443f;stroke-width:.8"/>
-<ellipse cx="459.0" cy="100.0" rx="7" ry="5.5" class="" style="fill:#fff8e3;stroke:#a08a55;stroke-width:1.1"/><text x="326" y="44" class="bn" text-anchor="start">সামনের পেশি</text><text x="416" y="44" class="bn b tA" text-anchor="start">প্রসারিত</text><line x1="370.0" y1="50.0" x2="384.0" y2="94.0" class="lead"/></g><g class="s6"><path d="M330 122L346 130M416 130L434 146" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M330 122L346 130M416 130L434 146" class="" style="stroke:#f4f7fa;stroke-width:3.4"/><path d="M342.0 130.0C361.0 145.3 399.0 145.3 418.0 130.0C399.0 114.7 361.0 114.7 342.0 130.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M351.1 127.7C361.0 123.1 399.0 123.1 408.9 127.7" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M351.1 130.0C361.0 130.0 399.0 130.0 408.9 130.0" class="" style="stroke:#b9443f;stroke-width:.8"/>
-<path d="M351.1 132.3C361.0 136.9 399.0 136.9 408.9 132.3" class="" style="stroke:#b9443f;stroke-width:.8"/><text x="330" y="186" class="bn" text-anchor="start">পেছনের পেশি</text><text x="330" y="204" class="bn b tR" text-anchor="start">সংকুচিত</text><line x1="366.0" y1="173.0" x2="378.0" y2="132.0" class="lead"/></g><g class="s2"><path d="M196 222A96 96 0 0 0 246 158" class="arrow" style="stroke:#c2410c;stroke-width:2.6"/></g><g class="s5"><path d="M548 138A110 110 0 0 1 498 206" class="arrow" style="stroke:#c2410c;stroke-width:2.6"/></g>
+<ellipse cx="431.5" cy="209.7" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><ellipse cx="440.5" cy="210.3" rx="4.9" ry="4.9" class="nostroke" style="fill:#fff8e3"/><path d="M441.0 128.0L436.0 210.0" class="" style="stroke:#fff8e3;stroke-width:8"/></g><g class="s6"><path d="M330 102L348 94M434 93Q462 96 450 140" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M330 102L348 94M434 93Q462 96 450 140" class="" style="stroke:#f4f7fa;stroke-width:3.4"/><path d="M342.0 94.0C366.1 102.4 414.1 101.9 438.0 93.0C413.9 84.6 365.9 85.1 342.0 94.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M353.5 92.6C366.0 89.9 414.0 89.4 426.5 91.8" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M353.5 95.2C366.0 97.6 414.0 97.1 426.5 94.4" class="" style="stroke:#b9443f;stroke-width:.8"/>
+<ellipse cx="459.0" cy="100.0" rx="7" ry="5.5" class="" style="fill:#fff8e3;stroke:#a08a55;stroke-width:1.1"/><text x="326" y="44" class="bn" text-anchor="start">সামনের পেশি</text><text x="416" y="44" class="bn b tA" text-anchor="start">প্রসারিত</text><line x1="370.0" y1="50.0" x2="384.0" y2="94.0" class="lead"/></g><g class="s5"><path d="M330 122L346 130M416 130L434 146" class="" style="stroke:#8d9aa8;stroke-width:5.4"/><path d="M330 122L346 130M416 130L434 146" class="" style="stroke:#f4f7fa;stroke-width:3.4"/><path d="M342.0 130.0C361.0 145.3 399.0 145.3 418.0 130.0C399.0 114.7 361.0 114.7 342.0 130.0Z" class="" style="fill:#e2726b;stroke:#9c2f2b;stroke-width:1.3"/><path d="M351.1 127.7C361.0 123.1 399.0 123.1 408.9 127.7" class="" style="stroke:#b9443f;stroke-width:.8"/><path d="M351.1 130.0C361.0 130.0 399.0 130.0 408.9 130.0" class="" style="stroke:#b9443f;stroke-width:.8"/>
+<path d="M351.1 132.3C361.0 136.9 399.0 136.9 408.9 132.3" class="" style="stroke:#b9443f;stroke-width:.8"/><text x="330" y="186" class="bn" text-anchor="start">পেছনের পেশি</text><text x="330" y="204" class="bn b tR" text-anchor="start">সংকুচিত</text><line x1="366.0" y1="173.0" x2="378.0" y2="132.0" class="lead"/></g><g class="s2"><path d="M196 222A96 96 0 0 0 246 158" class="arrow" style="stroke:#c2410c;stroke-width:2.6"/></g><g class="s6"><path d="M548 138A110 110 0 0 1 498 206" class="arrow" style="stroke:#c2410c;stroke-width:2.6"/></g>
 </svg>
 :::
 

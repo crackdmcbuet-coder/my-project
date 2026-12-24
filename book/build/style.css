@@ -229,8 +229,11 @@ svg[data-fig] .arrow2 { marker-start: url(#fig-arrow-rev); marker-end: url(#fig-
 .figdefs { position: absolute; width: 0; height: 0; overflow: hidden; }
 
 /* tables */
-table { border-collapse: collapse; margin: .7em auto; font-size: .95em; break-inside: avoid; }
-th, td { border: 1px solid #b9c2d0; padding: .28em .7em; text-align: center; vertical-align: middle; }
+/* separate borders, not collapsed: a collapsed outer border is lost in print when the table fills the column */
+table { border-collapse: separate; border-spacing: 0; border-top: 1px solid #b9c2d0; border-left: 1px solid #b9c2d0; max-width: 100%; margin: .7em auto; font-size: .95em; break-inside: avoid; }
+th, td { border: 0; border-right: 1px solid #b9c2d0; border-bottom: 1px solid #b9c2d0; padding: .28em .7em; text-align: center; vertical-align: middle; }
+/* a lead-in line such as "প্রমাণ:" stays with the table that follows it */
+p:has(+ table) { break-after: avoid; }
 th { background: var(--brand-soft); font-family: "Noto Sans Bengali", sans-serif; font-weight: 700; }
 
 blockquote { margin: .6em 0; padding: .1em .9em; border-left: 4px solid var(--rule); color: var(--muted); }

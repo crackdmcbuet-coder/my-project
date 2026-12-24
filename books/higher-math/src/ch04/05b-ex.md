@@ -66,7 +66,7 @@
 
 তাহলে $\triangle ABC$-ই একটি উদ্দিষ্ট ত্রিভুজ।
 
-**প্রমাণ:**
+<p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -171,7 +171,7 @@ $\therefore \triangle ABC$-ই নির্ণেয় একটি ত্র�
 </svg>
 :::
 
-**অঙ্কনের বিবরণ:**
+<p style="break-after:avoid"><strong>অঙ্কনের বিবরণ:</strong></p>
 
 1. যেকোনো সরলরেখা $PQ$-এর উপর $O$ একটি বিন্দু নিই। $O$ বিন্দুতে $\angle QOR=\angle x$ আঁকি। তাহলে $\angle POR=180^\circ-\angle x$।
 2. $\angle POR$-এর ভিতরে $\angle ROS=\angle y$ আঁকি।
@@ -182,7 +182,7 @@ $\therefore \triangle ABC$-ই নির্ণেয় একটি ত্র�
 
 তাহলে $\triangle ABC$-ই উদ্দিষ্ট ত্রিভুজ।
 
-**প্রমাণ:**
+<p style="break-after:avoid"><strong>প্রমাণ:</strong></p>
 
 | ধাপ | যথার্থতা |
 |:---|:---|

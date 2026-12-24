@@ -117,7 +117,7 @@ $120^\circ$ হলো প্রতিটি বহিঃস্থ কোণে�
 <path d="M 175.5 47.7 A 18 18 0 0 1 148.5 63.3" class="arc"/>
 <text x="180.5" y="84.2" class="num" text-anchor="middle">120°</text>
 <path d="M 199.6 172.5 A 16 16 0 0 0 169.8 164.5" class="arc"/>
-<text x="199.9" y="142.6" class="num" text-anchor="middle">150°</text>
+<text x="203.0" y="150.0" class="num" text-anchor="middle">150°</text>
 <path d="M 123.0 107.5 A 26 26 0 0 1 136.0 130.0" class="arc"/>
 <path d="M 136.0 130.0 A 26 26 0 0 1 132.5 143.0" class="arc"/>
 </svg>
@@ -149,7 +149,7 @@ $AB\parallel EF$ এবং $AE$ তাদের ছেদক। $\angle BAE$ ও
 <path d="M 175.5 47.7 A 18 18 0 0 1 148.5 63.3" class="arc"/>
 <text x="180.5" y="84.2" class="num" text-anchor="middle">120°</text>
 <path d="M 199.6 172.5 A 16 16 0 0 0 169.8 164.5" class="arc"/>
-<text x="199.9" y="142.6" class="num" text-anchor="middle">150°</text>
+<text x="203.0" y="150.0" class="num" text-anchor="middle">150°</text>
 <path d="M 123.0 107.5 A 26 26 0 0 1 136.0 130.0" class="arc s1"/>
 <text x="149.8" y="112.0" class="num tB b s2" text-anchor="middle">60°</text>
 </svg>
@@ -190,7 +190,7 @@ $EF\parallel CD$ এবং $BD$ তাদের ছেদক। $\angle BFE$ ও
 <path d="M 175.5 47.7 A 18 18 0 0 1 148.5 63.3" class="arc"/>
 <text x="180.5" y="84.2" class="num" text-anchor="middle">120°</text>
 <path d="M 199.6 172.5 A 16 16 0 0 0 169.8 164.5" class="arc"/>
-<text x="199.9" y="142.6" class="num" text-anchor="middle">150°</text>
+<text x="203.0" y="150.0" class="num" text-anchor="middle">150°</text>
 <path d="M 360.0 161.5 L 349.0 161.5 L 349.0 172.5" class="thin s1"/>
 <path d="M 360.0 119.0 L 349.0 119.0 L 349.0 130.0" class="thin s2"/>
 <text x="332.0" y="158.5" class="num s1" text-anchor="middle">90°</text>

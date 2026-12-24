@@ -47,6 +47,8 @@ $$\vec{F}_1+\vec{F}_2+\vec{F}_3+\cdots = 0 \quad\Rightarrow\quad a = 0$$
 <line x1="430.0" y1="40.0" x2="430.0" y2="142.0" class="dash thin"/>
 <line x1="430.0" y1="40.0" x2="375.1" y2="157.8" class=""/>
 <circle cx="375.1" cy="157.8" r="17" class="" style="fill:#8fa3b8;stroke:#3a4a5c"/>
+<g transform="translate(334 160)"><path d="M-62 -9 L-26 -9 L-26 11 L-62 11 z" style="fill:#7fb3e0;stroke:#2b5a86"/><path d="M-26 -9 q12 -6 20 -12 q6 -4 7 1 q0 4 -8 10 l12 -1 q5 2 0 6 l1 3 q3 4 -3 6 q0 4 -5 5 q-12 4 -24 2 z" style="fill:#f6c9a0;stroke:#8a5a17"/></g>
+<text x="300" y="194" class="bn small" text-anchor="middle">হাত ছেড়ে দিল</text>
 <text x="430" y="20" class="bn b" text-anchor="middle">(খ) পাশে টেনে ছাড়া মাত্র</text>
 </g>
 <g class="s6">

@@ -19,14 +19,14 @@
 <text x="80" y="30" class="bn small b" text-anchor="middle">১. অস্থিতিশীল নিউক্লিয়াস</text>
 </g>
 <g class="s2">
-<line x1="126.0" y1="95.0" x2="174.0" y2="95.0" class="arrow"/>
-<circle cx="280.0" cy="95.0" r="25" class="" style="fill:none;stroke:#d92d20;stroke-dasharray:4 3"/>
-<circle cx="280.0" cy="95.0" r="18" class="" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="280" y="99.5" class="num" text-anchor="middle">n</text>
-<text x="280" y="30" class="bn small b" text-anchor="middle">২. একটি নিউট্রন বদলে যায়</text>
-<text x="280" y="140" class="bn small tC" text-anchor="middle">দুর্বল নিউক্লীয় বলের কাজ</text>
+<line x1="126.0" y1="95.0" x2="214.0" y2="95.0" class="arrow"/>
+<circle cx="256.0" cy="95.0" r="25" class="" style="fill:none;stroke:#d92d20;stroke-dasharray:4 3"/>
+<circle cx="256.0" cy="95.0" r="18" class="" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="256" y="99.5" class="num" text-anchor="middle">n</text>
+<text x="256" y="30" class="bn small b" text-anchor="middle">২. একটি নিউট্রন বদলে যায়</text>
+<text x="256" y="140" class="bn small tC" text-anchor="middle">দুর্বল নিউক্লীয় বলের কাজ</text>
 </g>
 <g class="s3">
-<line x1="326.0" y1="95.0" x2="374.0" y2="95.0" class="arrow"/>
+<line x1="298.0" y1="95.0" x2="374.0" y2="95.0" class="arrow"/>
 <circle cx="443.2" cy="105.5" r="12" class="" style="fill:#f28b82;stroke:#a83232"/><text x="443.187" y="110" class="num" text-anchor="middle">p</text>
 <circle cx="425.0" cy="116.0" r="12" class="" style="fill:#f28b82;stroke:#a83232"/><text x="425" y="120.5" class="num" text-anchor="middle">p</text>
 <circle cx="406.8" cy="105.5" r="12" class="" style="fill:#a9c4e8;stroke:#3b5f92"/><text x="406.813" y="110" class="num" text-anchor="middle">n</text>
@@ -59,7 +59,7 @@
 ### ৩.২.৪ সবল নিউক্লীয় বল (Strong Nuclear Force)
 
 ::: concept প্রোটনগুলো ছিটকে যায় না কেন?
-নিউক্লিয়াসে ধনাত্মক আধানের প্রোটনগুলো গা ঘেঁষে থাকে। সমধর্মী আধান তো পরস্পরকে ঠেলে দেয়, তাহলে নিউক্লিয়াস ভেঙে ছড়িয়ে পড়ে না কেন? কারণ সেখানে আরও শক্তিশালী একটি “আঠা” আছে। সেই আঠাই সবল নিউক্লীয় বল।
+পরমাণুর কেন্দ্রে নিউক্লিয়াসে ধনাত্মক আধানের প্রোটনগুলো গা ঘেঁষে থাকে। সমধর্মী আধান তো পরস্পরকে ঠেলে দেয়, তাহলে নিউক্লিয়াস ভেঙে ছড়িয়ে পড়ে না কেন? কারণ সেখানে আরও শক্তিশালী একটি “আঠা” আছে। সেই আঠাই সবল নিউক্লীয় বল।
 :::
 
 ::: formula সবল নিউক্লীয় বল
@@ -71,7 +71,7 @@
 :::
 
 ::: fig চিত্র: নিউক্লিয়াসের ভেতরে টানাটানি: বিকর্ষণকে হারায় সবল নিউক্লীয় বল (তির স্কেল অনুযায়ী নয়)
-<svg viewBox="0 0 500 162" width="470" class="anim">
+<svg viewBox="0 0 500 168" width="470" class="anim">
 <g class="s1">
 <circle cx="210.0" cy="80.0" r="26" class="" style="fill:#f28b82;stroke:#a83232"/><text x="210" y="84.5" class="num" text-anchor="middle">p</text>
 <circle cx="290.0" cy="80.0" r="26" class="" style="fill:#f28b82;stroke:#a83232"/><text x="290" y="84.5" class="num" text-anchor="middle">p</text>
@@ -84,18 +84,18 @@
 <text x="144" y="80" class="bn small tB" text-anchor="end">(ঠেলে সরায়)</text>
 </g>
 <g class="s3">
-<line x1="150.0" y1="122.0" x2="236.0" y2="122.0" class="arrow thick sD"/>
-<line x1="350.0" y1="122.0" x2="264.0" y2="122.0" class="arrow thick sD"/>
-<line x1="210.0" y1="107.0" x2="210.0" y2="122.0" class="dash sD"/>
-<line x1="290.0" y1="107.0" x2="290.0" y2="122.0" class="dash sD"/>
-<text x="250" y="150" class="bn tD" text-anchor="middle">সবল নিউক্লীয় আকর্ষণ: প্রায় 100 গুণ জোরালো, তাই কণাগুলো আটকে থাকে</text>
+<line x1="210.0" y1="117.0" x2="286.0" y2="117.0" class="arrow thick sD"/>
+<line x1="290.0" y1="131.0" x2="214.0" y2="131.0" class="arrow thick sD"/>
+<line x1="210.0" y1="107.0" x2="210.0" y2="117.0" class="dash sD"/>
+<line x1="290.0" y1="107.0" x2="290.0" y2="131.0" class="dash sD"/>
+<text x="250" y="156" class="bn tD" text-anchor="middle">সবল নিউক্লীয় আকর্ষণ: প্রায় 100 গুণ জোরালো, তাই কণাগুলো আটকে থাকে</text>
 </g>
 </svg>
 :::
 
 প্রচণ্ড বলে আটকে থাকার কারণে নিউক্লিয়াসে অনেক শক্তি জমা থাকে। তাই **বড় নিউক্লিয়াসকে ভেঙে**, কিংবা **ছোট নিউক্লিয়াসকে জোড়া দিয়ে**, বিপুল শক্তি পাওয়া যায়।
 
-::: fig চিত্র: সবল নিউক্লীয় বলে জমা শক্তি বের করার দুই পথ (কণার সংখ্যা প্রতীকী)
+::: fig চিত্র: সবল নিউক্লীয় বলে জমা শক্তি বের করার দুই পথ (ছবিটি প্রতীকী)
 <svg viewBox="0 0 555 175" width="510" class="anim">
 <g class="s1">
 <rect x="5" y="5" width="265" height="165" rx="8" class="fillB sB"/>
@@ -107,15 +107,13 @@
 <circle cx="56.0" cy="74.2" r="9" class="" style="fill:#f28b82;stroke:#a83232"/>
 <circle cx="69.6" cy="82.1" r="9" class="" style="fill:#a9c4e8;stroke:#3b5f92"/>
 <circle cx="56.0" cy="90.0" r="9" class="" style="fill:#a9c4e8;stroke:#3b5f92"/>
-<circle cx="89.0" cy="90.0" r="9" class="" style="fill:#a9c4e8;stroke:#3b5f92"/>
-<circle cx="81.3" cy="111.2" r="9" class="" style="fill:#f28b82;stroke:#a83232"/>
-<circle cx="61.7" cy="122.5" r="9" class="" style="fill:#a9c4e8;stroke:#3b5f92"/>
-<circle cx="39.5" cy="118.6" r="9" class="" style="fill:#f28b82;stroke:#a83232"/>
-<circle cx="25.0" cy="101.3" r="9" class="" style="fill:#a9c4e8;stroke:#3b5f92"/>
-<circle cx="25.0" cy="78.7" r="9" class="" style="fill:#f28b82;stroke:#a83232"/>
-<circle cx="39.5" cy="61.4" r="9" class="" style="fill:#a9c4e8;stroke:#3b5f92"/>
-<circle cx="61.7" cy="57.5" r="9" class="" style="fill:#a9c4e8;stroke:#3b5f92"/>
-<circle cx="81.3" cy="68.8" r="9" class="" style="fill:#f28b82;stroke:#a83232"/>
+<circle cx="89.0" cy="90.0" r="9" style="fill:#f28b82;stroke:#a83232"/>
+<circle cx="76.6" cy="115.8" r="9" style="fill:#a9c4e8;stroke:#3b5f92"/>
+<circle cx="48.7" cy="122.2" r="9" style="fill:#f28b82;stroke:#a83232"/>
+<circle cx="26.3" cy="104.3" r="9" style="fill:#a9c4e8;stroke:#3b5f92"/>
+<circle cx="26.3" cy="75.7" r="9" style="fill:#f28b82;stroke:#a83232"/>
+<circle cx="48.7" cy="57.8" r="9" style="fill:#a9c4e8;stroke:#3b5f92"/>
+<circle cx="76.6" cy="64.2" r="9" style="fill:#f28b82;stroke:#a83232"/>
 </g>
 <g class="s2">
 <line x1="104.0" y1="88.0" x2="136.0" y2="88.0" class="arrow"/>

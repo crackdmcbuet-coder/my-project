@@ -153,9 +153,10 @@ Platy (চ্যাপ্টা) + helminthes (কৃমি) → **Platyhelminth
 <line x1="120" y1="100" x2="22" y2="100" class="arrow s3" style="stroke:#8a5a17;stroke-width:2.4"/>
 <text x="16" y="72" class="bn tC small s2" text-anchor="start">খাদ্য</text>
 <text x="16" y="122" class="bn small s3" text-anchor="start">বর্জ্য</text>
-<line x1="75" y1="36" x2="75" y2="84" class="lead s1"/>
-<text x="75" y="30" class="bn  s1" text-anchor="middle">মুখ</text>
-<text x="162" y="99" class="bn small s1" text-anchor="middle">বন্ধ প্রান্ত</text>
+<line x1="66" y1="36" x2="66" y2="86" class="lead s1"/>
+<text x="66" y="30" class="bn  s1" text-anchor="middle">মুখ</text>
+<line x1="225" y1="36" x2="208" y2="82" class="lead s1"/>
+<text x="225" y="30" class="bn s1" text-anchor="middle">বন্ধ প্রান্ত</text>
 <path d="M330,95 C335,55 505,55 510,95 C505,135 335,135 330,95 Z" style="fill:#d9cbf2;stroke:#5b3fa0"/>
 <path d="M331,86 H509 V104 H331 Z" class="s1" style="fill:#fff3bf;stroke:#b7791f"/>
 <line x1="296" y1="95" x2="362" y2="95" class="arrow s2" style="stroke:#2f9e44;stroke-width:2.4"/>
@@ -163,10 +164,10 @@ Platy (চ্যাপ্টা) + helminthes (কৃমি) → **Platyhelminth
 <line x1="478" y1="95" x2="545" y2="95" class="arrow s4" style="stroke:#8a5a17;stroke-width:2.4"/>
 <text x="290" y="78" class="bn tC small s2" text-anchor="start">খাদ্য</text>
 <text x="550" y="78" class="bn small s4" text-anchor="end">বর্জ্য</text>
-<line x1="340" y1="40" x2="340" y2="85" class="lead s1"/>
-<text x="340" y="34" class="bn  s1" text-anchor="middle">মুখ</text>
-<line x1="500" y1="40" x2="500" y2="85" class="lead s1"/>
-<text x="500" y="34" class="bn  s1" text-anchor="middle">পায়ু</text>
+<line x1="334" y1="40" x2="334" y2="87" class="lead s1"/>
+<text x="334" y="34" class="bn  s1" text-anchor="middle">মুখ</text>
+<line x1="506" y1="40" x2="506" y2="87" class="lead s1"/>
+<text x="506" y="34" class="bn  s1" text-anchor="middle">পায়ু</text>
 </svg>
 :::
 
@@ -209,9 +210,8 @@ Nema শব্দের অর্থ **সুতা**। এই শব্দ থ
 <text x="390" y="280" class="bn" text-anchor="start">পায়ু ছিদ্র</text>
 <line x1="125" y1="45" x2="199.3" y2="40.2" class="lead"/>
 <text x="120" y="50" class="bn" text-anchor="end">মুখ</text>
-<line x1="125" y1="230" x2="219.5" y2="212.0" class="lead"/>
-<text x="120" y="226" class="bn" text-anchor="end">বাঁকানো</text>
-<text x="120" y="244" class="bn" text-anchor="end">লেজ</text>
+<line x1="235" y1="268" x2="225" y2="219" class="lead"/>
+<text x="238" y="284" class="bn" text-anchor="end">বাঁকানো লেজ</text>
 </svg>
 :::
 
@@ -291,6 +291,7 @@ Nema শব্দের অর্থ **সুতা**। এই শব্দ থ
 <line x1="383" y1="14" x2="383" y2="66" class="arrow " style="stroke:#2f9e44;stroke-width:2.2"/>
 <line x1="383" y1="170" x2="383" y2="214" class="arrow " style="stroke:#8a5a17;stroke-width:2.2"/>
 <text x="392" y="22" class="bn tC small" text-anchor="start">খাদ্য</text>
+<text x="396" y="216" class="bn small" text-anchor="start">বর্জ্য</text>
 <line x1="480" y1="80" x2="440" y2="80" class="lead"/>
 <text x="484" y="85" class="bn" text-anchor="start">দেহপ্রাচীর</text>
 <line x1="480" y1="120" x2="416" y2="120" class="lead"/>

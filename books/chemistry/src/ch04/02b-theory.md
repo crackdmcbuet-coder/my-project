@@ -5,7 +5,7 @@
 ::: fig চিত্র: ইলেকট্রন বিন্যাস থেকে পর্যায় ও গ্রুপ নির্ণয়ের পথ
 <svg viewBox="0 0 640 464" width="560" class="anim">
 <rect x="170" y="10" width="300" height="40" rx="9" class="fillA sA s1"/><text x="320" y="35" class="bn b s1" text-anchor="middle" style="font-size:14px">ধাপ 1: ইলেকট্রন বিন্যাস লেখো</text><line x1="320" y1="50" x2="320" y2="72" class="arrow s2"/><rect x="120" y="74" width="310" height="40" rx="9" class="fillY sN s2"/><text x="275" y="99" class="bn b s2" text-anchor="middle" style="font-size:14px">ধাপ 2: সবচেয়ে বাইরের স্তর n খোঁজো</text><line x1="430" y1="94" x2="462" y2="94" class="arrow s3"/><rect x="464" y="74" width="162" height="40" rx="9" class="fillGold hl s3"/><text x="545" y="99" class="bn b s3" text-anchor="middle" style="font-size:14px">পর্যায় নম্বর = n</text>
-<line x1="275" y1="114" x2="275" y2="136" class="arrow s4"/><rect x="90" y="138" width="370" height="40" rx="9" class="fillD sD s4"/><text x="275" y="163" class="bn b s4" text-anchor="middle" style="font-size:14px">ধাপ 3: শেষ দিকে কোন কোন অরবিটাল আছে?</text><line x1="150" y1="178" x2="112" y2="210" class="arrow s5"/><rect x="14" y="212" width="196" height="34" rx="9" class="fillW s5"/><text x="112" y="234" class="bn s5" text-anchor="middle" style="font-size:13.5px">বাইরের স্তরে শুধু s</text><line x1="112" y1="246" x2="112" y2="264" class="arrow s6"/><rect x="14" y="266" width="196" height="58" rx="9" class="fillC sC s6"/>
+<line x1="275" y1="114" x2="275" y2="136" class="arrow s4"/><rect x="90" y="138" width="370" height="40" rx="9" class="fillD sD s4"/><text x="275" y="163" class="bn b s4" text-anchor="middle" style="font-size:14px">ধাপ 3: শেষ দিকে কোন কোন অরবিটাল আছে?</text><line x1="150" y1="178" x2="112" y2="210" class="arrow s5"/><rect x="14" y="212" width="196" height="34" rx="9" class="fillW s5"/><text x="112" y="234" class="bn s5" text-anchor="middle" style="font-size:13px">শুধু s, আগের স্তরে d নেই</text><line x1="112" y1="246" x2="112" y2="264" class="arrow s6"/><rect x="14" y="266" width="196" height="58" rx="9" class="fillC sC s6"/>
 <text x="112" y="289" class="bn b s6" text-anchor="middle" style="font-size:14px">নিয়ম 1</text><text x="112" y="311" class="bn s6" text-anchor="middle" style="font-size:14px">গ্রুপ = s ইলেকট্রন</text><line x1="112" y1="324" x2="112" y2="342" class="arrow s7"/><rect x="14" y="344" width="196" height="60" rx="9" class="fillW sC s7"/><text x="112" y="369" class="num s7" text-anchor="middle" style="font-size:15px">H: <tspan dx="5">1s</tspan><tspan dy="-6" style="font-size:11px">1</tspan><tspan dy="6" style="font-size:11px">&#8203;</tspan></text><text x="112" y="393" class="bn b tB s7" text-anchor="middle" style="font-size:15px">গ্রুপ = 1</text><line x1="275" y1="178" x2="320" y2="210" class="arrow s8"/><rect x="222" y="212" width="196" height="34" rx="9" class="fillW s8"/>
 <text x="320" y="234" class="bn s8" text-anchor="middle" style="font-size:13.5px">বাইরের স্তরে s ও p</text><line x1="320" y1="246" x2="320" y2="264" class="arrow s9"/><rect x="222" y="266" width="196" height="58" rx="9" class="fillB sB s9"/><text x="320" y="289" class="bn b s9" text-anchor="middle" style="font-size:14px">নিয়ম 2</text><text x="320" y="311" class="bn s9" text-anchor="middle" style="font-size:14px">গ্রুপ = s + p + 10</text><line x1="320" y1="324" x2="320" y2="342" class="arrow s10"/><rect x="222" y="344" width="196" height="60" rx="9" class="fillW sB s10"/><text x="320" y="369" class="num s10" text-anchor="middle" style="font-size:15px">B: <tspan dx="5">2s</tspan><tspan dy="-6" style="font-size:11px">2</tspan><tspan dy="6" style="font-size:11px">&#8203;</tspan><tspan dx="5">2p</tspan><tspan dy="-6" style="font-size:11px">1</tspan><tspan dy="6" style="font-size:11px">&#8203;</tspan></text>
 <text x="320" y="393" class="bn b tB s10" text-anchor="middle" style="font-size:15px">2 + 1 + 10 = 13</text><line x1="400" y1="178" x2="528" y2="210" class="arrow s11"/><rect x="430" y="212" width="196" height="34" rx="9" class="fillW s11"/><text x="528" y="234" class="bn s11" text-anchor="middle" style="font-size:13.5px">বাইরে s, আগের স্তরে d</text><line x1="528" y1="246" x2="528" y2="264" class="arrow s12"/><rect x="430" y="266" width="196" height="58" rx="9" class="fillA sA s12"/><text x="528" y="289" class="bn b s12" text-anchor="middle" style="font-size:14px">নিয়ম 3</text><text x="528" y="311" class="bn s12" text-anchor="middle" style="font-size:14px">গ্রুপ = d + s</text>
@@ -56,7 +56,7 @@
 ### গ্রুপ নম্বর বের করার নিয়ম
 
 ::: formula গ্রুপ নম্বরের তিন নিয়ম
-- **নিয়ম ১:** বাইরের প্রধান শক্তিস্তরে শুধু s অরবিটাল থাকলে, গ্রুপ নম্বর = s-এর ইলেকট্রন সংখ্যা।
+- **নিয়ম ১:** বাইরের প্রধান শক্তিস্তরে শুধু s অরবিটাল থাকলে (এবং ঠিক আগের স্তরে d না থাকলে), গ্রুপ নম্বর = s-এর ইলেকট্রন সংখ্যা।
 - **নিয়ম ২:** বাইরের প্রধান শক্তিস্তরে শুধু s ও p অরবিটাল থাকলে, গ্রুপ নম্বর = s-এর ইলেকট্রন + p-এর ইলেকট্রন + $10$।
 - **নিয়ম ৩:** বাইরের প্রধান শক্তিস্তরে s এবং ঠিক আগের প্রধান শক্তিস্তরে d অরবিটাল থাকলে, গ্রুপ নম্বর = d-এর ইলেকট্রন + s-এর ইলেকট্রন।
 :::
@@ -289,7 +289,7 @@ $6$টি ইলেকট্রন বসে $\mathrm{3s^2\,3p^4}$ আকার�
 পর্যায় ও গ্রুপ কাকে বলে?
 :::
 ::: sol
-পর্যায় সারণির বাম থেকে ডানে বিস্তৃত আনুভূমিক সারিকে পর্যায় এবং খাড়া কলামকে গ্রুপ বা শ্রেণি বলে।
+পর্যায় সারণির বাম থেকে ডানে বিস্তৃত অনুভূমিক সারিকে পর্যায় এবং খাড়া কলামকে গ্রুপ বা শ্রেণি বলে।
 :::
 
 ::: q ক্যু ২

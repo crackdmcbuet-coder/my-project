@@ -18,8 +18,8 @@
 <circle cx="392" cy="68" r="2" class="dot"/><text x="440" y="76" class="bn b tB">নটোকর্ড</text><text x="60" y="28" class="bn">ভ্রূণ: নটোকর্ড একটানা, খণ্ডহীন দণ্ড</text>
 </g>
 <g class="s2">
-<line x1="230" y1="84" x2="230" y2="112" class="arrow thick"/><circle cx="24" cy="170" r="13" class="fillA sA"/><text x="24" y="175" class="bn b" text-anchor="middle">২</text><text x="60" y="134" class="bn">একের পর এক কশেরুকা তৈরি হয়</text>
-<path d="M60,158 L400,158" style="fill:none;stroke:#e0a100;stroke-width:9;stroke-linecap:round"/><path d="M60,158 L400,158" style="fill:none;stroke:#fffbe6;stroke-width:3.2399999999999998;stroke-linecap:round"/><path d="M60,178 L400,178" style="fill:none;stroke:#c2410c;stroke-width:9;stroke-linecap:round"/>
+<line x1="230" y1="84" x2="230" y2="112" class="arrow thick"/><circle cx="24" cy="170" r="13" class="fillA sA"/><text x="24" y="175" class="bn b" text-anchor="middle">২</text><text x="60" y="134" class="bn">স্নায়ুরজ্জুর সামনের প্রান্ত ফোলে; একে একে কশেরুকা তৈরি হয়</text>
+<path d="M78,158 L400,158" style="fill:none;stroke:#e0a100;stroke-width:9;stroke-linecap:round"/><path d="M78,158 L400,158" style="fill:none;stroke:#fffbe6;stroke-width:3.2399999999999998;stroke-linecap:round"/><ellipse cx="64" cy="156" rx="18" ry="10" style="fill:#f6b7c4;stroke:#b0506a"/><path d="M60,178 L400,178" style="fill:none;stroke:#c2410c;stroke-width:9;stroke-linecap:round"/>
 <rect x="76" y="169" width="26" height="18" rx="4" style="fill:#fff3cf;stroke:#8a5a17"/><rect x="118" y="169" width="26" height="18" rx="4" style="fill:#fff3cf;stroke:#8a5a17"/><rect x="160" y="169" width="26" height="18" rx="4" style="fill:#fff3cf;stroke:#8a5a17"/>
 <rect x="202" y="169" width="26" height="18" rx="4" style="fill:#fff3cf;stroke:#8a5a17"/><rect x="244" y="169" width="26" height="18" rx="4" style="fill:#fff3cf;stroke:#8a5a17"/><rect x="286" y="169" width="26" height="18" rx="4" style="fill:#fff3cf;stroke:#8a5a17"/>
 <rect x="328" y="169" width="26" height="18" rx="4" style="fill:#fff3cf;stroke:#8a5a17"/><rect x="370" y="169" width="26" height="18" rx="4" style="fill:#fff3cf;stroke:#8a5a17"/><line x1="436" y1="178" x2="384" y2="178" class="lead"/><circle cx="384" cy="178" r="2" class="dot"/><text x="440" y="183" class="bn">কশেরুকা</text>
@@ -37,12 +37,13 @@
 </svg>
 :::
 
-::: steps ভ্রূণ থেকে মেরুদণ্ডী
-1. **নটোকর্ড:** ভ্রূণে পিঠ বরাবর একটানা নটোকর্ড, তার উপরে ফাঁপা স্নায়ুরজ্জু।
-2. **কশেরুকা:** নটোকর্ডের জায়গায় একে একে শক্ত কশেরুকা তৈরি হয়।
-3. **মেরুদণ্ড:** কশেরুকাগুলো পরপর সেজে মেরুদণ্ড গড়ে।
-4. **মস্তিষ্ক:** স্নায়ুরজ্জুর সামনের প্রান্ত ফুলে মস্তিষ্ক হয়।
-5. **করোটি:** মস্তিষ্ক সুরক্ষিত থাকে **করোটির (skull)** ভেতরে।
+::: cards ভ্রূণ থেকে মেরুদণ্ডী: কী বদলে কী হয়
+- **নটোকর্ড → মেরুদণ্ড**
+  নটোকর্ডের জায়গায় একে একে শক্ত কশেরুকা তৈরি হয়। কশেরুকাগুলো পরপর সেজে মেরুদণ্ড গড়ে।
+- **স্নায়ুরজ্জুর সামনের প্রান্ত → মস্তিষ্ক**
+  ফাঁপা স্নায়ুরজ্জুর সম্মুখ প্রান্ত স্ফীত হয়ে, অর্থাৎ ফুলে, মস্তিষ্ক হয়।
+- **মস্তিষ্কের ঢাকনা = করোটি (skull)**
+  মস্তিষ্ক করোটির ভেতরে সুরক্ষিত থাকে।
 :::
 
 জলজ ভার্টিব্রাটা ফুলকা দিয়ে শ্বাস নেয়। যারা স্থলে থাকে, তারা শ্বাস নেয় ফুসফুস দিয়ে।

@@ -29,7 +29,11 @@ $\triangle ABC$ ও $\triangle DEF$ এর $\angle A=\angle D$। প্রম�
 
 **অঙ্কন:** $B$ থেকে $AC$ এর উপর $BM$ লম্ব এবং $E$ থেকে $DF$ এর উপর $EN$ লম্ব আঁকি।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
@@ -93,12 +97,16 @@ $\angle A$ ও $\angle D$ স্থূলকোণ হলে লম্ব দু
 
 **(খ)** **বিশেষ নির্বচন:** $\triangle ABC$ ও $\triangle DEF$ সদৃশ; $AM\perp BC$ এবং $DN\perp EF$। প্রমাণ করতে হবে যে, $\dfrac{\triangle ABC}{\triangle DEF}=\dfrac{AB^2}{DE^2}=\dfrac{AC^2}{DF^2}=\dfrac{BC^2}{EF^2}$।
 
+<div style="break-after:avoid">
+
 **প্রমাণ:**
+
+</div>
 
 | ধাপ | যথার্থতা |
 |:---|:---|
 | ১. $\dfrac{\triangle ABC}{\triangle DEF}=\dfrac{\frac12\times BC\times AM}{\frac12\times EF\times DN}=\dfrac{BC}{EF}\times\dfrac{AM}{DN}$ | ক্ষেত্রফল $=\dfrac12\times$ ভূমি $\times$ উচ্চতা |
-| ২. $\triangle ABM$ ও $\triangle DEN$-এ $\angle B=\angle E$, $\angle AMB=\angle DNE$ | সদৃশ ত্রিভুজের অনুরূপ কোণ; প্রত্যেকে এক সমকোণ |
+| ২. $\triangle ABM$ ও $\triangle DEN$-এ $\angle B=\angle E$,<br>$\angle AMB=\angle DNE$ | সদৃশ ত্রিভুজের অনুরূপ কোণ;<br>প্রত্যেকে এক সমকোণ |
 | ৩. $\therefore \triangle ABM$ ও $\triangle DEN$ সদৃশকোণী এবং $\dfrac{AM}{DN}=\dfrac{AB}{DE}$ | অবশিষ্ট কোণও সমান; উপপাদ্য ৩২ |
 | ৪. $\dfrac{AB}{DE}=\dfrac{AC}{DF}=\dfrac{BC}{EF}$ | $\triangle ABC$ ও $\triangle DEF$ সদৃশ |
 | ৫. $\dfrac{AM}{DN}=\dfrac{BC}{EF}$ | ধাপ ৩ ও ৪ থেকে |
@@ -116,6 +124,19 @@ $$\begin{aligned}
 \end{aligned}$$
 
 অর্থাৎ $EF$ কে $2:1$ অনুপাতে ভাগ করলে বড় অংশটিই হবে $DE$ এর সমান। তাই স্কেলে $5.33$ আন্দাজ না করেও $DE$ নিখুঁতভাবে পাওয়া যায়।
+
+<div style="break-after:avoid">
+
+**অঙ্কনের বিবরণ:**
+
+</div>
+
+1. $EF=8$ সে.মি. রেখাংশ নিই।
+2. $E$ বিন্দুতে $EF$ এর নিচের দিকে যেকোনো সূক্ষ্মকোণ $\angle FEY$ আঁকি। $EY$ রশ্মি থেকে পরপর তিনটি সমান অংশ $ER=RS=ST$ কেটে নিই।
+3. $T,F$ যোগ করি। $S$ বিন্দু দিয়ে $TF$ এর সমান্তরাল $SP$ আঁকি (চিত্রে $\angle ESP=\angle ETF$ এঁকে); $SP$ রেখা $EF$ কে $P$ বিন্দুতে ছেদ করে।
+4. $E$ বিন্দুতে $EF$ এর উপরের দিকে $\angle FEX=60^\circ$ আঁকি।
+5. $E$ কে কেন্দ্র করে $EP$ এর সমান ব্যাসার্ধ নিয়ে বৃত্তচাপ আঁকি; তা $EX$ কে $D$ বিন্দুতে ছেদ করে।
+6. $D,F$ যোগ করি। তাহলে $\triangle DEF$ ই উদ্দিষ্ট ত্রিভুজ।
 
 ::: fig চিত্র: $\triangle DEF$ অঙ্কন; $EF=8$ সে.মি., $\angle E=60^\circ$, $DE=EP=\dfrac23EF$
 <svg viewBox="0 0 400 360" width="400" class="anim">
@@ -151,15 +172,6 @@ $$\begin{aligned}
 <text x="160.8" y="244" class="bn s1" text-anchor="middle">8 সে.মি.</text>
 </svg>
 :::
-
-**অঙ্কনের বিবরণ:**
-
-1. $EF=8$ সে.মি. রেখাংশ নিই।
-2. $E$ বিন্দুতে $EF$ এর নিচের দিকে যেকোনো সূক্ষ্মকোণ $\angle FEY$ আঁকি। $EY$ রশ্মি থেকে পরপর তিনটি সমান অংশ $ER=RS=ST$ কেটে নিই।
-3. $T,F$ যোগ করি। $S$ বিন্দু দিয়ে $TF$ এর সমান্তরাল $SP$ আঁকি (চিত্রে $\angle ESP=\angle ETF$ এঁকে); $SP$ রেখা $EF$ কে $P$ বিন্দুতে ছেদ করে।
-4. $E$ বিন্দুতে $EF$ এর উপরের দিকে $\angle FEX=60^\circ$ আঁকি।
-5. $E$ কে কেন্দ্র করে $EP$ এর সমান ব্যাসার্ধ নিয়ে বৃত্তচাপ আঁকি; তা $EX$ কে $D$ বিন্দুতে ছেদ করে।
-6. $D,F$ যোগ করি। তাহলে $\triangle DEF$ ই উদ্দিষ্ট ত্রিভুজ।
 
 **প্রমাণ:** $\triangle ETF$-এ $SP\parallel TF$, তাই $EP:PF=ES:ST=2:1$ (উপপাদ্য ২৮)। অতএব $DE=EP=\dfrac23EF$, অর্থাৎ $\dfrac{EF}{DE}=\dfrac32=\dfrac{BC}{AB}$। একান্তরকরণ ও ব্যস্তকরণ করে $\dfrac{AB}{DE}=\dfrac{BC}{EF}$।
 

@@ -34,7 +34,7 @@
 - **খেচর**
   আকাশে ওড়ে, যেমন পাখি
 - **বহিঃপরজীবী**
-  অন্য প্রাণীর দেহের বাইরে লেগে বাঁচে, যেমন <i>Petromyzon</i>
+  অন্য প্রাণীর দেহের বাইরে লেগে থেকে বাঁচে, যেমন <i>Petromyzon</i>
 :::
 
 #### কর্ডাটার তিনটি সাধারণ বৈশিষ্ট্য
@@ -45,13 +45,13 @@
 - **২. একক ফাঁপা স্নায়ুরজ্জু (nerve cord)**
   পিঠের দিকে একটিমাত্র স্নায়ুরজ্জু। ভেতরটা নলের মতো ফাঁপা।
 - **৩. গলবিলীয় ফুলকা ছিদ্র (gill slits)**
-  গলবিলের দুই পাশে থাকে। কারও সারাজীবন থাকে, কারও জীবনচক্রের কোনো এক পর্যায়ে।
+  মুখগহ্বরের ঠিক পেছনের অংশ গলবিল। ছিদ্রগুলো থাকে গলবিলের দুই পাশে, তাই বলা হয় **পার্শ্বীয়**। কারও সারাজীবন থাকে, কারও জীবনচক্রের কোনো এক পর্যায়ে।
 :::
 
 ::: formula নটোকর্ড (Notochord)
 কর্ডাটা পর্বের প্রাণীদের পৃষ্ঠদেশ বরাবর অবস্থিত **নরম, নমনীয়, দণ্ডাকার, দৃঢ় ও অখণ্ডায়িত** অঙ্গকে নটোকর্ড বলে।
 
-নমনীয় মানে বাঁকানো যায়; অখণ্ডায়িত মানে খণ্ডে খণ্ডে ভাগ করা নয়।
+নমনীয় মানে বাঁকানো যায়; দৃঢ় মানে সহজে ভাঙে না, দেহকে ভর দিতে পারে; অখণ্ডায়িত মানে খণ্ডে খণ্ডে ভাগ করা নয়।
 :::
 
 ::: fig চিত্র: কর্ডাটা প্রাণীর মূল নকশা (পাশ থেকে, সরল করে আঁকা)
@@ -129,9 +129,9 @@
 <path d="M164,62 C157.4,67.4 167.4,87.4 166,100 C164.6,112.6 156.3,135 154,150 C151.7,165 148.9,190.7 150,205 C151.1,219.3 155.6,241 162,250 C168.4,259 185.6,268 195,268 C204.4,268 221.9,259 228,250 C234.1,241 237.4,217.9 238,205 C238.6,192.1 233.4,169.3 232,160 C230.6,150.7 225.1,145.7 228,140 C230.9,134.3 250.3,126 252,120 C253.7,114 245.4,100 240,98 C234.6,96 218,111.1 214,106 C210,100.9 219.1,68.3 212,62 C204.9,55.7 170.6,56.6 164,62 Z" style="fill:#f3c9a5;stroke:#a5623a"/>
 <ellipse cx="188" cy="60" rx="29" ry="11" style="fill:#f3c9a5;stroke:#a5623a"/><ellipse cx="188" cy="60" rx="17" ry="5.5" style="fill:#6b2f1a;stroke:#6b2f1a"/><ellipse cx="250" cy="107" rx="8.5" ry="18" style="fill:#f3c9a5;stroke:#a5623a" transform="rotate(-38 250 107)"/>
 <ellipse cx="251" cy="106.5" rx="4.4" ry="11" style="fill:#6b2f1a;stroke:#6b2f1a" transform="rotate(-38 251 106.5)"/><circle cx="178" cy="150" r="1.6" style="fill:#a5623a;stroke:none"/><circle cx="200" cy="130" r="1.6" style="fill:#a5623a;stroke:none"/><circle cx="212" cy="180" r="1.6" style="fill:#a5623a;stroke:none"/>
-<circle cx="185" cy="200" r="1.6" style="fill:#a5623a;stroke:none"/><circle cx="170" cy="228" r="1.6" style="fill:#a5623a;stroke:none"/><circle cx="208" cy="235" r="1.6" style="fill:#a5623a;stroke:none"/><circle cx="222" cy="212" r="1.6" style="fill:#a5623a;stroke:none"/><line x1="82" y1="38" x2="178" y2="60" class="lead"/>
-<circle cx="178" cy="60" r="2" class="dot"/><text x="4" y="42" class="bn">পানি ঢোকার ছিদ্র</text><line x1="80" y1="156" x2="160" y2="170" class="lead"/><circle cx="160" cy="170" r="2" class="dot"/><text x="4" y="160" class="bn">থলের মতো দেহ</text><line x1="82" y1="241" x2="150" y2="268" class="lead"/>
-<circle cx="150" cy="268" r="2" class="dot"/><text x="4" y="245" class="bn">পাথরে আটকানো</text><line x1="290" y1="68" x2="251" y2="105" class="lead"/><circle cx="251" cy="105" r="2" class="dot"/><text x="268" y="62" class="bn" text-anchor="middle">পানি বের হওয়ার ছিদ্র</text>
+<circle cx="185" cy="200" r="1.6" style="fill:#a5623a;stroke:none"/><circle cx="170" cy="228" r="1.6" style="fill:#a5623a;stroke:none"/><circle cx="208" cy="235" r="1.6" style="fill:#a5623a;stroke:none"/><circle cx="222" cy="212" r="1.6" style="fill:#a5623a;stroke:none"/><line x1="106" y1="38" x2="178" y2="60" class="lead"/>
+<circle cx="178" cy="60" r="2" class="dot"/><text x="4" y="42" class="bn">পানি ঢোকার ছিদ্র</text><line x1="98" y1="156" x2="160" y2="170" class="lead"/><circle cx="160" cy="170" r="2" class="dot"/><text x="4" y="160" class="bn">থলের মতো দেহ</text><line x1="108" y1="241" x2="150" y2="268" class="lead"/>
+<circle cx="150" cy="268" r="2" class="dot"/><text x="4" y="245" class="bn">পাথরে আটকানো</text><line x1="286" y1="46" x2="251" y2="105" class="lead"/><circle cx="251" cy="105" r="2" class="dot"/><text x="236" y="40" class="bn">পানি বের হওয়ার ছিদ্র</text>
 <text x="190" y="316" class="bn b" text-anchor="middle">পূর্ণাঙ্গ প্রাণী</text><line x1="318" y1="90" x2="318" y2="300" class="dash thin"/><path d="M412,190 C450,176 500,176 592,196 C500,222 450,222 412,212 Z" style="fill:#fbe3cd;stroke:#a5623a"/><ellipse cx="388" cy="200" rx="38" ry="27" style="fill:#f3c9a5;stroke:#a5623a"/>
 <circle cx="372" cy="193" r="4.5" class="fillW"/><circle cx="372" cy="193" r="2.2" class="dot"/><path d="M396,184 C430,184 500,186 566,194" style="fill:none;stroke:#e0a100;stroke-width:5;stroke-linecap:round"/>
 <path d="M396,184 C430,184 500,186 566,194" style="fill:none;stroke:#fffbe6;stroke-width:1.7999999999999998;stroke-linecap:round"/><path d="M424,201 C470,198 520,198 572,198" style="fill:none;stroke:#c2410c;stroke-width:7;stroke-linecap:round"/><line x1="490" y1="152" x2="500" y2="198" class="lead"/>
