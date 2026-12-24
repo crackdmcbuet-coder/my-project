@@ -1,7 +1,8 @@
 ::: goals
 - বাস্তুতন্ত্র কী এবং তার জড়, ভৌত ও জীব উপাদান কীভাবে পরস্পরের সাথে যুক্ত, তা ব্যাখ্যা ও বিশ্লেষণ করতে পারবে।
-- খাদ্যশিকল ও খাদ্যজাল ব্যাখ্যা করতে এবং এদের প্রবাহচিত্র আঁকতে পারবে।
-- বাস্তুতন্ত্রে শক্তিপ্রবাহ ও পুষ্টি উপাদানের প্রবাহ তুলনা করতে, আর শক্তি পিরামিড দিয়ে খাদ্যশিকল কেন সীমিত থাকে তা বোঝাতে পারবে।
+- খাদ্যশিকল ও খাদ্যজাল ব্যাখ্যা করতে পারবে এবং শক্তির প্রবাহ, খাদ্যশিকল ও খাদ্যজালের প্রবাহচিত্র আঁকতে পারবে।
+- বাস্তুতন্ত্রে শক্তির প্রবাহ ও পুষ্টি উপাদানের সম্পর্ক এবং ট্রফিক লেভেলগুলোর মধ্যে শক্তির সম্পর্ক তুলনা করতে পারবে।
+- শক্তি পিরামিডের ধারণা এবং খাদ্যশিকল সীমিত রাখতে এর প্রভাব ব্যাখ্যা করতে পারবে।
 - জীববৈচিত্র্য ও তার প্রকারভেদ ব্যাখ্যা করতে এবং বাস্তুতন্ত্রের স্থিতিশীলতায় এর প্রভাব মূল্যায়ন করতে পারবে।
 - পরিবেশের ভারসাম্য রক্ষায় জীবদের মিথস্ক্রিয়া ও আন্তঃনির্ভরশীলতা ব্যাখ্যা করতে পারবে।
 - নিজের এলাকার উৎপাদক, খাদক, বিয়োজক ও ভৌত পরিবেশের সম্পর্ক এবং পরিবেশ দূষণের কারণ নির্ণয় করতে পারবে।
@@ -35,7 +36,7 @@
 :::
 
 ::: fig চিত্র: জীব ও জড়ের মধ্যে উপাদান আদান-প্রদানের চক্র
-<svg viewBox="0 0 640 496" width="520" class="anim">
+<svg viewBox="0 0 640 496" width="560" class="anim">
 <g class="s1"><circle cx="52" cy="52" r="20" style="fill:#ffd23f;stroke:#e09b13;"/><path d="M77.0 52.0 L86.0 52.0 M72.2 66.7 L79.5 72.0 M59.7 75.8 L62.5 84.3 M44.3 75.8 L41.5 84.3 M31.8 66.7 L24.5 72.0 M27.0 52.0 L18.0 52.0 M31.8 37.3 L24.5 32.0 M44.3 28.2 L41.5 19.7 M59.7 28.2 L62.5 19.7 M72.2 37.3 L79.5 32.0 " style="stroke:#e09b13;stroke-width:2.4;"/><text x="96" y="48" class="bn b" text-anchor="start">সূর্য</text><path d="M70 84 L92 126" class="arrow sB"/><text x="94" y="102" class="bn small tB" text-anchor="start">আলোকশক্তি</text></g>
 <g class="s2"><rect x="50" y="130" width="140" height="92" rx="10" class="fillC sC"/><g transform="translate(120 198) scale(0.72)"><path d="M-5 0 L-4 -34 L4 -34 L5 0 Z" style="fill:#9c6b3f;stroke:#33404d;stroke-width:1.2;"/><path d="M-26 -34 Q-38 -52 -22 -62 Q-18 -84 2 -82 Q24 -84 26 -62 Q40 -50 26 -34 Q12 -26 0 -32 Q-14 -26 -26 -34 Z" style="fill:#7cc576;stroke:#33404d;stroke-width:1.2;"/></g><text x="120" y="215" class="bn small" text-anchor="middle">সবুজ উদ্ভিদ (উৎপাদক)</text></g>
 <g class="s3"><path d="M92 300 V227" class="arrow sA"/><text x="84" y="250" class="bn small tA" text-anchor="end">CO₂,</text><text x="84" y="266" class="bn small tA" text-anchor="end">পানি,</text><text x="84" y="282" class="bn small tA" text-anchor="end">খনিজ লবণ</text></g>
@@ -43,7 +44,7 @@
 <path d="M66 352 H174 V372 H66 Z" style="fill:#b98a5c;stroke:none"/><path d="M92 352 Q120 372 148 352 Z" style="fill:#79bdea;stroke:#3f86b8;"/>
 <g transform="translate(120 332) scale(0.55)"><path d="M-30 10 Q-44 8 -36 -6 Q-32 -18 -18 -14 Q-8 -28 8 -18 Q24 -24 28 -8 Q42 -4 34 10 Z" style="fill:#fff;stroke:#8fa6bd;stroke-width:1.5;"/></g>
 <text x="120" y="389" class="bn small" text-anchor="middle">মাটি, পানি, বায়ু (জড়)</text>
-<g class="s4"><path d="M150 222 V299" class="arrow sG"/><text x="158" y="266" class="bn small tC" text-anchor="start">O₂</text></g>
+<g class="s4"><path d="M150 222 V299" class="arrow sC"/><text x="158" y="266" class="bn small tC" text-anchor="start">O₂</text></g>
 <g class="s5"><path d="M178 128 Q200 90 251 86" class="arrow sC"/><text x="222" y="112" class="bn small tC" text-anchor="start">খাদ্য</text><rect x="256" y="36" width="140" height="92" rx="10" class="fillA sA"/><g transform="translate(318 104) scale(0.95)"><path d="M-22 -14 V0 M-14 -14 V0 M12 -14 V0 M20 -14 V0" style="stroke:#7a4a24;stroke-width:4;"/><path d="M-26 -28 Q-34 -22 -31 -10" style="fill:none;stroke:#7a4a24;stroke-width:2;"/><rect x="-27" y="-34" width="52" height="23" rx="10" style="fill:#c98b52;stroke:#33404d;stroke-width:1.2;"/><path d="M20 -32 L30 -44 L42 -40 L45 -29 Q40 -24 33 -28 L24 -20 Z" style="fill:#c98b52;stroke:#33404d;stroke-width:1.2;"/><path d="M30 -44 Q27 -52 32 -54 M35 -43 Q36 -51 41 -52" style="fill:none;stroke:#33404d;stroke-width:1.2;"/><ellipse cx="26" cy="-42" rx="5" ry="2.5" style="fill:#a56c39;stroke:#33404d;stroke-width:1.2;"/><circle cx="35" cy="-37" r="1.6" style="fill:#222;stroke:none"/></g><text x="326" y="121" class="bn small" text-anchor="middle">তৃণভোজী</text></g>
 <g class="s6"><path d="M396 86 Q452 90 472 126" class="arrow sC"/><text x="456" y="86" class="bn small tC" text-anchor="start">খাদ্য</text><rect x="452" y="130" width="140" height="92" rx="10" class="fillB sB"/><g transform="translate(518 198) scale(0.95)"><path d="M-22 -14 V0 M-13 -14 V0 M12 -14 V0 M20 -14 V0" style="stroke:#e08a2e;stroke-width:5.5;"/><path d="M-26 -27 Q-42 -26 -40 -42" style="fill:none;stroke:#e08a2e;stroke-width:4;"/><rect x="-28" y="-33" width="54" height="21" rx="10" style="fill:#f2a03d;stroke:#33404d;stroke-width:1.2;"/><path d="M-19 -33 l3 11 M-10 -33 l3 13 M-1 -33 l3 11 M8 -33 l3 13" style="fill:none;stroke:#222;stroke-width:2.4;"/><circle cx="23" cy="-45" r="4" style="fill:#f2a03d;stroke:#33404d;stroke-width:1.2;"/><circle cx="39" cy="-45" r="4" style="fill:#f2a03d;stroke:#33404d;stroke-width:1.2;"/><circle cx="31" cy="-35" r="12" style="fill:#f2a03d;stroke:#33404d;stroke-width:1.2;"/><path d="M31 -47 v5 M26 -46 l1 4 M36 -46 l-1 4" style="stroke:#222;stroke-width:1.8;"/><ellipse cx="31" cy="-29" rx="6" ry="4" style="fill:#fff;stroke:none"/><circle cx="26.5" cy="-37" r="1.6" style="fill:#222;stroke:none"/><circle cx="35.5" cy="-37" r="1.6" style="fill:#222;stroke:none"/><circle cx="31" cy="-31" r="1.6" style="fill:#222;stroke:none"/></g><text x="522" y="215" class="bn small" text-anchor="middle">মাংসাশী</text></g>
 <g class="s7"><path d="M522 222 V299" class="arrow sN"/><path d="M372 128 L472 300" class="arrow sN"/><path d="M190 206 L448 326" class="arrow sN"/><text x="532" y="264" class="bn small" text-anchor="start">বর্জ্য, মৃতদেহ</text><text x="254" y="272" class="bn small" text-anchor="middle">ঝরা পাতা, মৃতদেহ</text><rect x="452" y="304" width="140" height="92" rx="10" class="fillGray"/><g transform="translate(498 344) rotate(-20) scale(0.9)"><path d="M-18 0 Q-4 -13 18 0 Q-4 13 -18 0 Z" style="fill:#b9803f;stroke:#33404d;stroke-width:1.2;"/><path d="M-24 0 H14 M-4 0 l5 -5 M-4 0 l5 5" style="fill:none;stroke:#33404d;stroke-width:1.2;"/></g><g transform="translate(546 350) rotate(25) scale(0.9)"><path d="M-14 -3 A5 5 0 1 0 -18 0 A5 5 0 1 0 -14 3 H14 A5 5 0 1 0 18 0 A5 5 0 1 0 14 -3 Z" style="fill:#f7f2e6;stroke:#33404d;stroke-width:1.2;"/></g><text x="522" y="389" class="bn small" text-anchor="middle">বর্জ্য ও মৃতদেহ</text></g>
@@ -68,7 +69,7 @@
 :::
 
 ::: tip মনে রাখার সংকেত
-চক্রের ক্রম: **"উ-তৃ-মা-ব-বি-জ"** → **উ**দ্ভিদ → **তৃ**ণভোজী → **মা**ংসাশী → **ব**র্জ্য ও মৃতদেহ → **বি**য়োজক → **জ**ড় পরিবেশ → আবার উদ্ভিদ।
+চক্রের ক্রম: **"উ-তৃ-মাং-ব-বি-জ"** → **উ**দ্ভিদ → **তৃ**ণভোজী → **মাং**সাশী → **ব**র্জ্য ও মৃতদেহ → **বি**য়োজক → **জ**ড় পরিবেশ → আবার উদ্ভিদ।
 :::
 
 ### মিথস্ক্রিয়া ও বাস্তুতন্ত্র
@@ -111,7 +112,7 @@
 যেকোনো জায়গার বাস্তুতন্ত্র গড়ে ওঠে তিনটি প্রধান উপাদানে: **জড় উপাদান, ভৌত উপাদান ও জীব উপাদান**। প্রতিটির মধ্যে আবার অনেক ছোট ছোট উপাদান আছে। তিনটির মধ্যে **জীব উপাদান সবচেয়ে বৈচিত্র্যময়**।
 
 ::: fig চিত্র: একটি ছোট বাস্তুতন্ত্রের তিন ধরনের উপাদান
-<svg viewBox="0 0 672 424" width="520">
+<svg viewBox="0 0 672 424" width="450">
 <rect x="140" y="14" width="400" height="282" style="fill:#dff1fd;stroke:none"/>
 <path d="M140 292 H540 V414 H140 Z" style="fill:#c9a27a;stroke:none"/>
 <path d="M140 288 H540 V299 H140 Z" style="fill:#8fce86;stroke:none"/>
@@ -128,7 +129,7 @@
 <g transform="translate(330 292) scale(0.5)"><path d="M-20 0 Q-22 -18 -30 -26 M-12 0 Q-12 -24 -18 -38 M-3 0 Q-2 -26 -4 -44 M6 0 Q8 -24 14 -40 M14 0 Q18 -18 27 -28" style="fill:none;stroke:#4c9a45;stroke-width:4;stroke-linecap:round;"/></g>
 <g transform="translate(530 292) scale(0.4)"><path d="M-20 0 Q-22 -18 -30 -26 M-12 0 Q-12 -24 -18 -38 M-3 0 Q-2 -26 -4 -44 M6 0 Q8 -24 14 -40 M14 0 Q18 -18 27 -28" style="fill:none;stroke:#4c9a45;stroke-width:4;stroke-linecap:round;"/></g>
 <g transform="translate(484 292) scale(0.95)"><path d="M-22 -14 V0 M-14 -14 V0 M12 -14 V0 M20 -14 V0" style="stroke:#7a4a24;stroke-width:4;"/><path d="M-26 -28 Q-34 -22 -31 -10" style="fill:none;stroke:#7a4a24;stroke-width:2;"/><rect x="-27" y="-34" width="52" height="23" rx="10" style="fill:#c98b52;stroke:#33404d;stroke-width:1.2;"/><path d="M20 -32 L30 -44 L42 -40 L45 -29 Q40 -24 33 -28 L24 -20 Z" style="fill:#c98b52;stroke:#33404d;stroke-width:1.2;"/><path d="M30 -44 Q27 -52 32 -54 M35 -43 Q36 -51 41 -52" style="fill:none;stroke:#33404d;stroke-width:1.2;"/><ellipse cx="26" cy="-42" rx="5" ry="2.5" style="fill:#a56c39;stroke:#33404d;stroke-width:1.2;"/><circle cx="35" cy="-37" r="1.6" style="fill:#222;stroke:none"/></g>
-<g transform="translate(446 292) scale(0.55)"><path d="M-4 0 Q-3 -10 -4 -16 H4 Q3 -10 4 0 Z" style="fill:#f7ecd9;stroke:#33404d;stroke-width:1.2;"/><path d="M-15 -15 Q-13 -32 0 -32 Q13 -32 15 -15 Z" style="fill:#d9775a;stroke:#33404d;stroke-width:1.2;"/><circle cx="-5" cy="-23" r="2" style="fill:#fff;stroke:none"/><circle cx="5" cy="-21" r="2" style="fill:#fff;stroke:none"/></g>
+<g transform="translate(434 292) scale(0.55)"><path d="M-4 0 Q-3 -10 -4 -16 H4 Q3 -10 4 0 Z" style="fill:#f7ecd9;stroke:#33404d;stroke-width:1.2;"/><path d="M-15 -15 Q-13 -32 0 -32 Q13 -32 15 -15 Z" style="fill:#d9775a;stroke:#33404d;stroke-width:1.2;"/><circle cx="-5" cy="-23" r="2" style="fill:#fff;stroke:none"/><circle cx="5" cy="-21" r="2" style="fill:#fff;stroke:none"/></g>
 <circle cx="400" cy="362" r="34" style="fill:#fff8ec;stroke:#33404d;stroke-width:3;"/><line x1="425" y1="386" x2="446" y2="406" style="stroke:#33404d;stroke-width:6;"/>
 <g transform="translate(388 350) rotate(20) scale(0.8)"><rect x="-10" y="-4.5" width="20" height="9" rx="4.5" style="fill:#b79be0;stroke:#33404d;stroke-width:1.2;"/><path d="M10 0 q4 -4 7 0 t7 0" style="fill:none;stroke:#6d4fa3;stroke-width:1.2;"/></g>
 <g transform="translate(408 366) rotate(-25) scale(0.8)"><rect x="-10" y="-4.5" width="20" height="9" rx="4.5" style="fill:#b79be0;stroke:#33404d;stroke-width:1.2;"/><path d="M10 0 q4 -4 7 0 t7 0" style="fill:none;stroke:#6d4fa3;stroke-width:1.2;"/></g>
@@ -263,10 +264,10 @@
 <line x1="112" y1="184" x2="112" y2="326" class="arrow" style="stroke:#fff;stroke-width:2.4;"/>
 <text x="124" y="262" class="bn b" text-anchor="start" style="fill:#fff">গভীরতা (পানির নিচে)</text>
 <text x="170" y="318" class="bn small" text-anchor="start" style="fill:#fff">গভীরে আলো কমে</text>
-<line x1="420" y1="184" x2="420" y2="318" class="arrow" style="stroke:#5a3c1e;stroke-width:2.4;"/>
+<line x1="420" y1="104" x2="420" y2="318" class="arrow" style="stroke:#5a3c1e;stroke-width:2.4;"/>
 <text x="432" y="262" class="bn b" text-anchor="start">গভীরতা (মাটির নিচে)</text>
-<rect x="531" y="66" width="10" height="44" rx="5" style="fill:#fff;stroke:#33404d;stroke-width:1.2;"/><rect x="534" y="84" width="4" height="30" style="fill:#e04f3f;stroke:none"/><circle cx="536" cy="114" r="8" style="fill:#e04f3f;stroke:#33404d;stroke-width:1.2;"/>
-<text x="536" y="140" class="bn" text-anchor="middle">তাপমাত্রা</text>
+<rect x="535" y="44" width="10" height="34" rx="5" style="fill:#fff;stroke:#33404d;stroke-width:1.2;"/><rect x="538" y="62" width="4" height="20" style="fill:#e04f3f;stroke:none"/><circle cx="540" cy="82" r="8" style="fill:#e04f3f;stroke:#33404d;stroke-width:1.2;"/>
+<text x="540" y="108" class="bn" text-anchor="middle">তাপমাত্রা</text>
 </svg>
 :::
 

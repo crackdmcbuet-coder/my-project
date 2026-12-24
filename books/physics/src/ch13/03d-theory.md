@@ -22,10 +22,10 @@
 <circle cx="270" cy="100" r="3.1" class="fillBlue nostroke"/><circle cx="326" cy="100" r="3.1" class="fillBlue nostroke"/><circle cx="338" cy="100" r="3.1" class="fillBlue nostroke"/><circle cx="190" cy="168" r="3.1" class="fillBlue nostroke"/><circle cx="202" cy="168" r="3.1" class="fillBlue nostroke"/>
 <circle cx="258" cy="168" r="3.1" class="fillBlue nostroke"/><circle cx="270" cy="168" r="3.1" class="fillBlue nostroke"/><circle cx="326" cy="168" r="3.1" class="fillBlue nostroke"/><circle cx="338" cy="168" r="3.1" class="fillBlue nostroke"/><circle cx="190" cy="236" r="3.1" class="fillBlue nostroke"/>
 <circle cx="202" cy="236" r="3.1" class="fillBlue nostroke"/><circle cx="258" cy="236" r="3.1" class="fillBlue nostroke"/><circle cx="270" cy="236" r="3.1" class="fillBlue nostroke"/><circle cx="326" cy="236" r="3.1" class="fillBlue nostroke"/><circle cx="338" cy="236" r="3.1" class="fillBlue nostroke"/>
-<g class="s2"><path d="M282 116 C300 90 300 90 330 100 C356 108 348 150 330 166" class="dash sB arrow"/><circle cx="282" cy="116" r="5.2" class="fillGold sB" style="stroke-width:1.4"><animateMotion path="M0 0 C18 -26 18 -26 48 -16 C74 -8 66 34 48 50" dur="4s" repeatCount="indefinite"/></circle></g>
+<g class="s2"><path d="M282 116 C294 98 312 98 334 112 C350 122 362 144 366 161" class="dash sB"/><circle cx="366" cy="168" r="5.2" class="fillGold sB" style="stroke-width:1.4"><animateMotion path="M-84 -52 C-72 -70 -54 -70 -32 -56 C-16 -46 -4 -24 0 0" dur="4s" repeatCount="indefinite"/></circle></g>
 <text x="76" y="66" class="bn tA" text-anchor="middle">সিলিকন (Si)</text><text x="76" y="84" class="bn small tA" text-anchor="middle">শেষ কক্ষে 4</text><line x1="118" y1="64" x2="166" y2="66" class="lead"/><text x="76" y="140" class="bn tB" text-anchor="middle">ফসফরাস (P)</text>
 <text x="76" y="158" class="bn small tB" text-anchor="middle">শেষ কক্ষে 5</text><line x1="118" y1="150" x2="238" y2="147" class="lead"/><text x="466" y="100" class="bn tB s2" text-anchor="middle">বাড়তি পঞ্চম</text><text x="466" y="118" class="bn tB s2" text-anchor="middle">ইলেকট্রন (মুক্ত)</text>
-<line x1="408" y1="107" x2="350" y2="118" class="lead s2"/><text x="466" y="196" class="bn tA" text-anchor="middle">বন্ধনের ইলেকট্রন</text><line x1="406" y1="193" x2="371" y2="206" class="lead"/>
+<line x1="414" y1="122" x2="371" y2="164" class="lead s2"/><text x="466" y="196" class="bn tA" text-anchor="middle">বন্ধনের ইলেকট্রন</text><line x1="406" y1="193" x2="371" y2="206" class="lead"/>
 </svg>
 :::
 

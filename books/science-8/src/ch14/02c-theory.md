@@ -33,7 +33,7 @@
 <g class="s2"><line x1="390" y1="70" x2="476" y2="124" class="thick arrow sC"/><text x="446" y="86" class="bn small" text-anchor="start">বাঘ প্রচুর</text><text x="446" y="102" class="bn small" text-anchor="start">খাদ্য পায়</text><rect x="450" y="129" width="140" height="92" rx="8" class="fillC sC"/><g transform="translate(520 164) scale(1.05)"><path d="M-24 0 Q-38 -4 -34 -18" style="fill:none;stroke:#e08a1e;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round"/><path d="M-31 -4 L-34 0 M-35 -11 L-31 -11" style="fill:none;stroke:#2d1c17;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"/><path d="M-20 8 V22 M-13 8 V22 M8 8 V22 M14 8 V22" style="fill:none;stroke:#d97f16;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="-4" cy="2" rx="23" ry="10" style="fill:#f39c2d;stroke:#8a4d17;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><path d="M-18 -5 Q-16 1 -18 7 M-11 -8 Q-9 0 -11 7 M-3 -8 Q-1 0 -3 7 M5 -7 Q7 0 5 6" style="fill:none;stroke:#2d1c17;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="15" cy="-16" rx="3.4" ry="3.4" style="fill:#f39c2d;stroke:#8a4d17;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="29" cy="-16" rx="3.4" ry="3.4" style="fill:#f39c2d;stroke:#8a4d17;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="22" cy="-7" rx="11" ry="10" style="fill:#f39c2d;stroke:#8a4d17;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="22" cy="-2.5" rx="6" ry="4.5" style="fill:#fff;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="18" cy="-9" rx="1.6" ry="1.6" style="fill:#17202e;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="26" cy="-9" rx="1.6" ry="1.6" style="fill:#17202e;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><path d="M20 -5 H24 L22 -3 Z" style="fill:#c0392b;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><path d="M22 -17 V-13 M12 -7 L15 -6 M32 -7 L29 -6" style="fill:none;stroke:#2d1c17;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"/></g><text x="512" y="212" class="bn b" text-anchor="middle">বাঘ বাড়ে</text><polygon points="549,212 563,212 556,200" style="fill:#2f9e44;stroke:none;stroke-linecap:round;stroke-linejoin:round"/></g>
 <g class="s3"><line x1="476" y1="225" x2="390" y2="282" class="thick arrow sB"/><text x="446" y="262" class="bn small" text-anchor="start">বেশি শিকার হয়</text><rect x="212" y="252" width="176" height="92" rx="8" class="fillR sR"/><g transform="translate(262 285) scale(0.95)"><path d="M-16 6 V26 M-10 6 V26 M8 6 V26 M13 6 V26" style="fill:none;stroke:#9a5b22;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round"/><path d="M10 4 L18 -13 L24 -11 L18 8 Z" style="fill:#d08a45;stroke:#8a4d17;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="-1" cy="3" rx="18" ry="8.5" style="fill:#d08a45;stroke:#8a4d17;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="23" cy="-14" rx="8" ry="4.8" style="fill:#d08a45;stroke:#8a4d17;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round" transform="rotate(18 23 -14)"/><ellipse cx="23" cy="-16" rx="1.3" ry="1.3" style="fill:#17202e;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><path d="M18 -18 L15 -29 M16.5 -24 L10 -27 M21 -18 L24 -29 M22.5 -24 L29 -27" style="fill:none;stroke:#6b3d12;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="-12" cy="1" rx="1.4" ry="1.4" style="fill:#fff;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="-6" cy="-1" rx="1.4" ry="1.4" style="fill:#fff;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="0" cy="1" rx="1.4" ry="1.4" style="fill:#fff;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="6" cy="-1" rx="1.4" ry="1.4" style="fill:#fff;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="-8" cy="5" rx="1.4" ry="1.4" style="fill:#fff;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="3" cy="5" rx="1.4" ry="1.4" style="fill:#fff;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><path d="M-19 0 L-24 6" style="fill:none;stroke:#8a4d17;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round"/></g><g transform="translate(334 288) scale(0.95)"><path d="M-14 10 V22 M-8 10 V22 M8 10 V22 M14 10 V22" style="fill:none;stroke:#3b332d;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round"/><path d="M-22 6 Q-20 -12 0 -12 Q18 -12 32 5 L33 11 L22 12 Q10 16 -14 14 Q-22 14 -22 6 Z" style="fill:#74655a;stroke:#3b332d;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><path d="M8 -11 L9 -19 L16 -9 Z" style="fill:#5d5047;stroke:#3b332d;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="19" cy="-2" rx="1.6" ry="1.6" style="fill:#17202e;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="33" cy="8" rx="2" ry="3.4" style="fill:#c49a8a;stroke:#3b332d;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"/><path d="M25 10 Q28 7 27 3" style="fill:none;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><path d="M-22 2 Q-29 0 -26 7" style="fill:none;stroke:#3b332d;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"/></g><text x="292" y="335" class="bn b" text-anchor="middle">হরিণ ও শূকর কমে</text><polygon points="369,324 383,324 376,336" style="fill:#e5484d;stroke:none;stroke-linecap:round;stroke-linejoin:round"/></g>
 <g class="s4"><line x1="210" y1="282" x2="124" y2="225" class="thick arrow sR"/><text x="154" y="262" class="bn small" text-anchor="end">খাদ্যাভাব</text><rect x="10" y="129" width="140" height="92" rx="8" class="fillR sR"/><g transform="translate(80 164) scale(1.05)"><path d="M-24 0 Q-38 -4 -34 -18" style="fill:none;stroke:#e08a1e;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round"/><path d="M-31 -4 L-34 0 M-35 -11 L-31 -11" style="fill:none;stroke:#2d1c17;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"/><path d="M-20 8 V22 M-13 8 V22 M8 8 V22 M14 8 V22" style="fill:none;stroke:#d97f16;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="-4" cy="2" rx="23" ry="10" style="fill:#f39c2d;stroke:#8a4d17;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><path d="M-18 -5 Q-16 1 -18 7 M-11 -8 Q-9 0 -11 7 M-3 -8 Q-1 0 -3 7 M5 -7 Q7 0 5 6" style="fill:none;stroke:#2d1c17;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="15" cy="-16" rx="3.4" ry="3.4" style="fill:#f39c2d;stroke:#8a4d17;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="29" cy="-16" rx="3.4" ry="3.4" style="fill:#f39c2d;stroke:#8a4d17;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="22" cy="-7" rx="11" ry="10" style="fill:#f39c2d;stroke:#8a4d17;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="22" cy="-2.5" rx="6" ry="4.5" style="fill:#fff;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="18" cy="-9" rx="1.6" ry="1.6" style="fill:#17202e;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="26" cy="-9" rx="1.6" ry="1.6" style="fill:#17202e;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><path d="M20 -5 H24 L22 -3 Z" style="fill:#c0392b;stroke:none;stroke-linecap:round;stroke-linejoin:round"/><path d="M22 -17 V-13 M12 -7 L15 -6 M32 -7 L29 -6" style="fill:none;stroke:#2d1c17;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"/></g><text x="72" y="212" class="bn b" text-anchor="middle">বাঘ কমে</text><polygon points="109,201 123,201 116,213" style="fill:#e5484d;stroke:none;stroke-linecap:round;stroke-linejoin:round"/></g>
-<g class="s5"><line x1="124" y1="124" x2="210" y2="70" class="thick arrow sC"/><text x="154" y="92" class="bn small" text-anchor="end">শিকার কমে</text><text x="300" y="170" class="bn b tD" text-anchor="middle">প্রাকৃতিক</text><text x="300" y="191" class="bn b tD" text-anchor="middle">ভারসাম্য</text></g>
+<g class="s5"><line x1="124" y1="124" x2="210" y2="70" class="thick arrow sC"/><text x="154" y="92" class="bn small" text-anchor="end">কম শিকার হয়</text><text x="300" y="170" class="bn b tD" text-anchor="middle">প্রাকৃতিক</text><text x="300" y="191" class="bn b tD" text-anchor="middle">ভারসাম্য</text></g>
 </svg>
 :::
 
@@ -41,7 +41,7 @@
 1. **হরিণ ও শূকর বাড়ে:** বাঘ প্রচুর খাদ্য পায়।
 2. **বাঘ বাড়ে:** খাদ্য বেশি বলে বাঘের সংখ্যা বৃদ্ধি পায়।
 3. **হরিণ ও শূকর কমে:** বেশি বাঘ বেশি শিকার করে।
-4. **বাঘ কমে:** শিকার কমে যাওয়ায় খাদ্যাভাব দেখা দেয়।
+4. **বাঘ কমে:** হরিণ ও শূকর কমে যাওয়ায় বাঘের খাদ্যাভাব দেখা দেয়।
 5. **হরিণ ও শূকর আবার বাড়ে:** বাঘ কম বলে শিকারও কম হয়। চক্রটি আবার শুরু হয়।
 :::
 
@@ -81,7 +81,7 @@
 - **বাসস্থান**
   বন, পুকুর, নদী ও সমুদ্র নানা জীবের আশ্রয়।
 - **ভারসাম্য**
-  কোনো জীবের সংখ্যা মাত্রা ছাড়িয়ে যেতে পারে না।
+  কোনো জীবের সংখ্যা হঠাৎ খুব বেশি বাড়তে পারে না।
 :::
 
 বাস্তুতন্ত্র পরিবর্তন সইতে পারে, তবে তার সীমা আছে। নির্বিচারে গাছ কাটা, বন্য প্রাণী শিকার বা জলাশয় ভরাট করলে খাদ্যশৃঙ্খলের আংটা ছিঁড়ে যায়।
@@ -116,7 +116,7 @@
 
 | ধরন | যা থাকে |
 |---|---|
-| অজীব উপাদান | পানি, দ্রবীভূত অক্সিজেন, কার্বন ডাইঅক্সাইড, তলার মাটি, আলো |
+| অজীব উপাদান | পানি, দ্রবীভূত অক্সিজেন, কার্বন ডাইঅক্সাইড, কিছু জৈব পদার্থ, তলার মাটি, আলো |
 | উৎপাদক | ফাইটোপ্লাঙ্কটন, কচুরিপানা, শাপলা |
 | প্রথম স্তরের খাদক | জলজ কীটপতঙ্গ, ছোটো মাছ, শামুক, ঝিনুক |
 | দ্বিতীয় স্তরের খাদক | একটু বড়ো মাছ, ব্যাঙ |
@@ -142,10 +142,6 @@
 | **খাদ্যজাল** (food web) | পরস্পর যুক্ত অনেক খাদ্যশৃঙ্খল |
 | **ফাইটোপ্লাঙ্কটন** (phytoplankton) | পানিতে ভাসমান ক্ষুদ্র আণুবীক্ষণিক উদ্ভিদ। এরা উৎপাদক |
 | **জু-প্লাঙ্কটন** (zooplankton) | পানির ক্ষুদ্র আণুবীক্ষণিক প্রাণী |
-
-::: tip ফাইটো না জু?
-"ফাইটো" মানে উদ্ভিদ, "জু" মানে প্রাণী। চিড়িয়াখানার ইংরেজি zoo মনে রাখলে জু-প্লাঙ্কটন যে প্রাণী, তা আর ভুল হবে না।
-:::
 
 ::: summary এ অধ্যায়ে যা শিখলাম
 - যেকোনো পরিবেশের জড় ও জীব সম্প্রদায়ের আদান-প্রদান, ক্রিয়া-প্রতিক্রিয়া ও সহযোগিতায় **বাস্তুতন্ত্র** গড়ে ওঠে।
@@ -189,10 +185,10 @@
 :::
 
 ::: q ক্যু ৫
-বিযোজক না থাকলে বাস্তুতন্ত্রের কী হতো?
+বাস্তুতন্ত্রকে মোটামুটিভাবে স্বনিয়ন্ত্রিত বলা হয় কেন?
 :::
 ::: sol
-মৃত উদ্ভিদ, মৃত প্রাণী ও বর্জ্য পচত না, চারদিকে জমে থাকত। অজৈব পুষ্টিদ্রব্যও পরিবেশে মুক্ত হতো না। ফলে পুষ্টিভান্ডার ফুরিয়ে আসত, উদ্ভিদ পুষ্টির অভাবে পড়ত এবং শেষে খাদকেরাও খাদ্য হারাত।
+বাস্তুতন্ত্রের জীবগুলো খাদ্যশৃঙ্খলের মাধ্যমে পরস্পর যুক্ত। একটি জীব বেশি বাড়লে তার খাদকও বাড়ে, আবার তার নিজের খাদ্যেও টান পড়ে। ফলে সংখ্যাটি আবার কমে আসে। বাইরের সাহায্য ছাড়াই এভাবে বিভিন্ন স্তরের জীবের সংখ্যার অনুপাত মোটামুটি ঠিক থাকে, তাই একে স্বনিয়ন্ত্রিত বলা হয়।
 :::
 
 ::: q ক্যু ৬

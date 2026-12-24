@@ -24,7 +24,7 @@
 <g class="s2"><path d="M130 160 L214 154" class="arrow sA" style="stroke-width:2.4"/><text x="124" y="158" class="bn b tA" text-anchor="end">বায়ুর CO₂</text><text x="124" y="176" class="bn small" text-anchor="end">(পাতায় ঢোকে)</text></g>
 <g class="s3"><path d="M130 310 L262 306" class="arrow sA" style="stroke-width:2.4"/><text x="112" y="300" class="bn b tA" text-anchor="end">মাটির পানি</text><text x="112" y="318" class="bn small" text-anchor="end">(মূল টেনে নেয়)</text><path d="M326 244 V168" class="arrow sA" style="stroke-width:2"/></g>
 <g class="s4"><rect x="426" y="150" width="176" height="46" rx="10" class="fillY sB"/><text x="514" y="170" class="bn b" text-anchor="middle">শর্করা তৈরি হয়</text><text x="514" y="187" class="bn small" text-anchor="middle">(প্রধান খাদ্য)</text><path d="M422 168 L372 156" class="lead"/><circle cx="372" cy="156" r="2.5" class="dot"/></g>
-<g class="s5"><path d="M362 88 L434 66" class="arrow sG" style="stroke-width:2.4"/><text x="442" y="60" class="bn b tC" text-anchor="start">O₂ ত্যাগ</text><text x="442" y="78" class="bn small" text-anchor="start">(উপজাত)</text></g>
+<g class="s5"><path d="M362 88 L434 66" class="arrow sC" style="stroke-width:2.4"/><text x="442" y="60" class="bn b tC" text-anchor="start">O₂ ত্যাগ</text><text x="442" y="78" class="bn small" text-anchor="start">(উপজাত)</text></g>
 </svg>
 :::
 
@@ -70,7 +70,7 @@
 :::
 
 ::: formula আবর্জনাভুক বা ধাঙড় (Scavenger)
-যে বিশেষ শ্রেণির খাদক জীবন্ত প্রাণীর চেয়ে **মৃত প্রাণীর মাংস বা আবর্জনা** খেতে বেশি পছন্দ করে। এরা মৃতদেহ ও আবর্জনা খেয়ে **পরিবেশ পরিষ্কার রাখে**, তাই এমন নাম।
+যে বিশেষ শ্রেণির খাদক জীবন্ত প্রাণীর চেয়ে **মৃত প্রাণীর মাংস বা আবর্জনা** খেতে বেশি পছন্দ করে। এরা মৃতদেহ ও আবর্জনা খেয়ে **পরিবেশ পরিষ্কার রাখে**, তাই এমন নাম। (পাঠ্যবইয়ের নমুনা প্রশ্নে বানানটি "ধাঙর"; অর্থ একই।)
 :::
 
 #### একই প্রাণী একাধিক শ্রেণিতে কেন?
@@ -93,7 +93,7 @@
 ::: tip খাদকের উদাহরণ মনে রাখা
 - **১ম শ্রেণি, "ঘামু গছাহ":** **ঘা**স ফড়িং, **মু**রগি, **গ**রু, **ছা**গল, **হ**রিণ
 - **২য় শ্রেণি, "ব্যাশিবা":** **ব্যা**ঙ, **শি**য়াল, **বা**ঘ
-- **৩য় শ্রেণি, "সাময়িক বাঘ":** **সা**প, **ময়**ূর, **বাঘ**
+- **৩য় শ্রেণি, "সামবাঘ":** **সা**প, **ম**য়ূর, **বাঘ**
 - **ধাঙড়, "কাশ শিহা":** **কা**ক, **শ**কুন, **শি**য়াল, **হা**য়েনা
 :::
 
@@ -107,9 +107,9 @@
 <svg viewBox="0 0 660 232" width="520" class="anim">
 <g class="s1"><rect x="6" y="10" width="138" height="166" rx="10" class="fillGray"/><path d="M12 96 H138 V122 H12 Z" style="fill:#c9a27a;stroke:none"/><g transform="translate(50 86) rotate(-12) scale(1)"><path d="M-18 0 Q-4 -13 18 0 Q-4 13 -18 0 Z" style="fill:#b9803f;stroke:#33404d;stroke-width:1.2;"/><path d="M-24 0 H14 M-4 0 l5 -5 M-4 0 l5 5" style="fill:none;stroke:#33404d;stroke-width:1.2;"/></g><g transform="translate(98 84) rotate(18) scale(0.9)"><path d="M-18 0 Q-4 -13 18 0 Q-4 13 -18 0 Z" style="fill:#d39a4e;stroke:#33404d;stroke-width:1.2;"/><path d="M-24 0 H14 M-4 0 l5 -5 M-4 0 l5 5" style="fill:none;stroke:#33404d;stroke-width:1.2;"/></g><g transform="translate(76 64) rotate(-15) scale(0.9)"><path d="M-14 -3 A5 5 0 1 0 -18 0 A5 5 0 1 0 -14 3 H14 A5 5 0 1 0 18 0 A5 5 0 1 0 14 -3 Z" style="fill:#f7f2e6;stroke:#33404d;stroke-width:1.2;"/></g><text x="75" y="146" class="bn b" text-anchor="middle">১. বর্জ্য, মৃতদেহ</text><text x="75" y="165" class="bn small" text-anchor="middle">উদ্ভিদ ও প্রাণীর</text></g>
 <g class="s2"><line x1="147" y1="80" x2="172" y2="80" class="arrow sN" style="stroke-width:2.4"/><rect x="176" y="10" width="138" height="166" rx="10" class="fillD sD"/><path d="M182 96 H308 V122 H182 Z" style="fill:#c9a27a;stroke:none"/><g transform="translate(232 86) rotate(-8) scale(1.1)"><path d="M-18 0 Q-4 -13 18 0 Q-4 13 -18 0 Z" style="fill:#b9803f;stroke:#33404d;stroke-width:1.2;"/><path d="M-24 0 H14 M-4 0 l5 -5 M-4 0 l5 5" style="fill:none;stroke:#33404d;stroke-width:1.2;"/></g><g transform="translate(212 60) rotate(-20) scale(0.9)"><rect x="-10" y="-4.5" width="20" height="9" rx="4.5" style="fill:#b79be0;stroke:#33404d;stroke-width:1.2;"/><path d="M10 0 q4 -4 7 0 t7 0" style="fill:none;stroke:#6d4fa3;stroke-width:1.2;"/></g><g transform="translate(244 54) rotate(15) scale(0.9)"><rect x="-10" y="-4.5" width="20" height="9" rx="4.5" style="fill:#b79be0;stroke:#33404d;stroke-width:1.2;"/><path d="M10 0 q4 -4 7 0 t7 0" style="fill:none;stroke:#6d4fa3;stroke-width:1.2;"/></g><g transform="translate(224 34) rotate(5) scale(0.9)"><rect x="-10" y="-4.5" width="20" height="9" rx="4.5" style="fill:#b79be0;stroke:#33404d;stroke-width:1.2;"/><path d="M10 0 q4 -4 7 0 t7 0" style="fill:none;stroke:#6d4fa3;stroke-width:1.2;"/></g><g transform="translate(284 96) scale(1.2)"><path d="M-4 0 Q-3 -10 -4 -16 H4 Q3 -10 4 0 Z" style="fill:#f7ecd9;stroke:#33404d;stroke-width:1.2;"/><path d="M-15 -15 Q-13 -32 0 -32 Q13 -32 15 -15 Z" style="fill:#d9775a;stroke:#33404d;stroke-width:1.2;"/><circle cx="-5" cy="-23" r="2" style="fill:#fff;stroke:none"/><circle cx="5" cy="-21" r="2" style="fill:#fff;stroke:none"/></g><text x="245" y="146" class="bn b" text-anchor="middle">২. অণুজীবের কাজ</text><text x="245" y="165" class="bn small" text-anchor="middle">খাদ্য নেয়, পচায়</text></g>
-<g class="s3"><line x1="317" y1="80" x2="342" y2="80" class="arrow sN" style="stroke-width:2.4"/><rect x="346" y="10" width="138" height="166" rx="10" class="fillN sN"/><path d="M352 60 H478 V122 H352 Z" style="fill:#c9a27a;stroke:none"/><circle cx="366" cy="74" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="384" cy="96" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="402" cy="70" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="420" cy="104" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="436" cy="80" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="456" cy="98" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="466" cy="72" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="372" cy="112" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="398" cy="112" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="446" cy="114" r="2.6" style="fill:#e09b13;stroke:none"/><path d="M390 28 V52 M440 28 V52" class="arrow sN"/><text x="415" y="146" class="bn b" text-anchor="middle">৩. বিয়োজিত হয়ে মেশে</text><text x="415" y="165" class="bn small" text-anchor="middle">মাটি বা পানিতে</text></g>
+<g class="s3"><line x1="317" y1="80" x2="342" y2="80" class="arrow sN" style="stroke-width:2.4"/><rect x="346" y="10" width="138" height="166" rx="10" class="fillN sN"/><path d="M352 60 H478 V122 H352 Z" style="fill:#c9a27a;stroke:none"/><circle cx="366" cy="74" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="384" cy="96" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="402" cy="70" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="420" cy="104" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="436" cy="80" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="456" cy="98" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="466" cy="72" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="372" cy="112" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="398" cy="112" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="446" cy="114" r="2.6" style="fill:#e09b13;stroke:none"/><path d="M390 26 V54" class="arrow sN"/><path d="M440 26 V54" class="arrow sN"/><text x="415" y="146" class="bn b" text-anchor="middle">৩. মিশে যাওয়া</text><text x="415" y="165" class="bn small" text-anchor="middle">মাটি বা পানিতে</text></g>
 <g class="s4"><line x1="487" y1="80" x2="512" y2="80" class="arrow sN" style="stroke-width:2.4"/><rect x="516" y="10" width="138" height="166" rx="10" class="fillC sC"/><path d="M522 80 H648 V122 H522 Z" style="fill:#c9a27a;stroke:none"/><g transform="translate(585 80) scale(1.25)"><path d="M0 0 q-3 10 -14 16 M0 0 q0 12 2 24 M0 0 q4 10 16 14" style="fill:none;stroke:#9c6b3f;stroke-width:2;"/><path d="M0 0 V-30" style="stroke:#4c9a45;stroke-width:3.4;"/><path d="M0 -16 Q-20 -32 -28 -16 Q-14 -8 0 -16 Z M0 -26 Q18 -44 28 -28 Q14 -18 0 -26 Z" style="fill:#7cc576;stroke:#33404d;stroke-width:1.2;"/></g><circle cx="540" cy="96" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="552" cy="112" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="606" cy="114" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="626" cy="98" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="636" cy="112" r="2.6" style="fill:#e09b13;stroke:none"/><circle cx="572" cy="114" r="2.6" style="fill:#e09b13;stroke:none"/><text x="585" y="146" class="bn b" text-anchor="middle">৪. উদ্ভিদ গ্রহণ করে</text><text x="585" y="165" class="bn small" text-anchor="middle">খাদ্য উপাদান হিসেবে</text></g>
-<g class="s5"><path d="M585 180 V206 H75 V181" class="arrow dash sG"/><text x="330" y="224" class="bn small" text-anchor="middle">উদ্ভিদ ও প্রাণী মারা গেলে আবার প্রথম ধাপ থেকে শুরু</text></g>
+<g class="s5"><path d="M585 180 V206 H75 V181" class="arrow dash sC"/><text x="330" y="224" class="bn small" text-anchor="middle">উদ্ভিদ ও প্রাণী মারা গেলে আবার প্রথম ধাপ থেকে শুরু</text></g>
 </svg>
 :::
 
@@ -121,18 +121,6 @@
 :::
 
 বিয়োজক না থাকলে মৃতদেহ ও বর্জ্য জমে থাকত, আর উদ্ভিদের প্রয়োজনীয় উপাদানগুলো তাতেই আটকা পড়ত। তাই অতি ক্ষুদ্র হলেও এদের ছাড়া চক্রটি পূর্ণ হয় না।
-
-::: compare উৎপাদক, খাদক ও বিয়োজক
-| বিষয় | উৎপাদক | খাদক | বিয়োজক |
-|:---|:---|:---|:---|
-| কারা | সবুজ উদ্ভিদ | প্রাণী | ব্যাকটেরিয়া, ছত্রাক ইত্যাদি অণুজীব |
-| খাদ্য পায় | নিজে তৈরি করে | উদ্ভিদ বা অন্য প্রাণী খেয়ে | বর্জ্য ও মৃতদেহ থেকে |
-| পুষ্টির ধরন | স্বভোজী | পরভোজী | পরনির্ভর |
-| সূর্যালোকের ব্যবহার | সরাসরি (সালোকসংশ্লেষণে) | সরাসরি খাদ্য তৈরিতে নয় | সরাসরি খাদ্য তৈরিতে নয় |
-| প্রধান কাজ | খাদ্য উৎপাদন ও $\mathrm{O_2}$ ত্যাগ | তৈরি খাদ্য গ্রহণ | উপাদান মাটি বা পানিতে ফেরানো |
-| ভাগ | — | ১ম, ২য়, ৩য় শ্রেণি, সর্বোচ্চ; ধাঙড় | — |
-| উদাহরণ | ঘাস, আম গাছ | গরু, ব্যাঙ, সাপ | ব্যাকটেরিয়া, ছত্রাক |
-:::
 
 ::: compare আবর্জনাভুক (ধাঙড়) বনাম বিয়োজক
 | বিষয় | আবর্জনাভুক | বিয়োজক |
@@ -148,7 +136,19 @@
 শকুন মৃতদেহ খায় বলে অনেকে তাকে বিয়োজক লিখে ফেলে। শকুন **খাদক** দলের ধাঙড়; বিয়োজক কেবল ব্যাকটেরিয়া, ছত্রাকের মতো অণুজীব।
 :::
 
-::: summary
+::: compare উৎপাদক, খাদক ও বিয়োজক
+| বিষয় | উৎপাদক | খাদক | বিয়োজক |
+|:---|:---|:---|:---|
+| কারা | সবুজ উদ্ভিদ | প্রাণী | ব্যাকটেরিয়া, ছত্রাক ইত্যাদি অণুজীব |
+| খাদ্য পায় | নিজে তৈরি করে | উদ্ভিদ বা অন্য প্রাণী খেয়ে | বর্জ্য ও মৃতদেহ থেকে |
+| পুষ্টির ধরন | স্বভোজী | পরভোজী | নিজে খাদ্য তৈরি করে না |
+| সূর্যালোকের ব্যবহার | সরাসরি (সালোকসংশ্লেষণে) | সরাসরি খাদ্য তৈরিতে নয় | সরাসরি খাদ্য তৈরিতে নয় |
+| প্রধান কাজ | খাদ্য উৎপাদন ও $\mathrm{O_2}$ ত্যাগ | তৈরি খাদ্য গ্রহণ | উপাদান মাটি বা পানিতে ফেরানো |
+| ভাগ | — | ১ম, ২য়, ৩য় শ্রেণি, সর্বোচ্চ; ধাঙড় | — |
+| উদাহরণ | ঘাস, আম গাছ | গরু, ব্যাঙ, সাপ | ব্যাকটেরিয়া, ছত্রাক |
+:::
+
+::: tip এক নজরে ১৩.১
 - পরিবেশ = জীব + জড় + ভৌত অবস্থা; জীব জড় থেকে উপাদান নেয় এবং বর্জ্য ও মৃতদেহের মাধ্যমে ফেরত দেয়।
 - মিথস্ক্রিয়া = জীব ও জড়ের মধ্যে শক্তি ও বস্তুর আদান-প্রদান; বাস্তুতন্ত্র = এমন আন্তঃসম্পর্কযুক্ত একক।
 - তিন প্রধান উপাদান: জড় (অজৈব, জৈব), ভৌত, জীব (উৎপাদক, খাদক, বিয়োজক)।
@@ -241,7 +241,11 @@
 ::: q MCQ ৫
 পরিবর্তক বলা হয় কোনটিকে?
 
-i. ব্যাকটেরিয়া  ii. ছত্রাক  iii. শকুন
+i. ব্যাকটেরিয়া
+
+ii. ছত্রাক
+
+iii. শকুন
 
 (ক) i ও ii  (খ) i ও iii  (গ) ii ও iii  (ঘ) i, ii ও iii
 :::

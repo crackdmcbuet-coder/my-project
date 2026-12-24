@@ -138,6 +138,9 @@ function sanitize(tex) {
     .replace(/\\def\s*\\arraystretch\s*\{[^{}]*\}/g, '')
     .replace(/\\renewcommand\s*\{?\\arraystretch\}?\s*\{[^{}]*\}/g, '')
     .replace(/\\(b|x)?cancel\s*([0-9A-Za-z])/g, '\\$1cancel{$2}');
+  t = t.replace(/\\cosec(?![A-Za-z])/g, '\\operatorname{cosec}').replace(/\\[dt]binom(?![A-Za-z])/g, '\\binom')
+    .replace(/\\(xrightleftharpoons|xleftrightarrow)\s*\[[^\]]*\]/g, '\\xrightleftharpoons');
+  t = replaceCommand(t, 'xleftrightarrow', (a) => `\\overset{${a}}{\\leftrightarrow}`);
   t = replaceCommand(t, 'xrightleftharpoons', (a) => `\\overset{${a}}{\\rightleftharpoons}`);
   t = replaceCommand(t, 'vphantom', () => '');
   for (const c of ['bcancel', 'xcancel', 'cancel', 'sout']) t = replaceCommand(t, c, strike);

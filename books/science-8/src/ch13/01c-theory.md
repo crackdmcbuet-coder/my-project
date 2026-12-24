@@ -126,9 +126,9 @@ $$\text{সহজপাচ্যতার গুণক} = \frac{\text{শোষ�
 :::
 
 ::: cards গুণক দেখে আমিষ চেনা
-- **গুণক = 1**
+- **গুণক $= 1$**
   $100$ ভাগই শোষিত হয়ে বৃদ্ধি ও ক্ষয়পূরণে লাগে। যতটুকু খাওয়া হয়, দেহ ততটুকুই ধরে রাখে। যেমন: মায়ের দুধ ও ডিমের আমিষ।
-- **গুণক 1 হতে কম**
+- **গুণক $1$ হতে কম**
   পুরোটা কাজে লাগে না, কিছু বাদ যায়। যেমন: অন্যান্য সব আমিষ।
 :::
 
@@ -154,15 +154,6 @@ $$\begin{aligned}
 ::: task কাজ (পাঠ্যবই পৃষ্ঠা ১৩৩): আমিষের উপস্থিতি নির্ণয়
 **যা লাগবে:** ডিমের সাদা অংশ, চামচ, পানি, টেস্টটিউব, সোডিয়াম হাইড্রোক্সাইড দ্রবণ ও কপার সালফেট দ্রবণ।
 
-::: fig চিত্র: আমিষ শনাক্ত করার পরীক্ষা
-<svg viewBox="0 0 520 248" width="490" class="anim">
-<g class="s1"><g transform="translate(56 56) scale(1)"><path d="M-16 70 L16 70 L16 104 A16 16 0 0 1 -16 104 Z" class="nostroke" style="fill:#f7f2dc"/><path d="M-18 0 L-18 104 A18 18 0 0 0 18 104 L18 0" class="" style="stroke:#4b6a8c"/><ellipse cx="0" cy="0" rx="20" ry="4.5" class="" style="fill:#ffffff;stroke:#4b6a8c"/><path d="M-16 70 L16 70" class="thin" style="stroke:#7a8696"/></g><text x="56" y="204" class="bn b small" text-anchor="middle">১. ডিমের সাদা</text><text x="56" y="222" class="bn b small" text-anchor="middle">অংশ ও পানি</text></g>
-<g class="s2"><line x1="92" y1="140" x2="120" y2="140" class="arrow"/><g transform="translate(184 76) scale(1)"><path d="M-16 70 L16 70 L16 104 A16 16 0 0 1 -16 104 Z" class="nostroke" style="fill:#f7f2dc"/><path d="M-18 0 L-18 104 A18 18 0 0 0 18 104 L18 0" class="" style="stroke:#4b6a8c"/><ellipse cx="0" cy="0" rx="20" ry="4.5" class="" style="fill:#ffffff;stroke:#4b6a8c"/><path d="M-16 70 L16 70" class="thin" style="stroke:#7a8696"/></g><g transform="translate(184 50) scale(1)"><path d="M-5 -26 L5 -26 L5 4 L1.5 16 L-1.5 16 L-5 4 Z" class="" style="fill:#fff;stroke:#4b6a8c"/><path d="M-4 -8 L4 -8 L4 4 L1 14 L-1 14 L-4 4 Z" class="nostroke" style="fill:#dbeafe"/><path d="M-7 -26 Q-10 -48 0 -50 Q10 -48 7 -26 Z" class="" style="fill:#e5484d;stroke:#8f2327"/></g><path d="M184 76 q5 7 0 11 q-5 -4 0 -11 Z" class="nostroke" style="fill:#7fb2ee"/><path d="M184 92 q5 7 0 11 q-5 -4 0 -11 Z" class="nostroke" style="fill:#7fb2ee"/><text x="184" y="222" class="bn b small" text-anchor="middle">২. সোডিয়াম</text><text x="184" y="240" class="bn b small" text-anchor="middle">হাইড্রোক্সাইড</text></g>
-<g class="s3"><line x1="220" y1="140" x2="248" y2="140" class="arrow"/><g transform="translate(312 76) scale(1)"><path d="M-16 66 L16 66 L16 104 A16 16 0 0 1 -16 104 Z" class="nostroke" style="fill:#f7f2dc"/><path d="M-18 0 L-18 104 A18 18 0 0 0 18 104 L18 0" class="" style="stroke:#4b6a8c"/><ellipse cx="0" cy="0" rx="20" ry="4.5" class="" style="fill:#ffffff;stroke:#4b6a8c"/><path d="M-16 66 L16 66" class="thin" style="stroke:#7a8696"/></g><g transform="translate(312 50) scale(1)"><path d="M-5 -26 L5 -26 L5 4 L1.5 16 L-1.5 16 L-5 4 Z" class="" style="fill:#fff;stroke:#4b6a8c"/><path d="M-4 -8 L4 -8 L4 4 L1 14 L-1 14 L-4 4 Z" class="nostroke" style="fill:#3b9be8"/><path d="M-7 -26 Q-10 -48 0 -50 Q10 -48 7 -26 Z" class="" style="fill:#e5484d;stroke:#8f2327"/></g><path d="M312 76 q5 7 0 11 q-5 -4 0 -11 Z" class="nostroke" style="fill:#3b9be8"/><path d="M312 92 q5 7 0 11 q-5 -4 0 -11 Z" class="nostroke" style="fill:#3b9be8"/><text x="312" y="222" class="bn b small" text-anchor="middle">৩. কপার</text><text x="312" y="240" class="bn b small" text-anchor="middle">সালফেট</text></g>
-<g class="s4"><line x1="348" y1="140" x2="392" y2="140" class="arrow"/><g transform="translate(450 56) scale(1)"><path d="M-16 62 L16 62 L16 104 A16 16 0 0 1 -16 104 Z" class="nostroke" style="fill:#8e5bd0"/><path d="M-18 0 L-18 104 A18 18 0 0 0 18 104 L18 0" class="" style="stroke:#4b6a8c"/><ellipse cx="0" cy="0" rx="20" ry="4.5" class="" style="fill:#ffffff;stroke:#4b6a8c"/><path d="M-16 62 L16 62" class="thin" style="stroke:#7a8696"/></g><text x="450" y="204" class="bn b tD" text-anchor="middle">৪. বেগুনি রং</text><text x="450" y="224" class="bn small" text-anchor="middle">আমিষ আছে</text></g>
-</svg>
-:::
-
 ::: sol
 **যা করবে**
 
@@ -173,9 +164,18 @@ $$\begin{aligned}
 
 **যা দেখবে:** দ্রবণটি **বেগুনি** হয়ে যায়।
 
-**সিদ্ধান্ত:** এই দুই রাসায়নিকের সাথে বেগুনি রং হওয়া মানে সেখানে আমিষ আছে। তাই ডিমের সাদা অংশে আমিষ আছে।
+**সিদ্ধান্ত:** এই দুই রাসায়নিকের সঙ্গে বেগুনি রং হওয়া মানে সেখানে আমিষ আছে। তাই ডিমের সাদা অংশে আমিষ আছে।
 
 **সাবধানতা:** সোডিয়াম হাইড্রোক্সাইড ত্বক ও চোখের ক্ষতি করে। তাই পরীক্ষাটি শুধু শিক্ষকের তত্ত্বাবধানে করো, হাতে লাগলে সঙ্গে সঙ্গে পানি দিয়ে ধুয়ে ফেলো।
+
+::: fig চিত্র: আমিষ শনাক্ত করার পরীক্ষা
+<svg viewBox="0 0 520 248" width="490" class="anim">
+<g class="s1"><g transform="translate(56 56) scale(1)"><path d="M-16 70 L16 70 L16 104 A16 16 0 0 1 -16 104 Z" class="nostroke" style="fill:#f7f2dc"/><path d="M-18 0 L-18 104 A18 18 0 0 0 18 104 L18 0" class="" style="stroke:#4b6a8c"/><ellipse cx="0" cy="0" rx="20" ry="4.5" class="" style="fill:#ffffff;stroke:#4b6a8c"/><path d="M-16 70 L16 70" class="thin" style="stroke:#7a8696"/></g><text x="56" y="204" class="bn b small" text-anchor="middle">১. ডিমের সাদা</text><text x="56" y="222" class="bn b small" text-anchor="middle">অংশ ও পানি</text></g>
+<g class="s2"><line x1="92" y1="140" x2="120" y2="140" class="arrow"/><g transform="translate(184 76) scale(1)"><path d="M-16 70 L16 70 L16 104 A16 16 0 0 1 -16 104 Z" class="nostroke" style="fill:#f7f2dc"/><path d="M-18 0 L-18 104 A18 18 0 0 0 18 104 L18 0" class="" style="stroke:#4b6a8c"/><ellipse cx="0" cy="0" rx="20" ry="4.5" class="" style="fill:#ffffff;stroke:#4b6a8c"/><path d="M-16 70 L16 70" class="thin" style="stroke:#7a8696"/></g><g transform="translate(184 50) scale(1)"><path d="M-5 -26 L5 -26 L5 4 L1.5 16 L-1.5 16 L-5 4 Z" class="" style="fill:#fff;stroke:#4b6a8c"/><path d="M-4 -8 L4 -8 L4 4 L1 14 L-1 14 L-4 4 Z" class="nostroke" style="fill:#dbeafe"/><path d="M-7 -26 Q-10 -48 0 -50 Q10 -48 7 -26 Z" class="" style="fill:#e5484d;stroke:#8f2327"/></g><path d="M184 76 q5 7 0 11 q-5 -4 0 -11 Z" class="nostroke" style="fill:#7fb2ee"/><path d="M184 92 q5 7 0 11 q-5 -4 0 -11 Z" class="nostroke" style="fill:#7fb2ee"/><text x="184" y="222" class="bn b small" text-anchor="middle">২. সোডিয়াম</text><text x="184" y="240" class="bn b small" text-anchor="middle">হাইড্রোক্সাইড</text></g>
+<g class="s3"><line x1="220" y1="140" x2="248" y2="140" class="arrow"/><g transform="translate(312 76) scale(1)"><path d="M-16 66 L16 66 L16 104 A16 16 0 0 1 -16 104 Z" class="nostroke" style="fill:#f7f2dc"/><path d="M-18 0 L-18 104 A18 18 0 0 0 18 104 L18 0" class="" style="stroke:#4b6a8c"/><ellipse cx="0" cy="0" rx="20" ry="4.5" class="" style="fill:#ffffff;stroke:#4b6a8c"/><path d="M-16 66 L16 66" class="thin" style="stroke:#7a8696"/></g><g transform="translate(312 50) scale(1)"><path d="M-5 -26 L5 -26 L5 4 L1.5 16 L-1.5 16 L-5 4 Z" class="" style="fill:#fff;stroke:#4b6a8c"/><path d="M-4 -8 L4 -8 L4 4 L1 14 L-1 14 L-4 4 Z" class="nostroke" style="fill:#3b9be8"/><path d="M-7 -26 Q-10 -48 0 -50 Q10 -48 7 -26 Z" class="" style="fill:#e5484d;stroke:#8f2327"/></g><path d="M312 76 q5 7 0 11 q-5 -4 0 -11 Z" class="nostroke" style="fill:#3b9be8"/><path d="M312 92 q5 7 0 11 q-5 -4 0 -11 Z" class="nostroke" style="fill:#3b9be8"/><text x="312" y="222" class="bn b small" text-anchor="middle">৩. কপার</text><text x="312" y="240" class="bn b small" text-anchor="middle">সালফেট</text></g>
+<g class="s4"><line x1="348" y1="140" x2="392" y2="140" class="arrow"/><g transform="translate(450 56) scale(1)"><path d="M-16 62 L16 62 L16 104 A16 16 0 0 1 -16 104 Z" class="nostroke" style="fill:#8e5bd0"/><path d="M-18 0 L-18 104 A18 18 0 0 0 18 104 L18 0" class="" style="stroke:#4b6a8c"/><ellipse cx="0" cy="0" rx="20" ry="4.5" class="" style="fill:#ffffff;stroke:#4b6a8c"/><path d="M-16 62 L16 62" class="thin" style="stroke:#7a8696"/></g><text x="450" y="204" class="bn b tD" text-anchor="middle">৪. বেগুনি রং</text><text x="450" y="224" class="bn small" text-anchor="middle">আমিষ আছে</text></g>
+</svg>
+:::
 :::
 :::
 
@@ -185,7 +185,7 @@ $$\begin{aligned}
 
 #### আমিষের অভাবজনিত রোগ
 
-শিশুর খাবারে পরিমাণমতো দরকারি আমিষ না থাকলে দেহের স্বাভাবিক বৃদ্ধি ও গঠন বাধা পায়। তখন শিশুদের দুটি রোগ দেখা দেয়: **কোয়াশিয়রকর** ও **ম্যারাসমাস**।
+শিশুর খাবারে পরিমাণমতো দরকারি জৈব আমিষ বা মিশ্র আমিষ (কয়েক রকম খাদ্যের আমিষ মিলিয়ে) না থাকলে দেহের স্বাভাবিক বৃদ্ধি ও গঠন বাধা পায়। তখন শিশুদের দুটি রোগ দেখা দেয়: **কোয়াশিয়রকর** ও **ম্যারাসমাস**।
 
 ::: fig চিত্র: আমিষের অভাবে শিশুর দুটি রোগ (সরল রেখাচিত্র)
 <svg viewBox="0 0 570 256" width="520">
@@ -217,6 +217,8 @@ $$\begin{aligned}
 </svg>
 :::
 
+<div style="break-inside:avoid">
+
 ::: cards কোয়াশিয়রকর (Kwashiorkor) রোগের লক্ষণ
 - **খাওয়ায় অরুচি**
   শিশু খেতে চায় না।
@@ -229,6 +231,8 @@ $$\begin{aligned}
 - **পেট বড়**
   পেট ফুলে বড় হয়ে যায়।
 :::
+
+</div>
 
 **পরিণতি:** ঠিকমতো চিকিৎসা করলে কোয়াশিয়রকর সারে, তবে মানসিক স্থবিরতা আসে। রোগ মারাত্মক হলে শিশুর মৃত্যুও হতে পারে।
 
@@ -256,11 +260,11 @@ $$\begin{aligned}
 :::
 
 ::: tip কোনটি কোন রোগ, এক কথায়
-**কো**য়াশিয়রকর: পেট **ফোলা**। **ম্যা**রাসমাস: শরীর **শুকনা**।
+**ক**-তে **কো**য়াশিয়রকর, **ক**-তে **কলসি**: পেট কলসির মতো ফোলা। **ম**-তে **ম্যা**রাসমাস, **ম**-তে **মাংসহীন**: শরীর শুকিয়ে হাড় আর চামড়া সার।
 :::
 
 **বয়স্কদের ক্ষেত্রে:** প্রোটিনের অভাবে বয়স্কদের **রোগ-প্রতিরোধ ক্ষমতা কমে যায়** এবং **রক্তস্বল্পতা** দেখা দেয়।
 
 ::: concept প্রতিরোধ করা যায় কীভাবে
-রোগ দুটির মূলে আছে আমিষের ঘাটতি। তাই শিশুর রোজকার খাবারে ডাল, ডিম, দুধ, মাছ বা মাংসের মতো আমিষ জাতীয় খাদ্য রাখতে হয়। সেই সাথে পরিমাণমতো ক্যালরিও দিতে হয়। লক্ষণ দেখা দিলে দেরি না করে ডাক্তারের কাছে নিতে হবে।
+রোগ দুটির মূলে আছে আমিষের ঘাটতি। তাই শিশুর রোজকার খাবারে ডাল, ডিম, দুধ, মাছ বা মাংসের মতো আমিষ জাতীয় খাদ্য রাখতে হয়। সেই সঙ্গে পরিমাণমতো ক্যালরিও দিতে হয়। লক্ষণ দেখা দিলে দেরি না করে ডাক্তারের কাছে নিতে হবে।
 :::
