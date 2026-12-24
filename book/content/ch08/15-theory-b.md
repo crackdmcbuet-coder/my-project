@@ -12,7 +12,7 @@
 <p style="break-after:avoid"><strong>৩. দুটি ত্রিভুজ সর্বসম ($\cong$) হওয়ার শর্ত:</strong></p>
 
 - **বাহু-কোণ-বাহু:** দুই বাহু ও তাদের অন্তর্ভুক্ত কোণ সমান।
-- **কোণ-বাহু-কোণ:** দুই কোণ ও একটি অনুরূপ বাহু সমান।
+- **কোণ-বাহু-কোণ:** দুই কোণ ও তাদের সংলগ্ন (মাঝের) বাহু সমান।
 - **বাহু-বাহু-বাহু:** তিন বাহুই সমান।
 
 ত্রিভুজ দুটি সর্বসম প্রমাণ হলে তাদের বাকি সব অনুরূপ বাহু ও কোণও সমান হয়ে যায় — এটাই আমাদের লাভ।
@@ -390,7 +390,7 @@ $$\angle BAC + \angle DAC = \angle ACD + \angle ACB \quad \text{অর্থা�
 <thead><tr><th style="text-align:left;width:63%">ধাপ</th><th style="text-align:left;width:37%">যথার্থতা</th></tr></thead>
 <tbody>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) $AD \parallel BC$ এবং $AB$ তাদের ছেদক। সুতরাং $\angle A + \angle B = ২$ সমকোণ</td><td style="text-align:left">ছেদকের একই পাশের অন্তঃস্থ কোণদ্বয়ের সমষ্টি ২ সমকোণ</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(২) $\angle A = ১$ সমকোণ, সুতরাং $\angle B = ২$ সমকোণ $- ১$ সমকোণ $= ১$ সমকোণ</td><td style="text-align:left">(১) থেকে</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(২) $\angle A = ১$ সমকোণ, সুতরাং $\angle B = ২$ সমকোণ ${} - ১$ সমকোণ $= ১$ সমকোণ</td><td style="text-align:left">(১) থেকে</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) $\angle C = \angle A = ১$ সমকোণ এবং $\angle D = \angle B = ১$ সমকোণ</td><td style="text-align:left">সামান্তরিকের বিপরীত কোণ সমান (উপপাদ্য ২)</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৪) অতএব, $\angle A = \angle B = \angle C = \angle D = ১$ সমকোণ <strong>(প্রমাণিত)</strong></td><td style="text-align:left">(২) ও (৩) থেকে</td></tr>
 </tbody>

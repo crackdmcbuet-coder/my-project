@@ -1,7 +1,7 @@
 ## ১.৩ সংখ্যাকে দুইটি স্বাভাবিক সংখ্যার বর্গের সমষ্টিরূপে প্রকাশ
 
 ::: easy বিষয়টা কী?
-কোনো সংখ্যাকে নিজে নিজে গুণ করলে তার বর্গ পাওয়া যায়: $১^{২} = ১$, $২^{২} = ৪$, $৩^{২} = ৯$, $৪^{২} = ১৬$ ইত্যাদি। এই বর্গসংখ্যাগুলো থেকে **যেকোনো দুটি নিয়ে যোগ** করলে কোন কোন সংখ্যা বানানো যায় — সেটাই এখানে দেখার বিষয়। যেমন $৪ + ৯ = ১৩$, তাই $১৩ = ২^{২} + ৩^{২}\text{।}$ একই বর্গ দুবারও নেওয়া যায়: $৪ + ৪ = ৮$, তাই $৮ = ২^{২} + ২^{২}\text{।}$
+কোনো সংখ্যাকে নিজের সাথে গুণ করলে তার বর্গ পাওয়া যায়: $১^{২} = ১$, $২^{২} = ৪$, $৩^{২} = ৯$, $৪^{২} = ১৬$ ইত্যাদি। এই বর্গসংখ্যাগুলো থেকে **যেকোনো দুটি নিয়ে যোগ** করলে কোন কোন সংখ্যা বানানো যায় — সেটাই এখানে দেখার বিষয়। যেমন $৪ + ৯ = ১৩$, তাই $১৩ = ২^{২} + ৩^{২}\text{।}$ একই বর্গ দুবারও নেওয়া যায়: $৪ + ৪ = ৮$, তাই $৮ = ২^{২} + ২^{২}\text{।}$
 :::
 
 কিছু উদাহরণ:
@@ -114,7 +114,7 @@ $$\therefore\ ৩২৫ = ১^{২} + ১৮^{২} = ৬^{২} + ১৭^{২} = 
 3. বাকি চারটি ঘরে **বিজোড় সংখ্যা** ১, ৩, ৭, ৯ বসাও — প্রতিটি সারি ও কলামের যোগফল ১৫ করতে যেটি লাগে সেটি।
 :::
 
-<svg viewBox="0 0 480 120" width="460" data-caption="চিত্র: ৩ ক্রমের ম্যাজিক বর্গ গঠনের চারটি ধাপ (প্রতি ধাপে নতুন বসানো সংখ্যা হলুদ ঘরে)">
+<svg viewBox="0 0 480 120" width="398" data-caption="চিত্র: ৩ ক্রমের ম্যাজিক বর্গ গঠনের চারটি ধাপ (প্রতি ধাপে নতুন বসানো সংখ্যা হলুদ ঘরে)">
 <text x="51" y="16" font-size="11.5" text-anchor="middle" fill="#475569">ধাপ ১</text><rect x="6" y="24" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><rect x="36" y="24" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><rect x="66" y="24" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><rect x="6" y="54" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><rect x="36" y="54" width="30" height="30" fill="#fef3c7" stroke="#64748b" stroke-width="1"/><text x="51" y="73.8" font-size="13" text-anchor="middle" fill="#1e293b" font-weight="600">৫</text><rect x="66" y="54" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
 <rect x="6" y="84" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><rect x="36" y="84" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><rect x="66" y="84" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><rect x="6" y="24" width="90" height="90" fill="none" stroke="#1e293b" stroke-width="1.5"/><path d="M103,69 L125,69 M125,69 L120.6,71.3 M125,69 L120.6,66.7" fill="none" stroke="#475569" stroke-width="1.3" stroke-linecap="round"/><text x="177" y="16" font-size="11.5" text-anchor="middle" fill="#475569">ধাপ ২</text><rect x="132" y="24" width="30" height="30" fill="#fef3c7" stroke="#64748b" stroke-width="1"/><text x="147" y="43.8" font-size="13" text-anchor="middle" fill="#1e293b" font-weight="600">২</text>
 <rect x="162" y="24" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><rect x="192" y="24" width="30" height="30" fill="#fef3c7" stroke="#64748b" stroke-width="1"/><text x="207" y="43.8" font-size="13" text-anchor="middle" fill="#1e293b" font-weight="600">৪</text><rect x="132" y="54" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><rect x="162" y="54" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><text x="177" y="73.8" font-size="13" text-anchor="middle" fill="#1e293b" font-weight="600">৫</text><rect x="192" y="54" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><rect x="132" y="84" width="30" height="30" fill="#fef3c7" stroke="#64748b" stroke-width="1"/>
@@ -126,7 +126,7 @@ $$\therefore\ ৩২৫ = ১^{২} + ১৮^{২} = ৬^{২} + ১৭^{২} = 
 <rect x="414" y="84" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><text x="429" y="103.8" font-size="13" text-anchor="middle" fill="#1e293b" font-weight="600">১</text><rect x="444" y="84" width="30" height="30" fill="#ffffff" stroke="#64748b" stroke-width="1"/><text x="459" y="103.8" font-size="13" text-anchor="middle" fill="#1e293b" font-weight="600">৮</text><rect x="384" y="24" width="90" height="90" fill="none" stroke="#1e293b" stroke-width="1.5"/>
 </svg>
 
-ধাপ ৩ ও ৪-এ ফাঁকা ঘরের সংখ্যা এভাবে বের হয়েছে:
+চিত্রের ধাপ ৩ ও ৪-এ ফাঁকা ঘরের সংখ্যা এভাবে বের হয়েছে:
 
 - উপরের সারি: $২ + \square + ৪ = ১৫$, তাই ফাঁকা ঘরে $১৫ - ৬ = ৯$
 - নিচের সারি: $৬ + \square + ৮ = ১৫$, তাই ফাঁকা ঘরে $১৫ - ১৪ = ১$
@@ -142,7 +142,7 @@ $$\therefore\ ৩২৫ = ১^{২} + ১৮^{২} = ৬^{২} + ১৭^{২} = 
 | $৬ + ১ + ৮ = ১৫$ | $৪ + ৩ + ৮ = ১৫$ | |
 
 ::: tip কেন্দ্রে ৫-ই কেন?
-কেন্দ্রের ঘর দিয়ে চারটি রেখা যায়: মাঝের সারি, মাঝের কলাম ও দুটি কর্ণ। চারটির যোগফল মিলে $৪ \times ১৫ = ৬০\text{।}$ এই চার রেখায় ৯টি সংখ্যার প্রতিটি একবার করে আছে, শুধু কেন্দ্রের সংখ্যাটি আছে চারবার — অর্থাৎ বাড়তি তিনবার। তাই $৪৫ + ৩ \times \text{কেন্দ্রের সংখ্যা} = ৬০$, সুতরাং কেন্দ্রের সংখ্যা $= \dfrac{৬০ - ৪৫}{৩} = ৫\text{।}$
+কেন্দ্রের ঘর দিয়ে চারটি রেখা যায়: মাঝের সারি, মাঝের কলাম ও দুটি কর্ণ। চারটির যোগফল মিলে <span class="nb" style="white-space:nowrap">$৪ \times ১৫ = ৬০\text{।}$</span> এই চার রেখায় ৯টি সংখ্যার প্রতিটি একবার করে আছে, শুধু কেন্দ্রের সংখ্যাটি আছে চারবার — অর্থাৎ বাড়তি তিনবার। তাই $৪৫ + ৩ \times \text{কেন্দ্রের সংখ্যা} = ৬০$, সুতরাং <span class="nb" style="white-space:nowrap">কেন্দ্রের সংখ্যা $= \dfrac{৬০ - ৪৫}{৩} = ৫\text{।}$</span>
 
 সহজ করে মনে রাখো: **৩ ক্রমের ম্যাজিক বর্গে কেন্দ্রের সংখ্যা = ম্যাজিক সংখ্যা ÷ ৩।**
 :::
@@ -343,5 +343,5 @@ $$(১০০\text{ক} + ১০\text{খ} + \text{গ}) - (১০০\text{গ} +
 - দুই অঙ্কের সংখ্যা − উল্টো সংখ্যা $= ৯ \times \text{(অঙ্ক দুটির পার্থক্য)}$
 - তিন অঙ্কের সংখ্যা − উল্টো সংখ্যা $= ৯৯ \times \text{(প্রথম ও শেষ অঙ্কের পার্থক্য)}$
 
-অঙ্ক দুটি (তিন অঙ্কের সংখ্যায় প্রথম ও শেষ অঙ্ক) সমান হলে (যেমন ৫৫ বা ৩৭৩) বিয়োগফল ০ হয়; ০-কে ৯ বা ৯৯ দিয়ে ভাগ করলেও ভাগশেষ শূন্য — তাই নিয়ম তখনও ঠিক।
+অঙ্ক দুটি (তিন অঙ্কের সংখ্যায় প্রথম ও শেষ অঙ্ক) সমান হলে (যেমন ৫৫ বা ৩৭৩) বিয়োগফল ০ হয়; <span class="nb" style="white-space:nowrap">০-কে</span> ৯ বা ৯৯ দিয়ে ভাগ করলেও ভাগশেষ শূন্য — তাই নিয়ম তখনও ঠিক।
 :::

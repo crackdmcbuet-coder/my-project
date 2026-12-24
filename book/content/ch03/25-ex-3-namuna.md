@@ -124,7 +124,7 @@ $$\therefore ৩ \text{ মিটার} = (৩ \times ৩৯.৩৭) \text{ ই
 ::: sol খ-এর সমাধান
 পাড় জমির ভেতরে চারদিকে ৪ মিটার করে। তাই পুকুরের দৈর্ঘ্য ও প্রস্থ জমির চেয়ে $৪ + ৪ = ৮$ মিটার করে কম।
 
-<svg viewBox="0 0 390 248" width="300" data-caption="চিত্র: জমির ভেতরে চারদিকে ৪ মিটার পাড় রেখে পুকুর">
+<svg viewBox="0 0 390 248" width="266" data-caption="চিত্র: জমির ভেতরে চারদিকে ৪ মিটার পাড় রেখে পুকুর">
 <rect x="40" y="30" width="240" height="180" fill="#fde68a" stroke="#1e293b" stroke-width="1.5"/>
 <rect x="52" y="42" width="216" height="156" fill="#bfdbfe" stroke="#1e293b" stroke-width="1.5"/>
 <text x="160" y="22" font-size="13" text-anchor="middle">৮০ মিটার</text>

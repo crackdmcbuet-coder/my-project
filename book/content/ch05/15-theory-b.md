@@ -93,8 +93,7 @@ $$\begin{aligned}
 :::
 
 ::: example উদাহরণ ৫
-যোগফল নির্ণয় করো:
-
+যোগফল নির্ণয় করো:<br>
 (ক) ${\dfrac{a-b}{bc} + \dfrac{b-c}{ca} + \dfrac{c-a}{ab}}$
 
 (খ) ${\dfrac{১}{a^{২}-৫a+৬} + \dfrac{১}{a^{২}-৯} + \dfrac{১}{a^{২}+৪a+৩}}$
@@ -252,7 +251,9 @@ $$\begin{aligned}
 \dfrac{x}{(x-y)^{২}} - \dfrac{x+y}{x^{২}-y^{২}} &= \dfrac{x(x+y) - (x+y)(x-y)}{(x-y)^{২}(x+y)} \\
 &= \dfrac{x^{২}+xy-(x^{২}-y^{২})}{(x-y)^{২}(x+y)} \\
 &= \dfrac{x^{২}+xy-x^{২}+y^{২}}{(x-y)^{২}(x+y)} \\
-&= \dfrac{xy+y^{২}}{(x-y)^{২}(x+y)} \\
+&= \dfrac{xy+y^{২}}{(x-y)^{২}(x+y)}
+\end{aligned}$$
+$$\begin{aligned}
 &= \dfrac{y(x+y)}{(x-y)^{২}(x+y)} \\
 &= \dfrac{y}{(x-y)^{২}}
 \end{aligned}$$
@@ -289,7 +290,9 @@ ${x^{৩}-y^{৩} = (x-y)(x^{২}+xy+y^{২})}$, তাই ${\text{ল.সা.�
 $$\begin{aligned}
 \dfrac{x}{x^{২}+xy+y^{২}} - \dfrac{xy}{x^{৩}-y^{৩}} &= \dfrac{x(x-y) - xy}{x^{৩}-y^{৩}} \\
 &= \dfrac{x^{২}-xy-xy}{x^{৩}-y^{৩}} \\
-&= \dfrac{x^{২}-২xy}{x^{৩}-y^{৩}} \\
+&= \dfrac{x^{২}-২xy}{x^{৩}-y^{৩}}
+\end{aligned}$$
+$$\begin{aligned}
 &= \dfrac{x(x-২y)}{x^{৩}-y^{৩}}
 \end{aligned}$$
 
@@ -329,7 +332,9 @@ $$\begin{aligned}
 
 $$\begin{aligned}
 \dfrac{a^{২}bc}{ab^{২}c} + \dfrac{ab^{২}c}{abc^{২}} + \dfrac{abc^{২}}{a^{২}bc} &= \dfrac{a}{b} + \dfrac{b}{c} + \dfrac{c}{a} \\
-&= \dfrac{a \times ca}{b \times ca} + \dfrac{b \times ab}{c \times ab} + \dfrac{c \times bc}{a \times bc} \\
+&= \dfrac{a \times ca}{b \times ca} + \dfrac{b \times ab}{c \times ab} + \dfrac{c \times bc}{a \times bc}
+\end{aligned}$$
+$$\begin{aligned}
 &= \dfrac{ca^{২}}{abc} + \dfrac{ab^{২}}{abc} + \dfrac{bc^{২}}{abc} \\
 &= \dfrac{ca^{২}+ab^{২}+bc^{২}}{abc}
 \end{aligned}$$
@@ -409,7 +414,9 @@ $$\begin{aligned}
 $$\begin{aligned}
 &\dfrac{১}{১-a+a^{২}} - \dfrac{১}{১+a+a^{২}} - \dfrac{২a}{১+a^{২}+a^{৪}} \\
 &= \dfrac{(১+a+a^{২}) - (১-a+a^{২}) - ২a}{১+a^{২}+a^{৪}} \\
-&= \dfrac{১+a+a^{২}-১+a-a^{২}-২a}{১+a^{২}+a^{৪}} \\
+&= \dfrac{১+a+a^{২}-১+a-a^{২}-২a}{১+a^{২}+a^{৪}}
+\end{aligned}$$
+$$\begin{aligned}
 &= \dfrac{০}{১+a^{২}+a^{৪}} \\
 &= ০
 \end{aligned}$$

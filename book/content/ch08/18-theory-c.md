@@ -40,6 +40,8 @@
 
 মনে করি, $ABCD$ একটি ট্রাপিজিয়াম যেখানে $AB \parallel CD$, $AB = a$, $CD = b$ এবং $AB$ ও $CD$-এর লম্ব দূরত্ব $= h$।
 
+$C$ বিন্দু দিয়ে $DA \parallel CE$ আঁকি, যা $AB$-কে $E$ বিন্দুতে ছেদ করে। তাহলে $AECD$ চতুর্ভুজের $AE \parallel DC$ এবং $DA \parallel CE$, অর্থাৎ $AECD$ একটি সামান্তরিক।
+
 <svg viewBox="0 0 272 194.3" width="272" data-caption="চিত্র: ট্রাপিজিয়াম = সামান্তরিক AECD + ত্রিভুজ CEB">
 <polygon points="41,122.2 166,122.2 201,42.2 76,42.2" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <polygon points="166,122.2 231,122.2 201,42.2" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
@@ -62,8 +64,6 @@
 <text x="66.8" y="38" font-size="14" text-anchor="middle" font-style="italic" fill="#1e293b">D</text>
 <text x="166" y="138.2" font-size="14" text-anchor="middle" font-style="italic" fill="#1e293b">E</text>
 </svg>
-
-$C$ বিন্দু দিয়ে $DA \parallel CE$ আঁকি, যা $AB$-কে $E$ বিন্দুতে ছেদ করে। তাহলে $AECD$ চতুর্ভুজের $AE \parallel DC$ এবং $DA \parallel CE$, অর্থাৎ $AECD$ একটি সামান্তরিক।
 
 সামান্তরিকের বিপরীত বাহু সমান বলে $AE = DC = b$। সুতরাং $EB = AB - AE = a - b$।
 

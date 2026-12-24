@@ -136,7 +136,7 @@ OB^{২} &= OE^{২} + BE^{২} = ৩^{২} + ৪^{২} = ৯ + ১৬ = ২৫ 
 $O$ কেন্দ্রবিশিষ্ট দুইটি সমকেন্দ্রিক বৃত্ত $ABC$ ও $PQR$।
 
 <svg viewBox="0 0 280 250" width="280" data-caption="চিত্র: O কেন্দ্রবিশিষ্ট দুটি সমকেন্দ্রিক বৃত্ত ABC ও PQR">
-<circle cx="140" cy="122" r="110" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="140" cy="122" r="110" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
 <circle cx="140" cy="122" r="66" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
 <line x1="87.2" y1="161.6" x2="192.8" y2="161.6" stroke="#1e293b" stroke-width="1.6"/>
 <line x1="140" y1="122" x2="140" y2="161.6" stroke="#1e293b" stroke-width="1.4"/>
@@ -150,10 +150,10 @@ $O$ কেন্দ্রবিশিষ্ট দুইটি সমকেন�
 <text x="76.2" y="173.6" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
 <text x="203.8" y="173.6" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">B</text>
 <text x="140" y="179.6" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">M</text>
-<text x="98.6" y="137.3" font-size="12.5" text-anchor="middle" fill="#1e293b">৩ মি</text>
+<text x="98.6" y="137.3" font-size="12.5" text-anchor="middle" fill="#1e293b">৩ মি.</text>
 <text x="140" y="74" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">C</text>
 <line x1="184.2" y1="73" x2="213.6" y2="40.3" stroke="#1e293b" stroke-width="1.2"/>
-<text x="182.9" y="54.1" font-size="12.5" text-anchor="middle" fill="#1e293b">২ মি</text>
+<text x="182.9" y="54.1" font-size="12.5" text-anchor="middle" fill="#1e293b">২ মি.</text>
 <text x="63.3" y="222.7" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">P</text>
 <text x="230.7" y="209.6" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">Q</text>
 <text x="234.3" y="49.3" font-size="14" text-anchor="middle" fill="#1e293b" font-style="italic">R</text>

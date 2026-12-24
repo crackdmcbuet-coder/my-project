@@ -7,7 +7,7 @@
 ::: q ১
 একটি চতুর্ভুজ আঁকতে কয়টি অনন্য নিরপেক্ষ উপাত্তের প্রয়োজন?
 
-(ক) ৩টি   (খ) ৪টি   (গ) ৫টি   (ঘ) ৬টি
+(ক) ৩টি &emsp; (খ) ৪টি &emsp; (গ) ৫টি &emsp; (ঘ) ৬টি
 :::
 ::: sol
 **সঠিক উত্তর: (গ) ৫টি**
@@ -16,7 +16,7 @@
 :::
 
 ::: q ২
-একটি আয়তের সন্নিহিত বাহুদ্বয়ের দৈর্ঘ্য ৪ সেমি ও ৩ সেমি হলে এর—
+একটি আয়তের সন্নিহিত বাহুদ্বয়ের দৈর্ঘ্য ৪ সেমি এবং ৩ সেমি হলে এর—
 
 i. অর্ধ পরিসীমা ৭ সেমি
 
@@ -26,7 +26,7 @@ iii. ক্ষেত্রফল ১২ বর্গ সেমি
 
 নিচের কোনটি সঠিক?
 
-(ক) i ও ii   (খ) i ও iii   (গ) ii ও iii   (ঘ) i, ii ও iii
+(ক) i ও ii &emsp; (খ) i ও iii &emsp; (গ) ii ও iii &emsp; (ঘ) i, ii ও iii
 :::
 ::: sol
 **সঠিক উত্তর: (ঘ) i, ii ও iii**
@@ -38,7 +38,7 @@ iii. ক্ষেত্রফল ১২ বর্গ সেমি
 তিনটিই সঠিক।
 :::
 
-**নিচের চিত্রের আলোকে ৩ ও ৪ নম্বর প্রশ্নের উত্তর দাও:**
+<p style="break-after:avoid"><strong>নিচের চিত্রের আলোকে ৩ ও ৪ নম্বর প্রশ্নের উত্তর দাও:</strong></p>
 
 <svg viewBox="0 0 250 293" width="250" data-caption="চিত্র: বহুনির্বাচনি প্রশ্ন ৩ ও ৪-এর চিত্র">
 <g transform="translate(62,264.9)">
@@ -77,14 +77,14 @@ iii. ক্ষেত্রফল ১২ বর্গ সেমি
 ::: q ৩
 $BD =$ কত সেমি?
 
-(ক) ৭   (খ) ৮   (গ) ১০   (ঘ) ১২
+(ক) ৭ &emsp; (খ) ৮ &emsp; (গ) ১০ &emsp; (ঘ) ১২
 :::
 ::: sol
 **সঠিক উত্তর: (গ) ১০**
 
-$\angle ADB = \angle DBC$, আর এরা একান্তর কোণ; তাই $AD \parallel BC$। আবার $AD = BC$। সুতরাং $ABCD$ একটি সামান্তরিক।
+$\angle ADB = \angle DBC$, আর এরা একান্তর কোণ; তাই $AD \parallel BC$। আবার $AD = BC$। এক জোড়া বিপরীত বাহু সমান ও সমান্তরাল, সুতরাং $ABCD$ একটি সামান্তরিক।
 
-$B, C, E$ একই সরলরেখায় এবং $\angle DCE = ৯০^{\circ}$; তাই $\angle DCB = ১৮০^{\circ} - ৯০^{\circ} = ৯০^{\circ}$। একটি কোণ সমকোণ বলে সামান্তরিকটি একটি আয়ত।
+চিত্র অনুসারে $B, C, E$ একই সরলরেখায় এবং $\angle DCE = ৯০^{\circ}$; তাই $\angle DCB = ১৮০^{\circ} - ৯০^{\circ} = ৯০^{\circ}$। একটি কোণ সমকোণ বলে সামান্তরিকটি একটি আয়ত।
 
 সমকোণী $\triangle BCD$-এ $BC = AD = ৬$ সেমি ও $DC = ৮$ সেমি।
 
@@ -94,7 +94,7 @@ $$BD = \sqrt{BC^{২} + DC^{২}} = \sqrt{৬^{২} + ৮^{২}} = \sqrt{১০�
 ::: q ৪
 চতুর্ভুজ $ABED$-এর পরিসীমা কত সেমি?
 
-(ক) ২৪   (খ) ২৬   (গ) ৩০   (ঘ) ৩৬
+(ক) ২৪ &emsp; (খ) ২৬ &emsp; (গ) ৩০ &emsp; (ঘ) ৩৬
 :::
 ::: sol
 **সঠিক উত্তর: (ঘ) ৩৬**
@@ -112,7 +112,7 @@ $$\text{পরিসীমা} = ৮ + ১২ + ১০ + ৬ = ৩৬ \text{ স
 ### সৃজনশীল প্রশ্ন
 
 ::: q ৫
-একটি সামান্তরিকের দুইটি সন্নিহিত বাহুর দৈর্ঘ্য ৪ সেমি ও ৩ সেমি এবং এদের অন্তর্ভুক্ত কোণ $৬০^{\circ}$।
+একটি সামান্তরিকের দুইটি সন্নিহিত বাহু ৪ সেমি ও ৩ সেমি এবং এদের অন্তর্ভুক্ত কোণ $৬০^{\circ}$।
 
 ক. প্রদত্ত তথ্যগুলো চিত্রের মাধ্যমে প্রকাশ করো।
 
@@ -181,7 +181,7 @@ $$\text{পরিসীমা} = ৮ + ১২ + ১০ + ৬ = ৩৬ \text{ স
 <text x="39.4" y="-18.9" font-size="11" text-anchor="middle" fill="#0f766e">৬০°</text>
 <text x="-10.6" y="12" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">B</text>
 <text x="131.6" y="18.1" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">C</text>
-<text x="36.4" y="-81.7" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
+<text x="28" y="-83" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
 <text x="64" y="16.2" font-size="13" text-anchor="middle" fill="#1e293b">৪ সেমি</text>
 <text x="0.5" y="-50.5" font-size="13" text-anchor="middle" fill="#1e293b">৩ সেমি</text>
 <text x="187.5" y="-88.2" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">D</text>
@@ -194,7 +194,7 @@ $$\text{পরিসীমা} = ৮ + ১২ + ১০ + ৬ = ৩৬ \text{ স
 
 $\therefore \triangle ABC \cong \triangle ADC$ [বাহু-বাহু-বাহু উপপাদ্য]
 
-সুতরাং $\angle BAC = \angle DCA$; এরা একান্তর কোণ, তাই $AB \parallel CD$। একই ভাবে $\angle BCA = \angle DAC$, তাই $BC \parallel AD$।
+সুতরাং $\angle BAC = \angle DCA$; এরা একান্তর কোণ, তাই $AB \parallel CD$। একইভাবে $\angle BCA = \angle DAC$, তাই $BC \parallel AD$।
 
 অতএব $ABCD$ একটি সামান্তরিক, যার $BC = ৪$ সেমি, $AB = ৩$ সেমি ও $\angle ABC = ৬০^{\circ}$।
 :::
@@ -266,14 +266,14 @@ $\therefore \triangle ABC \cong \triangle ADC$ [বাহু-বাহু-বা
 <text x="94" y="15" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">O</text>
 <text x="44.1" y="-4.5" font-size="11" text-anchor="middle" fill="#1e293b">৩.৫ সেমি</text>
 <text x="168" y="-4.5" font-size="11" text-anchor="middle" fill="#1e293b">৩.৫ সেমি</text>
-<text x="133.6" y="-48.5" font-size="11" text-anchor="middle" fill="#1e293b">৩.৫ সেমি</text>
-<text x="133.6" y="56.5" font-size="11" text-anchor="middle" fill="#1e293b">৩.৫ সেমি</text>
+<text x="131" y="-38" font-size="11" text-anchor="middle" fill="#1e293b">৩.৫ সেমি</text>
+<text x="131" y="46" font-size="11" text-anchor="middle" fill="#1e293b">৩.৫ সেমি</text>
 </g>
 </svg>
 
 **প্রমাণ:** অঙ্কন অনুসারে $OA = OB = OC = OD = ৩.৫$ সেমি এবং $O$ বিন্দুর চারটি কোণই সমকোণ।
 
-তাই $\triangle AOB$, $\triangle BOC$, $\triangle COD$ ও $\triangle DOA$ পরস্পর সর্বসম [বাহু-কোণ-বাহু উপপাদ্য]। সুতরাং $AB = BC = CD = DA$, অর্থাৎ $ABCD$ একটি রম্বস।
+তাই $\triangle AOB$, $\triangle BOC$, $\triangle COD$ ও $\triangle DOA$ পরস্পর সর্বসম [বাহু-কোণ-বাহু উপপাদ্য]। সুতরাং $AB = BC = CD = DA$। বিপরীত বাহুগুলো পরস্পর সমান বলে $ABCD$ একটি সামান্তরিক, এবং এর সন্নিহিত বাহুগুলোও সমান; অর্থাৎ $ABCD$ একটি রম্বস।
 
 আবার $\triangle AOB$ সমকোণী ও সমদ্বিবাহু ($OA = OB$), তাই $\angle OBA = ৪৫^{\circ}$। একই কারণে $\angle OBC = ৪৫^{\circ}$। সুতরাং $\angle ABC = ৪৫^{\circ} + ৪৫^{\circ} = ৯০^{\circ}$।
 
@@ -281,7 +281,7 @@ $\therefore \triangle ABC \cong \triangle ADC$ [বাহু-বাহু-বা
 
 $\therefore ABCD$-ই নির্ণেয় বর্গ।
 
-*যাচাই:* বর্গটির বাহু $= \sqrt{৩.৫^{২} + ৩.৫^{২}} = \sqrt{২৪.৫} \approx ৪.৯৫$ সেমি। রুলার দিয়ে মেপে দেখো, প্রায় ৪.৯–৫ সেমি পাবে।
+*যাচাই:* বর্গটির বাহু $= \sqrt{৩.৫^{২} + ৩.৫^{২}} = \sqrt{২৪.৫} \approx ৪.৯৫$ সেমি। রুলার দিয়ে মেপে দেখো, প্রায় ৪.৯ থেকে ৫ সেমি পাবে।
 :::
 
 ::: q ৬
@@ -332,7 +332,7 @@ $\angle x = ৭৫^{\circ}$ আঁকতে হবে। $৭৫^{\circ} = ৬�
 
 **(৩)** $Q$ ও $R$-কে কেন্দ্র করে একই ব্যাসার্ধ নিয়ে দুইটি বৃত্তচাপ আঁকি; এরা $S$ বিন্দুতে ছেদ করে। $B, S$ যোগ করি। $BS$ রেখা প্রথম চাপটিকে $T$ বিন্দুতে ছেদ করে। তাহলে $\angle PBT = ৯০^{\circ}$।
 
-**(৪)** $Q$ ও $T$-কে কেন্দ্র করে একই ব্যাসার্ধ নিয়ে দুইটি বৃত্তচাপ আঁকি; এরা $U$ বিন্দুতে ছেদ করে। $B$ থেকে $U$ বিন্দু দিয়ে $BF$ রশ্মি আঁকি।
+**(৪)** $Q$ ও $T$-কে কেন্দ্র করে $QT$-এর অর্ধেকের চেয়ে বড় একই ব্যাসার্ধ নিয়ে $\angle QBT$-এর অভ্যন্তরে দুইটি বৃত্তচাপ আঁকি; এরা $U$ বিন্দুতে ছেদ করে। $B$ থেকে $U$ বিন্দু দিয়ে $BF$ রশ্মি আঁকি।
 
 তাহলে $\angle EBF = ৭৫^{\circ} = \angle x$।
 
@@ -363,7 +363,7 @@ $\angle x = ৭৫^{\circ}$ আঁকতে হবে। $৭৫^{\circ} = ৬�
 <text x="68" y="15" font-size="12" text-anchor="middle" fill="#1e293b" font-style="italic">P</text>
 <text x="44.5" y="-48.6" font-size="12" text-anchor="middle" fill="#1e293b" font-style="italic">Q</text>
 <text x="-43.5" y="-52.6" font-size="12" text-anchor="middle" fill="#1e293b" font-style="italic">R</text>
-<text x="-12" y="-111.1" font-size="12" text-anchor="middle" fill="#1e293b" font-style="italic">S</text>
+<text x="-19" y="-112" font-size="12" text-anchor="middle" fill="#1e293b" font-style="italic">S</text>
 <text x="-10" y="-50" font-size="12" text-anchor="middle" fill="#1e293b" font-style="italic">T</text>
 <text x="40.2" y="-99.6" font-size="12" text-anchor="middle" fill="#1e293b" font-style="italic">U</text>
 <text x="-10" y="12" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">B</text>
@@ -386,6 +386,10 @@ $\angle x = ৭৫^{\circ}$ আঁকতে হবে। $৭৫^{\circ} = ৬�
 **(৩)** $A$-কে কেন্দ্র করে ৬ সেমি এবং $C$-কে কেন্দ্র করে ৪.৫ সেমি ব্যাসার্ধ নিয়ে $\angle ABC$-এর অভ্যন্তরে দুইটি বৃত্তচাপ আঁকি। এরা পরস্পরকে $D$ বিন্দুতে ছেদ করে।
 
 **(৪)** $A, D$ এবং $C, D$ যোগ করি। তাহলে $ABCD$-ই উদ্দিষ্ট আয়ত।
+
+**প্রমাণ:** অঙ্কন অনুসারে $AD = BC = ৬$ সেমি এবং $AB = CD = ৪.৫$ সেমি। বিপরীত বাহুগুলো পরস্পর সমান বলে $ABCD$ একটি সামান্তরিক। আবার $\angle ABC = ৯০^{\circ}$।
+
+যে সামান্তরিকের একটি কোণ সমকোণ, সেটি আয়ত। $\therefore ABCD$-ই নির্ণেয় আয়ত।
 
 <svg viewBox="0 0 335 211" width="335" data-caption="চিত্র: ৬ সেমি ও ৪.৫ সেমি সন্নিহিত বাহুর আয়ত ABCD">
 <g transform="translate(77.4,179)">
@@ -412,7 +416,7 @@ $\angle x = ৭৫^{\circ}$ আঁকতে হবে। $৭৫^{\circ} = ৬�
 <text x="11" y="-156" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">F</text>
 <text x="-10.6" y="12" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">B</text>
 <text x="183.6" y="18.1" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">C</text>
-<text x="-13" y="-130.4" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
+<text x="-19" y="-130.4" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
 <text x="90" y="16.2" font-size="13" text-anchor="middle" fill="#1e293b">৬ সেমি</text>
 <text x="-35.1" y="-89.8" font-size="13" text-anchor="middle" fill="#1e293b">৪.৫ সেমি</text>
 <text x="191.5" y="-140.1" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">D</text>
@@ -420,10 +424,6 @@ $\angle x = ৭৫^{\circ}$ আঁকতে হবে। $৭৫^{\circ} = ৬�
 <text x="215.1" y="-62.8" font-size="13" text-anchor="middle" fill="#1e293b">৪.৫ সেমি</text>
 </g>
 </svg>
-
-**প্রমাণ:** অঙ্কন অনুসারে $AD = BC = ৬$ সেমি এবং $AB = CD = ৪.৫$ সেমি। বিপরীত বাহুগুলো পরস্পর সমান বলে $ABCD$ একটি সামান্তরিক। আবার $\angle ABC = ৯০^{\circ}$।
-
-যে সামান্তরিকের একটি কোণ সমকোণ, সেটি আয়ত। $\therefore ABCD$-ই নির্ণেয় আয়ত।
 :::
 
 ::: sol গ-এর সমাধান
@@ -445,17 +445,29 @@ $\angle x = ৭৫^{\circ}$ আঁকতে হবে। $৭৫^{\circ} = ৬�
 
 তাহলে $ABCD$-ই উদ্দিষ্ট ট্রাপিজিয়াম।
 
-<svg viewBox="0 0 303 245" width="303" data-caption="চিত্র: BC = ৬ সেমি ও AD = ৪.৫ সেমি সমান্তরাল বাহুর ট্রাপিজিয়াম ABCD (নীল ড্যাশ-রেখা PD ∥ BA, ∠CPD = ৭৫°)">
-<g transform="translate(28.7,213.9)">
+**প্রমাণ:** $\angle CPD = \angle CBA = ৭৫^{\circ}$; এরা অনুরূপ কোণ, তাই $PD \parallel BA$। আবার অঙ্কন অনুসারে $BA = PD$।
+
+$B, D$ যোগ করি। $\triangle ABD$ ও $\triangle PDB$-এ $AB = PD$, $BD$ সাধারণ বাহু এবং ${\angle ABD = \angle PDB}$ [একান্তর কোণ, কারণ $AB \parallel PD$]।
+
+$\therefore \triangle ABD \cong \triangle PDB$ [বাহু-কোণ-বাহু উপপাদ্য]
+
+সুতরাং $AD = PB = ৪.৫$ সেমি এবং $\angle ADB = \angle PBD$। শেষের কোণ দুটি একান্তর কোণ, তাই $AD \parallel BP$, অর্থাৎ $AD \parallel BC$।
+
+অতএব $ABCD$ চতুর্ভুজে $AD \parallel BC$, $BC = ৬$ সেমি, $AD = ৪.৫$ সেমি, $\angle ABC = ৭৫^{\circ}$ ও $\angle BCD = ৮৫^{\circ}$।
+
+$\therefore ABCD$-ই নির্ণেয় ট্রাপিজিয়াম।
+
+<svg viewBox="0 0 303 252" width="303" data-caption="চিত্র: BC = ৬ সেমি ও AD = ৪.৫ সেমি সমান্তরাল বাহুর ট্রাপিজিয়াম ABCD (নীল ড্যাশ-রেখা PD ∥ BA, ∠CPD = ৭৫°)">
+<g transform="translate(28.7,220.8)">
 <polygon points="0,0 228,0 214,-160.4 43,-160.4" fill="#e6f4f1" stroke="none"/>
 <line x1="0" y1="0" x2="262.2" y2="-0" stroke="#64748b" stroke-width="1.1" stroke-linecap="round"/>
 <polygon points="262.2,-0 256.1,-2.6 256.1,2.6" fill="#64748b"/>
 <line x1="0" y1="0" x2="50.8" y2="-189.7" stroke="#64748b" stroke-width="1.1" stroke-linecap="round"/>
 <polygon points="50.8,-189.7 46.8,-184.5 51.8,-183.2" fill="#64748b"/>
-<line x1="228" y1="0" x2="211.3" y2="-190.6" stroke="#64748b" stroke-width="1.1" stroke-linecap="round"/>
-<polygon points="211.3,-190.6 209.3,-184.4 214.4,-184.8" fill="#64748b"/>
-<line x1="171" y1="0" x2="221.8" y2="-189.7" stroke="#64748b" stroke-width="1.1" stroke-linecap="round"/>
-<polygon points="221.8,-189.7 217.8,-184.5 222.8,-183.2" fill="#64748b"/>
+<line x1="228" y1="0" x2="210" y2="-205.8" stroke="#64748b" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="210,-205.8 208,-199.5 213.1,-200" fill="#64748b"/>
+<line x1="171" y1="0" x2="220.9" y2="-186.1" stroke="#64748b" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="220.9,-186.1 216.8,-180.9 221.8,-179.5" fill="#64748b"/>
 <line x1="0" y1="0" x2="0" y2="-61.7" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4 3" stroke-linecap="round"/>
 <path d="M30.1 4.2 A30.4 30.4 0 0 0 -18.7 -24" fill="none" stroke="#c2410c" stroke-width="1.1" stroke-linecap="round"/>
 <path d="M21.8 -29.1 A30.4 30.4 0 0 0 9.5 -22.1" fill="none" stroke="#c2410c" stroke-width="1.1" stroke-linecap="round"/>
@@ -479,31 +491,19 @@ $\angle x = ৭৫^{\circ}$ আঁকতে হবে। $৭৫^{\circ} = ৬�
 <circle cx="171" cy="0" r="2" fill="#1e293b"/>
 <text x="260.2" y="15" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">E</text>
 <text x="42.6" y="-190.9" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">F</text>
-<text x="225.3" y="-182.6" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">G</text>
-<text x="205.8" y="-181.7" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">H</text>
+<text x="197" y="-197.8" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">G</text>
+<text x="233.9" y="-178.1" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">H</text>
 <text x="42.8" y="-29" font-size="11" text-anchor="middle" fill="#0f766e">৭৫°</text>
 <text x="205.6" y="-16.9" font-size="10.5" text-anchor="middle" fill="#0f766e">৮৫°</text>
 <text x="-10.6" y="12" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">B</text>
 <text x="235" y="16.7" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">C</text>
 <text x="29.9" y="-166.7" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
-<text x="228.7" y="-153.2" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">D</text>
-<text x="173" y="17" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">P</text>
+<text x="237" y="-155" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">D</text>
+<text x="184" y="17" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">P</text>
 <text x="85.5" y="15.9" font-size="11.5" text-anchor="middle" fill="#1e293b">৪.৫ সেমি</text>
 <text x="119.9" y="-166" font-size="11.5" text-anchor="middle" fill="#1e293b">৪.৫ সেমি</text>
 </g>
 </svg>
-
-**প্রমাণ:** $\angle CPD = \angle CBA = ৭৫^{\circ}$; এরা অনুরূপ কোণ, তাই $PD \parallel BA$। আবার অঙ্কন অনুসারে $BA = PD$।
-
-$B, D$ যোগ করি। $\triangle ABD$ ও $\triangle PDB$-এ $AB = PD$, $BD$ সাধারণ বাহু এবং $\angle ABD = \angle PDB$ [একান্তর কোণ, কারণ $AB \parallel PD$]।
-
-$\therefore \triangle ABD \cong \triangle PDB$ [বাহু-কোণ-বাহু উপপাদ্য]
-
-সুতরাং $AD = PB = ৪.৫$ সেমি এবং $\angle ADB = \angle PBD$। শেষের কোণ দুটি একান্তর কোণ, তাই $AD \parallel BP$, অর্থাৎ $AD \parallel BC$।
-
-অতএব $ABCD$ চতুর্ভুজে $AD \parallel BC$, $BC = ৬$ সেমি, $AD = ৪.৫$ সেমি, $\angle ABC = ৭৫^{\circ}$ ও $\angle BCD = ৮৫^{\circ}$।
-
-$\therefore ABCD$-ই নির্ণেয় ট্রাপিজিয়াম।
 
 *লক্ষ করো:* $৮৫^{\circ}$ কোণ শুধু কম্পাস দিয়ে আঁকা যায় না, তাই ওই একটি কোণের জন্য চাঁদা লাগবে।
 :::
@@ -511,13 +511,13 @@ $\therefore ABCD$-ই নির্ণেয় ট্রাপিজিয়া
 ### সংক্ষিপ্ত-উত্তর প্রশ্ন
 
 ::: q ৭
-ক) একটি চতুর্ভুজের বাহুগুলোর দৈর্ঘ্য ২ সেমি, ৩ সেমি, ৩.৫ সেমি ও ৪.৫ সেমি হলে, চতুর্ভুজটির পরিসীমা কত?
+ক) চতুর্ভুজের বাহু চারটির দৈর্ঘ্য যথাক্রমে ২ সেমি, ৩ সেমি, ৩.৫ সেমি ও ৪.৫ সেমি হলে, এর পরিসীমা নির্ণয় করো।
 
-খ) একটি ট্রাপিজিয়ামের সমান্তরাল বাহুদ্বয়ের দৈর্ঘ্য ৭ সেমি ও ৫ সেমি এবং এদের মধ্যবর্তী লম্ব দূরত্ব ৪ সেমি হলে, এর ক্ষেত্রফল কত?
+খ) ট্রাপিজিয়ামের সমান্তরাল বাহুর দৈর্ঘ্য ৭ সেমি ও ৫ সেমি এবং তাদের মধ্যে লম্ব দূরত্ব ৪ সেমি হলে, এর ক্ষেত্রফল নির্ণয় করো।
 
 গ) একটি ঘনকের ধার ৩ সেমি হলে, এর সমগ্র পৃষ্ঠের ক্ষেত্রফল কত?
 
-ঘ) একটি রম্বসের একটি কোণ $৭৫^{\circ}$ হলে, এর সন্নিহিত অপর কোণের পরিমাণ কত?
+ঘ) রম্বসের একটি কোণ $৭৫^{\circ}$ হলে, সন্নিহিত অপর কোণটি নির্ণয় করো।
 :::
 
 ::: sol ক-এর সমাধান
@@ -533,8 +533,7 @@ $$= (২ + ৩ + ৩.৫ + ৪.৫) \text{ সেমি} = ১৩ \text{ সে�
 
 $$\begin{aligned}
 \text{ট্রাপিজিয়াম ক্ষেত্রের ক্ষেত্রফল} &= \dfrac{১}{২}(a + b)h \\
-&= \dfrac{১}{২} \times (৭ + ৫) \times ৪ \\
-&= \dfrac{১}{২} \times ১২ \times ৪ = ২৪ \text{ বর্গ সেমি}
+&= \dfrac{১}{২} \times (৭ + ৫) \times ৪ = \dfrac{১}{২} \times ১২ \times ৪ = ২৪ \text{ বর্গ সেমি}
 \end{aligned}$$
 
 **উত্তর:** ২৪ বর্গ সেমি
@@ -549,7 +548,7 @@ $$\text{সমগ্র পৃষ্ঠের ক্ষেত্রফল} = ৬
 :::
 
 ::: sol ঘ-এর সমাধান
-রম্বস একটি সামান্তরিক, তাই এর বিপরীত বাহুগুলো সমান্তরাল। পাশাপাশি (সন্নিহিত) দুটি কোণ হলো দুই সমান্তরাল বাহুর ছেদকের একই পাশের অন্তঃস্থ কোণ; এদের সমষ্টি $১৮০^{\circ}$।
+রম্বস একটি সামান্তরিক। এর পাশাপাশি দুটি কোণ হলো দুই সমান্তরাল বাহুর ছেদকের একই পাশের অন্তঃস্থ কোণ; এদের সমষ্টি $১৮০^{\circ}$।
 
 $$\text{সন্নিহিত অপর কোণ} = ১৮০^{\circ} - ৭৫^{\circ} = ১০৫^{\circ}$$
 

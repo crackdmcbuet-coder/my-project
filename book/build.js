@@ -19,8 +19,8 @@ const mdContainer = require('markdown-it-container');
 const katex = require('katex');
 
 const ROOT = __dirname;
-const CONTENT = path.join(ROOT, 'content');
-const DIST = path.join(ROOT, 'dist');
+let CONTENT = path.join(ROOT, 'content');
+let DIST = path.join(ROOT, 'dist');
 
 /* বইয়ের তথ্য — লেখক/প্রকাশক/মূল্য বসালে নামপত্র ও প্রচ্ছদে দেখাবে; ফাঁকা রাখলে বাদ যাবে */
 const BOOK = {
@@ -50,7 +50,19 @@ const CHAPTERS = [
   { n: 11, dir: 'ch11', title: 'তথ্য ও উপাত্ত', tb: '১৫৯–১৭৪' },
 ];
 
-const ORD = ['', 'প্রথম', 'দ্বিতীয়', 'তৃতীয়', 'চতুর্থ', 'পঞ্চম', 'ষষ্ঠ', 'সপ্তম', 'অষ্টম', 'নবম', 'দশম', 'একাদশ'];
+// অন্য বই:  node build.js --book <slug> …  →  books/<slug>/book.json (book, out, chapters) ও books/<slug>/content/
+const BOOK_SLUG = (() => { const i = process.argv.indexOf('--book'); return i > -1 ? process.argv[i + 1] : null; })();
+if (BOOK_SLUG) {
+  const base = path.join(ROOT, 'books', BOOK_SLUG);
+  const cfg = JSON.parse(fs.readFileSync(path.join(base, 'book.json'), 'utf8'));
+  Object.assign(BOOK, cfg.book || {});
+  Object.assign(OUT, cfg.out || {});
+  CHAPTERS.length = 0; CHAPTERS.push(...cfg.chapters);
+  CONTENT = path.join(base, 'content');
+  DIST = path.join(ROOT, 'dist', BOOK_SLUG);
+}
+
+const ORD = ['', 'প্রথম', 'দ্বিতীয়', 'তৃতীয়', 'চতুর্থ', 'পঞ্চম', 'ষষ্ঠ', 'সপ্তম', 'অষ্টম', 'নবম', 'দশম', 'একাদশ', 'দ্বাদশ', 'ত্রয়োদশ', 'চতুর্দশ', 'পঞ্চদশ', 'ষোড়শ', 'সপ্তদশ', 'অষ্টাদশ', 'ঊনবিংশ', 'বিংশ'];
 const bn = (s) => String(s).replace(/[0-9]/g, (d) => '০১২৩৪৫৬৭৮৯'[d]);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 

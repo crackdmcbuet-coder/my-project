@@ -286,9 +286,9 @@ $x^{৪} - ১ = (x^{২}+১)(x^{২}-১)$ লিখে থেমে গেল
 <text x="216" y="30" font-size="14">৪</text>
 <text x="50" y="100" font-size="14" font-style="italic">x</text>
 <text x="50" y="185" font-size="14">৩</text>
-<text x="117" y="100" font-size="14" font-style="italic">x²</text>
-<text x="211" y="100" font-size="14">৪x</text>
-<text x="116" y="185" font-size="14">৩x</text>
+<text x="117" y="100" font-size="14" font-style="italic">x<tspan dx="2" dy="-6" font-size="10" font-style="normal">২</tspan></text>
+<text x="211" y="100" font-size="14">৪<tspan font-style="italic">x</tspan></text>
+<text x="116" y="185" font-size="14">৩<tspan font-style="italic">x</tspan></text>
 <text x="211" y="185" font-size="14">১২</text>
 </svg>
 

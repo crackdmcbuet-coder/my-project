@@ -141,8 +141,9 @@ h2, h3, h4 { font-family: var(--sans); break-after: avoid; line-height: 1.4; pos
 h2 { font-size: 15pt; color: #fff; background: var(--brand); margin: 6mm 0 3mm; padding: 1.6mm 4mm; border-radius: 1.5mm; }
 h3 { font-size: 12.6pt; color: var(--brand-dark); margin: 3.3mm 0 1.2mm; padding-top: 1.2mm; padding-bottom: 0.8mm; border-bottom: 1.5px solid #99d5cb; }
 h4 { font-size: 11pt; color: #0f172a; margin: 2.2mm 0 0.8mm; padding-top: 1mm; }
-.part-ex:has(> h2:first-child) { break-before: page; }
-.part-ex + .part:not(.part-ex) { break-before: page; }
+/* অনুশীলনী আগের লেখার পরেই শুরু হয় (জোর করে নতুন পৃষ্ঠা নয়), তবে শিরোনামের নিচে যথেষ্ট জায়গা না থাকলে পরের পৃষ্ঠায় যায় */
+.part > h2:first-child { break-inside: avoid; }
+.part:not(:first-of-type) > h2:first-child { margin-top: 8mm; }
 .part-ex h2 { background: #c2410c; }
 .part-ex h3 { color: #9a3412; border-bottom-color: #fdba74; }
 
@@ -178,6 +179,8 @@ h4 { font-size: 11pt; color: #0f172a; margin: 2.2mm 0 0.8mm; padding-top: 1mm; }
 
 /* ---------- সারণি ---------- */
 table { border-collapse: collapse; margin: 2.4mm auto; font-size: 0.95em; break-inside: avoid; max-width: 100%; }
+/* পুরো প্রস্থের সারণির ডান বর্ডার যেন কাটা না পড়ে */
+table[style*="width:100%"] { width: calc(100% - 2px) !important; }
 /* লম্বা সারণি (৯+ সারি) পৃষ্ঠার মাঝে ভাঙতে পারে; কোনো সারি মাঝখান থেকে ভাঙে না */
 table:has(tbody tr:nth-child(9)) { break-inside: auto; }
 tr { break-inside: avoid; }

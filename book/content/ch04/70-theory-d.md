@@ -337,7 +337,7 @@ $$\begin{aligned}
 **একই তিনটি রাশি দিয়ে দুটোই:** <span class="nb" style="white-space:nowrap">$x^{২} - ৪ = (x+২)(x-২)$,</span> $x^{২} + ৪x + ৪ = (x+২)^{২}$ ও <span class="nb" style="white-space:nowrap">$x^{২} + ২x = x(x+২)$।</span>
 
 - গ.সা.গু.: তিনটিতেই আছে শুধু <span class="nb" style="white-space:nowrap">$(x+২)$,</span> সবচেয়ে ছোট ঘাত <span class="nb" style="white-space:nowrap">$১$।</span> তাই গ.সা.গু. <span class="nb" style="white-space:nowrap">$= (x+২)$।</span>
-- ল.সা.গু.: যত রকম উৎপাদক — <span class="nb" style="white-space:nowrap">$x$,</span> <span class="nb" style="white-space:nowrap">$(x+২)$,</span> <span class="nb" style="white-space:nowrap">$(x-২)$;</span> <span class="nb" style="white-space:nowrap">$(x+২)$-এর</span> সবচেয়ে বড় ঘাত <span class="nb" style="white-space:nowrap">$২$।</span> তাই ল.সা.গু. <span class="nb" style="white-space:nowrap">$= x(x+২)^{২}(x-২)$।</span>
+- ল.সা.গু.: যত রকম উৎপাদক — <span class="nb" style="white-space:nowrap">$x$,</span> <span class="nb" style="white-space:nowrap">$(x+২)$,</span> <span class="nb" style="white-space:nowrap">$(x-২)$;</span> <span class="nb" style="white-space:nowrap">$(x+২)$-এর</span> সবচেয়ে বড় ঘাত <span class="nb" style="white-space:nowrap">$২$।</span> তাই <span class="nb" style="white-space:nowrap">ল.সা.গু. $= x(x+২)^{২}(x-২)$।</span>
 
 ::: warn যে ভুলগুলো বেশি হয়
 - রাশিকে উৎপাদকে না ভেঙেই গ.সা.গু. বা ল.সা.গু. লিখে ফেলা। $x^{২} - ৯$ ও $x^{২} - ৩x$ দেখে মনে হয় কিছুই সাধারণ নেই, অথচ ভাঙলে দুটিতেই $(x-৩)$ পাওয়া যায়।

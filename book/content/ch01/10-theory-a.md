@@ -16,7 +16,7 @@
 
 ### পাঠ্যবইয়ের দুটি চিত্র
 
-<svg viewBox="0 0 440 200" width="430" data-caption="চিত্র: দুই রকম প্যাটার্ন — বাঁয়ে টাইলস সাজানোর নিয়ম, ডানে সংখ্যা সাজানোর নিয়ম (১ + ৩ = ৪)">
+<svg viewBox="0 0 440 200" width="410" data-caption="চিত্র: দুই রকম প্যাটার্ন — বাঁয়ে টাইলস সাজানোর নিয়ম, ডানে সংখ্যা সাজানোর নিয়ম (১ + ৩ = ৪)">
 <rect x="20" y="12" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="20" y="32" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="60" y="12" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/><rect x="80" y="12" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/><rect x="100" y="12" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="100" y="32" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="140" y="12" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/><rect x="160" y="12" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
 <rect x="20" y="52" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/><rect x="40" y="52" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/><rect x="60" y="52" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="60" y="72" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="100" y="52" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/><rect x="120" y="52" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/><rect x="140" y="52" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="140" y="72" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/>
 <rect x="20" y="92" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="20" y="112" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="60" y="92" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/><rect x="80" y="92" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/><rect x="100" y="92" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="100" y="112" width="40" height="20" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.2"/><rect x="140" y="92" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/><rect x="160" y="92" width="20" height="40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
@@ -219,7 +219,7 @@ $$\text{পরবর্তী সংখ্যা} = ১৭ + ২৮ = ৪৫$$
 ০, ১, ১, ২, ৩, ৫, ৮, ১৩, ২১, ৩৪, … সংখ্যাগুলোকে ফিবোনাক্কি সংখ্যা বলা হয়। সংখ্যাগুলোতে কোনো প্যাটার্ন দেখতে পাও কি? পরবর্তী দশটি ফিবোনাক্কি সংখ্যা বের করো।
 
 ::: sol
-**প্যাটার্ন:** হ্যাঁ, আছে। প্রথম দুটি সংখ্যা (০ ও ১) বাদে প্রতিটি সংখ্যা তার ঠিক **আগের দুটি সংখ্যার যোগফল**। যেমন: $০ + ১ = ১$, $১ + ১ = ২$, $১ + ২ = ৩$, $২ + ৩ = ৫$, $৮ + ১৩ = ২১$, $১৩ + ২১ = ৩৪\text{।}$
+**প্যাটার্ন:** হ্যাঁ, আছে। প্রথম দুটি সংখ্যা (০ ও ১) বাদে প্রতিটি সংখ্যা তার ঠিক **আগের দুটি সংখ্যার যোগফল**। যেমন: $০ + ১ = ১$, $১ + ১ = ২$, $১ + ২ = ৩$, $২ + ৩ = ৫$, $৮ + ১৩ = ২১$, <span class="nb" style="white-space:nowrap">$১৩ + ২১ = ৩৪\text{।}$</span>
 
 এই নিয়মে শেষ দুটি সংখ্যা যোগ করে করে এগোই:
 
@@ -392,6 +392,6 @@ $$\begin{aligned}
 
 **উত্তর:** ১৭৬
 
-*যাচাই (জোড়া বেঁধে):* $১ + ৩১ = ৩২$, $৪ + ২৮ = ৩২$, $৭ + ২৫ = ৩২$, $১০ + ২২ = ৩২$, $১৩ + ১৯ = ৩২$ — ৫টি জোড়া, আর মাঝখানে একা রইল ১৬। মোট $৫ \times ৩২ + ১৬ = ১৬০ + ১৬ = ১৭৬\text{।}$
+*যাচাই (জোড়া বেঁধে):* $১ + ৩১ = ৩২$, $৪ + ২৮ = ৩২$, $৭ + ২৫ = ৩২$, $১০ + ২২ = ৩২$, <span class="nb" style="white-space:nowrap">$১৩ + ১৯ = ৩২$</span> — ৫টি জোড়া, আর মাঝখানে একা রইল ১৬। মোট <span class="nb" style="white-space:nowrap">$৫ \times ৩২ + ১৬ = ১৬০ + ১৬ = ১৭৬\text{।}$</span>
 :::
 :::

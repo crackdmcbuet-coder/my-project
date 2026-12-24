@@ -160,22 +160,11 @@
 
 **(খ)** একই ব্যাসার্ধে $B$-কে কেন্দ্র করে আরেকটি চাপ আঁকো; এটি $BE$-কে একটি বিন্দুতে কাটবে।
 
-**(গ)** প্রথম চিত্রের ওই দুই ছেদবিন্দুর দূরত্ব কম্পাসে তুলে নাও। সেই মাপে, $BE$-এর ওপরের ছেদবিন্দুকে কেন্দ্র করে দ্বিতীয় চাপটিকে কাটো।
+**(গ)** প্রথম চাপের ওই দুই ছেদবিন্দুর দূরত্ব কম্পাসে তুলে নাও। সেই মাপে, $BE$-এর ওপরের ছেদবিন্দুকে কেন্দ্র করে দ্বিতীয় চাপটিকে কাটো।
 
 **(ঘ)** $B$ থেকে এই নতুন ছেদবিন্দু দিয়ে $BF$ রশ্মি টানো। তাহলে $\angle EBF = \angle x$।
 
 নিচের সম্পাদ্যগুলোর চিত্রে $B$ বা $C$ বিন্দুর কাছে যে কমলা রঙের চাপ ও ছোট কাটা দাগ দেখবে, সেগুলো এই কাজেরই চিহ্ন।
-:::
-
-::: rule (৩) কম্পাস দিয়ে ৬০°, ৯০°, ৪৫° ও ৭৫° কোণ
-প্রশ্নে কোণের মান সংখ্যায় দেওয়া থাকলে (যেমন $৬০^{\circ}$) কোণটি নিজেই বানিয়ে নিতে হয়।
-
-- **$৬০^{\circ}$:** $B$-কে কেন্দ্র করে একটি চাপ আঁকো, যা রশ্মিকে $P$ বিন্দুতে কাটে। একই ব্যাসার্ধে $P$-কে কেন্দ্র করে চাপটিকে $Q$ বিন্দুতে কাটো। $BQ$ টানলে $৬০^{\circ}$ কোণ পাবে (কারণ $BP = PQ = QB$, অর্থাৎ $\triangle BPQ$ সমবাহু)।
-- **$৯০^{\circ}$:** একই ব্যাসার্ধে $Q$ থেকে আরও এক ধাপ এগিয়ে $R$ বিন্দু কাটো ($১২০^{\circ}$)। এবার $Q$ ও $R$-কে কেন্দ্র করে সমান ব্যাসার্ধে দুটি চাপ আঁকো; এরা $S$ বিন্দুতে কাটে। $BS$ টানলে $৯০^{\circ}$ ($৬০^{\circ}$ ও $১২০^{\circ}$-এর ঠিক মাঝখান)।
-- **$৪৫^{\circ}$:** $৯০^{\circ}$ কোণকে সমদ্বিখণ্ডিত করো।
-- **$৭৫^{\circ}$:** $৬০^{\circ}$ ও $৯০^{\circ}$ রেখার মাঝের $৩০^{\circ}$ কোণকে সমদ্বিখণ্ডিত করো; তাহলে $৬০^{\circ} + ১৫^{\circ} = ৭৫^{\circ}$।
-
-অন্য মানের কোণ (যেমন $৮৫^{\circ}$ বা $১০০^{\circ}$) আঁকতে চাঁদা ব্যবহার করতে হয়।
 :::
 
 <svg viewBox="0 0 433 117" width="433" data-caption="চিত্র: কম্পাস দিয়ে ৬০°, ৯০°, ৪৫° ও ৭৫° কোণ আঁকা">
@@ -243,6 +232,17 @@
 <text x="380.7" y="13" font-size="12" text-anchor="middle" fill="#0f766e" font-weight="600">৭৫°</text>
 </svg>
 
+::: rule (৩) কম্পাস দিয়ে ৬০°, ৯০°, ৪৫° ও ৭৫° কোণ
+প্রশ্নে কোণের মান সংখ্যায় দেওয়া থাকলে (যেমন $৬০^{\circ}$) কোণটি নিজেই বানিয়ে নিতে হয়।
+
+- **$৬০^{\circ}$:** $B$-কে কেন্দ্র করে একটি চাপ আঁকো, যা রশ্মিকে $P$ বিন্দুতে কাটে। একই ব্যাসার্ধে $P$-কে কেন্দ্র করে চাপটিকে $Q$ বিন্দুতে কাটো। $BQ$ টানলে $৬০^{\circ}$ কোণ পাবে (কারণ $BP = PQ = QB$, অর্থাৎ $\triangle BPQ$ সমবাহু)।
+- **$৯০^{\circ}$:** একই ব্যাসার্ধে $Q$ থেকে আরও এক ধাপ এগিয়ে $R$ বিন্দু কাটো ($১২০^{\circ}$)। এবার $Q$ ও $R$-কে কেন্দ্র করে সমান ব্যাসার্ধে দুটি চাপ আঁকো; এরা $S$ বিন্দুতে কাটে। $BS$ টানলে $৯০^{\circ}$ ($৬০^{\circ}$ ও $১২০^{\circ}$-এর ঠিক মাঝখান)।
+- **$৪৫^{\circ}$:** $৯০^{\circ}$ কোণকে সমদ্বিখণ্ডিত করো।
+- **$৭৫^{\circ}$:** $৬০^{\circ}$ ও $৯০^{\circ}$ রেখার মাঝের $৩০^{\circ}$ কোণকে সমদ্বিখণ্ডিত করো; তাহলে $৬০^{\circ} + ১৫^{\circ} = ৭৫^{\circ}$।
+
+যেসব কোণ এভাবে কম্পাস দিয়ে পাওয়া যায় না (যেমন $৮৫^{\circ}$ বা $১০০^{\circ}$), সেগুলো আঁকতে চাঁদা ব্যবহার করতে হয়।
+:::
+
 ### সম্পাদ্য ১: চারটি বাহু ও একটি কোণ
 
 ::: theorem সম্পাদ্য ১
@@ -294,18 +294,14 @@
 <path d="M18.5 2.9 A18.8 18.8 0 0 0 6.1 -17.7" fill="none" stroke="#c2410c" stroke-width="1.1" stroke-linecap="round"/>
 <path d="M13.6 -18.6 A19.3 19.3 0 0 0 4.7 -13.3" fill="none" stroke="#c2410c" stroke-width="1.1" stroke-linecap="round"/>
 <path d="M99.6 8.7 A100 100 0 0 0 99.6 -8.7" fill="none" stroke="#c2410c" stroke-width="1.1" stroke-linecap="round"/>
-<path d="M43 -61.4 A75 75 0 0 0 26.9 -70" fill="none" stroke="#c2410c" stroke-width="1.1" stroke-linecap="round"/>
 <line x1="0" y1="0" x2="100" y2="0" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/>
-<line x1="0" y1="0" x2="35.2" y2="-66.2" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/>
 <path d="M9 -0 A9 9 0 0 0 4.2 -7.9" fill="none" stroke="#0f766e" stroke-width="1.1" stroke-linecap="round"/>
 <text x="125.5" y="15" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">E</text>
 <text x="40.5" y="-90" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">F</text>
 <text x="24.9" y="-10.7" font-size="12" text-anchor="middle" fill="#0f766e" font-style="italic">x</text>
 <text x="-10.6" y="12" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">B</text>
 <text x="103.6" y="18.1" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">C</text>
-<text x="20.6" y="-65" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">A</text>
 <text x="50" y="16.2" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">a</text>
-<text x="7.7" y="-33.7" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">b</text>
 </g>
 <text x="78.1" y="13" font-size="12" text-anchor="middle" fill="#0f766e" font-weight="600">ধাপ ১</text>
 <g transform="translate(184.9,129.0)">

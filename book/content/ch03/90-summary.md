@@ -78,16 +78,7 @@
 
 ---
 
-**উত্তর:**
+**উত্তর:** <span class="nb" style="white-space:nowrap">১। ৩৪০৫ মিটার; ৩.৪০৫ কি.মি.</span>&ensp; <span class="nb" style="white-space:nowrap">২। ২৭৫ বর্গমিটার</span>&ensp; <span class="nb" style="white-space:nowrap">৩। ৬০০০ লিটার; ৬০০০ কিলোগ্রাম</span>&ensp; <span class="nb" style="white-space:nowrap">৪। দৈর্ঘ্য ২০ মিটার, প্রস্থ ১০ মিটার</span>&ensp; <span class="nb" style="white-space:nowrap">৫। ১২ মিটার</span>&ensp; <span class="nb" style="white-space:nowrap">৬। ২০২৩৪.৩ বর্গমিটার; ২.০২ হেক্টর (প্রায়)</span>&ensp; <span class="nb" style="white-space:nowrap">৭। ৪২০ গ্রাম</span>&ensp; <span class="nb" style="white-space:nowrap">৮। ১৯৬ বর্গমিটার</span>
 
-- ১। ৩৪০৫ মিটার; ৩.৪০৫ কি.মি.
-- ২। ২৭৫ বর্গমিটার
-- ৩। ৬০০০ লিটার; ৬০০০ কিলোগ্রাম
-- ৪। দৈর্ঘ্য ২০ মিটার, প্রস্থ ১০ মিটার
-- ৫। ১২ মিটার
-- ৬। ২০২৩৪.৩ বর্গমিটার; ২.০২ হেক্টর (প্রায়)
-- ৭। ৪২০ গ্রাম
-- ৮। ১৯৬ বর্গমিটার
-
-**সংকেত:** ২। $(৩৫ \times ২৫) - (৩০ \times ২০)$ &nbsp; ৪। ক্ষেত্রফল $= ২৪০০ \div ১২ = ২০০$ বর্গমিটার; $২x^{২} = ২০০$ &nbsp; ৬। $৫ \times ৪০৪৬.৮৬$; তারপর ১০০০০ দিয়ে ভাগ &nbsp; ৮। $৬০ \times ২ + (৪০ - ২) \times ২$
+**সংকেত:** <span class="nb" style="white-space:nowrap">২। $(৩৫ \times ২৫) - (৩০ \times ২০)$</span>&ensp; <span class="nb" style="white-space:nowrap">৪। ক্ষেত্রফল</span> $= {২৪০০ \div ১২} = ২০০$ বর্গমিটার; $২x^{২} = ২০০$&ensp; <span class="nb" style="white-space:nowrap">৬। $৫ \times ৪০৪৬.৮৬$;</span> তারপর ১০০০০ দিয়ে ভাগ&ensp; <span class="nb" style="white-space:nowrap">৮। $৬০ \times ২ + (৪০ - ২) \times ২$</span>
 :::

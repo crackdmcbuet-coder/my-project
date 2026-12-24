@@ -41,7 +41,7 @@
 <tr style="break-inside:avoid"><td style="text-align:left">$\therefore \dfrac{BC}{AB} = \dfrac{BH}{BC}$, অর্থাৎ $\dfrac{a}{c} = \dfrac{e}{a}$ ......... (১)</td><td style="text-align:left">[সদৃশ ত্রিভুজদ্বয়ের অনুরূপ বাহুগুলো সমানুপাতিক]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(২) অনুরূপভাবে, $\triangle ACH$ ও $\triangle ABC$ সদৃশ।</td><td style="text-align:left">[(i) উভয় ত্রিভুজ সমকোণী, (ii) $\angle A$ সাধারণ কোণ]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">$\therefore \dfrac{AC}{AB} = \dfrac{AH}{AC}$, অর্থাৎ $\dfrac{b}{c} = \dfrac{d}{b}$ ......... (২)</td><td style="text-align:left">[অনুরূপ বাহুগুলো সমানুপাতিক]</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(৩) অনুপাত দুইটি থেকে পাই, $a^{২} = c \times e$ এবং $b^{২} = c \times d$</td><td style="text-align:left">[আড়গুণন করে]</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(৩) অনুপাত দুইটি থেকে পাই, ${a^{২} = c \times e}$ এবং ${b^{২} = c \times d}$</td><td style="text-align:left">[আড়গুণন করে]</td></tr>
 </tbody></table>
 
 এখন দুইটি যোগ করি:
@@ -95,7 +95,7 @@ $$\therefore\ c^{২} = a^{২} + b^{২} \qquad \text{(প্রমাণিত
 - মাঝেরটিকে বড়টির সাথে তুলনা করে পাই $b^{২} = c \times d$।
 - $e$ আর $d$ হলো অতিভুজ $c$-এরই দুই টুকরা, তাই যোগ করলে $c \times (e + d) = c \times c = c^{২}$।
 
-৩, ৪, ৫ দিয়ে মিলিয়ে দেখো: এখানে $d = \dfrac{১৬}{৫} = ৩.২$ এবং $e = \dfrac{৯}{৫} = ১.৮$। তাহলে $c \times e = ৫ \times ১.৮ = ৯ = ৩^{২}$ এবং $c \times d = ৫ \times ৩.২ = ১৬ = ৪^{২}$। ঠিক মিলে গেল।
+৩, ৪, ৫ দিয়ে মিলিয়ে দেখো: এখানে $d = \dfrac{১৬}{৫} = ৩.২$ এবং $e = \dfrac{৯}{৫} = ১.৮$। তাহলে ${c \times e} = {৫ \times ১.৮} = ৯ = ৩^{২}$ এবং ${c \times d} = {৫ \times ৩.২} = ১৬ = ৪^{২}$। ঠিক মিলে গেল।
 :::
 
 ### প্রমাণ ৩ (বিকল্প): বীজগণিতের সাহায্যে
@@ -103,7 +103,7 @@ $$\therefore\ c^{২} = a^{২} + b^{২} \qquad \text{(প্রমাণিত
 **বিশেষ নির্বচন:** মনে করি, একটি সমকোণী ত্রিভুজের অতিভুজ $c$ এবং $a$, $b$ যথাক্রমে অন্য দুই বাহু।
 প্রমাণ করতে হবে, $c^{২} = a^{২} + b^{২}$।
 
-<svg viewBox="0 0 400 250" width="400" data-caption="চিত্র: বামে প্রদত্ত ত্রিভুজ; ডানে একই রকম চারটি ত্রিভুজ দিয়ে তৈরি বড় বর্গক্ষেত্র">
+<svg viewBox="0 0 400 250" width="350" data-caption="চিত্র: বামে প্রদত্ত ত্রিভুজ; ডানে একই রকম চারটি ত্রিভুজ দিয়ে তৈরি বড় বর্গক্ষেত্র">
 <polygon points="25.2,166 137.2,166 25.2,82" fill="#e6f4f1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
 <polyline points="32.2,166 32.2,159 25.2,159" fill="none" stroke="#1e293b" stroke-width="1"/>
 <text x="81.2" y="182.6" font-size="13" text-anchor="middle" fill="#1e293b" font-style="italic">b</text>
@@ -197,7 +197,7 @@ $(a - b)^{২}$ এর বিস্তৃতির সাহায্যে প�
 
 <table style="break-inside:auto;width:calc(100% - 2px)"><thead><tr><th style="width:57%">ধাপ</th><th>যথার্থতা</th></tr></thead><tbody>
 <tr style="break-inside:avoid"><td style="text-align:left">(১) বড় ক্ষেত্রটি বর্গক্ষেত্র; এর ক্ষেত্রফল $c^{২}$</td><td style="text-align:left">[প্রত্যেক বাহুর দৈর্ঘ্য $c$]</td></tr>
-<tr style="break-inside:avoid"><td style="text-align:left">(২) মাঝের ছোট চতুর্ভুজটি বর্গক্ষেত্র, যার প্রত্যেক বাহু $(a - b)$; এর ক্ষেত্রফল $(a - b)^{২}$</td><td style="text-align:left">[একটি ত্রিভুজের $a$ বাহু বরাবর পাশের ত্রিভুজের $b$ বাহু বসেছে, তাই বাকি অংশ $a - b$ একক; আর কোণগুলো সমকোণ]</td></tr>
+<tr style="break-inside:avoid"><td style="text-align:left">(২) মাঝের ছোট চতুর্ভুজটি বর্গক্ষেত্র, যার প্রত্যেক বাহু $(a - b)$; এর ক্ষেত্রফল $(a - b)^{২}$</td><td style="text-align:left">[প্রত্যেক বাহু ${a - b}$ একক এবং প্রত্যেক কোণ সমকোণ; কারণ নিচে দেওয়া হলো]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৩) চারটি ত্রিভুজক্ষেত্রের প্রত্যেকটির ক্ষেত্রফল $\dfrac{১}{২}ab$</td><td style="text-align:left">[সমকোণ-সংলগ্ন বাহু $a$ ও $b$]</td></tr>
 <tr style="break-inside:avoid"><td style="text-align:left">(৪) বড় বর্গক্ষেত্রের ক্ষেত্রফল $=$ চারটি ত্রিভুজক্ষেত্রের ক্ষেত্রফল $+$ ছোট বর্গক্ষেত্রের ক্ষেত্রফল</td><td style="text-align:left">[পুরো ক্ষেত্র তার অংশগুলোর যোগফল]</td></tr>
 </tbody></table>
@@ -209,6 +209,8 @@ $$\begin{aligned}
 \end{aligned}$$
 
 $$\therefore\ c^{২} = a^{২} + b^{২} \qquad \text{(প্রমাণিত)}$$
+
+**(২) নম্বর ধাপের কারণ:** বড় বর্গের প্রতিটি কোনায় পাশাপাশি দুই ত্রিভুজের দুইটি সূক্ষ্মকোণ মিলেছে, আর এরা একই ত্রিভুজের দুই সূক্ষ্মকোণের সমান; তাই এদের সমষ্টি $৯০^{\circ}$, অর্থাৎ বর্গের কোণের সমান। ফলে একটি ত্রিভুজের $a$ বাহু বরাবরই পাশের ত্রিভুজের $b$ বাহু বসে, আর বাকি থাকে ${a - b}$ একক — এটিই মাঝের চতুর্ভুজের বাহু। আবার এই চতুর্ভুজের প্রতিটি কোণ একটি ত্রিভুজের সমকোণের সম্পূরক কোণ, তাই প্রতিটি কোণ $১৮০^{\circ} - ৯০^{\circ} = ৯০^{\circ}$।
 
 **মিলিয়ে দেখো:** $a = ৪$, $b = ৩$, $c = ৫$ হলে চারটি ত্রিভুজ $= ৪ \times ৬ = ২৪$ এবং ছোট বর্গ $= (৪ - ৩)^{২} = ১$; মোট $২৪ + ১ = ২৫ = ৫^{২}$।
 

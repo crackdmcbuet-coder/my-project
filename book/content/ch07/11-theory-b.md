@@ -181,7 +181,7 @@ $A = \{১, ২, ৩, ৪, ৫, ৬\}$, $B = \{১, ৩, ৫\}$, $C = \{৩, ৪
 :::
 :::
 
-<svg viewBox="0 0 300 170" width="300" data-caption="চিত্র: উদাহরণ ৫ — B ও C দুটোই A-এর ভেতরে, তাই A এখানে সার্বিক সেট">
+<svg viewBox="0 0 300 170" width="255" data-caption="চিত্র: উদাহরণ ৫ — B ও C দুটোই A-এর ভেতরে, তাই A এখানে সার্বিক সেট">
 <rect x="15" y="22" width="270" height="138" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
 <circle cx="120" cy="92" r="52" fill="#dbeafe" fill-opacity="0.7" stroke="#1e293b" stroke-width="1.4"/>
 <circle cx="180" cy="92" r="52" fill="#fef3c7" fill-opacity="0.7" stroke="#1e293b" stroke-width="1.4"/>
