@@ -172,8 +172,9 @@
 2. **যকৃতে:** কৈশিক নালিগুলো যুক্ত হয়ে **হেপাটিক শিরা** গঠন করে। এই শিরা দিয়ে শোষিত রক্ত যকৃতে আসে।
 3. **লসিকার পথে:** স্নেহপদার্থের ক্ষুদ্র কণা ভিলাসের ল্যাকটিয়ালে শোষিত হয়।
 4. **রক্তে মেশা:** কণাগুলো প্রথমে লসিকা দিয়ে বাহিত হয়, পরে রক্তস্রোতে মেশে।
-5. **পিত্ত-লবণ আলাদা হওয়া:** কোষে ঢোকার পর পিত্ত-লবণ ফ্যাটি এসিড থেকে আবার পৃথক হয়ে যায়।
 :::
+
+পিত্ত-লবণের কাজ এখানেই শেষ: কোষে অনুপ্রবেশের পর এটি ফ্যাটি এসিড থেকে আবার **পৃথক** হয়ে যায়।
 
 ::: warn শিরাটির নাম
 পাঠ্যবইয়ে শিরাটির নাম **হেপাটিক শিরা**; পরীক্ষায় এ অধ্যায়ের উত্তরে এটিই লিখবে। উচ্চতর বইয়ে অন্ত্র থেকে যকৃতে রক্ত আনা শিরাকে "হেপাটিক পোর্টাল শিরা" বলা হয়, তাই অন্য বইয়ে এই নাম দেখলে ঘাবড়ে যেয়ো না।
@@ -215,7 +216,6 @@
 <path d="M176 236 L176 84 Q176 66 194 66 L344 66 Q362 66 362 84 L362 200 Q362 226 330 232 Q278 236 272 262 L272 306" class="" style="stroke:#8a5a17;stroke-width:40;stroke-linecap:butt"/>
 <path d="M176 236 L176 84 Q176 66 194 66 L344 66 Q362 66 362 84 L362 200 Q362 226 330 232 Q278 236 272 262 L272 306" class="" style="stroke:#f3dcc0;stroke-width:35;stroke-linecap:butt"/>
 <path d="M158 236 Q160 260 176 260 Q194 260 195 236" class="" style="fill:#f3dcc0;stroke:#8a5a17;stroke-width:2.5"/>
-<path d="M206 212 L160 212" class="" style="stroke:#a8505a;stroke-width:0"/>
 <path d="M262 214 Q228 200 197 212" class="" style="stroke:#a8505a;stroke-width:22"/>
 <path d="M263 214 Q228 200 194 212" class="" style="stroke:#fbd9c4;stroke-width:17"/>
 <ellipse cx="176" cy="226" rx="13.0" ry="12.0" class="nostroke s1" style="fill:#f2dc9a"/>
@@ -282,7 +282,7 @@
 শোষিত খাদ্যবস্তুকে **প্রোটোপ্লাজমে পরিণত বা রূপান্তরিত করার পদ্ধতিকে** আত্তীকরণ বলে। এটি একটি **গঠনমূলক বা উপচিতি** (Anabolism) প্রক্রিয়া, কারণ এতে সরল খাদ্য থেকে জটিল উপাদান তৈরি হয়।
 :::
 
-::: fig চিত্র: আত্তীকরণ — সরল খাদ্য জোড়া লেগে আবার দেহের জটিল উপাদান
+::: fig চিত্র: আত্তীকরণ — সরল খাদ্য জোড়া লেগে আবার দেহের জটিল উপাদান (নিচের সারিতে ঢেউ = ফ্যাটি এসিড, চৌকো = গ্লিসারল)
 <svg viewBox="0 0 540 232" width="520" class="anim">
 <rect x="6" y="34" width="176" height="190" rx="10" class="fillR sR"/>
 <rect x="250" y="34" width="284" height="190" rx="26" class="fillC sC"/>
@@ -320,21 +320,16 @@
 <circle cx="416" cy="120" r="9" class="fillA sA s4" />
 <circle cx="436" cy="120" r="9" class="fillA sA s4" />
 <text x="484" y="125" class="bn b s4" text-anchor="middle">শর্করা</text>
-<circle cx="52" cy="178" r="8" class="fillY sN s5" />
-<circle cx="80" cy="178" r="8" class="fillY sN s5" />
-<circle cx="108" cy="178" r="8" class="fillY sN s5" />
-<circle cx="136" cy="178" r="8" class="fillY sN s5" />
+<path d="M34 170 q6 -8 12 0 t12 0 t12 0" class="thick s5" style="stroke:#c2410c"/>
+<path d="M34 183 q6 -8 12 0 t12 0 t12 0" class="thick s5" style="stroke:#c2410c"/>
+<path d="M84 176 q6 -8 12 0 t12 0 t12 0" class="thick s5" style="stroke:#c2410c"/>
+<rect x="136" y="170" width="13" height="13" rx="3" class="fillY sN s5"/>
 <text x="94" y="204" class="bn s5" text-anchor="middle">ফ্যাটি এসিড ও গ্লিসারল</text>
 <line x1="186" y1="182" x2="278" y2="182" class="arrow thick sC s6"/>
-<line x1="296" y1="178" x2="436" y2="178" class="thick sC s6"/>
-<circle cx="296" cy="178" r="9" class="fillY sN s6" />
-<circle cx="316" cy="178" r="9" class="fillY sN s6" />
-<circle cx="336" cy="178" r="9" class="fillY sN s6" />
-<circle cx="356" cy="178" r="9" class="fillY sN s6" />
-<circle cx="376" cy="178" r="9" class="fillY sN s6" />
-<circle cx="396" cy="178" r="9" class="fillY sN s6" />
-<circle cx="416" cy="178" r="9" class="fillY sN s6" />
-<circle cx="436" cy="178" r="9" class="fillY sN s6" />
+<rect x="300" y="160" width="14" height="44" rx="4" class="fillY sN s6"/>
+<path d="M314 168 q9 -9 18 0 t18 0 t18 0 t18 0 t18 0 t18 0" class="thick s6" style="stroke:#c2410c"/>
+<path d="M314 182 q9 -9 18 0 t18 0 t18 0 t18 0 t18 0 t18 0" class="thick s6" style="stroke:#c2410c"/>
+<path d="M314 196 q9 -9 18 0 t18 0 t18 0 t18 0 t18 0 t18 0" class="thick s6" style="stroke:#c2410c"/>
 <text x="484" y="183" class="bn b s6" text-anchor="middle">স্নেহ</text>
 <text x="216" y="54" class="bn tC small s2" text-anchor="middle">এনজাইম</text>
 </svg>

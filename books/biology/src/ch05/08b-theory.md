@@ -41,8 +41,8 @@
 <line x1="446" y1="132" x2="410" y2="124" class="lead s5"/><circle cx="410" cy="124" r="2.6" class="s5" style="fill:#b42318;stroke:none"/>
 <text x="450" y="137" class="bn small b s5" text-anchor="start">সিকাম</text>
 <line x1="444" y1="166" x2="418" y2="177" class="lead s6"/><circle cx="418" cy="177" r="2.6" class="s6" style="fill:#b42318;stroke:none"/>
-<text x="448" y="170" class="bn small b tR s6" text-anchor="start">সংক্রমিত</text>
-<text x="436" y="206" class="bn small b tR s6" text-anchor="start">অ্যাপেনডিক্স</text>
+<text x="448" y="169" class="bn small b tR s6" text-anchor="start">সংক্রমিত</text>
+<text x="442" y="188" class="bn small b tR s6" text-anchor="start">অ্যাপেনডিক্স</text>
 <text x="446" y="234" class="bn small b s6" text-anchor="middle">আঙুলের আকারের থলে</text>
 </svg>
 :::
@@ -213,7 +213,7 @@
 
 দূষিত পানি পান, বাসি-পচা ও নোংরা খাবার, অপরিচ্ছন্ন থালাবাসন এবং অপরিষ্কার হাতে খাওয়া: এসব থেকে ডায়রিয়া ছড়ানোর আশঙ্কা বেশি। আমাশয় ও কৃমিও প্রায় একই পথে ছড়ায়, তাই একই অভ্যাসে তিনটিই ঠেকানো যায়।
 
-::: fig চিত্র: দূষিত পানি, মাছি ও হাতের মাধ্যমে রোগ ছড়ানো এবং প্রতিরোধের বাধা
+::: fig চিত্র: দূষিত পানি, খাদ্য, মাছি ও হাতের মাধ্যমে রোগ ছড়ানো এবং প্রতিরোধের বাধা
 <svg viewBox="0 0 530 318" width="520" class="anim">
 <rect x="4" y="96" width="108" height="96" rx="8" class="fillR sR"/>
 <text x="58" y="126" class="bn b tR" text-anchor="middle">রোগীর মল</text>
@@ -225,7 +225,7 @@
 <line x1="304" y1="44" x2="424" y2="124" class="arrow sR s2"/>
 <line x1="112" y1="144" x2="190" y2="144" class="arrow sR s1"/>
 <rect x="192" y="106" width="112" height="78" rx="8" class="fillY sB s1"/>
-<text x="248" y="174" class="bn small b s1" text-anchor="middle">মাছি</text>
+<text x="248" y="174" class="bn small b s1" text-anchor="middle">মাছি-বসা খাদ্য</text>
 <line x1="304" y1="144" x2="424" y2="144" class="arrow sR s2"/>
 <line x1="112" y1="164" x2="190" y2="244" class="arrow sR s1"/>
 <rect x="192" y="206" width="112" height="78" rx="8" class="fillN sN s1"/>
@@ -286,6 +286,8 @@
 এক লিটার পানি $+$ $50$ গ্রাম চালের গুঁড়া $+$ এক চিমটি লবণ
 :::
 
+(পাঠ্যবইয়ে শুধু মেশানোর কথা আছে। বাস্তবে চালের গুঁড়া পানিতে ফুটিয়ে সিদ্ধ করে, ঠান্ডা হলে খাওয়ানো হয়।)
+
 ::: fig চিত্র: শস্য স্যালাইন তৈরির ধাপ
 <svg viewBox="0 0 520 318" width="520" class="anim">
 <rect x="4" y="4" width="160" height="146" rx="8" class="fillA sA s1"/>
@@ -328,7 +330,7 @@
 :::
 
 ::: example বাড়তি উদাহরণ: পরিমাণের হিসাব
-$250$ মিলিলিটার শস্য স্যালাইন বানাতে কত গ্রাম চালের গুঁড়া লাগবে?
+$250$ মিলিলিটার পানি দিয়ে শস্য স্যালাইন বানাতে কত গ্রাম চালের গুঁড়া লাগবে?
 
 ::: sol
 **দেওয়া আছে:** $1$ লিটার $= 1000$ মিলিলিটার পানিতে লাগে $50$ গ্রাম।

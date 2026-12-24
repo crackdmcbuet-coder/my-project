@@ -19,7 +19,7 @@
 #### ১. পতঙ্গপরাগী ফুল
 
 - **বড় ও রঙিন:** দূর থেকেই পতঙ্গের চোখে পড়ে।
-- **মধুগ্রন্থি আছে:** মধুর লোভে পতঙ্গ ফুলের ভেতরে ঢোকে।
+- **মধুগ্রন্থি আছে:** মধুর লোভে পতঙ্গ ফুলের ভিতরে ঢোকে।
 - **সুগন্ধ আছে:** গন্ধ পেয়েও পতঙ্গ আসে।
 - **পরাগরেণু ও গর্ভমুণ্ড আঠালো:** পরাগরেণু পতঙ্গের গায়ে সহজে লাগে, আবার গর্ভমুণ্ডেও আটকে যায়।
 
@@ -95,7 +95,7 @@
 - **আকারে ক্ষুদ্র, হালকা ও অসংখ্য:** তাই সহজে পানিতে ভাসে।
 - **সুগন্ধ নেই:** পানি গন্ধে আকৃষ্ট হয় না।
 - **স্ত্রীফুলের বৃন্ত লম্বা:** ফুলটি পানির উপরিতল পর্যন্ত উঠে আসতে পারে।
-- **পুং ফুলের বৃন্ত ছোটো:** পরিণত হলে পুং ফুল বৃন্ত থেকে খুলে গিয়ে পানিতে ভাসতে থাকে।
+- **পুং ফুলের বৃন্ত ছোট:** পরিণত হলে পুং ফুল বৃন্ত থেকে খুলে গিয়ে পানিতে ভাসতে থাকে।
 
 **উদাহরণ:** পাতাশ্যাওলা।
 
@@ -113,7 +113,7 @@
 <path d="M372 300 C354.8 258.0 304 249.6 310 216 C315 249.6 368.8 258.0 380 300Z" style="fill:#7cc68a;stroke:#2b7a3f;stroke-width:1.1"/>
 <g class="s1"><path d="M128 300 L128.5 298.3 L129.5 296.6 L130.5 294.9 L131.3 293.2 L131.4 291.5 L130.6 289.8 L129.1 288.1 L127.2 286.4 L125.4 284.7 L124.5 283 L124.9 281.3 L126.8 279.6 L130 277.9 L134.1 276.2 L138.1 274.5 L140.6 272.8 L141.1 271.1 L139.8 269.4 L136.8 267.7 L133 266 L129.2 264.3 L126.2 262.6 L124.9 260.9 L125.4 259.2 L127.9 257.5 L131.7 255.8 L136.2 254.1 L140.3 252.4 L143.3 250.7 L144.5 249 L143.8 247.3 L141.3 245.6 L137.7 243.9 L133.7 242.2 L130.4 240.5 L128.4 238.8 L128.4 237.1 L130.2 235.4 L133.7 233.7 L138 232 L142.3 230.3 L145.8 228.6 L147.6 226.9 L147.6 225.2 L145.6 223.5 L142.3 221.8 L138.3 220.1 L134.7 218.4 L132.2 216.7 L131.5 215 L132.7 213.3 L135.7 211.6 L139.8 209.9 L144.3 208.2 L148.1 206.5 L150.6 204.8 L151.1 203.1 L149.8 201.4 L146.8 199.7 L143 198 L139.2 196.3 L136.2 194.6 L134.9 192.9 L135.4 191.2 L137.9 189.5 L141.7 187.8 L146.2 186.1 L150.3 184.4 L153.3 182.7 L154.5 181 L153.8 179.3 L151.3 177.6 L147.7 175.9 L143.7 174.2 L140.4 172.5 L138.4 170.8 L138.4 169.1 L140.2 167.4 L143.7 165.7 L148 164 L152.3 162.3 L155.8 160.6 L157.6 158.9 L157.6 157.2 L155.6 155.5 L152.3 153.8 L148.3 152.1 L144.7 150.4 L142.2 148.7 L141.5 147 L142.7 145.3 L145.7 143.6 L149.8 141.9 L154.3 140.2 L158.1 138.5 L160.6 136.8 L161.1 135.1 L159.8 133.4 L156.8 131.7 L153 130 L149.2 128.3 L146.2 126.6 L144.9 124.9 L145.4 123.2 L147.9 121.5 L151.7 119.8 L156.2 118.1 L160.3 116.4 L162.6 114.7 L163 113 L161.8 111.3 L159.5 109.6 L157.1 107.9 L155.1 106.2 L154.1 104.5 L154.1 102.8 L155 101.1 L156.3 99.4 L157.4 97.7 L158 96" style="stroke:#3c8a4e;stroke-width:2.4"/><path d="M0 0 C-4 -6 -8 -13.2 -6 -19.2 C-4.4 -24 4.4 -24 6 -19.2 C8 -13.2 4 -6 0 0Z" transform="translate(158 92) rotate(-60)" style="fill:#fff;stroke:#7d5bbe"/><path d="M0 0 C-4 -6 -8 -13.2 -6 -19.2 C-4.4 -24 4.4 -24 6 -19.2 C8 -13.2 4 -6 0 0Z" transform="translate(158 92) rotate(-20)" style="fill:#fff;stroke:#7d5bbe"/><path d="M0 0 C-4 -6 -8 -13.2 -6 -19.2 C-4.4 -24 4.4 -24 6 -19.2 C8 -13.2 4 -6 0 0Z" transform="translate(158 92) rotate(20)" style="fill:#fff;stroke:#7d5bbe"/><path d="M0 0 C-4 -6 -8 -13.2 -6 -19.2 C-4.4 -24 4.4 -24 6 -19.2 C8 -13.2 4 -6 0 0Z" transform="translate(158 92) rotate(60)" style="fill:#fff;stroke:#7d5bbe"/><ellipse cx="158" cy="90" rx="6" ry="7" style="fill:#cbb5ee;stroke:#5b3fa0"/></g>
 <g class="s1"><text x="26" y="45" class="bn" text-anchor="start">স্ত্রীফুল</text><line x1="78" y1="40" x2="152" y2="82" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="152" cy="82" r="2.2" style="fill:#5f6b7a;stroke:none"/><text x="214" y="213" class="bn" text-anchor="start">স্ত্রীফুলের লম্বা বৃন্ত</text><line x1="209" y1="208" x2="153" y2="200" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="153" cy="200" r="2.2" style="fill:#5f6b7a;stroke:none"/></g>
-<g class="s2"><path d="M398 300 V270" style="stroke:#3c8a4e;stroke-width:2.6"/><ellipse cx="398" cy="256" rx="12" ry="16" style="fill:#fff3bf;stroke:#9a6200"/><circle cx="393" cy="248" r="3" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="402" cy="247" r="3" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="397" cy="255" r="3" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="391" cy="261" r="3" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="404" cy="261" r="3" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><text x="452" y="289" class="bn" text-anchor="start">ছোটো বৃন্ত</text><line x1="447" y1="284" x2="400" y2="284" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="400" cy="284" r="2.2" style="fill:#5f6b7a;stroke:none"/><text x="214" y="261" class="bn" text-anchor="start">গাছে লাগা পুং ফুল</text><line x1="336" y1="256" x2="386" y2="256" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="386" cy="256" r="2.2" style="fill:#5f6b7a;stroke:none"/></g>
+<g class="s2"><path d="M398 300 V270" style="stroke:#3c8a4e;stroke-width:2.6"/><ellipse cx="398" cy="256" rx="12" ry="16" style="fill:#fff3bf;stroke:#9a6200"/><circle cx="393" cy="248" r="3" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="402" cy="247" r="3" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="397" cy="255" r="3" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="391" cy="261" r="3" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="404" cy="261" r="3" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><text x="452" y="289" class="bn" text-anchor="start">ছোট বৃন্ত</text><line x1="447" y1="284" x2="400" y2="284" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="400" cy="284" r="2.2" style="fill:#5f6b7a;stroke:none"/><text x="214" y="261" class="bn" text-anchor="start">গাছে লাগা পুং ফুল</text><line x1="336" y1="256" x2="386" y2="256" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="386" cy="256" r="2.2" style="fill:#5f6b7a;stroke:none"/></g>
 <g class="s3"><g transform="translate(388 222)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><g transform="translate(402 190)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><g transform="translate(382 158)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><g transform="translate(394 122)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><path d="M424 240 V112" class="arrow sR" style="stroke-width:1.8;stroke-dasharray:6 4"/><text x="432" y="176" class="bn" text-anchor="start">বৃন্ত থেকে খুলে</text><text x="432" y="194" class="bn" text-anchor="start">উপরে ওঠে</text></g>
 <g class="s4"><g transform="translate(400 88)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><g transform="translate(362 88)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><g transform="translate(326 88)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><g transform="translate(288 88)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><g transform="translate(250 88)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><g transform="translate(214 88)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><g transform="translate(184 88)"><ellipse cx="0" cy="-3" rx="5" ry="4" style="fill:#fff;stroke:#9a6200;stroke-width:1.1"/><circle cx="-2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/><circle cx="2.5" cy="-8" r="2.2" style="fill:#f5b301;stroke:#9a6200;stroke-width:.8"/></g><text x="330" y="45" class="bn" text-anchor="start">পানিতে ভাসমান পুং ফুল</text><line x1="325" y1="40" x2="327" y2="78" class="lead" style="stroke:#5f6b7a;stroke-width:1"/><circle cx="327" cy="78" r="2.2" style="fill:#5f6b7a;stroke:none"/><path d="M306 62 H200" class="arrow sR" style="stroke-width:2"/></g>
 <text x="486" y="78" class="bn tA small" text-anchor="middle">পানির উপরিতল</text>
@@ -123,14 +123,14 @@
 
 ::: steps পাতাশ্যাওলায় পরাগায়ন
 1. **স্ত্রীফুল ওঠে:** লম্বা বৃন্তের সাহায্যে স্ত্রীফুল পানির উপরিতলে পৌঁছায়।
-2. **পুং ফুল খোলে:** পানির নিচে ছোটো বৃন্তে থাকা পরিণত পুং ফুল বৃন্ত থেকে খুলে যায়।
+2. **পুং ফুল খোলে:** পানির নিচে ছোট বৃন্তে থাকা পরিণত পুং ফুল বৃন্ত থেকে খুলে যায়।
 3. **ভাসে:** হালকা বলে পুং ফুল উপরে উঠে পানিতে ভাসতে থাকে।
 4. **মিলন ঘটে:** ভাসতে ভাসতে স্ত্রীফুলের কাছে এলে পরাগরেণু গর্ভমুণ্ডে লাগে।
 :::
 
 #### ৪. প্রাণিপরাগী ফুল
 
-- **মোটামুটি বড়ো:** পাখি বা বাদুড়ের মতো প্রাণীর নজরে পড়ে।
+- **মোটামুটি বড়:** পাখি বা বাদুড়ের মতো প্রাণীর নজরে পড়ে।
 - **ছোট হলে পুষ্পমঞ্জরিতে সাজানো:** অনেকগুলো মিলে বড় দেখায়।
 - **রং আকর্ষণীয়:** প্রাণীকে কাছে টানে।
 - **গন্ধ থাকতেও পারে, না-ও থাকতে পারে।**
@@ -250,8 +250,6 @@
 
 ### নিজেকে যাচাই করো
 
-এই প্রশ্নগুলো বাড়তি অনুশীলনের জন্য, পাঠ্যবইয়ের নয়। আগে নিজে উত্তর লেখো, তারপর মিলিয়ে নাও।
-
 ::: q ক্যু ১
 সম্পূর্ণ ফুল কাকে বলে?
 :::
@@ -263,7 +261,7 @@
 পুংস্তবক ও স্ত্রীস্তবককে অত্যাবশ্যকীয় স্তবক বলা হয় কেন?
 :::
 ::: sol
-পুংস্তবকের পরাগরেণু থেকে পুং জননকোষ এবং স্ত্রীস্তবকের ডিম্বকে ডিম্বাণু সৃষ্টি হয়। এই দুই জনন কোষ ছাড়া যৌন জনন হয় না। অর্থাৎ স্তবক দুটি সরাসরি জনন কাজে অংশ নেয়। তাই এদের অত্যাবশ্যকীয় স্তবক বলে।
+পুংস্তবকের পরাগরেণু থেকে পুং জননকোষ এবং স্ত্রীস্তবকের ডিম্বকে ডিম্বাণু সৃষ্টি হয়। এই দুই জননকোষ ছাড়া যৌন জনন হয় না। অর্থাৎ স্তবক দুটি সরাসরি জনন কাজে অংশ নেয়। তাই এদের অত্যাবশ্যকীয় স্তবক বলে।
 :::
 
 ::: q ক্যু ৩
@@ -297,7 +295,7 @@
 ::: q MCQ ১
 কোন ফুলে উপবৃতি দেখা যায়?
 
-(ক) ধুতরা  (খ) জবা  (গ) সরিষা  (ঘ) ধান
+(ক) ধুতুরা  (খ) জবা  (গ) সরিষা  (ঘ) ধান
 :::
 ::: sol
 বৃতির নিচের অতিরিক্ত অংশের নাম উপবৃতি। জবা ফুলে এটি দেখা যায়।
@@ -311,7 +309,7 @@
 (ক) পরাগধানীতে  (খ) গর্ভমুণ্ডে  (গ) গর্ভদণ্ডে  (ঘ) ডিম্বকে
 :::
 ::: sol
-গর্ভাশয়ের ভেতরে ডিম্বক সাজানো থাকে, আর ডিম্বকে ডিম্বাণু সৃষ্টি হয়। পরাগধানীতে তৈরি হয় পরাগরেণু।
+গর্ভাশয়ের ভিতরে ডিম্বক সাজানো থাকে, আর ডিম্বকে ডিম্বাণু সৃষ্টি হয়। পরাগধানীতে তৈরি হয় পরাগরেণু।
 
 **উত্তর:** (ঘ)
 :::
@@ -352,7 +350,7 @@ iii. পরাগরেণু উৎপন্ন করা
 (ক) i ও ii  (খ) i ও iii  (গ) ii ও iii  (ঘ) i, ii ও iii
 :::
 ::: sol
-i সঠিক, পাপড়ি রঙিন বলে আকর্ষণ করে। ii সঠিক, পাপড়ি ভেতরের অংশকে ঢেকে রাখে। iii ভুল, পরাগরেণু উৎপন্ন হয় পরাগধানীতে, যা পুংস্তবকের অংশ।
+i সঠিক, পাপড়ি রঙিন বলে আকর্ষণ করে। ii সঠিক, পাপড়ি ভিতরের অংশকে ঢেকে রাখে। iii ভুল, পরাগরেণু উৎপন্ন হয় পরাগধানীতে, যা পুংস্তবকের অংশ।
 
 **উত্তর:** (ক)
 :::
@@ -360,10 +358,10 @@ i সঠিক, পাপড়ি রঙিন বলে আকর্ষণ ক
 ::: q MCQ ৬
 পাতাশ্যাওলার ক্ষেত্রে কোনটি সঠিক?
 
-(ক) স্ত্রীফুলের বৃন্ত ছোটো  (খ) পুং ফুলের বৃন্ত লম্বা  (গ) ফুলে তীব্র সুগন্ধ থাকে  (ঘ) পরিণত পুং ফুল খুলে পানিতে ভাসে
+(ক) স্ত্রীফুলের বৃন্ত ছোট  (খ) পুং ফুলের বৃন্ত লম্বা  (গ) ফুলে তীব্র সুগন্ধ থাকে  (ঘ) পরিণত পুং ফুল খুলে পানিতে ভাসে
 :::
 ::: sol
-পাতাশ্যাওলা পানিপরাগী। এর স্ত্রীফুলের বৃন্ত লম্বা, পুং ফুলের বৃন্ত ছোটো এবং সুগন্ধ নেই। পরিণত পুং ফুল বৃন্ত থেকে খুলে ভাসতে থাকে।
+পাতাশ্যাওলা পানিপরাগী। এর স্ত্রীফুলের বৃন্ত লম্বা, পুং ফুলের বৃন্ত ছোট এবং সুগন্ধ নেই। পরিণত পুং ফুল বৃন্ত থেকে খুলে ভাসতে থাকে।
 
 **উত্তর:** (ঘ)
 :::

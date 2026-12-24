@@ -46,7 +46,7 @@
 <path d="M148 334 V308" class="s4" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#8fd19e;stroke-width:30"/>
 <path d="M296 390 V414" class="s6" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#a67c2e;stroke-width:31"/>
 <path d="M296 390 V414" class="s6" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#e0a96a;stroke-width:28"/>
-<path d="M286 440 H306" class="s6" style="stroke:#17202e;stroke-width:5;fill:none"/>
+<path d="M286 431 H306" class="s6" style="stroke:#17202e;stroke-width:5;fill:none"/>
 <path d="M134 170 q14 7 28 0 M402 170 q14 7 28 0" class="s5" style="fill:none;stroke:#a67c2e;stroke-width:1.2"/>
 <path d="M134 196 q14 7 28 0 M402 196 q14 7 28 0" class="s5" style="fill:none;stroke:#a67c2e;stroke-width:1.2"/>
 <path d="M134 222 q14 7 28 0 M402 222 q14 7 28 0" class="s5" style="fill:none;stroke:#a67c2e;stroke-width:1.2"/>
@@ -82,8 +82,8 @@
 <polyline points="448,408 300,408" class="lead s6" style="fill:none"/>
 <circle cx="300" cy="408" r="2" class="s6" style="fill:#17202e;stroke:none"/>
 <text x="452" y="444" class="bn b s6" text-anchor="start">পায়ু</text>
-<polyline points="448,440 302,440" class="lead s6" style="fill:none"/>
-<circle cx="302" cy="440" r="2" class="s6" style="fill:#17202e;stroke:none"/>
+<polyline points="448,440 302,432" class="lead s6" style="fill:none"/>
+<circle cx="302" cy="432" r="2" class="s6" style="fill:#17202e;stroke:none"/>
 </svg>
 :::
 
@@ -220,7 +220,7 @@
 2. **উপরের নালি:** মুখগহ্বর, গলবিল ও সোজা অন্ননালি আঁকো।
 3. **পাকস্থলী:** অন্ননালির শেষে ইংরেজি J অক্ষরের মতো থলি আঁকো, ছবির ডান দিকে ফোলানো।
 4. **ক্ষুদ্রান্ত্র:** C আকৃতির ডিওডেনাম এঁকে পেটের মাঝখানে প্যাঁচানো নল আঁকো।
-5. **গ্রন্থি:** ছবির বাম পাশে যকৃৎ, তার নিচে পিত্তথলি, আর পাকস্থলীর নিচে আড়াআড়ি অগ্ন্যাশয় বসাও।
+5. **গ্রন্থি:** ছবির বাম পাশে যকৃৎ, তার নিচে পিত্তথলি, আর আড়াআড়ি অগ্ন্যাশয় বসাও (এটি আসলে পাকস্থলীর পিছনে; দেখা যাওয়ার জন্য ছবিতে একটু নিচে আঁকো)।
 6. **বৃহদন্ত্র:** ক্ষুদ্রান্ত্রকে ঘিরে মোটা নল, শেষে মলাশয় ও পায়ু আঁকো।
 7. **চিহ্নিত করা:** স্কেল দিয়ে রেখা টেনে এক সারিতে নাম লেখো; একটি রেখা যেন আরেকটিকে না কাটে।
 :::
@@ -249,7 +249,7 @@
 <path d="M188 560 Q182 572 188 586" class="s7" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#ffffff;stroke-width:5"/>
 <path d="M190 556 V542" class="s7" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#17202e;stroke-width:22"/>
 <path d="M190 556 V542" class="s7" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#ffffff;stroke-width:19"/>
-<path d="M280 632 H296" class="s8" style="stroke:#17202e;stroke-width:4;fill:none"/>
+<path d="M279 626 H297" class="s8" style="stroke:#17202e;stroke-width:4;fill:none"/>
 <path d="M166 330 Q222 286 284 290 M296 290 Q346 286 394 330" class="s4" style="fill:none;stroke:#17202e;stroke-width:3"/>
 <text x="122" y="118" class="bn s1" text-anchor="end">১. মুখগহ্বর</text>
 <polyline points="126,114 240,109" class="lead s1" style="fill:none"/>
@@ -282,8 +282,8 @@
 <polyline points="426,596 288,604" class="lead s8" style="fill:none"/>
 <circle cx="288" cy="604" r="2" class="s8" style="fill:#17202e;stroke:none"/>
 <text x="430" y="638" class="bn s8" text-anchor="start">১১. পায়ু</text>
-<polyline points="426,634 290,632" class="lead s8" style="fill:none"/>
-<circle cx="290" cy="632" r="2" class="s8" style="fill:#17202e;stroke:none"/>
+<polyline points="426,634 290,627" class="lead s8" style="fill:none"/>
+<circle cx="290" cy="627" r="2" class="s8" style="fill:#17202e;stroke:none"/>
 </svg>
 :::
 

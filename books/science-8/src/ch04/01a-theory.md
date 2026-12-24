@@ -16,8 +16,8 @@
 <rect x="190" y="10" width="220" height="46" rx="9" class="fillY sN s1"/><text x="300" y="30" class="bn b  s1" text-anchor="middle">প্রজনন বা জনন</text><text x="300" y="48" class="bn small s1" text-anchor="middle">জীব নিজের বংশধর তৈরি করে</text>
 <line x1="250" y1="56" x2="155" y2="88" class="arrow s2"/>
 <line x1="350" y1="56" x2="445" y2="88" class="arrow s4"/>
-<rect x="40" y="92" width="230" height="46" rx="9" class="fillC sC s2"/><text x="155" y="112" class="bn b tC s2" text-anchor="middle">অযৌন জনন</text><text x="155" y="130" class="bn small s2" text-anchor="middle">জনন কোষের মিলন লাগে না</text>
-<rect x="330" y="92" width="230" height="46" rx="9" class="fillR sR s4"/><text x="445" y="112" class="bn b tR s4" text-anchor="middle">যৌন জনন</text><text x="445" y="130" class="bn small s4" text-anchor="middle">দুটি জনন কোষের মিলন লাগে</text>
+<rect x="40" y="92" width="230" height="46" rx="9" class="fillC sC s2"/><text x="155" y="112" class="bn b tC s2" text-anchor="middle">অযৌন জনন</text><text x="155" y="130" class="bn small s2" text-anchor="middle">জননকোষের মিলন লাগে না</text>
+<rect x="330" y="92" width="230" height="46" rx="9" class="fillR sR s4"/><text x="445" y="112" class="bn b tR s4" text-anchor="middle">যৌন জনন</text><text x="445" y="130" class="bn small s4" text-anchor="middle">দুটি জননকোষের মিলন লাগে</text>
 <line x1="110" y1="138" x2="80" y2="172" class="arrow s3"/>
 <line x1="200" y1="138" x2="226" y2="172" class="arrow s3"/>
 <rect x="12" y="176" width="132" height="46" rx="9" class="fillC sC s3"/><text x="78" y="196" class="bn b tC s3" text-anchor="middle">স্পোর উৎপাদন</text><text x="78" y="214" class="bn small s3" text-anchor="middle"><tspan font-style="italic">Mucor, Penicillium</tspan></text>
@@ -31,7 +31,7 @@
 <line x1="445" y1="206" x2="445" y2="223" class="arrow s6"/>
 <rect x="340" y="227" width="210" height="44" rx="9" class="fillR sR s6"/><text x="445" y="246" class="bn b tR s6" text-anchor="middle">পরাগায়ন</text><text x="445" y="264" class="bn small s6" text-anchor="middle">পরাগরেণু গর্ভমুণ্ডে পৌঁছায়</text>
 <line x1="445" y1="271" x2="445" y2="288" class="arrow s7"/>
-<rect x="340" y="292" width="210" height="44" rx="9" class="fillR sR s7"/><text x="445" y="311" class="bn b tR s7" text-anchor="middle">নিষিক্তকরণ</text><text x="445" y="329" class="bn small s7" text-anchor="middle">পুং ও স্ত্রী জনন কোষ মেলে</text>
+<rect x="340" y="292" width="210" height="44" rx="9" class="fillR sR s7"/><text x="445" y="311" class="bn b tR s7" text-anchor="middle">নিষিক্তকরণ</text><text x="445" y="329" class="bn small s7" text-anchor="middle">পুং ও স্ত্রী জননকোষ মেলে</text>
 <line x1="445" y1="336" x2="445" y2="353" class="arrow s8"/>
 <rect x="340" y="357" width="210" height="44" rx="9" class="fillR sR s8"/><text x="445" y="376" class="bn b tR s8" text-anchor="middle">ফল ও বীজ</text><text x="445" y="394" class="bn small s8" text-anchor="middle">গর্ভাশয় → ফল, ডিম্বক → বীজ</text>
 <line x1="445" y1="401" x2="445" y2="418" class="arrow s9"/>
@@ -67,15 +67,15 @@
 ### অযৌন জনন
 
 ::: formula অযৌন জনন (Asexual reproduction)
-যে প্রক্রিয়ায় দুটি ভিন্নধর্মী জনন কোষের মিলন ছাড়াই জনন সম্পন্ন হয়, তাকে **অযৌন জনন** বলে।
+যে প্রক্রিয়ায় দুটি ভিন্নধর্মী জননকোষের মিলন ছাড়াই জনন সম্পন্ন হয়, তাকে **অযৌন জনন** বলে।
 :::
 
-"ভিন্নধর্মী জনন কোষ" মানে পুং জনন কোষ ও স্ত্রী জনন কোষ। অযৌন জননে এই দুটির মিলন লাগে না, একটি উদ্ভিদ একাই নতুন উদ্ভিদ তৈরি করতে পারে। নিম্নশ্রেণির জীবে এ ধরনের জননের প্রবণতা বেশি। তবে আলু, আদা বা পাথরকুচির মতো উন্নত উদ্ভিদেও অযৌন জনন দেখা যায়।
+"ভিন্নধর্মী জননকোষ" মানে পুং জননকোষ ও স্ত্রী জননকোষ। অযৌন জননে এই দুটির মিলন লাগে না, একটি উদ্ভিদ একাই নতুন উদ্ভিদ তৈরি করতে পারে। নিম্নশ্রেণির জীবে এ ধরনের জননের প্রবণতা বেশি। তবে আলু, আদা বা পাথরকুচির মতো উন্নত উদ্ভিদেও অযৌন জনন দেখা যায়।
 
 ::: tree অযৌন জননের শ্রেণিবিভাগ
 - **অযৌন জনন**
   - **স্পোর উৎপাদন** — অণুবীজ তৈরি করে
-    - **থলির ভেতরে** — <i>Mucor</i>
+    - **থলির ভিতরে** — <i>Mucor</i>
     - **থলির বাইরে** — <i>Penicillium</i>
   - **অঙ্গজ জনন** — দেহের অংশ বা অঙ্গ থেকে
     - **প্রাকৃতিক** — খণ্ডায়ন, মূল, রূপান্তরিত কাণ্ড, পাতা
@@ -85,7 +85,7 @@
 ::: compare অযৌন জনন বনাম যৌন জনন
 | বিষয় | অযৌন জনন | যৌন জনন |
 |:---|:---|:---|
-| জনন কোষের মিলন | ঘটে না | পুং ও স্ত্রী জনন কোষের মিলন ঘটে |
+| জননকোষের মিলন | ঘটে না | পুং ও স্ত্রী জননকোষের মিলন ঘটে |
 | কীসের মাধ্যমে | স্পোর অথবা মূল, কাণ্ড, পাতার মতো অঙ্গ | সপুষ্পক উদ্ভিদে ফুল |
 | ফল ও বীজ | প্রয়োজন হয় না | ফুল থেকে ফল ও বীজ হয়, বীজ থেকে নতুন গাছ |
 | নতুন উদ্ভিদের গুণ | অঙ্গজ জননে মাতৃউদ্ভিদের মতোই থাকে | মাতৃউদ্ভিদের চেয়ে আলাদা হতে পারে |
@@ -97,18 +97,18 @@
 ### স্পোর উৎপাদন
 
 ::: concept দানাভরা বেলুন আর পুঁতির মালা
-একটি বেলুনের ভেতর অনেকগুলো সরিষার দানা ভরা আছে। বেলুন ফাটলেই দানা চারদিকে ছড়িয়ে পড়ে। থলির ভেতরের অণুবীজ অনেকটা এমন। আবার কিছু অণুবীজ থলিতে থাকে না, পুঁতির মালার মতো খোলা জায়গায় সাজানো থাকে।
+একটি বেলুনের ভিতর অনেকগুলো সরিষার দানা ভরা আছে। বেলুন ফাটলেই দানা চারদিকে ছড়িয়ে পড়ে। থলির ভিতরের অণুবীজ অনেকটা এমন। আবার কিছু অণুবীজ থলিতে থাকে না, পুঁতির মালার মতো খোলা জায়গায় সাজানো থাকে।
 :::
 
 ::: formula স্পোর বা অণুবীজ (Spore)
 প্রধানত নিম্নশ্রেণির উদ্ভিদ যে অতি ক্ষুদ্র দানার মতো অংশ তৈরি করে বংশ রক্ষা করে, তাকে **স্পোর** বা **অণুবীজ** বলে।
 :::
 
-::: fig চিত্র: দুই জায়গায় অণুবীজ — থলির ভেতরে ও থলির বাইরে
+::: fig চিত্র: দুই জায়গায় অণুবীজ — থলির ভিতরে ও থলির বাইরে
 <svg viewBox="0 0 592 296" width="540">
 <rect x="6" y="34" width="280" height="256" rx="10" class="nostroke" style="fill:#fbf7ee"/>
 <rect x="306" y="34" width="280" height="256" rx="10" class="nostroke" style="fill:#f1f8f4"/>
-<text x="146" y="22" class="bn b tB" text-anchor="middle"><tspan font-style="italic">Mucor</tspan>: থলির ভেতরে</text>
+<text x="146" y="22" class="bn b tB" text-anchor="middle"><tspan font-style="italic">Mucor</tspan>: থলির ভিতরে</text>
 <text x="446" y="22" class="bn b tC" text-anchor="middle"><tspan font-style="italic">Penicillium</tspan>: থলি নেই, বাইরে</text>
 <path d="M18 252 C70 240 110 262 160 250 S250 244 274 254" style="stroke:#8a6d3b;stroke-width:4;fill:none"/>
 <path d="M50 251 q-4 12 8 26" class="thin" style="stroke:#8a6d3b"/>
@@ -224,19 +224,19 @@
 - **থলির অণুবীজ**
   একটি থলিতে সাধারণত অসংখ্য অণুবীজ থাকে। কখনো কখনো থাকে মাত্র একটি। উদাহরণ: <i>Mucor</i> (থলিতে অসংখ্য)।
 - **বহিঃঅণুবীজ**
-  থলির ভেতরে নয়, বাইরে উৎপন্ন অণুবীজ।
+  থলির ভিতরে নয়, বাইরে উৎপন্ন অণুবীজ।
 - **কনিডিয়াম**
   কোনো কোনো বহিঃঅণুবীজের নাম। একটি হলে কনিডিয়াম, অনেকগুলো হলে কনিডিয়া। উদাহরণ: <i>Penicillium</i>।
 :::
 
 ::: warn অণুবীজ কিন্তু বীজ নয়
-নামে "বীজ" থাকলেও অণুবীজ আর বীজ এক জিনিস নয়। বীজ তৈরি হয় ফুল থেকে, যৌন জননের ফলে। অণুবীজ তৈরি হয় জনন কোষের মিলন ছাড়াই।
+নামে "বীজ" থাকলেও অণুবীজ আর বীজ এক জিনিস নয়। বীজ তৈরি হয় ফুল থেকে, যৌন জননের ফলে। অণুবীজ তৈরি হয় জননকোষের মিলন ছাড়াই।
 :::
 
 ### অঙ্গজ জনন
 
 ::: formula অঙ্গজ জনন (Vegetative reproduction)
-কোনো অযৌন রেণু বা জনন কোষ সৃষ্টি না করে দেহের অংশ খণ্ডিত হয়ে অথবা কোনো অঙ্গ রূপান্তরিত হয়ে যে জনন ঘটে, তাকে **অঙ্গজ জনন** বলে।
+কোনো অযৌন রেণু বা জননকোষ সৃষ্টি না করে দেহের অংশ খণ্ডিত হয়ে অথবা কোনো অঙ্গ রূপান্তরিত হয়ে যে জনন ঘটে, তাকে **অঙ্গজ জনন** বলে।
 
 - **প্রাকৃতিক অঙ্গজ জনন:** প্রকৃতির নিয়মে, নিজে থেকেই ঘটে।
 - **কৃত্রিম অঙ্গজ জনন:** মানুষ নিজের প্রয়োজনে কৃত্রিমভাবে ঘটায়।
@@ -287,9 +287,9 @@
 
 #### ২. মূলের মাধ্যমে
 
-কোনো কোনো উদ্ভিদের মূল থেকেই নতুন উদ্ভিদ জন্মায়, যেমন **পটল** ও **সেগুন**। আবার কিছু মূল খাদ্য জমিয়ে বেশ মোটা ও রসাল হয়। এমন মূলের গায়ে কুঁড়ি হয়, আর সেই কুঁড়ি থেকে গজায় নতুন উদ্ভিদ, যেমন **মিষ্টি আলু**।
+কোনো কোনো উদ্ভিদের মূল থেকেই নতুন উদ্ভিদ জন্মায়, যেমন **পটল** ও **সেগুন**। আবার কিছু মূল খাদ্য জমিয়ে বেশ মোটা ও রসালো হয়। এমন মূলের গায়ে কুঁড়ি হয়, আর সেই কুঁড়ি থেকে গজায় নতুন উদ্ভিদ, যেমন **মিষ্টি আলু**।
 
-::: fig চিত্র: মিষ্টি আলুর রসাল মূল থেকে নতুন উদ্ভিদ
+::: fig চিত্র: মিষ্টি আলুর রসালো মূল থেকে নতুন উদ্ভিদ
 <svg viewBox="0 0 540 326" width="540" class="anim">
 <rect x="110" y="130" width="320" height="190" class="nostroke" style="fill:#e9d9c2"/><line x1="110" y1="130" x2="430" y2="130" class="thick" style="stroke:#a9824f"/><circle cx="375.9" cy="247.7" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="307.7" cy="141.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="341.8" cy="144" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="263.2" cy="163.5" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="226.8" cy="294.7" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="346.5" cy="281.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="207.8" cy="206.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="302.3" cy="144" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="243" cy="309.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="348.2" cy="289.8" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="208" cy="259.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="359" cy="262" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="250.7" cy="168.8" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="121.5" cy="294.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="403" cy="186.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="348.8" cy="209.7" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="309.3" cy="286.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="214.9" cy="247.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="194.8" cy="228" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="125.3" cy="184.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="204.4" cy="299" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="156.8" cy="271.5" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="142.7" cy="311.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="167.1" cy="154.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="181.2" cy="302.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="322" cy="294.7" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="269.8" cy="158.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="220.9" cy="218.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="421" cy="167.3" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="191.2" cy="286.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="151.1" cy="309" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="207.4" cy="237.8" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="319.5" cy="297.6" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="139.3" cy="287" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="171.2" cy="264.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="124.4" cy="272.9" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="171.8" cy="174.3" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="126.7" cy="195.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="217.1" cy="311" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="302.9" cy="202.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="421" cy="168.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="182.2" cy="306.3" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="409" cy="258.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="417.4" cy="148.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="394.3" cy="262" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="321.8" cy="286.4" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="148.1" cy="173.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="158.4" cy="222.3" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="284.2" cy="233.1" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="227.6" cy="268.9" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="374.2" cy="271.5" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="127.7" cy="164.9" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="183.5" cy="179.9" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="292.7" cy="172.2" r="1.1" class="nostroke" style="fill:#c9ad84"/><circle cx="308.4" cy="198.6" r="1.1" class="nostroke" style="fill:#c9ad84"/>
 <path d="M200 130 C190 100 170 88 130 78" style="stroke:#2f8f4e;stroke-width:3.4;fill:none"/>
@@ -328,12 +328,12 @@
 <text x="440" y="166" class="bn s2" text-anchor="start">মূলের গায়ের</text>
 <text x="440" y="184" class="bn s2" text-anchor="start">কুঁড়ি</text>
 <line x1="435" y1="231" x2="382" y2="234" class="lead"/>
-<text x="440" y="236" class="bn" text-anchor="start">রসাল মূল</text>
+<text x="440" y="236" class="bn" text-anchor="start">রসালো মূল</text>
 </svg>
 :::
 
 ::: steps মিষ্টি আলু থেকে নতুন গাছ
-1. **খাদ্য জমা:** মূলে খাদ্য জমে মূলটি মোটা ও রসাল হয়।
+1. **খাদ্য জমা:** মূলে খাদ্য জমে মূলটি মোটা ও রসালো হয়।
 2. **কুঁড়ি:** মূলের গায়ে কুঁড়ি সৃষ্টি হয়।
 3. **নতুন গাছ:** কুঁড়ি বেড়ে নতুন উদ্ভিদ হয়।
 :::

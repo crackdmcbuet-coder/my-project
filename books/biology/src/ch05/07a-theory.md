@@ -5,7 +5,7 @@
 ### পরিপাক কী
 
 ::: concept আস্ত দেয়াল দরজা দিয়ে ঢোকে না
-একটি ইটের দেয়ালকে দরজা দিয়ে ঘরে ঢোকানো যায় না; কিন্তু ভেঙে আলাদা ইট করলে সহজেই ঢোকে। ভাতের শ্বেতসার, মাছের আমিষ বা তেলের স্নেহপদার্থও এমন বড় ও জটিল। এগুলো পানিতে গলে না, অন্ত্রের প্রাচীরও পার হতে পারে না। এনজাইম এদের ভেঙে ছোট "ইট" বানায়: গ্লুকোজ, অ্যামাইনো এসিড, ফ্যাটি এসিড ও গ্লিসারল। তখন এরা রক্তে যেতে পারে।
+একটি ইটের দেয়ালকে দরজা দিয়ে ঘরে ঢোকানো যায় না; কিন্তু ভেঙে আলাদা ইট করলে সহজেই ঢোকে। ভাতের শ্বেতসার, মাছের আমিষ বা তেলের স্নেহপদার্থও এমন বড় ও জটিল। এগুলো পানিতে গলে না, অন্ত্রের প্রাচীরও পার হতে পারে না। এনজাইম এদের ভেঙে ছোট "ইট" বানায়: গ্লুকোজ, অ্যামাইনো এসিড, ফ্যাটি এসিড ও গ্লিসারল। তখন এরা অন্ত্রের প্রাচীর পেরিয়ে রক্তে বা লসিকায় যেতে পারে।
 :::
 
 ::: formula পরিপাক (Digestion)
@@ -61,10 +61,10 @@
 </svg>
 :::
 
-::: steps খাওয়া থেকে কোষ পর্যন্ত তিন ধাপ
+::: steps খাওয়ার পর তিন ধাপ
 1. **সরল করা:** খাদ্য প্রথমে সরল ও দ্রবণীয় অবস্থায় রূপান্তরিত হয়।
-2. **কোষে ঢোকা:** সরল উপাদান কোষ আবরণীর ভিতর দিয়ে সহজে কোষে প্রবেশ করে।
-3. **বিতরণ:** রক্ত এই উপাদানগুলো দেহের বিভিন্ন অংশে সরবরাহ করে।
+2. **কোষে ঢোকা:** সরল উপাদান কোষ আবরণীর ভিতর দিয়ে সহজে কোষের ভিতরে (প্রথমে অন্ত্রের প্রাচীরের কোষে) প্রবেশ করে।
+3. **বিতরণ:** সবশেষে রক্ত এই উপাদানগুলো দেহের বিভিন্ন অংশে সরবরাহ করে।
 :::
 
 ### এক ছবিতে পুরো পথ
@@ -73,8 +73,8 @@
 
 ::: fig চিত্র: পরিপাকের পূর্ণ পথ — কোথায় কোন রস, কোন এনজাইম, কী তৈরি হয়
 <svg viewBox="0 0 522 596" width="520" class="anim">
-<path d="M52 500 L52 372 Q52 356 68 356 L162 356 Q178 356 178 372 L178 478 Q178 500 156 506 Q118 512 116 540 L116 566" class="s6" style="stroke:#8a5a17;stroke-width:27;stroke-linecap:round"/>
-<path d="M52 500 L52 372 Q52 356 68 356 L162 356 Q178 356 178 372 L178 478 Q178 500 156 506 Q118 512 116 540 L116 566" class="s6" style="stroke:#e3bd8c;stroke-width:23;stroke-linecap:round"/>
+<path d="M52 500 L52 372 Q52 356 68 356 L162 356 Q178 356 178 372 L178 478 Q178 500 156 506 Q118 512 116 540 L116 566" class="s5" style="stroke:#8a5a17;stroke-width:27;stroke-linecap:round"/>
+<path d="M52 500 L52 372 Q52 356 68 356 L162 356 Q178 356 178 372 L178 478 Q178 500 156 506 Q118 512 116 540 L116 566" class="s5" style="stroke:#e3bd8c;stroke-width:23;stroke-linecap:round"/>
 <path d="M98 108 L98 214" class="s2" style="stroke:#b54848;stroke-width:17"/>
 <path d="M98 104 L98 218" class="s2" style="stroke:#f7c4bd;stroke-width:13"/>
 <path d="M22 236 Q30 204 88 208 L94 232 Q78 262 34 270 Q18 262 22 236 Z" class="s4" style="fill:#b5684a;stroke:#7a3d25"/>
@@ -109,21 +109,21 @@
 <text x="232" y="387" class="bn  s4" text-anchor="start">লাইপেজ: স্নেহপদার্থ →</text>
 <text x="232" y="406" class="bn  s4" text-anchor="start">ফ্যাটি এসিড + গ্লিসারল</text>
 <text x="232" y="425" class="bn  s4" text-anchor="start">সরল খাদ্য এখানেই শোষিত হয়</text>
-<rect x="222" y="446" width="292" height="68" rx="8" class="fillN sN s6"/>
-<text x="232" y="466" class="bn b  s6" text-anchor="start">৫. বৃহদন্ত্র</text>
-<text x="232" y="485" class="bn  s6" text-anchor="start">রাসায়নিক পরিপাক নেই</text>
-<text x="232" y="504" class="bn  s6" text-anchor="start">পানি ও লবণ শোষণ, মল সৃষ্টি</text>
+<rect x="222" y="446" width="292" height="68" rx="8" class="fillN sN s5"/>
+<text x="232" y="466" class="bn b  s5" text-anchor="start">৫. বৃহদন্ত্র</text>
+<text x="232" y="485" class="bn  s5" text-anchor="start">রাসায়নিক পরিপাক নেই</text>
+<text x="232" y="504" class="bn  s5" text-anchor="start">পানি ও লবণ শোষণ, মল সৃষ্টি</text>
 <line x1="222" y1="40" x2="96" y2="68" class="lead s1"/>
 <line x1="222" y1="138" x2="102" y2="138" class="lead s2"/>
 <line x1="222" y1="217" x2="160" y2="240" class="lead s3"/>
 <line x1="222" y1="400" x2="150" y2="402" class="lead s4"/>
-<line x1="222" y1="480" x2="180" y2="470" class="lead s6"/>
+<line x1="222" y1="480" x2="180" y2="470" class="lead s5"/>
 <text x="24" y="196" class="bn small s4" text-anchor="start">যকৃৎ</text>
 <line x1="36" y1="200" x2="46" y2="220" class="lead s4"/>
 <text x="194" y="338" class="bn small s4" text-anchor="middle">অগ্ন্যাশয়</text>
 <line x1="176" y1="330" x2="160" y2="323" class="lead s4"/>
-<text x="144" y="588" class="bn small s6" text-anchor="middle">পায়ু</text>
-<line x1="132" y1="584" x2="117" y2="572" class="lead s6"/>
+<text x="144" y="588" class="bn small s5" text-anchor="middle">পায়ু</text>
+<line x1="132" y1="584" x2="117" y2="572" class="lead s5"/>
 <text x="180" y="104" class="bn small s1" text-anchor="middle">লালাগ্রন্থি</text>
 <line x1="152" y1="98" x2="124" y2="83" class="lead s1"/>
 </svg>
@@ -238,7 +238,7 @@ $$\text{শ্বেতসার} \xrightarrow{\ \text{টায়ালিন}
 <text x="439.0" y="97.5" class="bn   s2" text-anchor="middle">ব্যাকটেরিয়া মারে</text>
 <rect x="346" y="116" width="186" height="50" rx="8" class="fillB sB s2"/>
 <text x="439.0" y="136.5" class="bn b tB s2" text-anchor="middle">HCl</text>
-<text x="439.0" y="155.5" class="bn   s2" text-anchor="middle">পেপসিনকে সক্রিয় করে</text>
+<text x="439.0" y="155.5" class="bn   s2" text-anchor="middle">পেপসিনোজেন সক্রিয় করে</text>
 <rect x="346" y="174" width="186" height="50" rx="8" class="fillB sB s2"/>
 <text x="439.0" y="194.5" class="bn b tB s2" text-anchor="middle">HCl</text>
 <text x="439.0" y="213.5" class="bn   s2" text-anchor="middle">অম্লীয় পরিবেশ দেয়</text>

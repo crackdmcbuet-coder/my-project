@@ -11,7 +11,7 @@
 ### ষাটমূলক পদ্ধতি (Sexagesimal System)
 
 ::: concept ঘড়ির মতো ভাগ
-১ ঘণ্টায় $60$ মিনিট, ১ মিনিটে $60$ সেকেন্ড। কোণের বেলায়ও ডিগ্রির নিচের ভাগগুলো ঠিক এভাবেই $60$ করে, আর সেখান থেকেই নাম "ষাটমূলক"। শুরুটা হয় সমকোণ দিয়ে: এক সমকোণকে সমান $90$ ভাগ করলে প্রতিটি ভাগ এক ডিগ্রি।
+$1$ ঘণ্টায় $60$ মিনিট, $1$ মিনিটে $60$ সেকেন্ড। কোণের বেলায়ও ডিগ্রির নিচের ভাগগুলো ঠিক এভাবেই $60$ করে, আর সেখান থেকেই নাম "ষাটমূলক"। শুরুটা হয় সমকোণ দিয়ে: এক সমকোণকে সমান $90$ ভাগ করলে প্রতিটি ভাগ এক ডিগ্রি।
 :::
 
 ::: fig চিত্র: সমকোণ থেকে সেকেন্ড — প্রতি ধাপে কত ভাগ
@@ -23,17 +23,17 @@
 <text x="127" y="58" class="num small s2" text-anchor="middle">÷90</text>
 <rect x="150" y="40" width="96" height="62" rx="8" class="fillB sB s3"/>
 <text x="198" y="65" class="bn b tB s3" text-anchor="middle">1 ডিগ্রি</text>
-<text x="198" y="90" class="num s3" text-anchor="middle">1° = 60′</text>
+<text x="198" y="90" class="num s3" text-anchor="middle">1° = 60&#39;</text>
 <line x1="250" y1="71" x2="286" y2="71" class="arrow s4"/>
 <text x="267" y="58" class="num small s4" text-anchor="middle">÷60</text>
 <rect x="290" y="40" width="96" height="62" rx="8" class="fillC s5"/>
 <text x="338" y="65" class="bn b tC s5" text-anchor="middle">1 মিনিট</text>
-<text x="338" y="90" class="num s5" text-anchor="middle">1′ = 60″</text>
+<text x="338" y="90" class="num s5" text-anchor="middle">1&#39; = 60&#39;&#39;</text>
 <line x1="390" y1="71" x2="426" y2="71" class="arrow s6"/>
 <text x="407" y="58" class="num small s6" text-anchor="middle">÷60</text>
 <rect x="430" y="40" width="96" height="62" rx="8" class="fillD sD s7"/>
 <text x="478" y="65" class="bn b tD s7" text-anchor="middle">1 সেকেন্ড</text>
-<text x="478" y="90" class="num s7" text-anchor="middle">1″</text>
+<text x="478" y="90" class="num s7" text-anchor="middle">1&#39;&#39;</text>
 </svg>
 :::
 

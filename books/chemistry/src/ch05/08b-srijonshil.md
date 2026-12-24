@@ -2,7 +2,7 @@
 
 ::: q ১
 ::: fig চিত্র: X ও Y মৌলের ইলেকট্রনিক কাঠামো
-<svg viewBox="0 0 390 215" width="390">
+<svg viewBox="0 0 390 215" width="304">
 <circle cx="100.0" cy="105.0" r="72"/>
 <circle cx="100.0" cy="105.0" r="42"/>
 <circle cx="100.0" cy="105.0" r="13" class="fillD sD"/>

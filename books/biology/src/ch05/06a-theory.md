@@ -112,7 +112,7 @@
 <path d="M188 560 Q182 572 188 586" class="s7" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#f28b88;stroke-width:5"/>
 <path d="M190 556 V542" class="s7" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#a67c2e;stroke-width:22"/>
 <path d="M190 556 V542" class="s7" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#f0cf8e;stroke-width:19"/>
-<path d="M280 632 H296" class="s8" style="stroke:#17202e;stroke-width:4;fill:none"/>
+<path d="M279 626 H297" class="s8" style="stroke:#17202e;stroke-width:4;fill:none"/>
 <path d="M166 330 Q222 286 284 290 M296 290 Q346 286 394 330" class="s4" style="fill:none;stroke:#d9534f;stroke-width:3"/>
 <text x="122" y="80" class="bn s1" text-anchor="end">নাসিকা গহ্বর</text>
 <polyline points="126,76 246,83" class="lead s1" style="fill:none"/>
@@ -163,14 +163,14 @@
 <polyline points="426,596 288,604" class="lead s8" style="fill:none"/>
 <circle cx="288" cy="604" r="2" class="s8" style="fill:#17202e;stroke:none"/>
 <text x="430" y="638" class="bn s8" text-anchor="start">পায়ুছিদ্র</text>
-<polyline points="426,634 290,632" class="lead s8" style="fill:none"/>
-<circle cx="290" cy="632" r="2" class="s8" style="fill:#17202e;stroke:none"/>
-<circle cx="250" cy="110" r="5" class="fillGold"><animateMotion dur="9s" repeatCount="indefinite" path="m0 0 h40 v200 q30 30 40 40 q-20 40 -80 40 q-14 10 -14 30 h50 v72 h48 v20 h-118 v20 h118 v20 h-144 v-86 h180 v114 h-82 v50"/></circle>
+<polyline points="426,634 290,627" class="lead s8" style="fill:none"/>
+<circle cx="290" cy="627" r="2" class="s8" style="fill:#17202e;stroke:none"/>
+<circle cx="250" cy="110" r="5" class="fillGold"><animateMotion dur="9s" repeatCount="indefinite" path="m0 0 h40 v200 q30 30 40 40 q-20 40 -80 40 q-14 10 -14 30 v16 h50 v56 h48 v20 h-118 v20 h118 v20 h-144 v-86 h180 v114 h-82 v50"/></circle>
 </svg>
 :::
 
 ::: warn ছবির ডান-বাম
-ছবির মানুষটি তোমার দিকে মুখ করে আছে। তাই ছবির **বাম** পাশে যে যকৃৎ দেখছ, তা আসলে দেহের **ডান** পাশে। আর নাসিকা গহ্বর ও ডায়াফ্রাম (মধ্যচ্ছদা) ছবিতে অবস্থান বোঝাতে দেখানো হয়েছে; এরা পৌষ্টিকনালির অংশ নয়।
+ছবির মানুষটি তোমার দিকে মুখ করে আছে। তাই ছবির **বাম** পাশে যে যকৃৎ দেখছ, তা আসলে দেহের **ডান** পাশে। আর নাসিকা গহ্বর ও ডায়াফ্রাম (মধ্যচ্ছদা) ছবিতে অবস্থান বোঝাতে দেখানো হয়েছে; এরা পৌষ্টিকনালির অংশ নয়। অগ্ন্যাশয় আসলে পাকস্থলীর **পিছনে** থাকে; ঢাকা পড়ে না যায় বলে ছবিতে একটু নিচে আঁকা হয়েছে।
 :::
 
 ### পৌষ্টিকনালি: সাতটি অংশ

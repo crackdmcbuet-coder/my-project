@@ -164,7 +164,7 @@ $$s=r\theta$$
 :::
 
 ::: fig চিত্র: চাপ $AB=s$, চাপ $PB=r$, $\angle AOB=\theta^c$, $\angle POB=1^c$
-<svg viewBox="0 0 340 250" width="310" class="anim">
+<svg viewBox="0 0 350 250" width="315" class="anim">
 <circle cx="165" cy="130" r="95"/>
 <circle cx="165" cy="130" r="2.5" class="dot"/>
 <text x="152" y="136" class="lbl" text-anchor="middle">O</text>
@@ -179,8 +179,8 @@ $$s=r\theta$$
 <text x="210.7" y="120.2" class="lbl s2" text-anchor="middle">θ</text>
 <line x1="165" y1="130" x2="216.3" y2="50.1" pathLength="1" class="hl draw s3"/>
 <text x="220" y="38.6" class="lbl s3" text-anchor="middle">P</text>
-<path d="M 286 130 A 121 121 0 0 0 230.4 28.2" pathLength="1" class="arc draw s4"/>
-<text x="284.2" y="71.6" class="lbl tB s4" text-anchor="middle">r</text>
+<path d="M 293 130 A 128 128 0 0 0 234.2 22.3" pathLength="1" class="arc draw s4"/>
+<text x="289.5" y="68.8" class="lbl tB s4" text-anchor="middle">r</text>
 <text x="56" y="135" class="lbl" text-anchor="middle">C</text>
 </svg>
 :::
@@ -355,8 +355,8 @@ $$1^c=\left(\frac{180}{\pi}\right)^\circ=57.29578^\circ=57^\circ17'44.81'' \text
 
 $$\begin{aligned}
 \frac{180}{\pi} &= 57.2957795\ldots \\
-0.2957795\times 60' &= 17.74677' \\
-0.74677\times 60'' &= 44.81''
+0.2957795\times 60' &\approx 17.74677' \\
+0.74677\times 60'' &\approx 44.81''
 \end{aligned}$$
 
 ::: tip ক্যালকুলেটরে একটু আলাদা এলে
