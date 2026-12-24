@@ -1,0 +1,19 @@
+[
+  { "n": 1,  "bn": "১",  "title": "বাস্তব সংখ্যা", "en": "Real Numbers", "pdf": [6, 25] },
+  { "n": 2,  "bn": "২",  "title": "সেট ও ফাংশন", "en": "Sets and Functions", "pdf": [26, 47] },
+  { "n": 3,  "bn": "৩",  "title": "বীজগাণিতিক রাশি", "en": "Algebraic Expressions", "pdf": [48, 79] },
+  { "n": 4,  "bn": "৪",  "title": "সূচক ও লগারিদম", "en": "Exponents and Logarithms", "pdf": [80, 97] },
+  { "n": 5,  "bn": "৫",  "title": "এক চলকবিশিষ্ট সমীকরণ", "en": "Equations in One Variable", "pdf": [98, 115] },
+  { "n": 6,  "bn": "৬",  "title": "রেখা, কোণ ও ত্রিভুজ", "en": "Lines, Angles and Triangles", "pdf": [116, 140] },
+  { "n": 7,  "bn": "৭",  "title": "ব্যবহারিক জ্যামিতি", "en": "Practical Geometry", "pdf": [141, 156] },
+  { "n": 8,  "bn": "৮",  "title": "বৃত্ত", "en": "Circle", "pdf": [157, 178] },
+  { "n": 9,  "bn": "৯",  "title": "ত্রিকোণমিতিক অনুপাত", "en": "Trigonometric Ratios", "pdf": [179, 201] },
+  { "n": 10, "bn": "১০", "title": "দূরত্ব ও উচ্চতা", "en": "Distance and Elevation", "pdf": [202, 209] },
+  { "n": 11, "bn": "১১", "title": "বীজগাণিতিক অনুপাত ও সমানুপাত", "en": "Algebraic Ratio and Proportion", "pdf": [210, 228] },
+  { "n": 12, "bn": "১২", "title": "দুই চলকবিশিষ্ট সরল সহসমীকরণ", "en": "Simple Simultaneous Equations in Two Variables", "pdf": [229, 253] },
+  { "n": 13, "bn": "১৩", "title": "সসীম ধারা", "en": "Finite Series", "pdf": [254, 270] },
+  { "n": 14, "bn": "১৪", "title": "অনুপাত, সদৃশতা ও প্রতিসমতা", "en": "Ratio, Similarity and Symmetry", "pdf": [271, 289] },
+  { "n": 15, "bn": "১৫", "title": "ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য", "en": "Area Related Theorems and Constructions", "pdf": [290, 298] },
+  { "n": 16, "bn": "১৬", "title": "পরিমিতি", "en": "Mensuration", "pdf": [299, 330] },
+  { "n": 17, "bn": "১৭", "title": "পরিসংখ্যান", "en": "Statistics", "pdf": [331, 349] }
+]

@@ -1,0 +1,8 @@
+node_modules/
+book/dist/preview/
+*.log
+dist-zip/
+*.parts/
+book/dist/*.pdf
+book/dist/word/
+books/*/dist/

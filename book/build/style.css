@@ -1,0 +1,292 @@
+/* ===== গণিত অল-ইন-ওয়ান — print stylesheet (A4) ===== */
+:root {
+  --ink: #17202e;
+  --muted: #5b6676;
+  --rule: #d5dbe5;
+  --brand: #0f4c75;
+  --brand-2: #1b6ca8;
+  --brand-soft: #e9f2fa;
+  --accent: #c2410c;
+  --accent-soft: #fff1e6;
+  --gold: #a16207;
+  --gold-soft: #fff8e1;
+  --green: #18794e;
+  --green-soft: #e9f7ef;
+  --red: #b42318;
+  --red-soft: #fdecea;
+  --paper: #ffffff;
+  --q-bg: #f4f6fa;
+}
+
+@page {
+  size: A4;
+  margin: 19mm 17mm 20mm 17mm;
+  @bottom-center {
+    content: counter(page, bengali);
+    font-family: "Noto Sans Bengali", sans-serif;
+    font-size: 9.5pt;
+    color: #5b6676;
+  }
+}
+@page cover { margin: 0; @bottom-center { content: none; } }
+@page front { @bottom-center { content: none; } }
+@page chopen { margin: 0; @bottom-center { content: none; } }
+
+* { box-sizing: border-box; }
+html { font-size: 11.6pt; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Noto Serif Bengali", "Noto Sans Bengali", serif;
+  line-height: 1.78;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+}
+p { margin: 0 0 .55em; orphans: 2; widows: 2; text-align: left; }
+strong { font-weight: 700; }
+em { font-style: normal; color: var(--brand); font-weight: 600; }
+i, .sci { font-style: italic; font-family: "Noto Serif Bengali", Georgia, serif; }
+a { color: inherit; text-decoration: none; }
+ul, ol { margin: .2em 0 .6em; padding-left: 1.5em; }
+li { margin: .12em 0; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 1em 0; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: .88em; background: #f1f3f7; padding: 0 .25em; border-radius: 3px; }
+.math-error { color: #fff; background: #d00; }
+
+/* ---------- math ---------- */
+.katex { font-size: 1.04em; }
+.katex-display { margin: .5em 0 .6em; overflow: visible; }
+.katex-display > .katex { text-align: center; }
+section.eqno { display: flex; align-items: center; }
+section.eqno > eqn { flex: 1; }
+/* long aligned derivations may split across pages */
+.katex-display { break-inside: auto; }
+
+/* ---------- headings ---------- */
+h2, h3, h4 { font-family: "Noto Sans Bengali", sans-serif; line-height: 1.4; break-after: avoid; }
+h2 {
+  font-size: 1.42rem; font-weight: 700; color: var(--brand);
+  margin: 1.5em 0 .6em; padding: 0 0 .3em;
+  border-bottom: 2.5px solid var(--brand);
+}
+h2:first-child { margin-top: 0; }
+h2.exercise-head {
+  color: #fff; background: var(--accent); border: 0; border-radius: 6px;
+  padding: .32em .8em; margin-top: 1.6em;
+  break-before: page;
+}
+h3 {
+  font-size: 1.14rem; font-weight: 700; color: var(--ink);
+  margin: 1.25em 0 .45em; padding-left: .55em; border-left: 5px solid var(--brand-2);
+}
+h4 { font-size: 1rem; font-weight: 700; color: var(--brand); margin: 1em 0 .3em; }
+
+/* ---------- boxes ---------- */
+.box { margin: .75em 0 .95em; border-radius: 7px; }
+.box > .box-body > :last-child { margin-bottom: 0; }
+.box-head { font-family: "Noto Sans Bengali", sans-serif; font-weight: 700; break-after: avoid; }
+.box-head .tag {
+  display: inline-block; font-size: .78rem; letter-spacing: .01em;
+  padding: .05em .65em; border-radius: 99px; color: #fff; margin-right: .55em; vertical-align: .08em;
+}
+.box-head .ttl { font-size: 1.02rem; }
+
+.box.concept, .box.formula, .box.tip, .box.warn, .box.goals, .box.summary, .box.task {
+  padding: .6em .9em .7em; border: 1px solid; border-left-width: 5px;
+}
+.box.concept { background: var(--brand-soft); border-color: #b9d4ea; border-left-color: var(--brand-2); }
+.box.concept .tag { background: var(--brand-2); }
+.box.formula { background: var(--gold-soft); border-color: #ecd9a0; border-left-color: var(--gold); break-inside: avoid; }
+.box.formula .tag { background: var(--gold); }
+.box.tip { background: var(--green-soft); border-color: #b9e0c9; border-left-color: var(--green); break-inside: avoid; }
+.box.tip .tag { background: var(--green); }
+.box.warn { background: var(--red-soft); border-color: #f1c0ba; border-left-color: var(--red); break-inside: avoid; }
+.box.warn .tag { background: var(--red); }
+.box.goals { background: #f6f3fb; border-color: #d6cdea; border-left-color: #5b3fa0; break-inside: avoid; }
+.box.goals .tag { background: #5b3fa0; }
+.box.summary { background: #f3f6f8; border-color: #cfd8e0; border-left-color: #334155; }
+.box.summary .tag { background: #334155; }
+.box.task { background: #fbf7f0; border-color: #e6d8bf; border-left-color: #8a5a17; }
+.box.task .tag { background: #8a5a17; }
+
+.box.example { border: 1px solid var(--rule); border-top: 3px solid var(--brand); padding: .55em .9em .7em; background: #fcfdfe; }
+.box.example > .box-head { color: var(--brand); margin-bottom: .2em; }
+.box.example .tag { background: var(--brand); }
+
+/* question + solution */
+.box.q {
+  display: flex; gap: .7em; align-items: flex-start;
+  background: var(--q-bg); border: 1px solid #dfe4ec; border-radius: 7px;
+  padding: .5em .8em .5em .55em; margin: 1.05em 0 .35em;
+  break-inside: avoid; break-after: avoid;
+}
+.box.q > .qnum {
+  flex: none; min-width: 2.1em; height: 2.1em; padding: 0 .45em; border-radius: 1.05em;
+  background: var(--accent); color: #fff;
+  font-family: "Noto Sans Bengali", sans-serif; font-weight: 700; font-size: .92rem;
+  display: flex; align-items: center; justify-content: center; margin-top: .08em; white-space: nowrap;
+}
+.box.q > .box-body { flex: 1; min-width: 0; font-weight: 600; }
+.box.q > .box-body .katex { font-weight: 400; }
+.box.sol { margin: .3em 0 1em .9em; padding: .05em 0 .1em .95em; border-left: 3px solid #c7d3e3; border-radius: 0; }
+.box.sol > .box-head {
+  font-size: .86rem; color: var(--brand-2); letter-spacing: .02em; margin-bottom: .15em;
+}
+.box.sol > .box-head::after { content: " :"; }
+.box.example .box.sol { margin-left: 0; }
+
+/* figures */
+.box.fig { text-align: center; margin: .7em auto; break-inside: avoid; }
+.figcap { font-family: "Noto Sans Bengali", sans-serif; font-size: .84rem; color: var(--muted); margin-top: .15em; }
+svg[data-fig] { font-family: "Noto Sans Bengali", sans-serif; font-size: 15px; overflow: visible; max-width: 100%; height: auto; }
+svg[data-fig] line, svg[data-fig] circle, svg[data-fig] ellipse, svg[data-fig] path, svg[data-fig] polygon, svg[data-fig] polyline, svg[data-fig] rect {
+  fill: none; stroke: #17202e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+}
+svg[data-fig] text { fill: #17202e; stroke: none; }
+svg[data-fig] .lbl { font-family: KaTeX_Math, "Times New Roman", serif; font-style: italic; font-size: 17px; }
+svg[data-fig] .num { font-family: KaTeX_Main, "Times New Roman", serif; font-size: 14.5px; }
+svg[data-fig] .bn { font-family: "Noto Sans Bengali", sans-serif; font-size: 14px; }
+svg[data-fig] .dash { stroke-dasharray: 6 4; }
+svg[data-fig] .thin { stroke-width: 1; }
+svg[data-fig] .thick { stroke-width: 2.2; }
+svg[data-fig] .aux { stroke: #1b6ca8; }
+svg[data-fig] .hl { stroke: #c2410c; }
+svg[data-fig] .arc { stroke: #c2410c; stroke-width: 1.2; }
+svg[data-fig] .fillA { fill: #dbeafe; }
+svg[data-fig] .fillB { fill: #fde7d3; }
+svg[data-fig] .fillC { fill: #dcf3e4; }
+svg[data-fig] .dot { fill: #17202e; stroke: none; }
+svg[data-fig] .axis { stroke: #5b6676; stroke-width: 1.1; }
+svg[data-fig] .grid { stroke: #dfe4ec; stroke-width: .7; }
+svg[data-fig] .fillD { fill: #ece6f7; }
+svg[data-fig] .fillW { fill: #ffffff; }
+svg[data-fig] .sA { stroke: #1b6ca8; } svg[data-fig] .sB { stroke: #c2410c; } svg[data-fig] .sC { stroke: #18794e; } svg[data-fig] .sD { stroke: #5b3fa0; }
+svg[data-fig] text.tA { fill: #0f4c75; } svg[data-fig] text.tB { fill: #c2410c; } svg[data-fig] text.tC { fill: #18794e; } svg[data-fig] text.tD { fill: #5b3fa0; }
+svg[data-fig] .fillY { fill: #fff3bf; } svg[data-fig] .fillR { fill: #ffd9d6; } svg[data-fig] .fillN { fill: #ead9c5; }
+svg[data-fig] .fillRed { fill: #e5484d; } svg[data-fig] .fillBlue { fill: #3b82f6; } svg[data-fig] .fillGreen { fill: #2f9e44; }
+svg[data-fig] .fillGold { fill: #f5b301; } svg[data-fig] .fillGray { fill: #e3e7ee; }
+svg[data-fig] .sR { stroke: #d92d20; } svg[data-fig] .sG { stroke: #8a94a3; } svg[data-fig] .sN { stroke: #8a5a17; }
+svg[data-fig] .nostroke { stroke: none; }
+svg[data-fig] .lead { stroke: #8a94a3; stroke-width: .9; }
+svg[data-fig] text.tR { fill: #b42318; } svg[data-fig] text.tW { fill: #ffffff; }
+svg[data-fig] .b { font-weight: 700; }
+svg[data-fig] .big { font-size: 18px; }
+svg[data-fig] .small { font-size: 12px; }
+svg[data-fig] .arrow { marker-end: url(#fig-arrow); }
+svg[data-fig] .arrow2 { marker-start: url(#fig-arrow-rev); marker-end: url(#fig-arrow); }
+
+/* ---------- infographic boxes ---------- */
+.box.steps, .box.cards, .box.tree, .box.compare {
+  padding: .6em .9em .8em; border: 1px solid #d3dde8; border-radius: 9px; background: #f8fafc;
+}
+.box.steps .tag, .box.cards .tag, .box.tree .tag, .box.compare .tag { background: #334155; }
+.box.steps > .box-body > ol { list-style: none; padding: 0; margin: .5em 0 0; counter-reset: st; }
+.box.steps > .box-body > ol > li {
+  counter-increment: st; position: relative; margin: 0 0 .55em; padding: .42em .8em .42em 3.1em;
+  background: #fff; border: 1px solid #cfe0ee; border-radius: 8px; break-inside: avoid;
+}
+.box.steps > .box-body > ol > li::before {
+  content: counter(st, bengali); position: absolute; left: .62em; top: .42em; width: 1.85em; height: 1.85em; border-radius: 50%;
+  background: var(--brand-2); color: #fff; font-family: "Noto Sans Bengali", sans-serif; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.box.steps > .box-body > ol > li:not(:last-child)::after {
+  content: ""; position: absolute; left: 1.5em; bottom: -.62em; height: .62em; border-left: 2.5px solid var(--brand-2);
+}
+.box.steps > .box-body > ol > li > strong:first-child { font-family: "Noto Sans Bengali", sans-serif; color: var(--brand); }
+.box.cards > .box-body > ul { list-style: none; padding: 0; margin: .5em 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .6em; }
+.box.cards > .box-body > ul > li { margin: 0; padding: .5em .75em .55em; border-radius: 8px; border-top: 4px solid; break-inside: avoid; line-height: 1.6; }
+.box.cards > .box-body > ul > li > strong:first-child { display: block; font-family: "Noto Sans Bengali", sans-serif; margin-bottom: .1em; }
+.box.cards > .box-body > ul > li:nth-child(4n+1) { background: #e9f2fa; border-color: var(--brand-2); }
+.box.cards > .box-body > ul > li:nth-child(4n+1) > strong:first-child { color: var(--brand); }
+.box.cards > .box-body > ul > li:nth-child(4n+2) { background: #fff1e6; border-color: var(--accent); }
+.box.cards > .box-body > ul > li:nth-child(4n+2) > strong:first-child { color: var(--accent); }
+.box.cards > .box-body > ul > li:nth-child(4n+3) { background: #e9f7ef; border-color: var(--green); }
+.box.cards > .box-body > ul > li:nth-child(4n+3) > strong:first-child { color: var(--green); }
+.box.cards > .box-body > ul > li:nth-child(4n) { background: #f1ecfa; border-color: #5b3fa0; }
+.box.cards > .box-body > ul > li:nth-child(4n) > strong:first-child { color: #5b3fa0; }
+.box.tree ul { list-style: none; margin: 0; padding-left: 1.7em; }
+.box.tree > .box-body > ul { padding-left: 0; margin-top: .5em; }
+.box.tree li { position: relative; margin: 0; padding: .2em 0 .2em 1.25em; line-height: 1.6; }
+.box.tree > .box-body > ul > li { padding-left: 0; }
+.box.tree ul ul > li::before { content: ""; position: absolute; left: -.55em; top: 0; bottom: 0; border-left: 2px solid #9db9d1; }
+.box.tree ul ul > li:last-child::before { bottom: auto; height: 1.12em; }
+.box.tree ul ul > li::after { content: ""; position: absolute; left: -.55em; top: 1.12em; width: 1.55em; border-top: 2px solid #9db9d1; }
+.box.tree li > strong:first-child {
+  display: inline-block; font-family: "Noto Sans Bengali", sans-serif; font-size: .93em; padding: 0 .7em; border-radius: 99px;
+  background: #fff; border: 1.5px solid var(--brand-2); color: var(--brand); margin-right: .35em; position: relative; z-index: 1;
+}
+.box.tree > .box-body > ul > li > strong:first-child { background: var(--brand); border-color: var(--brand); color: #fff; }
+.box.tree ul ul ul > li > strong:first-child { border-color: var(--accent); color: var(--accent); }
+.box.tree ul ul ul ul > li > strong:first-child { border-color: var(--green); color: var(--green); }
+.box.compare table { width: 100%; margin: .5em 0 0; background: #fff; }
+.box.compare th { color: #fff; background: #334155; }
+.box.compare th:nth-child(2) { background: var(--brand-2); } .box.compare th:nth-child(3) { background: var(--accent); }
+.box.compare th:nth-child(4) { background: var(--green); } .box.compare th:nth-child(5) { background: #5b3fa0; }
+.box.compare td:first-child { font-family: "Noto Sans Bengali", sans-serif; font-weight: 600; background: #f3f6f9; }
+.figdefs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* tables */
+/* separate borders, not collapsed: a collapsed outer border is lost in print when the table fills the column */
+table { border-collapse: separate; border-spacing: 0; border-top: 1px solid #b9c2d0; border-left: 1px solid #b9c2d0; max-width: 100%; margin: .7em auto; font-size: .95em; break-inside: avoid; }
+th, td { border: 0; border-right: 1px solid #b9c2d0; border-bottom: 1px solid #b9c2d0; padding: .28em .7em; text-align: center; vertical-align: middle; }
+/* a lead-in line such as "প্রমাণ:" stays with the table that follows it */
+p:has(+ table) { break-after: avoid; }
+th { background: var(--brand-soft); font-family: "Noto Sans Bengali", sans-serif; font-weight: 700; }
+
+blockquote { margin: .6em 0; padding: .1em .9em; border-left: 4px solid var(--rule); color: var(--muted); }
+
+/* ---------- cover ---------- */
+.cover {
+  page: cover; height: 297mm; width: 210mm; position: relative; overflow: hidden;
+  background: linear-gradient(155deg, #0b3556 0%, #0f4c75 48%, #1b6ca8 100%); color: #fff;
+  font-family: "Noto Sans Bengali", sans-serif; break-after: page;
+}
+.cover .grid { position: absolute; inset: 0; opacity: .13; }
+.cover .inner { position: absolute; inset: 0; padding: 30mm 22mm 22mm; display: flex; flex-direction: column; }
+.cover .kicker { font-size: 13pt; letter-spacing: .06em; opacity: .9; }
+.cover .band { display: inline-block; background: #f59e0b; color: #1c1300; font-weight: 700; padding: .15em .9em; border-radius: 4px; font-size: 13pt; margin-bottom: 14mm; align-self: flex-start; }
+.cover h1 { font-size: 64pt; line-height: 1.15; margin: 0; font-weight: 700; }
+.cover .sub { font-size: 23pt; font-weight: 600; margin-top: 3mm; color: #ffd28a; }
+.cover .tagline { font-size: 14pt; line-height: 1.8; margin-top: 12mm; max-width: 150mm; opacity: .95; }
+.cover .chips { margin-top: 10mm; display: flex; flex-wrap: wrap; gap: 3mm; }
+.cover .chips span { border: 1px solid rgba(255,255,255,.55); border-radius: 99px; padding: .15em 1em; font-size: 11.5pt; }
+.cover .foot { margin-top: auto; font-size: 10.5pt; opacity: .85; line-height: 1.7; }
+
+/* ---------- front matter ---------- */
+.front { page: front; break-after: page; }
+.front h1 { font-family: "Noto Sans Bengali", sans-serif; font-size: 24pt; color: var(--brand); margin: 0 0 .6em; border-bottom: 3px solid var(--brand); padding-bottom: .2em; }
+.toc { font-family: "Noto Sans Bengali", sans-serif; }
+.toc .row { display: flex; align-items: baseline; gap: .5em; }
+.toc .row .dots { flex: 1; border-bottom: 1.5px dotted #9aa6b6; transform: translateY(-.3em); }
+.toc .row .pg { min-width: 2.4em; text-align: right; color: var(--brand); font-weight: 700; }
+.toc .chrow { font-weight: 700; font-size: 11.5pt; margin-top: .5em; }
+.toc .chrow .no { display: inline-block; min-width: 5.2em; color: var(--accent); }
+.toc .subrow { font-size: 9.8pt; color: #3d4858; padding-left: 5.7em; line-height: 1.55; }
+.toc .chblock { break-inside: avoid; }
+.legend { display: grid; grid-template-columns: 1fr 1fr; gap: 0 5mm; }
+.legend .box { margin: .35em 0; }
+
+/* ---------- chapter opener ---------- */
+.chopen {
+  page: chopen; width: 210mm; height: 297mm; position: relative; overflow: hidden; break-before: page; break-after: page;
+  font-family: "Noto Sans Bengali", sans-serif; background: #f7fafc;
+}
+.chopen .strip { position: absolute; left: 0; top: 0; bottom: 0; width: 62mm; background: linear-gradient(180deg, #0b3556, #1b6ca8); }
+.chopen .bignum { position: absolute; left: 0; width: 62mm; top: 34mm; text-align: center; color: #fff; font-size: 92pt; font-weight: 700; line-height: 1; }
+.chopen .lab { position: absolute; left: 0; width: 62mm; top: 22mm; text-align: center; color: #ffd28a; font-size: 15pt; font-weight: 600; letter-spacing: .08em; }
+.chopen .main { position: absolute; left: 74mm; right: 18mm; top: 30mm; bottom: 20mm; }
+.chopen h1 { font-size: 31pt; line-height: 1.3; margin: 0; color: var(--brand); }
+.chopen .en { font-size: 14pt; color: var(--accent); font-weight: 600; margin-top: 1mm; font-family: "Noto Serif Bengali", serif; }
+.chopen .inside { margin-top: 13mm; }
+.chopen .inside h5 { font-size: 11.5pt; margin: 0 0 2mm; color: var(--muted); font-weight: 600; letter-spacing: .04em; }
+.chopen .inside ol { list-style: none; padding: 0; margin: 0; }
+.chopen .inside li { padding: 1.3mm 0; border-bottom: 1px solid #dfe6ee; font-size: 11pt; line-height: 1.5; display: flex; gap: .6em; }
+.chopen .inside li.ex { color: var(--accent); font-weight: 700; }
+.chopen .inside li .pg { margin-left: auto; color: var(--muted); font-weight: 600; }
+.chopen .src { position: absolute; left: 74mm; right: 18mm; bottom: 16mm; font-size: 9.5pt; color: var(--muted); }
+
+.chapter { break-before: page; }
+.endnote { font-family: "Noto Sans Bengali", sans-serif; text-align: center; color: var(--muted); margin-top: 2em; font-size: .9rem; }

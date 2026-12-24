@@ -1,0 +1,133 @@
+{
+ "slug": "class-7-math-all-in-one",
+ "title": "গণিত",
+ "webTitle": "সপ্তম শ্রেণির গণিত অল-ইন-ওয়ান",
+ "docTitle": "গণিত অল-ইন-ওয়ান — সপ্তম শ্রেণি",
+ "subject": "গণিত",
+ "band": "সপ্তম শ্রেণি",
+ "classLabel": "সপ্তম শ্রেণি",
+ "source": "গণিত, সপ্তম শ্রেণি (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড, ২০২৬ শিক্ষাবর্ষ)",
+ "tagline": "প্রতিটি কনসেপ্টের সহজ ব্যাখ্যা, ইনফোগ্রাফিক ও চিত্র, আর পাঠ্যবইয়ের প্রতিটি অনুশীলনীর ধাপে ধাপে সমাধান — এক মলাটে।",
+ "chips": [
+  "১১টি অধ্যায়",
+  "সহজ ভাষায় ব্যাখ্যা",
+  "সব অনুশীলনীর সমাধান",
+  "ইনফোগ্রাফিক ও চিত্র",
+  "উদাহরণ ও কাজ"
+ ],
+ "webIntro": "প্রতিটি কনসেপ্টের সহজ ব্যাখ্যা, ধাপে ধাপে চলা চিত্র ও ইনফোগ্রাফিক, আর পাঠ্যবইয়ের প্রতিটি অনুশীলনীর পূর্ণ সমাধান। এনসিটিবির ২০২৬ শিক্ষাবর্ষের সপ্তম শ্রেণির “গণিত” বই অনুসরণে তৈরি একটি স্বতন্ত্র সহায়ক বই।",
+ "search": "সপ্তম শ্রেণির গণিত পাঠ্যবইয়ের বাংলা সহায়ক বই: প্রতিটি অধ্যায়ের কনসেপ্ট সহজ ভাষায়, ইনফোগ্রাফিক, ধাপে ধাপে চলা চিত্র এবং সব অনুশীলনীর পূর্ণ সমাধান। A Bengali study guide for the Bangladesh Class 7 mathematics textbook, with concept explanations, animated figures and complete step-by-step solutions to every exercise; a practice mode hides the solutions.",
+ "pageOffset": 5,
+ "chapters": [
+  {
+   "n": 1,
+   "bn": "১",
+   "title": "মূলদ ও অমূলদ সংখ্যা",
+   "en": "Rational and Irrational Numbers",
+   "pdf": [
+    6,
+    22
+   ]
+  },
+  {
+   "n": 2,
+   "bn": "২",
+   "title": "সমানুপাত ও লাভ-ক্ষতি",
+   "en": "Proportion and Profit-Loss",
+   "pdf": [
+    23,
+    42
+   ]
+  },
+  {
+   "n": 3,
+   "bn": "৩",
+   "title": "পরিমাপ",
+   "en": "Measurement",
+   "pdf": [
+    43,
+    54
+   ]
+  },
+  {
+   "n": 4,
+   "bn": "৪",
+   "title": "বীজগণিতীয় রাশির গুণ ও ভাগ",
+   "en": "Multiplication and Division of Algebraic Expressions",
+   "pdf": [
+    55,
+    73
+   ]
+  },
+  {
+   "n": 5,
+   "bn": "৫",
+   "title": "বীজগণিতীয় সূত্রাবলি ও প্রয়োগ",
+   "en": "Algebraic Formulae and Applications",
+   "pdf": [
+    74,
+    93
+   ]
+  },
+  {
+   "n": 6,
+   "bn": "৬",
+   "title": "বীজগণিতীয় ভগ্নাংশ",
+   "en": "Algebraic Fractions",
+   "pdf": [
+    94,
+    106
+   ]
+  },
+  {
+   "n": 7,
+   "bn": "৭",
+   "title": "সরল সমীকরণ",
+   "en": "Simple Equations",
+   "pdf": [
+    107,
+    123
+   ]
+  },
+  {
+   "n": 8,
+   "bn": "৮",
+   "title": "সমান্তরাল সরলরেখা",
+   "en": "Parallel Lines",
+   "pdf": [
+    124,
+    131
+   ]
+  },
+  {
+   "n": 9,
+   "bn": "৯",
+   "title": "ত্রিভুজ",
+   "en": "Triangles",
+   "pdf": [
+    132,
+    149
+   ]
+  },
+  {
+   "n": 10,
+   "bn": "১০",
+   "title": "সর্বসমতা ও সদৃশতা",
+   "en": "Congruence and Similarity",
+   "pdf": [
+    150,
+    166
+   ]
+  },
+  {
+   "n": 11,
+   "bn": "১১",
+   "title": "তথ্য ও উপাত্ত",
+   "en": "Information and Data",
+   "pdf": [
+    167,
+    174
+   ]
+  }
+ ]
+}

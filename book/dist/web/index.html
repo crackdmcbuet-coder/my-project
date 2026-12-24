@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>নবম-দশম গণিত অল-ইন-ওয়ান</title>
+<meta name="claude:search" content="নবম-দশম শ্রেণির গণিত পাঠ্যবইয়ের বাংলা সহায়ক বই: প্রতিটি অধ্যায়ের ধারণা সহজ ভাষায়, সূত্র, ইনফোগ্রাফিক, ধাপে ধাপে আঁকা অ্যানিমেটেড চিত্র এবং সব অনুশীলনীর পূর্ণ সমাধান। A Bengali study guide and solution book for the Bangladesh Class 9-10 (SSC) mathematics textbook, with chapter explanations, formulas, animated geometry figures and worked solutions; a practice mode hides the solutions.">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/katex.css">
+<link rel="stylesheet" href="assets/texmath.css">
+<link rel="stylesheet" href="assets/book.css">
+<link rel="stylesheet" href="assets/web.css">
+</head>
+<body>
+<svg class="figdefs" aria-hidden="true"><defs>
+<marker id="fig-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:context-stroke;stroke:none"/></marker>
+<marker id="fig-arrow-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" style="fill:context-stroke;stroke:none"/></marker>
+</defs></svg>
+
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <button class="tb-btn" id="menu" type="button" aria-controls="drawer">☰ সূচি</button>
+  <div class="ttl"><a href="#">নবম-দশম গণিত অল-ইন-ওয়ান</a></div>
+  <button class="tb-btn" id="practice" type="button" aria-pressed="false" title="চালু করলে সব সমাধান লুকানো থাকে; আগে নিজে চেষ্টা করো">অনুশীলন মোড</button>
+</header>
+<nav class="drawer" id="drawer" aria-label="অধ্যায়ের তালিকা">
+  <h2>অধ্যায়সমূহ</h2>
+      <a href="#"><span class="n">⌂</span><span>শুরুর পাতা</span></a>
+      <a href="#ch01"><span class="n">১</span><span>বাস্তব সংখ্যা</span></a>
+      <a href="#ch02"><span class="n">২</span><span>সেট ও ফাংশন</span></a>
+      <a href="#ch03"><span class="n">৩</span><span>বীজগাণিতিক রাশি</span></a>
+      <a href="#ch04"><span class="n">৪</span><span>সূচক ও লগারিদম</span></a>
+      <a href="#ch05"><span class="n">৫</span><span>এক চলকবিশিষ্ট সমীকরণ</span></a>
+      <a href="#ch06"><span class="n">৬</span><span>রেখা, কোণ ও ত্রিভুজ</span></a>
+      <a href="#ch07"><span class="n">৭</span><span>ব্যবহারিক জ্যামিতি</span></a>
+      <a href="#ch08"><span class="n">৮</span><span>বৃত্ত</span></a>
+      <a href="#ch09"><span class="n">৯</span><span>ত্রিকোণমিতিক অনুপাত</span></a>
+      <a href="#ch10"><span class="n">১০</span><span>দূরত্ব ও উচ্চতা</span></a>
+      <a href="#ch11"><span class="n">১১</span><span>বীজগাণিতিক অনুপাত ও সমানুপাত</span></a>
+      <a href="#ch12"><span class="n">১২</span><span>দুই চলকবিশিষ্ট সরল সহসমীকরণ</span></a>
+      <a href="#ch13"><span class="n">১৩</span><span>সসীম ধারা</span></a>
+      <a href="#ch14"><span class="n">১৪</span><span>অনুপাত, সদৃশতা ও প্রতিসমতা</span></a>
+      <a href="#ch15"><span class="n">১৫</span><span>ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য</span></a>
+      <a href="#ch16"><span class="n">১৬</span><span>পরিমিতি</span></a>
+      <a href="#ch17"><span class="n">১৭</span><span>পরিসংখ্যান</span></a>
+</nav>
+<div class="scrim" id="scrim"></div>
+<main>
+  <div id="home">
+    <header class="home-head">
+      <span class="eyebrow">নবম-দশম শ্রেণি · এসএসসি</span>
+      <h1>গণিত অল-ইন-ওয়ান</h1>
+      <p>প্রতিটি ধারণার সহজ ব্যাখ্যা, দরকারি সব সূত্র, ধাপে ধাপে আঁকা চিত্র, আর পাঠ্যবইয়ের প্রতিটি অনুশীলনীর পূর্ণ সমাধান। এনসিটিবির ২০২৬ শিক্ষাবর্ষের “গণিত” বই অনুসরণে তৈরি একটি স্বতন্ত্র সহায়ক বই।</p>
+    </header>
+    <div class="chgrid">
+      <article class="chcard"><div class="no">১</div><div class="body">
+        <a class="t" href="#ch01">বাস্তব সংখ্যা</a><div class="en">Real Numbers</div>
+        <div class="chips"><a class="ex" href="#ch01-s9">অনুশীলনী ১</a><a class="ex" href="#ch01-s10">অনুশীলনী ১ — নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">২</div><div class="body">
+        <a class="t" href="#ch02">সেট ও ফাংশন</a><div class="en">Sets and Functions</div>
+        <div class="chips"><a class="ex" href="#ch02-s4">অনুশীলনী ২.১</a><a class="ex" href="#ch02-s7">অনুশীলনী ২.২</a><a class="ex" href="#ch02-s8">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">৩</div><div class="body">
+        <a class="t" href="#ch03">বীজগাণিতিক রাশি</a><div class="en">Algebraic Expressions</div>
+        <div class="chips"><a class="ex" href="#ch03-s2">অনুশীলনী ৩.১</a><a class="ex" href="#ch03-s4">অনুশীলনী ৩.২</a><a class="ex" href="#ch03-s6">অনুশীলনী ৩.৩</a><a class="ex" href="#ch03-s8">অনুশীলনী ৩.৪</a><a class="ex" href="#ch03-s11">অনুশীলনী ৩.৫</a><a class="ex" href="#ch03-s12">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">৪</div><div class="body">
+        <a class="t" href="#ch04">সূচক ও লগারিদম</a><div class="en">Exponents and Logarithms</div>
+        <div class="chips"><a class="ex" href="#ch04-s3">অনুশীলনী ৪.১</a><a class="ex" href="#ch04-s5">অনুশীলনী ৪.২</a><a class="ex" href="#ch04-s7">অনুশীলনী ৪.৩</a><a class="ex" href="#ch04-s8">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">৫</div><div class="body">
+        <a class="t" href="#ch05">এক চলকবিশিষ্ট সমীকরণ</a><div class="en">Equations in One Variable</div>
+        <div class="chips"><a class="ex" href="#ch05-s4">অনুশীলনী ৫.১</a><a class="ex" href="#ch05-s7">অনুশীলনী ৫.২</a><a class="ex" href="#ch05-s8">অনুশীলনী ৫ (নমুনা প্রশ্ন)</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">৬</div><div class="body">
+        <a class="t" href="#ch06">রেখা, কোণ ও ত্রিভুজ</a><div class="en">Lines, Angles and Triangles</div>
+        <div class="chips"><a class="ex" href="#ch06-s3">অনুশীলনী ৬.১</a><a class="ex" href="#ch06-s6">অনুশীলনী ৬.২</a><a class="ex" href="#ch06-s11">অনুশীলনী ৬.৩</a><a class="ex" href="#ch06-s12">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">৭</div><div class="body">
+        <a class="t" href="#ch07">ব্যবহারিক জ্যামিতি</a><div class="en">Practical Geometry</div>
+        <div class="chips"><a class="ex" href="#ch07-s4">অনুশীলনী ৭.১</a><a class="ex" href="#ch07-s7">অনুশীলনী ৭.২</a><a class="ex" href="#ch07-s8">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">৮</div><div class="body">
+        <a class="t" href="#ch08">বৃত্ত</a><div class="en">Circle</div>
+        <div class="chips"><a class="ex" href="#ch08-s2">অনুশীলনী ৮.১</a><a class="ex" href="#ch08-s4">অনুশীলনী ৮.২</a><a class="ex" href="#ch08-s6">অনুশীলনী ৮.৩</a><a class="ex" href="#ch08-s8">অনুশীলনী ৮.৪</a><a class="ex" href="#ch08-s10">অনুশীলনী ৮.৫</a><a class="ex" href="#ch08-s11">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">৯</div><div class="body">
+        <a class="t" href="#ch09">ত্রিকোণমিতিক অনুপাত</a><div class="en">Trigonometric Ratios</div>
+        <div class="chips"><a class="ex" href="#ch09-s4">অনুশীলনী ৯.১</a><a class="ex" href="#ch09-s7">অনুশীলনী ৯.২</a><a class="ex" href="#ch09-s8">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">১০</div><div class="body">
+        <a class="t" href="#ch10">দূরত্ব ও উচ্চতা</a><div class="en">Distance and Elevation</div>
+        <div class="chips"><a class="ex" href="#ch10-s3">অনুশীলনী ১০</a><a class="ex" href="#ch10-s4">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">১১</div><div class="body">
+        <a class="t" href="#ch11">বীজগাণিতিক অনুপাত ও সমানুপাত</a><div class="en">Algebraic Ratio and Proportion</div>
+        <div class="chips"><a class="ex" href="#ch11-s5">অনুশীলনী ১১.১</a><a class="ex" href="#ch11-s7">অনুশীলনী ১১.২</a><a class="ex" href="#ch11-s8">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">১২</div><div class="body">
+        <a class="t" href="#ch12">দুই চলকবিশিষ্ট সরল সহসমীকরণ</a><div class="en">Simple Simultaneous Equations in Two Variables</div>
+        <div class="chips"><a class="ex" href="#ch12-s2">অনুশীলনী ১২.১</a><a class="ex" href="#ch12-s5">অনুশীলনী ১২.২</a><a class="ex" href="#ch12-s8">অনুশীলনী ১২.৩</a><a class="ex" href="#ch12-s10">অনুশীলনী ১২.৪</a><a class="ex" href="#ch12-s11">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">১৩</div><div class="body">
+        <a class="t" href="#ch13">সসীম ধারা</a><div class="en">Finite Series</div>
+        <div class="chips"><a class="ex" href="#ch13-s3">অনুশীলনী ১৩.১</a><a class="ex" href="#ch13-s6">অনুশীলনী ১৩.২</a><a class="ex" href="#ch13-s7">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">১৪</div><div class="body">
+        <a class="t" href="#ch14">অনুপাত, সদৃশতা ও প্রতিসমতা</a><div class="en">Ratio, Similarity and Symmetry</div>
+        <div class="chips"><a class="ex" href="#ch14-s3">অনুশীলনী ১৪.১</a><a class="ex" href="#ch14-s7">অনুশীলনী ১৪.২</a><a class="ex" href="#ch14-s10">অনুশীলনী ১৪.৩</a><a class="ex" href="#ch14-s11">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">১৫</div><div class="body">
+        <a class="t" href="#ch15">ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য</a><div class="en">Area Related Theorems and Constructions</div>
+        <div class="chips"><a class="ex" href="#ch15-s4">অনুশীলনী ১৫</a><a class="ex" href="#ch15-s5">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">১৬</div><div class="body">
+        <a class="t" href="#ch16">পরিমিতি</a><div class="en">Mensuration</div>
+        <div class="chips"><a class="ex" href="#ch16-s2">অনুশীলনী ১৬.১</a><a class="ex" href="#ch16-s5">অনুশীলনী ১৬.২</a><a class="ex" href="#ch16-s7">অনুশীলনী ১৬.৩</a><a class="ex" href="#ch16-s9">অনুশীলনী ১৬.৪</a><a class="ex" href="#ch16-s10">নমুনা প্রশ্ন</a></div>
+      </div></article>
+      <article class="chcard"><div class="no">১৭</div><div class="body">
+        <a class="t" href="#ch17">পরিসংখ্যান</a><div class="en">Statistics</div>
+        <div class="chips"><a class="ex" href="#ch17-s6">অনুশীলনী ১৭</a><a class="ex" href="#ch17-s7">নমুনা প্রশ্ন</a></div>
+      </div></article>
+    </div>
+    <p class="howto">কমলা রঙের চিপে চাপ দিলে সরাসরি সেই অনুশীলনীতে যাবে। “অনুশীলন মোড” চালু করলে সমাধানগুলো লুকানো থাকে; নিজে চেষ্টা করে তারপর “সমাধান দেখো” চাপো। চিত্রের নিচে “ধাপে ধাপে দেখো” চাপলে আঁকাটি আবার চলে।</p>
+  </div>
+  <div id="view" hidden></div>
+</main>
+<script src="book-meta.js"></script>
+<script src="assets/web.js"></script>
+</body>
+</html>
