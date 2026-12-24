@@ -1,0 +1,193 @@
+:root {
+  --ink: #1e293b;
+  --muted: #64748b;
+  --brand: #0f766e;
+  --brand-dark: #115e59;
+  --brand-soft: #e6f4f1;
+  --line: #cbd5e1;
+  --serif: "Noto Serif Bengali", "Noto Serif", serif;
+  --sans: "Hind Siliguri", "Noto Sans Bengali", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { font-size: 10.4pt; }
+body {
+  margin: 0;
+  font-family: var(--serif);
+  color: var(--ink);
+  line-height: 1.62;
+  text-align: left;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+p { margin: 0.34em 0; orphans: 2; widows: 2; }
+strong { font-weight: 700; color: #0f172a; }
+em { font-style: normal; color: var(--brand-dark); font-weight: 600; }
+ul, ol { margin: 0.4em 0; padding-left: 1.5em; }
+ol { list-style-type: bengali; }
+ol ol { list-style-type: lower-alpha; }
+li { margin: 0.18em 0; }
+hr { border: 0; border-top: 1px dashed var(--line); margin: 1em 0; }
+code { font-family: inherit; }
+.math-error { color: #dc2626; background: #fee2e2; }
+
+.nb { white-space: nowrap; }
+
+/* সূচিপত্রের পৃষ্ঠা খোঁজার অদৃশ্য চিহ্ন */
+.pgmark { position: absolute; font-size: 1px; line-height: 1px; color: transparent; font-family: monospace; user-select: none; }
+
+/* ---------- গণিত ---------- */
+.katex { font-size: 1.06em; }
+.katex .brahmic_fallback { font-family: var(--serif); font-size: 0.93em; }
+.katex-display { margin: 0.4em 0; break-inside: avoid; }
+.katex-display > .katex { text-align: left; padding-left: 1.4em; }
+.katex-display > .katex > .katex-html { display: inline-block; }
+/* গণিতের আগের ভূমিকা-লাইন যেন গণিত থেকে আলাদা পৃষ্ঠায় না পড়ে */
+p:has(+ p > .katex-display:only-child) { break-after: avoid; }
+
+/* ---------- প্রচ্ছদ ---------- */
+.cover {
+  page: cover;
+  width: var(--cover-w);
+  height: var(--cover-h);
+  background: linear-gradient(160deg, #0f766e 0%, #115e59 55%, #134e4a 100%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: calc(22mm + var(--bleed)) calc(18mm + var(--bleed)) calc(16mm + var(--bleed));
+  font-family: var(--sans);
+  break-after: page;
+  position: relative;
+  overflow: hidden;
+}
+.cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 8mm 8mm;
+}
+.cover > * { position: relative; }
+.cover-art { position: absolute; right: calc(-6mm + var(--bleed)); top: calc(10mm + var(--bleed)); width: 118mm; height: 118mm; }
+.cover-band { align-self: flex-start; background: #fbbf24; color: #1f2937; font-weight: 700; font-size: 15pt; padding: 1.5mm 6mm; border-radius: 2mm; }
+.cover-main { margin-top: 97mm; }
+.cover-title { font-size: 84pt; font-weight: 700; line-height: 1.12; letter-spacing: 0.01em; }
+.cover-sub { font-size: 24pt; font-weight: 600; margin-top: 2mm; color: #fde68a; }
+.cover-rule { width: 34mm; height: 1.4mm; background: #fbbf24; margin: 8mm 0 6mm; border-radius: 1mm; }
+.cover-tag { font-size: 12.5pt; line-height: 1.85; color: #e2f5f1; }
+.cover-tag div::before { content: "■"; color: #fbbf24; font-size: 7pt; margin-right: 2.5mm; position: relative; top: -0.5mm; }
+.cover-author { margin-top: 8mm; font-size: 14pt; font-weight: 600; }
+.cover-foot { margin-top: auto; font-size: 9.6pt; line-height: 1.7; color: #ccece6; border-top: 1px solid rgba(255, 255, 255, 0.3); padding-top: 4mm; }
+.cover-pub { font-size: 13pt; font-weight: 700; color: #fff; margin-top: 1.5mm; }
+.cover-price { font-size: 12pt; font-weight: 700; color: #fde68a; margin-top: 1.5mm; }
+
+.cover-back { background: linear-gradient(200deg, #0f766e 0%, #115e59 55%, #134e4a 100%); }
+.back-h { font-size: 22pt; font-weight: 700; color: #fde68a; margin-top: 6mm; }
+.back-feat { list-style: none; padding: 0; margin: 5mm 0 0; font-size: 11.6pt; line-height: 1.75; }
+.back-feat li { margin: 2.6mm 0; padding-left: 7mm; position: relative; color: #e2f5f1; }
+.back-feat li::before { content: ""; position: absolute; left: 0; top: 2.6mm; width: 3mm; height: 3mm; background: #fbbf24; border-radius: 0.6mm; }
+.back-feat b { color: #fff; }
+.back-h2 { font-size: 14pt; font-weight: 700; color: #fde68a; margin-top: 10mm; padding-bottom: 1.5mm; border-bottom: 1px solid rgba(255, 255, 255, 0.3); }
+.back-ch { list-style: none; padding: 0; margin: 4mm 0 0; columns: 2; column-gap: 10mm; font-size: 11.4pt; }
+.back-ch li { margin: 0 0 2.2mm; break-inside: avoid; display: flex; gap: 3mm; align-items: baseline; }
+.back-ch li span { display: inline-block; min-width: 7mm; text-align: center; background: rgba(255, 255, 255, 0.16); border-radius: 1mm; font-weight: 700; color: #fde68a; }
+
+/* ---------- নামপত্র ও প্রকাশনা-তথ্য ---------- */
+.titlepage { page: blank; break-after: page; height: 205mm; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; font-family: var(--sans); }
+.tp-class { font-size: 15pt; font-weight: 700; color: #fff; background: var(--brand); padding: 1.2mm 7mm; border-radius: 2mm; }
+.tp-title { font-size: 70pt; font-weight: 700; color: var(--brand-dark); line-height: 1.2; margin-top: 8mm; }
+.tp-sub { font-size: 21pt; font-weight: 600; color: #b45309; margin-top: 1mm; }
+.tp-rule { width: 30mm; height: 1.2mm; background: #fbbf24; border-radius: 1mm; margin: 9mm 0 7mm; }
+.tp-tag { font-size: 11.5pt; line-height: 1.9; color: #475569; }
+.tp-author { margin-top: 16mm; font-size: 14pt; font-weight: 600; }
+.tp-pub { margin-top: 20mm; font-size: 13pt; font-weight: 700; color: var(--brand-dark); }
+.imprint { page: blank; break-after: page; height: 205mm; display: flex; flex-direction: column; justify-content: flex-end; font-family: var(--sans); font-size: 9.4pt; color: #475569; line-height: 1.7; }
+.imp-title { font-size: 11pt; font-weight: 700; color: var(--brand-dark); }
+.imp-body p { margin: 1.6mm 0; max-width: 118mm; }
+
+/* ---------- নোটের পাতা (ছাপার সংস্করণে পৃষ্ঠা ৮-এর গুণিতক করতে) ---------- */
+.notes { page: blank; break-before: page; }
+.notes-h { font-family: var(--sans); font-weight: 700; font-size: 13pt; color: var(--brand-dark); margin-bottom: 4mm; }
+.notes-line { height: 8mm; border-bottom: 0.5pt solid #cbd5e1; }
+
+/* ---------- ভূমিকা ও সূচিপত্র ---------- */
+.preface, .toc { page: front; break-after: page; }
+.preface h1, .toc-h { font-family: var(--sans); font-size: 20pt; color: var(--brand-dark); margin: 0 0 5mm; padding-bottom: 2mm; border-bottom: 2px solid var(--brand); }
+.preface h2 { font-family: var(--sans); font-size: 13pt; color: var(--brand-dark); background: none; padding: 0; border-radius: 0; margin: 1.1em 0 0.3em; }
+.toc-row { color: inherit; text-decoration: none; display: flex; align-items: baseline; gap: 2mm; font-family: var(--sans); break-inside: avoid; }
+.toc-row.lv1 { font-weight: 700; font-size: 11.5pt; color: var(--brand-dark); margin-top: 3.2mm; }
+.toc-row.lv2 { font-size: 10pt; padding-left: 6mm; color: #334155; line-height: 1.6; }
+.toc-dots { flex: 1; border-bottom: 1px dotted #94a3b8; transform: translateY(-1.2mm); }
+.toc-pg { min-width: 8mm; text-align: right; }
+
+/* ---------- অধ্যায় ---------- */
+.chapter { break-before: page; }
+.ch-open { overflow: hidden; }
+.ch-open {
+  background: var(--brand-soft);
+  border-left: 3mm solid var(--brand);
+  border-radius: 0 3mm 3mm 0;
+  padding: 7mm 8mm 6mm;
+  margin-bottom: 6mm;
+  font-family: var(--sans);
+  position: relative;
+}
+.ch-big { position: absolute; right: 7mm; top: 50%; transform: translateY(-50%); font-size: 62pt; font-weight: 700; line-height: 1; color: var(--brand); opacity: 0.16; }
+.ch-num { font-size: 11pt; font-weight: 600; color: var(--brand); letter-spacing: 0.02em; }
+.ch-open h1 { margin: 0.5mm 0 1mm; font-size: 25pt; line-height: 1.3; color: var(--brand-dark); }
+.ch-meta { font-size: 9pt; color: var(--muted); }
+
+h2, h3, h4 { font-family: var(--sans); break-after: avoid; line-height: 1.4; position: relative; }
+h2 { font-size: 15pt; color: #fff; background: var(--brand); margin: 6mm 0 3mm; padding: 1.6mm 4mm; border-radius: 1.5mm; }
+h3 { font-size: 12.6pt; color: var(--brand-dark); margin: 3.3mm 0 1.2mm; padding-top: 1.2mm; padding-bottom: 0.8mm; border-bottom: 1.5px solid #99d5cb; }
+h4 { font-size: 11pt; color: #0f172a; margin: 2.2mm 0 0.8mm; padding-top: 1mm; }
+/* অনুশীলনী আগের লেখার পরেই শুরু হয় (জোর করে নতুন পৃষ্ঠা নয়), তবে শিরোনামের নিচে যথেষ্ট জায়গা না থাকলে পরের পৃষ্ঠায় যায় */
+.part > h2:first-child { break-inside: avoid; }
+.part:not(:first-of-type) > h2:first-child { margin-top: 8mm; }
+.part-ex h2 { background: #c2410c; }
+.part-ex h3 { color: #9a3412; border-bottom-color: #fdba74; }
+
+/* ---------- বাক্স ---------- */
+.box { border-radius: 2mm; padding: 1.8mm 3.6mm 2.1mm; margin: 2.8mm 0; border: 1px solid; border-left-width: 1.4mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.box-title { font-family: var(--sans); font-weight: 700; font-size: 10.6pt; margin-bottom: 0.6mm; break-after: avoid; display: flex; gap: 2mm; align-items: baseline; flex-wrap: wrap; }
+.box-tag { font-size: 8.2pt; font-weight: 600; padding: 0 2mm; border-radius: 1mm; color: #fff; background: #475569; }
+.box.easy .box-tag { background: #1d4ed8; } .box.def .box-tag { background: #6d28d9; } .box.formula .box-tag, .box.rule .box-tag { background: #b45309; }
+.box.tip .box-tag { background: #0e7490; } .box.warn .box-tag { background: #b91c1c; } .box.summary .box-tag { background: #0f766e; } .box.practice .box-tag { background: #c2410c; }
+.box > :last-child { margin-bottom: 0; }
+
+.box.easy { background: #eff6ff; border-color: #93c5fd; } .box.easy .box-title { color: #1d4ed8; }
+.box.def { background: #f5f3ff; border-color: #c4b5fd; } .box.def .box-title { color: #6d28d9; }
+.box.formula, .box.rule { background: #fffbeb; border-color: #fcd34d; } .box.formula .box-title, .box.rule .box-title { color: #b45309; }
+.box.example { background: #f0fdf4; border-color: #86efac; } .box.example .box-title { color: #15803d; }
+.box.tip { background: #ecfeff; border-color: #67e8f9; } .box.tip .box-title { color: #0e7490; }
+.box.warn { background: #fef2f2; border-color: #fca5a5; } .box.warn .box-title { color: #b91c1c; }
+.box.theorem { background: #fdf4ff; border-color: #f0abfc; } .box.theorem .box-title { color: #a21caf; }
+.box.work { background: #f8fafc; border-color: #94a3b8; } .box.work .box-title { color: #334155; }
+.box.summary { background: #f0fdfa; border-color: #5eead4; } .box.summary .box-title { color: #0f766e; }
+.box.practice { background: #fff7ed; border-color: #fdba74; } .box.practice .box-title { color: #c2410c; }
+
+/* ---------- প্রশ্ন ও সমাধান ---------- */
+.q { margin: 3.6mm 0 0; padding: 1.4mm 3.2mm 1.6mm; background: #fff7ed; border: 1px solid #fed7aa; border-radius: 2mm 2mm 0 0; break-inside: avoid; break-after: avoid; }
+.q-no { display: inline-block; font-family: var(--sans); font-weight: 700; font-size: 9.6pt; color: #fff; background: #c2410c; padding: 0 2.6mm; border-radius: 1mm; margin-bottom: 0.6mm; }
+.q > :last-child { margin-bottom: 0; }
+.sol { margin: 0 0 2.4mm; padding: 1.2mm 3.2mm 1.8mm; border: 1px solid #cbd5e1; border-top: 0; border-radius: 0 0 2mm 2mm; background: #fff; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.sol-title { font-family: var(--sans); font-weight: 700; font-size: 9.8pt; color: var(--brand); break-after: avoid; }
+.sol > :last-child { margin-bottom: 0; }
+/* বাক্সের ভেতরের সমাধান (উদাহরণে) */
+.box .sol { border: 0; border-top: 1px dashed #86efac; border-radius: 0; background: transparent; padding: 1.2mm 0 0; margin: 1.5mm 0 0; }
+.box .q { background: transparent; border: 0; padding: 0; margin: 0; }
+
+/* ---------- সারণি ---------- */
+table { border-collapse: collapse; margin: 2.4mm auto; font-size: 0.95em; break-inside: avoid; max-width: 100%; }
+/* পুরো প্রস্থের সারণির ডান বর্ডার যেন কাটা না পড়ে */
+table[style*="width:100%"] { width: calc(100% - 2px) !important; }
+/* লম্বা সারণি (৯+ সারি) পৃষ্ঠার মাঝে ভাঙতে পারে; কোনো সারি মাঝখান থেকে ভাঙে না */
+table:has(tbody tr:nth-child(9)) { break-inside: auto; }
+tr { break-inside: avoid; }
+th, td { border: 1px solid #94a3b8; padding: 0.8mm 2.4mm; text-align: center; vertical-align: middle; }
+th { background: var(--brand-soft); font-family: var(--sans); font-weight: 600; color: var(--brand-dark); }
+
+/* ---------- চিত্র ---------- */
+figure.fig { margin: 2.4mm auto; text-align: center; break-inside: avoid; }
+figure.fig svg { max-width: 100%; height: auto; font-family: var(--sans); }
+figure.fig figcaption { font-family: var(--sans); font-size: 9pt; color: var(--muted); margin-top: 1mm; }
