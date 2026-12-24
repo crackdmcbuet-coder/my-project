@@ -8,8 +8,16 @@ import texmath from 'markdown-it-texmath';
 import katex from 'katex';
 
 export const here = path.dirname(fileURLToPath(import.meta.url));
-export const srcDir = path.join(here, '..', 'src');
-export const chapters = JSON.parse(fs.readFileSync(path.join(here, 'chapters.json'), 'utf8'));
+// One build serves several books. BOOK=<dir> selects a book directory holding book.json, src/ and dist/;
+// without it the original math book next to this folder is built.
+export const bookRoot = process.env.BOOK ? path.resolve(process.env.BOOK) : path.join(here, '..');
+export const srcDir = path.join(bookRoot, 'src');
+export const distDir = path.join(bookRoot, 'dist');
+const bookJson = path.join(bookRoot, 'book.json');
+export const book = fs.existsSync(bookJson)
+  ? JSON.parse(fs.readFileSync(bookJson, 'utf8'))
+  : { ...JSON.parse(fs.readFileSync(path.join(here, 'book-math.json'), 'utf8')), chapters: JSON.parse(fs.readFileSync(path.join(here, 'chapters.json'), 'utf8')) };
+export const chapters = book.chapters;
 
 const BN = '০১২৩৪৫৬৭৮৯';
 export const bn = (x) => String(x).replace(/[0-9]/g, (d) => BN[d]);
@@ -150,7 +158,7 @@ export function renderChapter(ch, { strict = false, prefix = '', web = false } =
       h2++;
       const title = tokens[idx + 1].content;
       const id = `${chId(ch.n)}-s${h2}`;
-      const isExercise = /^\s*অনুশীলনী/.test(title);
+      const isExercise = /^\s*(অনুশীলনী|নমুনা প্রশ্ন)/.test(title);
       sections.push({ id, title, isExercise });
       tok.attrSet('id', id);
       if (isExercise) tok.attrJoin('class', 'exercise-head');

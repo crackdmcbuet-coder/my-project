@@ -9,7 +9,7 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
-import { here, chapters, bn, chId, renderChapter } from './render.mjs';
+import { here, chapters, bn, chId, renderChapter, book, distDir } from './render.mjs';
 
 const require = createRequire(import.meta.url);
 const args = process.argv.slice(2);
@@ -17,10 +17,9 @@ const opt = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1
 const only = opt('--only') ? Number(opt('--only')) : null;
 const htmlOnly = args.includes('--html-only');
 const part = opt('--part') || '';
-const distDir = path.join(here, '..', 'dist');
 const outPdf = opt('--out') || (only
   ? path.join(distDir, 'preview', `${chId(only)}.pdf`)
-  : path.join(distDir, 'class-9-10-math-all-in-one.pdf'));
+  : path.join(distDir, `${book.slug}.pdf`));
 fs.mkdirSync(path.dirname(outPdf), { recursive: true });
 
 const nm = (p) => pathToFileURL(path.join(here, 'node_modules', p)).href;
@@ -65,14 +64,16 @@ function chapterHtml({ ch, html, sections }, pages) {
     <h1>${ch.title}</h1><div class="en">${ch.en}</div>
     <div class="inside"><h5>এই অধ্যায়ে যা আছে</h5><ol>${items}</ol></div>
   </div>
-  <div class="src">মূল পাঠ্যবই: গণিত, নবম-দশম শ্রেণি (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড, ২০২৬ শিক্ষাবর্ষ), পৃষ্ঠা ${bn(ch.pdf[0] - 5)}–${bn(ch.pdf[1] - 5)}</div>
+  <div class="src">মূল পাঠ্যবই: ${book.source}, পৃষ্ঠা ${bn(ch.pdf[0] - book.pageOffset)}–${bn(ch.pdf[1] - book.pageOffset)}</div>
 </div>`;
   return `${opener}\n<section class="chapter ${chId(ch.n)}">\n${html}\n</section>`;
 }
 
 function frontHtml(pages) {
-  const cover = fs.readFileSync(path.join(here, 'front-cover.html'), 'utf8');
-  const intro = fs.readFileSync(path.join(here, 'front-intro.html'), 'utf8');
+  const fill = (t) => t.replace(/\{\{title\}\}/g, book.title).replace(/\{\{tagline\}\}/g, book.tagline)
+    .replace(/\{\{subject\}\}/g, book.subject).replace(/\{\{chips\}\}/g, book.chips.map((c) => `<span>${c}</span>`).join(''));
+  const cover = fill(fs.readFileSync(path.join(here, 'front-cover.html'), 'utf8'));
+  const intro = fill(fs.readFileSync(path.join(here, 'front-intro.html'), 'utf8'));
   let toc = '<div class="front"><h1>সূচিপত্র</h1><div class="toc">';
   for (const { ch, sections } of rendered) {
     const pg = (id) => `<span class="pg">${pages[id] ? bn(pages[id]) : ''}</span>`;
@@ -89,7 +90,7 @@ function frontHtml(pages) {
 function fullHtml(pages) {
   const body = (only ? '' : frontHtml(pages)) + rendered.map((r) => chapterHtml(r, pages)).join('\n');
   return `<!doctype html><html lang="bn"><head><meta charset="utf-8">
-<title>গণিত অল-ইন-ওয়ান — নবম-দশম শ্রেণি</title>
+<title>${book.docTitle}</title>
 <link rel="stylesheet" href="${nm('katex/dist/katex.min.css')}">
 <link rel="stylesheet" href="${nm('markdown-it-texmath/css/texmath.css')}">
 <style>${fonts}</style>

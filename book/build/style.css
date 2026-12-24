@@ -47,6 +47,7 @@ body {
 p { margin: 0 0 .55em; orphans: 2; widows: 2; text-align: left; }
 strong { font-weight: 700; }
 em { font-style: normal; color: var(--brand); font-weight: 600; }
+i, .sci { font-style: italic; font-family: "Noto Serif Bengali", Georgia, serif; }
 a { color: inherit; text-decoration: none; }
 ul, ol { margin: .2em 0 .6em; padding-left: 1.5em; }
 li { margin: .12em 0; }
@@ -163,6 +164,13 @@ svg[data-fig] .fillD { fill: #ece6f7; }
 svg[data-fig] .fillW { fill: #ffffff; }
 svg[data-fig] .sA { stroke: #1b6ca8; } svg[data-fig] .sB { stroke: #c2410c; } svg[data-fig] .sC { stroke: #18794e; } svg[data-fig] .sD { stroke: #5b3fa0; }
 svg[data-fig] text.tA { fill: #0f4c75; } svg[data-fig] text.tB { fill: #c2410c; } svg[data-fig] text.tC { fill: #18794e; } svg[data-fig] text.tD { fill: #5b3fa0; }
+svg[data-fig] .fillY { fill: #fff3bf; } svg[data-fig] .fillR { fill: #ffd9d6; } svg[data-fig] .fillN { fill: #ead9c5; }
+svg[data-fig] .fillRed { fill: #e5484d; } svg[data-fig] .fillBlue { fill: #3b82f6; } svg[data-fig] .fillGreen { fill: #2f9e44; }
+svg[data-fig] .fillGold { fill: #f5b301; } svg[data-fig] .fillGray { fill: #e3e7ee; }
+svg[data-fig] .sR { stroke: #d92d20; } svg[data-fig] .sG { stroke: #8a94a3; } svg[data-fig] .sN { stroke: #8a5a17; }
+svg[data-fig] .nostroke { stroke: none; }
+svg[data-fig] .lead { stroke: #8a94a3; stroke-width: .9; }
+svg[data-fig] text.tR { fill: #b42318; } svg[data-fig] text.tW { fill: #ffffff; }
 svg[data-fig] .b { font-weight: 700; }
 svg[data-fig] .big { font-size: 18px; }
 svg[data-fig] .small { font-size: 12px; }

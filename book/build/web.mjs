@@ -3,9 +3,9 @@
 // Output: index.html, book-meta.js, ch/chNN.js (one per chapter), assets/ (css, js, fonts).
 import fs from 'node:fs';
 import path from 'node:path';
-import { here, chapters, chId, renderChapter } from './render.mjs';
+import { here, chapters, chId, renderChapter, book, distDir } from './render.mjs';
 
-const out = path.join(here, '..', 'dist', 'web');
+const out = path.join(distDir, 'web');
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(path.join(out, 'ch'), { recursive: true });
 fs.mkdirSync(path.join(out, 'assets', 'fonts'), { recursive: true });
@@ -45,7 +45,7 @@ fs.copyFileSync(path.join(here, 'web', 'web.css'), path.join(out, 'assets', 'web
 fs.copyFileSync(path.join(here, 'web', 'web.js'), path.join(out, 'assets', 'web.js'));
 
 // ---- chapters ----
-const meta = { title: 'নবম-দশম গণিত অল-ইন-ওয়ান', chapters: [] };
+const meta = { title: book.webTitle, chapters: [] };
 let bytes = 0;
 for (const ch of chapters) {
   const r = renderChapter(ch, { web: true });
@@ -72,7 +72,7 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${meta.title}</title>
-<meta name="claude:search" content="নবম-দশম শ্রেণির গণিত পাঠ্যবইয়ের বাংলা সহায়ক বই: প্রতিটি অধ্যায়ের ধারণা সহজ ভাষায়, সূত্র, ইনফোগ্রাফিক, ধাপে ধাপে আঁকা অ্যানিমেটেড চিত্র এবং সব অনুশীলনীর পূর্ণ সমাধান। A Bengali study guide and solution book for the Bangladesh Class 9-10 (SSC) mathematics textbook, with chapter explanations, formulas, animated geometry figures and worked solutions; a practice mode hides the solutions.">
+<meta name="claude:search" content="${esc(book.search)}">
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/katex.css">
 <link rel="stylesheet" href="assets/texmath.css">
@@ -97,8 +97,8 @@ ${fs.readFileSync(path.join(here, 'figdefs.html'), 'utf8')}
   <div id="home">
     <header class="home-head">
       <span class="eyebrow">নবম-দশম শ্রেণি · এসএসসি</span>
-      <h1>গণিত অল-ইন-ওয়ান</h1>
-      <p>প্রতিটি ধারণার সহজ ব্যাখ্যা, দরকারি সব সূত্র, ধাপে ধাপে আঁকা চিত্র, আর পাঠ্যবইয়ের প্রতিটি অনুশীলনীর পূর্ণ সমাধান। এনসিটিবির ২০২৬ শিক্ষাবর্ষের “গণিত” বই অনুসরণে তৈরি একটি স্বতন্ত্র সহায়ক বই।</p>
+      <h1>${esc(book.title)} অল-ইন-ওয়ান</h1>
+      <p>${esc(book.webIntro)}</p>
     </header>
     <div class="chgrid">${cards}
     </div>
