@@ -65,4 +65,19 @@ interface DownloadDao {
 
     @Query("DELETE FROM download_resources")
     suspend fun deleteAllResources()
+
+    /** Bytes really used on disk: a file shared by several pages is counted once. */
+    @Query("SELECT COALESCE(SUM(bytes), 0) FROM download_resources")
+    suspend fun totalResourceBytes(): Long
+
+    /** At most 500 URLs per call (SQLite's variable limit). */
+    @Query("DELETE FROM download_resources WHERE resourceUrl IN (:resourceUrls)")
+    suspend fun deleteResources(resourceUrls: List<String>): Int
+
+    @Query("SELECT COUNT(*) FROM downloads WHERE status IN (:statuses)")
+    suspend fun countByStatus(statuses: List<DownloadStatus>): Int
+
+    /** Changes the status only when it currently is [from]; returns the number of rows changed. */
+    @Query("UPDATE downloads SET status = :to, updatedAt = :updatedAt WHERE url = :url AND status = :from")
+    suspend fun moveStatus(url: String, from: DownloadStatus, to: DownloadStatus, updatedAt: Long): Int
 }
