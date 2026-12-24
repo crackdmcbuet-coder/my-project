@@ -9,9 +9,9 @@
 ::: tree শক্তির উৎস
 - **শক্তির উৎস**
   - **নবায়নযোগ্য (renewable)** — বারবার ব্যবহার করা যায়
-    - **উদাহরণ** — সূর্যরশ্মি, বায়োগ্যাস, পানি, বায়ুপ্রবাহ, পানির জোয়ারভাটা
+    - **উদাহরণ** — সূর্যরশ্মি, বায়োগ্যাস, পানি, বায়ুপ্রবাহ, পানির জোয়ার-ভাটা
   - **অনবায়নযোগ্য (non-renewable)** — একবার ব্যবহার করলে ফুরিয়ে যায়
-    - **উদাহরণ** — কয়লা, তেল, প্রাকৃতিক গ্যাস (৭.৪ অংশে বিস্তারিত)
+    - **উদাহরণ** — কয়লা, তেল, প্রাকৃতিক গ্যাস, ইউরেনিয়াম (৭.৪ অংশে বিস্তারিত)
 :::
 
 ::: fig চিত্র: সূর্যের আলো বারবার পাওয়া যায়, কয়লা কমতে কমতে শেষ হয়
@@ -33,14 +33,14 @@
 </svg>
 :::
 
-### নবায়নযোগ্য শক্তি কী (পাঠ ৭-৯)
+### পাঠ ৭-৯: নবায়নযোগ্য শক্তি কী
 
 "নবায়ন" মানে নতুন করে পাওয়া। একটি উৎস থেকে শক্তি নেওয়ার পর যদি সেই উৎস থেকে আবারও শক্তি পাওয়া যায়, তবে উৎসটি নবায়নযোগ্য।
 
 ::: formula নবায়নযোগ্য শক্তি (renewable energy)
 যে শক্তির উৎসকে **বারবার ব্যবহার করা যায়**, সেই শক্তিকে নবায়নযোগ্য শক্তি বলে।
 
-**উদাহরণ:** সূর্যরশ্মি, বায়োগ্যাস, পানি, বায়ুপ্রবাহ, পানির জোয়ারভাটা।
+**উদাহরণ:** সূর্যরশ্মি, বায়োগ্যাস, পানি, বায়ুপ্রবাহ, পানির জোয়ার-ভাটা।
 :::
 
 ::: fig চিত্র: নবায়নযোগ্য শক্তির পাঁচটি উৎস
@@ -52,7 +52,7 @@
 <rect x="114" y="76" width="102" height="128" rx="8" class="fillN sN"/><text x="165" y="193" class="bn b small" text-anchor="middle">বায়োগ্যাস</text>
 <rect x="224" y="76" width="102" height="128" rx="8" class="fillA sA"/><text x="275" y="193" class="bn b small" text-anchor="middle">পানি</text>
 <rect x="334" y="76" width="102" height="128" rx="8" class="fillW sG"/><text x="385" y="193" class="bn b small" text-anchor="middle">বায়ুপ্রবাহ</text>
-<rect x="444" y="76" width="102" height="128" rx="8" class="fillC sC"/><text x="495" y="193" class="bn b small" text-anchor="middle">পানির জোয়ারভাটা</text>
+<rect x="444" y="76" width="102" height="128" rx="8" class="fillC sC"/><text x="495" y="193" class="bn b small" text-anchor="middle">জোয়ার-ভাটা</text>
 <circle cx="55" cy="124" r="22" class="fillGold sB"/><line x1="81" y1="124" x2="88" y2="124" class="sB"/><line x1="73.3848" y1="142.385" x2="78.3345" y2="147.335" class="sB"/><line x1="55" y1="150" x2="55" y2="157" class="sB"/><line x1="36.6152" y1="142.385" x2="31.6655" y2="147.335" class="sB"/><line x1="29" y1="124" x2="22" y2="124" class="sB"/><line x1="36.6152" y1="105.615" x2="31.6655" y2="100.665" class="sB"/><line x1="55" y1="98" x2="55" y2="91" class="sB"/><line x1="73.3848" y1="105.615" x2="78.3345" y2="100.665" class="sB"/>
 <g transform="translate(148 166) scale(0.75)"><path d="M-24 0 C-28 -10 -18 -13 -15 -13 C-18 -22 -8 -24 -6 -23 C-6 -31 4 -33 5 -35 C8 -30 11 -26 8 -22 C16 -23 17 -14 14 -12 C24 -12 27 -3 23 0 Z" class="" style="fill:#9a6b3f;stroke:#5f3d1c"/></g><g transform="translate(184 166) scale(0.75) rotate(12)"><path d="M0 0 C-14 -10 -12 -28 0 -38 C12 -28 14 -10 0 0 Z" class="" style="fill:#7cc48d;stroke:#18794e"/><line x1="0" y1="6" x2="0" y2="-30" class="sC thin"/></g><g transform="translate(165 132)"><path d="M0 0 C-16 -4 -13 -18 -5 -25 C-5 -19 -1 -18 0 -36 C9 -27 6 -21 9 -19 C15 -13 14 -3 0 0 Z" class="" style="fill:#ff8a3d;stroke:#c2410c"/><path d="M0 -1 C-7 -4 -5 -11 0 -17 C5 -11 7 -4 0 -1 Z" class="fillY nostroke"/></g>
 <path d="M236 100 h24 l0 58" class="fillGray nostroke"/><path d="M232 98 h30 v62 h-30 Z" class="" style="fill:#cfc4b4;stroke:#8a7a63"/><path d="M262 104 C284 106 288 130 290 160 L268 160 C268 134 266 122 262 118 Z" class="" style="fill:#9ccdf5;stroke:#1b6ca8"/><path d="M230 164 q8 -6 16 0 q8 6 16 0 q8 -6 16 0 q8 6 16 0 q8 -6 16 0 q6 6 12 0" class="sA thick"/>
@@ -61,17 +61,19 @@
 </svg>
 :::
 
-::: tip পাঁচটি উৎস মনে রাখার ছড়া
+::: tip পাঁচটি উৎস মনে রাখার সংকেত
 **"সূর্য বাড়ি পাঠাল বাতাসে জোনাকি"**
 
-**সূ** = সূর্যরশ্মি · **বা** = বায়োগ্যাস · **পা** = পানি · **বা** = বায়ুপ্রবাহ · **জো** = জোয়ারভাটা
+**সূ** = সূর্যরশ্মি · **বা** = বায়োগ্যাস · **পা** = পানি · **বা** = বায়ুপ্রবাহ · **জো** = জোয়ার-ভাটা
+
+দুটি "বা" গুলিয়ে ফেলো না: "বাতাসে" মানেই বায়ুপ্রবাহ, তাই অন্যটি বায়োগ্যাস।
 :::
 
 এবার একে একে বায়োগ্যাস, বায়ুপ্রবাহ, পানির জোয়ার-ভাটা ও সৌরশক্তি সম্পর্কে জানব।
 
 ### বায়োগ্যাস (উদ্ভিজ্জ ও প্রাণিজ)
 
-গরু, ছাগল, ঘোড়া ও মহিষের বিষ্ঠা মানুষ বহু প্রাচীনকাল থেকে জ্বালানি হিসেবে ব্যবহার করছে। গ্রামে শুকনো গোবর বা ঘুঁটে দিয়ে রান্না হতে হয়তো তুমিও দেখেছ। শুকনো গোবর পোড়ালে তাপশক্তি পাওয়া যায়। অর্থাৎ প্রাণীর বিষ্ঠাও শক্তির একটি উৎস।
+গরু, ছাগল, ঘোড়া ও মহিষের বিষ্ঠা মানুষ বহু প্রাচীনকাল থেকে জ্বালানি হিসেবে ব্যবহার করছে। গ্রামে শুকনো গোবর বা ঘুঁটে দিয়ে রান্না হতে হয়তো তুমিও দেখেছ। পৃথিবীর আরও অনেক দেশে শুকনো গোবর পুড়িয়ে তাপশক্তি পাওয়া যায়। অর্থাৎ প্রাণীর বিষ্ঠাও শক্তির একটি উৎস।
 
 গোবর সরাসরি না পুড়িয়ে তা থেকে গ্যাসও তৈরি করা যায়। এই গ্যাসই বায়োগ্যাস।
 
@@ -85,11 +87,11 @@
 
 ::: fig চিত্র: বায়োগ্যাসের উপকরণ
 <svg viewBox="0 0 550 216" width="530" class="anim">
-<g class="s1"><rect x="4" y="4" width="190" height="106" rx="8" class="fillN sN"/><g transform="translate(56 66) scale(0.75)"><rect x="-28" y="14" width="6" height="24" rx="2" class="" style="fill:#f6ead9;stroke:#6b4a26"/><rect x="-17" y="14" width="6" height="24" rx="2" class="" style="fill:#f6ead9;stroke:#6b4a26"/><rect x="12" y="14" width="6" height="24" rx="2" class="" style="fill:#f6ead9;stroke:#6b4a26"/><rect x="22" y="14" width="6" height="24" rx="2" class="" style="fill:#f6ead9;stroke:#6b4a26"/><path d="M-33 -4 C-42 0 -41 12 -40 20" class="sN"/><rect x="-34" y="-14" width="64" height="32" rx="13" class="" style="fill:#f6ead9;stroke:#6b4a26"/><path d="M-14 -14 C-16 -2 4 -2 2 -14 Z" class="" style="fill:#a9744a;stroke:#6b4a26"/><path d="M8 18 C6 6 20 6 20 18 Z" class="" style="fill:#a9744a;stroke:#6b4a26"/><path d="M36 -28 C33 -34 35 -37 39 -38" class="sN"/><path d="M46 -28 C49 -34 48 -37 45 -39" class="sN"/><path d="M33 -27 L25 -24 L34 -20 Z" class="" style="fill:#a9744a;stroke:#6b4a26"/><path d="M24 -10 L34 -26 Q41 -31 48 -26 L52 -9 Q46 -2 38 -5 L28 6 Z" class="" style="fill:#f6ead9;stroke:#6b4a26"/><ellipse cx="48" cy="-8" rx="6" ry="5" class="" style="fill:#f2b8a6;stroke:#6b4a26"/><circle cx="43" cy="-19" r="1.6" class="dot"/></g><g transform="translate(144 84) scale(0.8)"><path d="M-24 0 C-28 -10 -18 -13 -15 -13 C-18 -22 -8 -24 -6 -23 C-6 -31 4 -33 5 -35 C8 -30 11 -26 8 -22 C16 -23 17 -14 14 -12 C24 -12 27 -3 23 0 Z" class="" style="fill:#9a6b3f;stroke:#5f3d1c"/></g><text x="99" y="102" class="bn small" text-anchor="middle">গরু, শূকর ও মুরগির বর্জ্য</text></g>
+<g class="s1"><rect x="4" y="4" width="190" height="106" rx="8" class="fillN sN"/><g transform="translate(56 57) scale(0.72)"><rect x="-28" y="14" width="6" height="24" rx="2" class="" style="fill:#f6ead9;stroke:#6b4a26"/><rect x="-17" y="14" width="6" height="24" rx="2" class="" style="fill:#f6ead9;stroke:#6b4a26"/><rect x="12" y="14" width="6" height="24" rx="2" class="" style="fill:#f6ead9;stroke:#6b4a26"/><rect x="22" y="14" width="6" height="24" rx="2" class="" style="fill:#f6ead9;stroke:#6b4a26"/><path d="M-33 -4 C-42 0 -41 12 -40 20" class="sN"/><rect x="-34" y="-14" width="64" height="32" rx="13" class="" style="fill:#f6ead9;stroke:#6b4a26"/><path d="M-14 -14 C-16 -2 4 -2 2 -14 Z" class="" style="fill:#a9744a;stroke:#6b4a26"/><path d="M8 18 C6 6 20 6 20 18 Z" class="" style="fill:#a9744a;stroke:#6b4a26"/><path d="M36 -28 C33 -34 35 -37 39 -38" class="sN"/><path d="M46 -28 C49 -34 48 -37 45 -39" class="sN"/><path d="M33 -27 L25 -24 L34 -20 Z" class="" style="fill:#a9744a;stroke:#6b4a26"/><path d="M24 -10 L34 -26 Q41 -31 48 -26 L52 -9 Q46 -2 38 -5 L28 6 Z" class="" style="fill:#f6ead9;stroke:#6b4a26"/><ellipse cx="48" cy="-8" rx="6" ry="5" class="" style="fill:#f2b8a6;stroke:#6b4a26"/><circle cx="43" cy="-19" r="1.6" class="dot"/></g><g transform="translate(144 80) scale(0.8)"><path d="M-24 0 C-28 -10 -18 -13 -15 -13 C-18 -22 -8 -24 -6 -23 C-6 -31 4 -33 5 -35 C8 -30 11 -26 8 -22 C16 -23 17 -14 14 -12 C24 -12 27 -3 23 0 Z" class="" style="fill:#9a6b3f;stroke:#5f3d1c"/></g><text x="99" y="102" class="bn small" text-anchor="middle">গরু, শূকর ও মুরগির বর্জ্য</text></g>
 <g class="s1"><text x="99" y="22" class="bn b small" text-anchor="middle">প্রাণিজ উপকরণ</text></g>
 <g class="s2"><rect x="4" y="118" width="190" height="92" rx="8" class="fillC sC"/><text x="99" y="134" class="bn b small tC" text-anchor="middle">উদ্ভিজ্জ উপকরণ</text><g transform="translate(66 182) scale(0.9) rotate(-14)"><path d="M0 0 C-14 -10 -12 -28 0 -38 C12 -28 14 -10 0 0 Z" class="" style="fill:#7cc48d;stroke:#18794e"/><line x1="0" y1="6" x2="0" y2="-30" class="sC thin"/></g><g transform="translate(84 184) rotate(8)"><path d="M0 0 C-14 -10 -12 -28 0 -38 C12 -28 14 -10 0 0 Z" class="" style="fill:#7cc48d;stroke:#18794e"/><line x1="0" y1="6" x2="0" y2="-30" class="sC thin"/></g><line x1="116" y1="184" x2="116" y2="144" class="sB"/><line x1="122" y1="184" x2="125" y2="144" class="sB"/><line x1="128" y1="184" x2="134" y2="144" class="sB"/><line x1="134" y1="184" x2="143" y2="144" class="sB"/><line x1="140" y1="184" x2="152" y2="144" class="sB"/><line x1="114" y1="168" x2="148" y2="168" class="sN thick"/><text x="99" y="202" class="bn small" text-anchor="middle">শস্য, পরিত্যক্ত উদ্ভিদ</text></g>
-<g class="s3"><line x1="194" y1="54" x2="226" y2="88" class="arrow sN"/><line x1="194" y1="160" x2="226" y2="126" class="arrow sC"/><rect x="232" y="66" width="130" height="82" rx="8" class="fillY sB"/><text x="297" y="92" class="bn b" text-anchor="middle">মিশ্রণ</text><text x="297" y="113" class="bn small" text-anchor="middle">যেকোনো একটি অথবা</text><text x="297" y="131" class="bn small" text-anchor="middle">দুটি একসাথে</text></g>
-<g class="s4"><line x1="362" y1="107" x2="396" y2="107" class="arrow"/><rect x="402" y="54" width="142" height="106" rx="8" class="fillB sB"/><text x="473" y="80" class="bn small b tB" text-anchor="middle">ভালো মিশ্রণের</text><text x="473" y="97" class="bn small b tB" text-anchor="middle">উদাহরণ</text><text x="473" y="122" class="bn small" text-anchor="middle">মুরগি রাখার জায়গার</text><text x="473" y="141" class="bn small" text-anchor="middle">মলমিশ্রিত কাঁচা খড়</text></g>
+<g class="s3"><line x1="194" y1="54" x2="226" y2="88" class="arrow sN"/><line x1="194" y1="160" x2="226" y2="126" class="arrow sC"/><rect x="232" y="66" width="130" height="82" rx="8" class="fillY sB"/><text x="297" y="92" class="bn b" text-anchor="middle">উপকরণ বাছাই</text><text x="297" y="113" class="bn small" text-anchor="middle">যেকোনো একটি অথবা</text><text x="297" y="131" class="bn small" text-anchor="middle">দুটি একসাথে</text></g>
+<g class="s4"><line x1="362" y1="107" x2="396" y2="107" class="arrow"/><rect x="402" y="54" width="142" height="106" rx="8" class="fillB sB"/><text x="473" y="75" class="bn small b tB" text-anchor="middle">ভালো মিশ্রণের</text><text x="473" y="92" class="bn small b tB" text-anchor="middle">উদাহরণ</text><text x="473" y="117" class="bn small" text-anchor="middle">শূকর বা মুরগি রাখার</text><text x="473" y="134" class="bn small" text-anchor="middle">জায়গার মলমিশ্রিত</text><text x="473" y="151" class="bn small" text-anchor="middle">কাঁচা খড়</text></g>
 </svg>
 :::
 
@@ -105,10 +107,13 @@
 </svg>
 :::
 
-::: steps কাঁচামাল প্রস্তুতি
-1. **মলমিশ্রিত কাঁচা খড়:** ব্যবহারের সময় ছোট ছোট টুকরা করে নাও।
-2. **শুকনো উদ্ভিজ্জ:** কাজ শুরুর আগেই খুব ছোট করে কেটে অথবা পিষে খোসা বের করে নাও।
-3. **টাটকা উদ্ভিজ্জ:** অন্তত **দশ দিন** বাইরে রেখে পচতে দাও, তারপর ব্যবহার করো।
+::: cards কোন কাঁচামাল কীভাবে প্রস্তুত করবে
+- **মলমিশ্রিত কাঁচা খড়**
+  ব্যবহারের সময় ছোট ছোট টুকরা করে নাও।
+- **শুকনো উদ্ভিজ্জ**
+  কাজ শুরুর আগেই খুব ছোট করে কেটে অথবা পিষে খোসা বের করে নাও।
+- **টাটকা উদ্ভিজ্জ**
+  অন্তত **দশ দিন** বাইরে রেখে পচতে দাও, তারপর ব্যবহার করো।
 :::
 
 ::: tip সহজে মনে রাখো
@@ -127,8 +132,8 @@
 <g class="s4"><path d="M193 222 V200 C193 131 347 131 347 200 V222 Z" class="nostroke" style="fill:#fff3bf"/><text x="270" y="194" class="bn b tB" text-anchor="middle">বায়োগ্যাস</text></g>
 <text x="82" y="232" class="bn b" text-anchor="middle">আবদ্ধ প্ল্যান্ট</text><line x1="128" y1="228" x2="189" y2="222" class="lead"/>
 <g class="s5"><path d="M270 146 V84 H526 V108" style="stroke:#c2410c;stroke-width:4"/><path d="M424 84 V143 H440" style="stroke:#c2410c;stroke-width:4"/><line x1="330" y1="74" x2="372" y2="74" class="arrow sB"/><text x="300" y="66" class="bn small" text-anchor="middle">গ্যাসের নল</text></g>
-<g class="s6"><rect x="441" y="132" width="54" height="22" rx="3" class="fillGray sG"/><line x1="447" y1="154" x2="445" y2="168" class="thick"/><line x1="489" y1="154" x2="491" y2="168" class="thick"/><g transform="translate(468 132) scale(0.8)"><path d="M0 0 C-16 -4 -13 -18 -5 -25 C-5 -19 -1 -18 0 -36 C9 -27 6 -21 9 -19 C15 -13 14 -3 0 0 Z" class="" style="fill:#ff8a3d;stroke:#c2410c"/><path d="M0 -1 C-7 -4 -5 -11 0 -17 C5 -11 7 -4 0 -1 Z" class="fillY nostroke"/></g><text x="468" y="190" class="bn b" text-anchor="middle">চুলা</text><g transform="translate(526 126) rotate(180)"><g transform="translate(0 0)"><line x1="-19" y1="-4" x2="-25" y2="-4" class="sB"/><line x1="-15.3713" y1="-15.1679" x2="-20.2254" y2="-18.6946" class="sB"/><line x1="-5.87132" y1="-22.0701" x2="-7.72542" y2="-27.7764" class="sB"/><line x1="5.87132" y1="-22.0701" x2="7.72542" y2="-27.7764" class="sB"/><line x1="15.3713" y1="-15.1679" x2="20.2254" y2="-18.6946" class="sB"/><line x1="19" y1="-4" x2="25" y2="-4" class="sB"/><path d="M-7 9 C-7 3 -13 1 -13 -5 A13 13 0 0 1 13 -5 C13 1 7 3 7 9 Z" class="fillY sB"/><rect x="-6" y="9" width="12" height="9" rx="2" class="fillGray sG"/><line x1="-6" y1="13.5" x2="6" y2="13.5" class="sG thin"/></g></g><text x="526" y="68" class="bn b" text-anchor="middle">বাতি</text></g>
-<g class="s7"><path d="M345 262 L364 206 L386 206 L345 290 Z" class="" style="fill:#a77b4e;stroke:#5b6676"/><path d="M356 172 H424 V208 H356 Z" class="" style="fill:#8a5f36;stroke:#5b6676"/><line x1="404" y1="208" x2="404" y2="240" class="arrow sC"/><text x="430" y="262" class="bn b tC" text-anchor="middle">জৈব সার</text><text x="430" y="281" class="bn small" text-anchor="middle">জমিতে দেওয়া যায়</text></g>
+<g class="s6"><rect x="441" y="132" width="54" height="22" rx="3" class="fillGray sG"/><line x1="447" y1="154" x2="445" y2="168" class="thick"/><line x1="489" y1="154" x2="491" y2="168" class="thick"/><g transform="translate(468 132) scale(0.8)"><path d="M0 0 C-16 -4 -13 -18 -5 -25 C-5 -19 -1 -18 0 -36 C9 -27 6 -21 9 -19 C15 -13 14 -3 0 0 Z" class="" style="fill:#ff8a3d;stroke:#c2410c"/><path d="M0 -1 C-7 -4 -5 -11 0 -17 C5 -11 7 -4 0 -1 Z" class="fillY nostroke"/></g><text x="468" y="190" class="bn b" text-anchor="middle">চুলা</text><rect x="518" y="106" width="16" height="8" rx="2" class="fillGray sG"/><path d="M519 114 C506 122 506 146 518 152 H534 C546 146 546 122 533 114 Z" class="fillY sB"/><g transform="translate(526 148) scale(0.7)"><path d="M0 0 C-16 -4 -13 -18 -5 -25 C-5 -19 -1 -18 0 -36 C9 -27 6 -21 9 -19 C15 -13 14 -3 0 0 Z" style="fill:#ff8a3d;stroke:#c2410c"/></g><text x="526" y="68" class="bn b" text-anchor="middle">বাতি</text></g>
+<g class="s7"><path d="M345 262 L364 206 L386 206 L345 290 Z" class="" style="fill:#a77b4e;stroke:#5b6676"/><path d="M356 172 H424 V208 H356 Z" class="" style="fill:#8a5f36;stroke:#5b6676"/><line x1="424" y1="244" x2="400" y2="194" class="lead"/><text x="430" y="262" class="bn b tC" text-anchor="middle">জৈব সার</text><text x="430" y="281" class="bn small" text-anchor="middle">জমিতে দেওয়া যায়</text></g>
 </svg>
 :::
 
@@ -148,7 +153,7 @@
 | বিষয় | বায়োগ্যাস | প্রাকৃতিক গ্যাস |
 |:---|:---|:---|
 | ধরন | নবায়নযোগ্য | অনবায়নযোগ্য |
-| কোথা থেকে পাওয়া যায় | বায়োগ্যাস প্ল্যান্ট | মাটির নিচের গ্যাসকূপ |
+| কোথা থেকে পাওয়া যায় | বায়োগ্যাস প্ল্যান্ট | মাটির নিচ থেকে, গ্যাসকূপ দিয়ে |
 | উৎস | প্রাণীর বর্জ্য ও উদ্ভিজ্জ | প্রকৃতিতে জমে থাকা সীমিত মজুদ |
 | পাওয়া গ্যাসের পরিমাণ | তুলনায় কম | তুলনায় বেশি |
 | সরবরাহ | উপাদান সহজলভ্য, এলাকাতেই তৈরি করা যায় | এক স্থান থেকে অন্য স্থানে নিতে প্রচুর খরচ |
@@ -163,7 +168,7 @@
 মেলায় কেনা কাগজের চরকি হাতে নিয়ে দৌড়ালে তা বনবন করে ঘোরে। বাতাস পাখায় ধাক্কা দেয় বলেই এমন হয়। বায়ুকলও একটি বিশাল চরকি। তার ঘূর্ণন দিয়ে যন্ত্র চালানো যায়।
 :::
 
-আগের দিনে মানুষ চার-পাঁচটি পাখা জুড়ে একটি **চক্র** বানাত। বাতাসে চক্র ঘুরত, আর সেই ঘূর্ণন দিয়ে নানা কাজ হতো। পরে কাঠ চেরাইয়ের মতো কঠিন কাজও মানুষ বাতাস দিয়ে করেছে।
+আদিম মানুষ চার-পাঁচটি পাখা জুড়ে একটি **চক্র** বানাত। বাতাসে চক্র ঘুরত, আর সেই ঘূর্ণন দিয়ে নানা কাজ হতো। পরে কাঠ চেরাইয়ের মতো কঠিন কাজও মানুষ বাতাস দিয়ে করেছে।
 
 ::: fig চিত্র: চক্রের ঘূর্ণন দিয়ে আগের দিনের মানুষ যেসব কাজ করত
 <svg viewBox="0 0 550 236" width="530" class="anim">
@@ -263,5 +268,5 @@
 | কোথায় সুবিধাজনক | যেখানে যথেষ্ট বাতাস বয় | নদী বা সমুদ্রের জোয়ার-ভাটার এলাকা |
 | কত দিন পাওয়া যাবে | যত দিন সূর্য ও বায়ু আছে | যত দিন চাঁদ আছে |
 | প্রধান অসুবিধা | সবসময় বায়ুপ্রবাহ থাকে না | নদীর গতিপথ বদলাতে পারে, জাহাজ চলাচলে বাধা হয় |
-| শেষে পাওয়া যায় | বিদ্যুৎ | বিদ্যুৎ |
+| বিদ্যুৎ উৎপাদন | বহু দেশে করা হচ্ছে | বিভিন্ন দেশে চেষ্টা চলছে |
 :::

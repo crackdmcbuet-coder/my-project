@@ -4,17 +4,17 @@
 
 ::: cards এক নজরে সুবিধা
 - **অফুরন্ত**
-  বায়ু ও সূর্য আরো প্রায় $5$ বিলিয়ন ($500$ কোটি) বৎসর থাকবে।
+  বায়ু ও সূর্য আরও প্রায় $5$ বিলিয়ন ($500$ কোটি) বছর থাকবে।
 - **পরিচ্ছন্ন জ্বালানি**
   বায়োগ্যাস পরিচ্ছন্ন জ্বালানি। এটি পরিবেশকে দূষণমুক্ত ও স্বাস্থ্যকর রাখতে সাহায্য করে।
 - **জৈব সার**
   বায়োগ্যাস তৈরির সাথে উন্নত মানের জৈব সারও মেলে।
 - **ছোট যন্ত্র চালানো**
-  পকেট ক্যালকুলেটর, পকেট রেডিও, ইলেকট্রনিক ঘড়ি সৌরশক্তিতে চলে।
+  পকেট ক্যালকুলেটর, পকেট রেডিয়ো, ইলেকট্রনিক ঘড়ি সৌরশক্তিতে চলে।
 - **স্রোত ও ব্যারেজ**
   পানির স্রোত থেকে শক্তি মেলে। স্রোত আটকানোর ব্রিজ বা ব্যারেজ সড়ক যোগাযোগও উন্নত করে।
 - **জোয়ার-ভাটা চলবেই**
-  চাঁদ জোয়ার-ভাটাকে প্রভাবিত করে। চাঁদ আরো বহুকাল থাকবে, তাই এই শক্তিও সর্বদা পাওয়া সম্ভব।
+  চাঁদ জোয়ার-ভাটাকে প্রভাবিত করে। চাঁদ আরও বহুকাল থাকবে, তাই এই শক্তিও সর্বদা পাওয়া সম্ভব।
 - **পরিবেশবান্ধব**
   সাধারণত বায়ুতে কার্বন ডাইঅক্সাইড ($\mathrm{CO_2}$) বাড়ায় না।
 :::
@@ -50,20 +50,20 @@
 1. **গ্যাসের পরিমাণ কম:** বায়োগ্যাস প্ল্যান্ট থেকে পাওয়া গ্যাস প্রাকৃতিক গ্যাসের কূপের তুলনায় কম।
 2. **উপযুক্ত জায়গা ও বাতাস লাগে:** বায়ুপ্রবাহ ও স্রোতের প্ল্যান্ট সব জায়গায় বসানো যায় না, তাই এদের উৎস সীমিত। আবার সবসময় বায়ুপ্রবাহ থাকে না।
 3. **মেঘে বাধা:** আকাশ মেঘলা থাকলে সৌরশক্তি থেকে উৎপাদন ব্যাহত হতে পারে।
-4. **নদীর ক্ষতি:** জোয়ারভাটা ব্যবহারের ফলে অনেক সময় নদীর গতিপথ বদলে যায়। ব্রিজ বা ব্যারেজ জাহাজ চলাচলে বাধা দেয়।
+4. **নদীর ক্ষতি:** জোয়ার-ভাটা ব্যবহারের ফলে অনেক সময় নদীর গতিপথ বদলে যায়। ব্রিজ বা ব্যারেজ জাহাজ চলাচলে বাধা দেয়।
 5. **খরচ বেশি:** সৌর, বায়ু ও পানির স্রোত থেকে শক্তি উৎপাদন সাধারণত ব্যয়বহুল।
 :::
 
 ::: fig চিত্র: আবহাওয়া বদলালে সৌর ও বায়ুশক্তির উৎপাদনও বদলায়
 <svg viewBox="0 0 550 166" width="530" class="anim">
-<g class="s1"><rect x="4" y="8" width="128" height="150" rx="8" class="fillC sC"/><text x="68" y="28" class="bn b small" text-anchor="middle">রোদেলা আকাশ</text><circle cx="34" cy="58" r="12" class="fillGold sB"/><line x1="50" y1="58" x2="57" y2="58" class="sB"/><line x1="45.3137" y1="69.3137" x2="50.2635" y2="74.2635" class="sB"/><line x1="34" y1="74" x2="34" y2="81" class="sB"/><line x1="22.6863" y1="69.3137" x2="17.7365" y2="74.2635" class="sB"/><line x1="18" y1="58" x2="11" y2="58" class="sB"/><line x1="22.6863" y1="46.6863" x2="17.7365" y2="41.7365" class="sB"/><line x1="34" y1="42" x2="34" y2="35" class="sB"/><line x1="45.3137" y1="46.6863" x2="50.2635" y2="41.7365" class="sB"/><g transform="translate(64 92) scale(0.65)"><line x1="3" y1="0" x2="3" y2="34" class="sG thick"/><line x1="-10" y1="34" x2="16" y2="34" class="sG thick"/><polygon points="-34,16 -14,-20 40,-20 20,16" style="fill:#2f6fb5;stroke:#123f6d"/><line x1="-20.5" y1="16" x2="-0.5" y2="-20" class="thin" style="stroke:#cfe5fc"/><line x1="-7" y1="16" x2="13" y2="-20" class="thin" style="stroke:#cfe5fc"/><line x1="6.5" y1="16" x2="26.5" y2="-20" class="thin" style="stroke:#cfe5fc"/><line x1="-24" y1="-2" x2="30" y2="-2" class="thin" style="stroke:#cfe5fc"/></g><g transform="translate(106 92) scale(0.75)"><line x1="-19" y1="-4" x2="-25" y2="-4" class="sB"/><line x1="-15.3713" y1="-15.1679" x2="-20.2254" y2="-18.6946" class="sB"/><line x1="-5.87132" y1="-22.0701" x2="-7.72542" y2="-27.7764" class="sB"/><line x1="5.87132" y1="-22.0701" x2="7.72542" y2="-27.7764" class="sB"/><line x1="15.3713" y1="-15.1679" x2="20.2254" y2="-18.6946" class="sB"/><line x1="19" y1="-4" x2="25" y2="-4" class="sB"/><path d="M-7 9 C-7 3 -13 1 -13 -5 A13 13 0 0 1 13 -5 C13 1 7 3 7 9 Z" class="fillY sB"/><rect x="-6" y="9" width="12" height="9" rx="2" class="fillGray sG"/><line x1="-6" y1="13.5" x2="6" y2="13.5" class="sG thin"/></g><text x="68" y="148" class="bn small b tC" text-anchor="middle">তড়িৎ পাওয়া যায়</text></g>
+<g class="s1"><rect x="4" y="8" width="128" height="150" rx="8" class="fillC sC"/><text x="68" y="28" class="bn b small" text-anchor="middle">রোদেলা আকাশ</text><circle cx="34" cy="58" r="12" class="fillGold sB"/><line x1="50" y1="58" x2="57" y2="58" class="sB"/><line x1="45.3137" y1="69.3137" x2="50.2635" y2="74.2635" class="sB"/><line x1="34" y1="74" x2="34" y2="81" class="sB"/><line x1="22.6863" y1="69.3137" x2="17.7365" y2="74.2635" class="sB"/><line x1="18" y1="58" x2="11" y2="58" class="sB"/><line x1="22.6863" y1="46.6863" x2="17.7365" y2="41.7365" class="sB"/><line x1="34" y1="42" x2="34" y2="35" class="sB"/><line x1="45.3137" y1="46.6863" x2="50.2635" y2="41.7365" class="sB"/><g transform="translate(58 92) scale(0.65)"><line x1="3" y1="0" x2="3" y2="34" class="sG thick"/><line x1="-10" y1="34" x2="16" y2="34" class="sG thick"/><polygon points="-34,16 -14,-20 40,-20 20,16" style="fill:#2f6fb5;stroke:#123f6d"/><line x1="-20.5" y1="16" x2="-0.5" y2="-20" class="thin" style="stroke:#cfe5fc"/><line x1="-7" y1="16" x2="13" y2="-20" class="thin" style="stroke:#cfe5fc"/><line x1="6.5" y1="16" x2="26.5" y2="-20" class="thin" style="stroke:#cfe5fc"/><line x1="-24" y1="-2" x2="30" y2="-2" class="thin" style="stroke:#cfe5fc"/></g><g transform="translate(109 92) scale(0.75)"><line x1="-19" y1="-4" x2="-25" y2="-4" class="sB"/><line x1="-15.3713" y1="-15.1679" x2="-20.2254" y2="-18.6946" class="sB"/><line x1="-5.87132" y1="-22.0701" x2="-7.72542" y2="-27.7764" class="sB"/><line x1="5.87132" y1="-22.0701" x2="7.72542" y2="-27.7764" class="sB"/><line x1="15.3713" y1="-15.1679" x2="20.2254" y2="-18.6946" class="sB"/><line x1="19" y1="-4" x2="25" y2="-4" class="sB"/><path d="M-7 9 C-7 3 -13 1 -13 -5 A13 13 0 0 1 13 -5 C13 1 7 3 7 9 Z" class="fillY sB"/><rect x="-6" y="9" width="12" height="9" rx="2" class="fillGray sG"/><line x1="-6" y1="13.5" x2="6" y2="13.5" class="sG thin"/></g><text x="68" y="148" class="bn small b tC" text-anchor="middle">তড়িৎ পাওয়া যায়</text></g>
 <g class="s2"><rect x="141" y="8" width="128" height="150" rx="8" class="fillGray sG"/><text x="205" y="28" class="bn b small" text-anchor="middle">মেঘলা আকাশ</text><g transform="translate(172 58) scale(0.75)"><path d="M-26 12 A12 12 0 0 1 -24 -10 A17 17 0 0 1 8 -16 A14 14 0 0 1 27 -4 A9 9 0 0 1 26 12 Z" class="" style="fill:#c3cad4;stroke:#5b6676"/></g><g transform="translate(200 92) scale(0.65)"><line x1="3" y1="0" x2="3" y2="34" class="sG thick"/><line x1="-10" y1="34" x2="16" y2="34" class="sG thick"/><polygon points="-34,16 -14,-20 40,-20 20,16" style="fill:#2f6fb5;stroke:#123f6d"/><line x1="-20.5" y1="16" x2="-0.5" y2="-20" class="thin" style="stroke:#cfe5fc"/><line x1="-7" y1="16" x2="13" y2="-20" class="thin" style="stroke:#cfe5fc"/><line x1="6.5" y1="16" x2="26.5" y2="-20" class="thin" style="stroke:#cfe5fc"/><line x1="-24" y1="-2" x2="30" y2="-2" class="thin" style="stroke:#cfe5fc"/></g><g transform="translate(243 92) scale(0.75)"><path d="M-7 9 C-7 3 -13 1 -13 -5 A13 13 0 0 1 13 -5 C13 1 7 3 7 9 Z" class="fillGray sG"/><rect x="-6" y="9" width="12" height="9" rx="2" class="fillGray sG"/><line x1="-6" y1="13.5" x2="6" y2="13.5" class="sG thin"/></g><text x="205" y="148" class="bn small b tR" text-anchor="middle">উৎপাদন ব্যাহত</text></g>
 <g class="s3"><rect x="278" y="8" width="128" height="150" rx="8" class="fillC sC"/><text x="342" y="28" class="bn b small" text-anchor="middle">বাতাস আছে</text><path d="M345.58 130 L348.3 76 L351.7 76 L354.42 130 Z" class="fillGray sG"/><g transform="translate(350 76)"><g><g transform="rotate(20)"><path d="M0 0 C-1.7 -10.2 -1.36 -27.2 0 -34 C5.44 -25.5 6.8 -11.9 0 0 Z" class="fillW sA"/></g><g transform="rotate(140)"><path d="M0 0 C-1.7 -10.2 -1.36 -27.2 0 -34 C5.44 -25.5 6.8 -11.9 0 0 Z" class="fillW sA"/></g><g transform="rotate(260)"><path d="M0 0 C-1.7 -10.2 -1.36 -27.2 0 -34 C5.44 -25.5 6.8 -11.9 0 0 Z" class="fillW sA"/></g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/></g><circle cx="0" cy="0" r="3.06" class="fillBlue sA"/></g><path d="M288 62 h16 q8 0 6 -7" class="sA"/><path d="M286 78 h18" class="sA"/><path d="M288 94 h14 q8 0 6 7" class="sA"/><text x="342" y="148" class="bn small b tC" text-anchor="middle">পাখা ঘোরে</text></g>
 <g class="s4"><rect x="415" y="8" width="128" height="150" rx="8" class="fillGray sG"/><text x="479" y="28" class="bn b small" text-anchor="middle">বাতাস নেই</text><path d="M474.58 130 L477.3 76 L480.7 76 L483.42 130 Z" class="fillGray sG"/><g transform="translate(479 76)"><g><g transform="rotate(0)"><path d="M0 0 C-1.7 -10.2 -1.36 -27.2 0 -34 C5.44 -25.5 6.8 -11.9 0 0 Z" class="fillW sA"/></g><g transform="rotate(120)"><path d="M0 0 C-1.7 -10.2 -1.36 -27.2 0 -34 C5.44 -25.5 6.8 -11.9 0 0 Z" class="fillW sA"/></g><g transform="rotate(240)"><path d="M0 0 C-1.7 -10.2 -1.36 -27.2 0 -34 C5.44 -25.5 6.8 -11.9 0 0 Z" class="fillW sA"/></g></g><circle cx="0" cy="0" r="3.06" class="fillBlue sA"/></g><text x="479" y="148" class="bn small b tR" text-anchor="middle">পাখা থেমে থাকে</text></g>
 </svg>
 :::
 
-::: tip পাঁচ শব্দে সীমাবদ্ধতা
+::: tip পাঁচটি সীমাবদ্ধতা মনে রাখার সংকেত
 **গ্যাস কম → জায়গা ও বাতাস → মেঘ → নদী → খরচ**
 :::
 
@@ -86,7 +86,7 @@
 নবায়নযোগ্য শক্তি কাকে বলে? দুটি উদাহরণ দাও।
 :::
 ::: sol
-যে শক্তির উৎসকে বারবার ব্যবহার করা যায়, তাকে নবায়নযোগ্য শক্তি বলে। উদাহরণ: সূর্যরশ্মি ও বায়ুপ্রবাহ।
+যে শক্তির উৎসকে বারবার ব্যবহার করা যায়, সেই শক্তিকে নবায়নযোগ্য শক্তি বলে। উদাহরণ: সূর্যরশ্মি ও বায়ুপ্রবাহ।
 :::
 
 ::: q ক্যু ২
@@ -123,7 +123,7 @@
 ::: sol
 **সুবিধা:** চাঁদ বহুকাল থাকবে, তাই জোয়ার-ভাটার শক্তি সর্বদা ব্যবহার করা সম্ভব।
 
-**অসুবিধা:** এর ফলে অনেক সময় নদীর গতিপথ বদলে যায়, আর ব্রিজ বা ব্যারেজের কারণে জাহাজ চলাচলে বাধা হয়।
+**অসুবিধা:** এর ফলে অনেক সময় নদীর গতিপথ বদলে যায়। (অথবা: ব্রিজ বা ব্যারেজের কারণে জাহাজ চলাচলে বাধা হয়।)
 :::
 
 ::: q MCQ ১
@@ -179,9 +179,13 @@
 ::: q MCQ ৫
 নবায়নযোগ্য শক্তি পরিবেশবান্ধব, কারণ এটি সাধারণত—
 
-(ক) খুব সস্তা  (খ) বায়ুতে কার্বন ডাইঅক্সাইড বাড়ায় না
+(ক) খুব সস্তা
 
-(গ) সব জায়গায় সমান পাওয়া যায়  (ঘ) শুধু দিনে পাওয়া যায়
+(খ) বায়ুতে কার্বন ডাইঅক্সাইড বাড়ায় না
+
+(গ) সব জায়গায় সমান পাওয়া যায়
+
+(ঘ) শুধু দিনে পাওয়া যায়
 :::
 ::: sol
 নবায়নযোগ্য শক্তি সাধারণত বায়ুতে কার্বন ডাইঅক্সাইড বাড়ায় না, তাই এটি পরিবেশবান্ধব। (ক) ভুল, কারণ সৌর, বায়ু ও পানির স্রোতের শক্তি সাধারণত ব্যয়বহুল।

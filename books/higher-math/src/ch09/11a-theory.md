@@ -113,7 +113,7 @@ $n\to\infty$ হলে $2^n\to\infty$, অর্থাৎ $y\to\infty$।
 সাধারণভাবে $y=a^x$ ও $y=\left(\dfrac1a\right)^x$ এর জন্যও কথাটি সত্য।
 
 ::: fig চিত্র: $y=2^x$ ও $y=\left(\frac12\right)^x$ পরস্পরের প্রতিবিম্ব; আয়না হলো $y$-অক্ষ
-<svg viewBox="-10 0 400 300" width="390" class="anim">
+<svg viewBox="-10 0 400 300" width="330" class="anim">
 <path d="M54 31.0V259M96 31.0V259M138 31.0V259M180 31.0V259M222 31.0V259M264 31.0V259M306 31.0V259M33.0 259H327.0M33.0 235H327.0M33.0 211H327.0M33.0 187H327.0M33.0 163H327.0M33.0 139H327.0M33.0 115H327.0M33.0 91H327.0M33.0 67H327.0M33.0 43H327.0" class="grid"/><line x1="25.0" y1="235" x2="337.0" y2="235" class="axis arrow2"/><line x1="180" y1="267.0" x2="180" y2="21.0" class="axis arrow2"/>
 <text x="342.0" y="240.0" class="lbl" text-anchor="start">X</text><text x="22.0" y="240.0" class="lbl" text-anchor="end">X′</text><text x="180.0" y="15.0" class="lbl" text-anchor="middle">Y</text>
 <text x="180.0" y="284.0" class="lbl" text-anchor="middle">Y′</text><text x="175.0" y="249.0" class="lbl" text-anchor="end">O</text><text x="54.0" y="250.0" class="num small" text-anchor="middle">−3</text>
@@ -149,7 +149,7 @@ $a^x$ দেখে আগে ভিত্তি দেখো: ভিত্তি
 | $\left(\frac12\right)^x$ | $8$ | $4$ | $2$ | $1$ | $\frac12$ | $\frac14$ | $\frac18$ |
 
 ::: fig চিত্র: (ক) $y=2^x$ এবং (খ) $y=\left(\frac12\right)^x$
-<svg viewBox="0 0 590 306" width="560" class="anim">
+<svg viewBox="0 0 590 306" width="480" class="anim">
 <path d="M48 28.2V257M82 28.2V257M116 28.2V257M150 28.2V257M184 28.2V257M218 28.2V257M252 28.2V257M34.4 257H265.6M34.4 235H265.6M34.4 213H265.6M34.4 191H265.6M34.4 169H265.6M34.4 147H265.6M34.4 125H265.6M34.4 103H265.6M34.4 81H265.6M34.4 59H265.6M34.4 37H265.6" class="grid"/><line x1="26.4" y1="235" x2="275.6" y2="235" class="axis arrow2"/><line x1="150" y1="265.0" x2="150" y2="18.2" class="axis arrow2"/>
 <text x="280.6" y="240.0" class="lbl" text-anchor="start">X</text><text x="23.4" y="240.0" class="lbl" text-anchor="end">X′</text><text x="150.0" y="12.2" class="lbl" text-anchor="middle">Y</text>
 <text x="150.0" y="282.0" class="lbl" text-anchor="middle">Y′</text><text x="145.0" y="249.0" class="lbl" text-anchor="end">O</text><text x="48.0" y="250.0" class="num small" text-anchor="middle">−3</text>
@@ -191,7 +191,7 @@ $a^x$ দেখে আগে ভিত্তি দেখো: ভিত্তি
 | $e^{-x}$ | $7.39$ | $2.72$ | $1$ | $0.37$ | $0.14$ |
 
 ::: fig চিত্র: (গ) $y=e^x$ এবং (ঘ) $y=e^{-x}$
-<svg viewBox="0 0 590 306" width="560" class="anim">
+<svg viewBox="0 0 590 306" width="480" class="anim">
 <path d="M48 28.2V257M82 28.2V257M116 28.2V257M150 28.2V257M184 28.2V257M218 28.2V257M252 28.2V257M34.4 257H265.6M34.4 235H265.6M34.4 213H265.6M34.4 191H265.6M34.4 169H265.6M34.4 147H265.6M34.4 125H265.6M34.4 103H265.6M34.4 81H265.6M34.4 59H265.6M34.4 37H265.6" class="grid"/><line x1="26.4" y1="235" x2="275.6" y2="235" class="axis arrow2"/><line x1="150" y1="265.0" x2="150" y2="18.2" class="axis arrow2"/>
 <text x="280.6" y="240.0" class="lbl" text-anchor="start">X</text><text x="23.4" y="240.0" class="lbl" text-anchor="end">X′</text><text x="150.0" y="12.2" class="lbl" text-anchor="middle">Y</text>
 <text x="150.0" y="282.0" class="lbl" text-anchor="middle">Y′</text><text x="145.0" y="249.0" class="lbl" text-anchor="end">O</text><text x="48.0" y="250.0" class="num small" text-anchor="middle">−3</text>
@@ -231,7 +231,7 @@ $a^x$ দেখে আগে ভিত্তি দেখো: ভিত্তি
 | $3^x$ | $\frac19$ | $\frac13$ | $1$ | $3$ | $9$ |
 
 ::: fig চিত্র: (ঙ) $y=3^x$; ডানে $2^x$, $e^x$ ও $3^x$ একসাথে
-<svg viewBox="0 0 590 306" width="560" class="anim">
+<svg viewBox="0 0 590 306" width="480" class="anim">
 <path d="M48 28.2V257M82 28.2V257M116 28.2V257M150 28.2V257M184 28.2V257M218 28.2V257M252 28.2V257M34.4 257H265.6M34.4 235H265.6M34.4 213H265.6M34.4 191H265.6M34.4 169H265.6M34.4 147H265.6M34.4 125H265.6M34.4 103H265.6M34.4 81H265.6M34.4 59H265.6M34.4 37H265.6" class="grid"/><line x1="26.4" y1="235" x2="275.6" y2="235" class="axis arrow2"/><line x1="150" y1="265.0" x2="150" y2="18.2" class="axis arrow2"/>
 <text x="280.6" y="240.0" class="lbl" text-anchor="start">X</text><text x="23.4" y="240.0" class="lbl" text-anchor="end">X′</text><text x="150.0" y="12.2" class="lbl" text-anchor="middle">Y</text>
 <text x="150.0" y="282.0" class="lbl" text-anchor="middle">Y′</text><text x="145.0" y="249.0" class="lbl" text-anchor="end">O</text><text x="48.0" y="250.0" class="num small" text-anchor="middle">−3</text>

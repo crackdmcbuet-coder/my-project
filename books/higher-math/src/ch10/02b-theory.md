@@ -28,10 +28,10 @@ $y$ এর জায়গায় $3x$, $-3x$, $\dfrac{2}{x}$, $-\dfrac{x^2}{4
 
 ::: steps $(1+ax)^n$ বিস্তৃত করার ধাপ
 1. **$n$ ও $y$ চেনো:** রাশিটিকে $(1+y)^n$ এর সাথে মেলাও। চিহ্নসহ পুরো দ্বিতীয় পদটিই $y$, যেমন $(1-3x)^5$ এ $y=-3x$।
-2. **সহগ আনো:** প্যাসকেলের ত্রিভুজের $n$ তম সারি থেকে, অথবা $\dbinom{n}{r}$ এর সূত্র থেকে।
+2. **সহগ আনো:** প্যাসকেলের ত্রিভুজে ঘাত $n$ লেখা সারিটি থেকে, অথবা $\dbinom{n}{r}$ এর সূত্র থেকে।
 3. **বন্ধনীসহ বসাও:** $y^r$ এর জায়গায় $(ax)^r$ লেখো, বন্ধনী বাদ দিয়ো না।
 4. **ঘাত ভাঙো:** $(ax)^r=a^r x^r$। সংখ্যা ও চলক দুটির উপরেই ঘাত পড়বে।
-5. **গুণ করে যাচাই করো:** সহগের সাথে $a^r$ গুণ করো। শেষে $x=1$ বসিয়ে দুই পাশ মেলাও।
+5. **গুণ করে যাচাই করো:** সহগের সাথে $a^r$ গুণ করো। সব পদ লেখা হলে $x=1$ বসিয়ে দুই পাশ মেলাও।
 :::
 
 ::: warn সবচেয়ে বেশি যে দুটি ভুল হয়
@@ -50,18 +50,18 @@ $(1+3x)^5$ কে বিস্তৃত করো।
 **প্রথম নিয়ম: প্যাসকেলের ত্রিভুজ**
 
 ::: fig চিত্র: প্যাসকেলের ত্রিভুজ, $n=5$ পর্যন্ত
-<svg viewBox="0 0 400 182" width="330" class="anim">
-<rect x="90.0" y="144" width="270" height="28" rx="6" class="fillB sB s6"/><text x="12" y="23.0" class="lbl s1" text-anchor="start">n = 0</text>
-<text x="225.0" y="23.0" class="num  s1" text-anchor="middle">1</text><text x="12" y="51.0" class="lbl s2" text-anchor="start">n = 1</text>
+<svg viewBox="0 0 400 182" width="290" class="anim">
+<rect x="90.0" y="144" width="270" height="28" rx="6" class="fillB sB s6"/><text x="12" y="23.0" class="lbl s1" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 0</tspan></text>
+<text x="225.0" y="23.0" class="num  s1" text-anchor="middle">1</text><text x="12" y="51.0" class="lbl s2" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 1</tspan></text>
 <text x="202.0" y="51.0" class="num  s2" text-anchor="middle">1</text><text x="248.0" y="51.0" class="num  s2" text-anchor="middle">1</text>
-<text x="12" y="79.0" class="lbl s3" text-anchor="start">n = 2</text><text x="179.0" y="79.0" class="num  s3" text-anchor="middle">1</text>
+<text x="12" y="79.0" class="lbl s3" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 2</tspan></text><text x="179.0" y="79.0" class="num  s3" text-anchor="middle">1</text>
 <text x="225.0" y="79.0" class="num  s3" text-anchor="middle">2</text><text x="271.0" y="79.0" class="num  s3" text-anchor="middle">1</text>
-<text x="12" y="107.0" class="lbl s4" text-anchor="start">n = 3</text><text x="156.0" y="107.0" class="num  s4" text-anchor="middle">1</text>
+<text x="12" y="107.0" class="lbl s4" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 3</tspan></text><text x="156.0" y="107.0" class="num  s4" text-anchor="middle">1</text>
 <text x="202.0" y="107.0" class="num  s4" text-anchor="middle">3</text><text x="248.0" y="107.0" class="num  s4" text-anchor="middle">3</text>
-<text x="294.0" y="107.0" class="num  s4" text-anchor="middle">1</text><text x="12" y="135.0" class="lbl s5" text-anchor="start">n = 4</text>
+<text x="294.0" y="107.0" class="num  s4" text-anchor="middle">1</text><text x="12" y="135.0" class="lbl s5" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 4</tspan></text>
 <text x="133.0" y="135.0" class="num  s5" text-anchor="middle">1</text><text x="179.0" y="135.0" class="num  s5" text-anchor="middle">4</text>
 <text x="225.0" y="135.0" class="num  s5" text-anchor="middle">6</text><text x="271.0" y="135.0" class="num  s5" text-anchor="middle">4</text>
-<text x="317.0" y="135.0" class="num  s5" text-anchor="middle">1</text><text x="12" y="163.0" class="lbl s6" text-anchor="start">n = 5</text>
+<text x="317.0" y="135.0" class="num  s5" text-anchor="middle">1</text><text x="12" y="163.0" class="lbl s6" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 5</tspan></text>
 <text x="110.0" y="163.0" class="num b s6" text-anchor="middle">1</text><text x="156.0" y="163.0" class="num b s6" text-anchor="middle">5</text>
 <text x="202.0" y="163.0" class="num b s6" text-anchor="middle">10</text><text x="248.0" y="163.0" class="num b s6" text-anchor="middle">10</text>
 <text x="294.0" y="163.0" class="num b s6" text-anchor="middle">5</text><text x="340.0" y="163.0" class="num b s6" text-anchor="middle">1</text>
@@ -128,22 +128,22 @@ $$\begin{aligned}
 
 ::: fig চিত্র: একটি বিস্তৃতি থেকে অন্যটি, এক ঘর পরপর চিহ্ন বদলায়
 <svg viewBox="0 0 550 136" width="510" class="anim">
-<text x="10" y="40" class="lbl" text-anchor="start">(1 + 3x)⁵</text><text x="10" y="110" class="lbl" text-anchor="start">(1 − 3x)⁵</text>
+<text x="10" y="40" class="lbl" text-anchor="start"><tspan font-family="KaTeX_Main" font-style="normal">(1 + 3</tspan>x<tspan font-family="KaTeX_Main" font-style="normal">)</tspan>⁵</text><text x="10" y="110" class="lbl" text-anchor="start"><tspan font-family="KaTeX_Main" font-style="normal">(1 − 3</tspan>x<tspan font-family="KaTeX_Main" font-style="normal">)</tspan>⁵</text>
 <rect x="97" y="18" width="66" height="34" rx="6" class="fillA sA"/><text x="130" y="40" class="num" text-anchor="middle">+ 1</text>
 <line x1="130" y1="56" x2="130" y2="82" class="aux arrow s1"/><rect x="97" y="88" width="66" height="34" rx="6" class="fillA sA s1"/>
 <text x="130" y="110" class="num s1" text-anchor="middle">+ 1</text><rect x="173" y="18" width="66" height="34" rx="6" class="fillA sA"/>
-<text x="206" y="40" class="num" text-anchor="middle">+ 15x</text><line x1="206" y1="56" x2="206" y2="82" class="hl arrow s2"/>
-<rect x="173" y="88" width="66" height="34" rx="6" class="fillB sB s2"/><text x="206" y="110" class="num b tB s2" text-anchor="middle">− 15x</text>
-<rect x="249" y="18" width="66" height="34" rx="6" class="fillA sA"/><text x="282" y="40" class="num" text-anchor="middle">+ 90x²</text>
+<text x="206" y="40" class="num" text-anchor="middle">+ 15<tspan font-style="italic">x</tspan></text><line x1="206" y1="56" x2="206" y2="82" class="hl arrow s2"/>
+<rect x="173" y="88" width="66" height="34" rx="6" class="fillB sB s2"/><text x="206" y="110" class="num b tB s2" text-anchor="middle">− 15<tspan font-style="italic">x</tspan></text>
+<rect x="249" y="18" width="66" height="34" rx="6" class="fillA sA"/><text x="282" y="40" class="num" text-anchor="middle">+ 90<tspan font-style="italic">x</tspan>²</text>
 <line x1="282" y1="56" x2="282" y2="82" class="aux arrow s3"/><rect x="249" y="88" width="66" height="34" rx="6" class="fillA sA s3"/>
-<text x="282" y="110" class="num s3" text-anchor="middle">+ 90x²</text><rect x="325" y="18" width="66" height="34" rx="6" class="fillA sA"/>
-<text x="358" y="40" class="num" text-anchor="middle">+ 270x³</text><line x1="358" y1="56" x2="358" y2="82" class="hl arrow s4"/>
-<rect x="325" y="88" width="66" height="34" rx="6" class="fillB sB s4"/><text x="358" y="110" class="num b tB s4" text-anchor="middle">− 270x³</text>
-<rect x="401" y="18" width="66" height="34" rx="6" class="fillA sA"/><text x="434" y="40" class="num" text-anchor="middle">+ 405x⁴</text>
+<text x="282" y="110" class="num s3" text-anchor="middle">+ 90<tspan font-style="italic">x</tspan>²</text><rect x="325" y="18" width="66" height="34" rx="6" class="fillA sA"/>
+<text x="358" y="40" class="num" text-anchor="middle">+ 270<tspan font-style="italic">x</tspan>³</text><line x1="358" y1="56" x2="358" y2="82" class="hl arrow s4"/>
+<rect x="325" y="88" width="66" height="34" rx="6" class="fillB sB s4"/><text x="358" y="110" class="num b tB s4" text-anchor="middle">− 270<tspan font-style="italic">x</tspan>³</text>
+<rect x="401" y="18" width="66" height="34" rx="6" class="fillA sA"/><text x="434" y="40" class="num" text-anchor="middle">+ 405<tspan font-style="italic">x</tspan>⁴</text>
 <line x1="434" y1="56" x2="434" y2="82" class="aux arrow s5"/><rect x="401" y="88" width="66" height="34" rx="6" class="fillA sA s5"/>
-<text x="434" y="110" class="num s5" text-anchor="middle">+ 405x⁴</text><rect x="477" y="18" width="66" height="34" rx="6" class="fillA sA"/>
-<text x="510" y="40" class="num" text-anchor="middle">+ 243x⁵</text><line x1="510" y1="56" x2="510" y2="82" class="hl arrow s6"/>
-<rect x="477" y="88" width="66" height="34" rx="6" class="fillB sB s6"/><text x="510" y="110" class="num b tB s6" text-anchor="middle">− 243x⁵</text>
+<text x="434" y="110" class="num s5" text-anchor="middle">+ 405<tspan font-style="italic">x</tspan>⁴</text><rect x="477" y="18" width="66" height="34" rx="6" class="fillA sA"/>
+<text x="510" y="40" class="num" text-anchor="middle">+ 243<tspan font-style="italic">x</tspan>⁵</text><line x1="510" y1="56" x2="510" y2="82" class="hl arrow s6"/>
+<rect x="477" y="88" width="66" height="34" rx="6" class="fillB sB s6"/><text x="510" y="110" class="num b tB s6" text-anchor="middle">− 243<tspan font-style="italic">x</tspan>⁵</text>
 </svg>
 :::
 
@@ -203,8 +203,13 @@ $\left(1+\dfrac{2}{x}\right)^8$ কে পঞ্চম পদ পর্যন্
 
 $$\begin{aligned}
 \left(1+\frac{2}{x}\right)^8&=\binom{8}{0}\left(\frac{2}{x}\right)^0+\binom{8}{1}\left(\frac{2}{x}\right)^1+\binom{8}{2}\left(\frac{2}{x}\right)^2 \\
-&\quad+\binom{8}{3}\left(\frac{2}{x}\right)^3+\binom{8}{4}\left(\frac{2}{x}\right)^4+\cdots \\
-&=1+\frac{8}{1}\cdot\frac{2}{x}+\frac{8\cdot 7}{1\cdot 2}\cdot\frac{4}{x^2}+\frac{8\cdot 7\cdot 6}{1\cdot 2\cdot 3}\cdot\frac{8}{x^3} \\
+&\quad+\binom{8}{3}\left(\frac{2}{x}\right)^3+\binom{8}{4}\left(\frac{2}{x}\right)^4+\cdots
+\end{aligned}$$
+
+সহগগুলোর মান বসিয়ে পাই,
+
+$$\begin{aligned}
+\left(1+\frac{2}{x}\right)^8&=1+\frac{8}{1}\cdot\frac{2}{x}+\frac{8\cdot 7}{1\cdot 2}\cdot\frac{4}{x^2}+\frac{8\cdot 7\cdot 6}{1\cdot 2\cdot 3}\cdot\frac{8}{x^3} \\
 &\quad+\frac{8\cdot 7\cdot 6\cdot 5}{1\cdot 2\cdot 3\cdot 4}\cdot\frac{16}{x^4}+\cdots \\
 &=1+8\cdot\frac{2}{x}+28\cdot\frac{4}{x^2}+56\cdot\frac{8}{x^3}+70\cdot\frac{16}{x^4}+\cdots \\
 &=1+\frac{16}{x}+\frac{112}{x^2}+\frac{448}{x^3}+\frac{1120}{x^4}+\cdots
@@ -214,29 +219,29 @@ $$\begin{aligned}
 
 ::: fig চিত্র: প্যাসকেলের ত্রিভুজ, $n=8$ পর্যন্ত
 <svg viewBox="0 0 540 257" width="430" class="anim">
-<rect x="91.0" y="220" width="408" height="27" rx="6" class="fillB sB s9"/><text x="12" y="22.5" class="lbl s1" text-anchor="start">n = 0</text>
-<text x="295.0" y="22.5" class="num  s1" text-anchor="middle">1</text><text x="12" y="49.5" class="lbl s2" text-anchor="start">n = 1</text>
+<rect x="91.0" y="220" width="408" height="27" rx="6" class="fillB sB s9"/><text x="12" y="22.5" class="lbl s1" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 0</tspan></text>
+<text x="295.0" y="22.5" class="num  s1" text-anchor="middle">1</text><text x="12" y="49.5" class="lbl s2" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 1</tspan></text>
 <text x="272.0" y="49.5" class="num  s2" text-anchor="middle">1</text><text x="318.0" y="49.5" class="num  s2" text-anchor="middle">1</text>
-<text x="12" y="76.5" class="lbl s3" text-anchor="start">n = 2</text><text x="249.0" y="76.5" class="num  s3" text-anchor="middle">1</text>
+<text x="12" y="76.5" class="lbl s3" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 2</tspan></text><text x="249.0" y="76.5" class="num  s3" text-anchor="middle">1</text>
 <text x="295.0" y="76.5" class="num  s3" text-anchor="middle">2</text><text x="341.0" y="76.5" class="num  s3" text-anchor="middle">1</text>
-<text x="12" y="103.5" class="lbl s4" text-anchor="start">n = 3</text><text x="226.0" y="103.5" class="num  s4" text-anchor="middle">1</text>
+<text x="12" y="103.5" class="lbl s4" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 3</tspan></text><text x="226.0" y="103.5" class="num  s4" text-anchor="middle">1</text>
 <text x="272.0" y="103.5" class="num  s4" text-anchor="middle">3</text><text x="318.0" y="103.5" class="num  s4" text-anchor="middle">3</text>
-<text x="364.0" y="103.5" class="num  s4" text-anchor="middle">1</text><text x="12" y="130.5" class="lbl s5" text-anchor="start">n = 4</text>
+<text x="364.0" y="103.5" class="num  s4" text-anchor="middle">1</text><text x="12" y="130.5" class="lbl s5" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 4</tspan></text>
 <text x="203.0" y="130.5" class="num  s5" text-anchor="middle">1</text><text x="249.0" y="130.5" class="num  s5" text-anchor="middle">4</text>
 <text x="295.0" y="130.5" class="num  s5" text-anchor="middle">6</text><text x="341.0" y="130.5" class="num  s5" text-anchor="middle">4</text>
-<text x="387.0" y="130.5" class="num  s5" text-anchor="middle">1</text><text x="12" y="157.5" class="lbl s6" text-anchor="start">n = 5</text>
+<text x="387.0" y="130.5" class="num  s5" text-anchor="middle">1</text><text x="12" y="157.5" class="lbl s6" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 5</tspan></text>
 <text x="180.0" y="157.5" class="num  s6" text-anchor="middle">1</text><text x="226.0" y="157.5" class="num  s6" text-anchor="middle">5</text>
 <text x="272.0" y="157.5" class="num  s6" text-anchor="middle">10</text><text x="318.0" y="157.5" class="num  s6" text-anchor="middle">10</text>
 <text x="364.0" y="157.5" class="num  s6" text-anchor="middle">5</text><text x="410.0" y="157.5" class="num  s6" text-anchor="middle">1</text>
-<text x="12" y="184.5" class="lbl s7" text-anchor="start">n = 6</text><text x="157.0" y="184.5" class="num  s7" text-anchor="middle">1</text>
+<text x="12" y="184.5" class="lbl s7" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 6</tspan></text><text x="157.0" y="184.5" class="num  s7" text-anchor="middle">1</text>
 <text x="203.0" y="184.5" class="num  s7" text-anchor="middle">6</text><text x="249.0" y="184.5" class="num  s7" text-anchor="middle">15</text>
 <text x="295.0" y="184.5" class="num  s7" text-anchor="middle">20</text><text x="341.0" y="184.5" class="num  s7" text-anchor="middle">15</text>
 <text x="387.0" y="184.5" class="num  s7" text-anchor="middle">6</text><text x="433.0" y="184.5" class="num  s7" text-anchor="middle">1</text>
-<text x="12" y="211.5" class="lbl s8" text-anchor="start">n = 7</text><text x="134.0" y="211.5" class="num  s8" text-anchor="middle">1</text>
+<text x="12" y="211.5" class="lbl s8" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 7</tspan></text><text x="134.0" y="211.5" class="num  s8" text-anchor="middle">1</text>
 <text x="180.0" y="211.5" class="num  s8" text-anchor="middle">7</text><text x="226.0" y="211.5" class="num  s8" text-anchor="middle">21</text>
 <text x="272.0" y="211.5" class="num  s8" text-anchor="middle">35</text><text x="318.0" y="211.5" class="num  s8" text-anchor="middle">35</text>
 <text x="364.0" y="211.5" class="num  s8" text-anchor="middle">21</text><text x="410.0" y="211.5" class="num  s8" text-anchor="middle">7</text>
-<text x="456.0" y="211.5" class="num  s8" text-anchor="middle">1</text><text x="12" y="238.5" class="lbl s9" text-anchor="start">n = 8</text>
+<text x="456.0" y="211.5" class="num  s8" text-anchor="middle">1</text><text x="12" y="238.5" class="lbl s9" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 8</tspan></text>
 <text x="111.0" y="238.5" class="num b s9" text-anchor="middle">1</text><text x="157.0" y="238.5" class="num b s9" text-anchor="middle">8</text>
 <text x="203.0" y="238.5" class="num b s9" text-anchor="middle">28</text><text x="249.0" y="238.5" class="num b s9" text-anchor="middle">56</text>
 <text x="295.0" y="238.5" class="num b s9" text-anchor="middle">70</text><text x="341.0" y="238.5" class="num b s9" text-anchor="middle">56</text>
@@ -262,7 +267,7 @@ $$\begin{aligned}
 পাঁচটি পদ লিখেই থেমে গেলে শেষে $+\cdots$ দাও। $n=8$ হলে মোট পদ $9$টি, তাই প্রথম পাঁচ পদের যোগফল পুরো রাশির সমান নয়।
 :::
 
-::: example নিজে দেখো: শুধু একটি পদ
+::: example বাড়তি উদাহরণ: শুধু একটি পদ
 $(1-5x)^4$ এর বিস্তৃতির চতুর্থ পদ নির্ণয় করো।
 
 ::: sol
@@ -340,5 +345,5 @@ $$\begin{aligned}
 - **নির্দিষ্ট পদ চাই**
   পদের নম্বর থেকে $1$ বাদ দিয়ে $r$ নাও, তারপর $\dbinom{n}{r}y^r$।
 - **নির্দিষ্ট ঘাতের সহগ চাই**
-  $y^r$ এ $x$ এর ঘাত মিলিয়ে $r$ বের করো। $r$ পূর্ণসংখ্যা না হলে সহগ $0$।
+  $y^r$ এ $x$ এর ঘাত মিলিয়ে $r$ বের করো। $r$ যদি $0$ থেকে $n$ এর মধ্যে পূর্ণসংখ্যা না হয়, তবে সহগ $0$।
 :::

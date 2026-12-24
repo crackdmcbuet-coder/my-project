@@ -66,7 +66,7 @@ $\dfrac{3}{x-1}$ কখনো $0$ হয় না, তাই $y\neq2$। লে
 | $y$ | $1$ | $-1$ | $5$ | $3$ |
 
 ::: fig চিত্র: $y=\dfrac{2x+1}{x-1}$ ও তার বিপরীত ফাংশন (একই রঙের সরু ড্যাশ রেখাগুলোকে লেখ ছোঁয় না)
-<svg viewBox="0 0 404 404" width="410" class="anim">
+<svg viewBox="0 0 404 404" width="370" class="anim">
 <path d="M26 26V378M48 26V378M70 26V378M92 26V378M114 26V378M136 26V378M158 26V378M180 26V378M202 26V378M224 26V378M246 26V378M268 26V378M290 26V378M312 26V378M334 26V378M356 26V378M378 26V378M26 378H378M26 356H378M26 334H378M26 312H378M26 290H378M26 268H378M26 246H378M26 224H378M26 202H378M26 180H378M26 158H378M26 136H378M26 114H378M26 92H378M26 70H378M26 48H378M26 26H378" class="grid"/>
 <line x1="18" y1="224" x2="386" y2="224" class="axis arrow2"/>
 <line x1="180" y1="386" x2="180" y2="18" class="axis arrow2"/>
@@ -138,7 +138,7 @@ $$f\left(\frac{x+1}{x-2}\right)=\frac{\dfrac{2(x+1)}{x-2}+1}{\dfrac{x+1}{x-2}-1}
 | $y=2^{-x}$ | $4$ | $2$ | $1$ | $\dfrac12$ | $\dfrac14$ |
 
 ::: fig চিত্র: $y=2^{-x}$ ও তার বিপরীত ফাংশন
-<svg viewBox="0 0 349 349" width="370" class="anim">
+<svg viewBox="0 0 349 349" width="310" class="anim">
 <path d="M26 26V323M53 26V323M80 26V323M107 26V323M134 26V323M161 26V323M188 26V323M215 26V323M242 26V323M269 26V323M296 26V323M323 26V323M26 323H323M26 296H323M26 269H323M26 242H323M26 215H323M26 188H323M26 161H323M26 134H323M26 107H323M26 80H323M26 53H323M26 26H323" class="grid"/>
 <line x1="18" y1="215" x2="331" y2="215" class="axis arrow2"/>
 <line x1="134" y1="331" x2="134" y2="18" class="axis arrow2"/>
@@ -206,7 +206,7 @@ $\therefore f^{-1}(x)=-\log_2 x$, $x>0$। একে $\log_2\dfrac1x$ বা $\l
 | $y=4^x$ | $\dfrac14$ | $\dfrac12$ | $1$ | $2$ | $4$ |
 
 ::: fig চিত্র: $y=4^x$ ও তার বিপরীত ফাংশন
-<svg viewBox="0 0 364 364" width="380" class="anim">
+<svg viewBox="0 0 364 364" width="310" class="anim">
 <path d="M26 26V338M52 26V338M78 26V338M104 26V338M130 26V338M156 26V338M182 26V338M208 26V338M234 26V338M260 26V338M286 26V338M312 26V338M338 26V338M26 338H338M26 312H338M26 286H338M26 260H338M26 234H338M26 208H338M26 182H338M26 156H338M26 130H338M26 104H338M26 78H338M26 52H338M26 26H338" class="grid"/>
 <line x1="18" y1="234" x2="346" y2="234" class="axis arrow2"/>
 <line x1="130" y1="346" x2="130" y2="18" class="axis arrow2"/>

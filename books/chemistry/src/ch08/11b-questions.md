@@ -58,7 +58,7 @@ $$\begin{aligned}
 
 ::: q ২
 ::: fig উদ্দীপক: ২ নং সৃজনশীল প্রশ্নের কোষ (নতুন করে আঁকা)
-<svg viewBox="0 0 520 320" width="520">
+<svg viewBox="0 0 520 320" width="400">
 <rect x="142" y="152" width="236" height="146" style="fill:#e6c9cf;stroke:none"/>
 <path d="M134 112 L141 120 V290 Q141 300 151 300 H369 Q379 300 379 290 V120 L386 112" class="thick"/>
 <line x1="141" y1="152" x2="379" y2="152" class="aux thin"/>

@@ -27,23 +27,23 @@
 <svg viewBox="0 0 545 206" width="500" class="anim">
 <text x="14" y="39" class="bn" text-anchor="start">পদের নাম</text><text x="14" y="83" class="bn" text-anchor="start">পদ</text>
 <text x="14" y="127" class="bn" text-anchor="start">সহগ</text><text x="14" y="181" class="bn" text-anchor="start">নতুন চিহ্ন</text>
-<rect x="118" y="16" width="64" height="34" rx="6" class="fillA sA s1"/><text x="150" y="38" class="lbl s1" text-anchor="middle">T<tspan dy="4" font-size="10">1</tspan></text>
-<text x="150" y="83" class="lbl s1" text-anchor="middle">1</text><text x="150" y="127" class="num b tB s1" text-anchor="middle">1</text>
+<rect x="118" y="16" width="64" height="34" rx="6" class="fillA sA s1"/><text x="150" y="38" class="lbl s1" text-anchor="middle">T<tspan dy="4" font-size="11" font-family="KaTeX_Main" font-style="normal">1</tspan></text>
+<text x="150" y="83" class="lbl s1" text-anchor="middle"><tspan font-family="KaTeX_Main" font-style="normal">1</tspan></text><text x="150" y="127" class="num b tB s1" text-anchor="middle">1</text>
 <path d="M141 159 Q133 176 141 193" class="thin s1"/><path d="M159 159 Q167 176 159 193" class="thin s1"/>
 <text x="150" y="173" class="num tA s1" text-anchor="middle">4</text><text x="150" y="190" class="num tA s1" text-anchor="middle">0</text>
-<rect x="203" y="16" width="64" height="34" rx="6" class="fillA sA s2"/><text x="235" y="38" class="lbl s2" text-anchor="middle">T<tspan dy="4" font-size="10">2</tspan></text>
-<text x="235" y="83" class="lbl s2" text-anchor="middle">4y</text><text x="235" y="127" class="num b tB s2" text-anchor="middle">4</text>
+<rect x="203" y="16" width="64" height="34" rx="6" class="fillA sA s2"/><text x="235" y="38" class="lbl s2" text-anchor="middle">T<tspan dy="4" font-size="11" font-family="KaTeX_Main" font-style="normal">2</tspan></text>
+<text x="235" y="83" class="lbl s2" text-anchor="middle"><tspan font-family="KaTeX_Main" font-style="normal">4</tspan>y</text><text x="235" y="127" class="num b tB s2" text-anchor="middle">4</text>
 <path d="M226 159 Q218 176 226 193" class="thin s2"/><path d="M244 159 Q252 176 244 193" class="thin s2"/>
 <text x="235" y="173" class="num tA s2" text-anchor="middle">4</text><text x="235" y="190" class="num tA s2" text-anchor="middle">1</text>
-<rect x="288" y="16" width="64" height="34" rx="6" class="fillA sA s3"/><text x="320" y="38" class="lbl s3" text-anchor="middle">T<tspan dy="4" font-size="10">3</tspan></text>
-<text x="320" y="83" class="lbl s3" text-anchor="middle">6y²</text><text x="320" y="127" class="num b tB s3" text-anchor="middle">6</text>
+<rect x="288" y="16" width="64" height="34" rx="6" class="fillA sA s3"/><text x="320" y="38" class="lbl s3" text-anchor="middle">T<tspan dy="4" font-size="11" font-family="KaTeX_Main" font-style="normal">3</tspan></text>
+<text x="320" y="83" class="lbl s3" text-anchor="middle"><tspan font-family="KaTeX_Main" font-style="normal">6</tspan>y²</text><text x="320" y="127" class="num b tB s3" text-anchor="middle">6</text>
 <path d="M311 159 Q303 176 311 193" class="thin s3"/><path d="M329 159 Q337 176 329 193" class="thin s3"/>
 <text x="320" y="173" class="num tA s3" text-anchor="middle">4</text><text x="320" y="190" class="num tA s3" text-anchor="middle">2</text>
-<rect x="373" y="16" width="64" height="34" rx="6" class="fillA sA s4"/><text x="405" y="38" class="lbl s4" text-anchor="middle">T<tspan dy="4" font-size="10">4</tspan></text>
-<text x="405" y="83" class="lbl s4" text-anchor="middle">4y³</text><text x="405" y="127" class="num b tB s4" text-anchor="middle">4</text>
+<rect x="373" y="16" width="64" height="34" rx="6" class="fillA sA s4"/><text x="405" y="38" class="lbl s4" text-anchor="middle">T<tspan dy="4" font-size="11" font-family="KaTeX_Main" font-style="normal">4</tspan></text>
+<text x="405" y="83" class="lbl s4" text-anchor="middle"><tspan font-family="KaTeX_Main" font-style="normal">4</tspan>y³</text><text x="405" y="127" class="num b tB s4" text-anchor="middle">4</text>
 <path d="M396 159 Q388 176 396 193" class="thin s4"/><path d="M414 159 Q422 176 414 193" class="thin s4"/>
 <text x="405" y="173" class="num tA s4" text-anchor="middle">4</text><text x="405" y="190" class="num tA s4" text-anchor="middle">3</text>
-<rect x="458" y="16" width="64" height="34" rx="6" class="fillA sA s5"/><text x="490" y="38" class="lbl s5" text-anchor="middle">T<tspan dy="4" font-size="10">5</tspan></text>
+<rect x="458" y="16" width="64" height="34" rx="6" class="fillA sA s5"/><text x="490" y="38" class="lbl s5" text-anchor="middle">T<tspan dy="4" font-size="11" font-family="KaTeX_Main" font-style="normal">5</tspan></text>
 <text x="490" y="83" class="lbl s5" text-anchor="middle">y⁴</text><text x="490" y="127" class="num b tB s5" text-anchor="middle">1</text>
 <path d="M481 159 Q473 176 481 193" class="thin s5"/><path d="M499 159 Q507 176 499 193" class="thin s5"/>
 <text x="490" y="173" class="num tA s5" text-anchor="middle">4</text><text x="490" y="190" class="num tA s5" text-anchor="middle">4</text>
@@ -67,7 +67,7 @@ $$T_{r+1}=\binom{n}{r}y^r \qquad (r=0,\,1,\,2,\,\ldots,\,n)$$
 - তৃতীয় পদের জন্য $r=3$ নয়, $r=2$। পদের নম্বর থেকে সব সময় $1$ বাদ দাও।
 :::
 
-::: example নিজে দেখো: পদ থেকে চিহ্ন
+::: example বাড়তি উদাহরণ: পদ থেকে চিহ্ন
 নিচের পদগুলোর সহগ $\dbinom{n}{r}$ চিহ্নে লেখো: (ক) $(1+y)^4$ এর তৃতীয় পদ, (খ) $(1+y)^5$ এর তৃতীয় ও চতুর্থ পদ।
 
 ::: sol
@@ -83,15 +83,20 @@ $$T_{r+1}=\binom{n}{r}y^r \qquad (r=0,\,1,\,2,\,\ldots,\,n)$$
 
 এবার $n=1$ থেকে $n=5$ পর্যন্ত পুরো ত্রিভুজটি নতুন চিহ্নে সাজাই। প্রতিটি ঘরে চিহ্নের পাশে তার মানও দেওয়া আছে।
 
-::: fig চিত্র: নতুন চিহ্নে প্যাসকেলের ত্রিভুজ ($n=1$ থেকে $5$)। সবুজ: প্রান্তের $1$; কমলা: দ্বিতীয় ঘর, যার মান $n$
+নিচের ত্রিভুজের বাম দিকের হেলানো ধার ধরে নামলে দুটি সহজ নিয়ম চোখে পড়ে।
+
+- **একেবারে ধারের ঘর:** $\dbinom{1}{0}=1,\ \dbinom{2}{0}=1,\ \dbinom{3}{0}=1,\ \ldots$ তাই $\dbinom{n}{0}=1$
+- **তার ঠিক পরের হেলানো সারি:** $\dbinom{1}{1}=1,\ \dbinom{2}{1}=2,\ \dbinom{3}{1}=3,\ \ldots$ তাই $\dbinom{n}{1}=n$
+
+::: fig চিত্র: নতুন চিহ্নে প্যাসকেলের ত্রিভুজ ($n=1$ থেকে $5$)। সবুজ: প্রান্তের $1$; কমলা: দ্বিতীয় ঘর, যার মান $n$ ($n=1$ এ দ্বিতীয় ঘরটিই ডান প্রান্ত)
 <svg viewBox="0 0 545 292" width="500" class="anim">
-<text x="14" y="35" class="lbl s1" text-anchor="start">n = 1</text><rect x="226.0" y="7" width="68" height="46" rx="6" class="fillC sC s1"/>
+<text x="14" y="35" class="lbl s1" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 1</tspan></text><rect x="226.0" y="7" width="68" height="46" rx="6" class="fillC sC s1"/>
 <path d="M238.0 13 Q230.0 30 238.0 47" class="thin s1"/><path d="M256.0 13 Q264.0 30 256.0 47" class="thin s1"/>
 <text x="247.0" y="27" class="num  s1" text-anchor="middle">1</text><text x="247.0" y="44" class="num  s1" text-anchor="middle">0</text>
 <text x="278.0" y="35" class="num b tD s1" text-anchor="middle">1</text><rect x="306.0" y="7" width="68" height="46" rx="6" class="fillC sC s1"/>
 <path d="M318.0 13 Q310.0 30 318.0 47" class="thin s1"/><path d="M336.0 13 Q344.0 30 336.0 47" class="thin s1"/>
 <text x="327.0" y="27" class="num  s1" text-anchor="middle">1</text><text x="327.0" y="44" class="num  s1" text-anchor="middle">1</text>
-<text x="358.0" y="35" class="num b tD s1" text-anchor="middle">1</text><text x="14" y="93" class="lbl s2" text-anchor="start">n = 2</text>
+<text x="358.0" y="35" class="num b tD s1" text-anchor="middle">1</text><text x="14" y="93" class="lbl s2" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 2</tspan></text>
 <rect x="186.0" y="65" width="68" height="46" rx="6" class="fillC sC s2"/><path d="M198.0 71 Q190.0 88 198.0 105" class="thin s2"/>
 <path d="M216.0 71 Q224.0 88 216.0 105" class="thin s2"/><text x="207.0" y="85" class="num  s2" text-anchor="middle">2</text>
 <text x="207.0" y="102" class="num  s2" text-anchor="middle">0</text><text x="238.0" y="93" class="num b tD s2" text-anchor="middle">1</text>
@@ -101,7 +106,7 @@ $$T_{r+1}=\binom{n}{r}y^r \qquad (r=0,\,1,\,2,\,\ldots,\,n)$$
 <rect x="346.0" y="65" width="68" height="46" rx="6" class="fillC sC s2"/><path d="M358.0 71 Q350.0 88 358.0 105" class="thin s2"/>
 <path d="M376.0 71 Q384.0 88 376.0 105" class="thin s2"/><text x="367.0" y="85" class="num  s2" text-anchor="middle">2</text>
 <text x="367.0" y="102" class="num  s2" text-anchor="middle">2</text><text x="398.0" y="93" class="num b tD s2" text-anchor="middle">1</text>
-<text x="14" y="151" class="lbl s3" text-anchor="start">n = 3</text><rect x="146.0" y="123" width="68" height="46" rx="6" class="fillC sC s3"/>
+<text x="14" y="151" class="lbl s3" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 3</tspan></text><rect x="146.0" y="123" width="68" height="46" rx="6" class="fillC sC s3"/>
 <path d="M158.0 129 Q150.0 146 158.0 163" class="thin s3"/><path d="M176.0 129 Q184.0 146 176.0 163" class="thin s3"/>
 <text x="167.0" y="143" class="num  s3" text-anchor="middle">3</text><text x="167.0" y="160" class="num  s3" text-anchor="middle">0</text>
 <text x="198.0" y="151" class="num b tD s3" text-anchor="middle">1</text><rect x="226.0" y="123" width="68" height="46" rx="6" class="fillB sB s3"/>
@@ -113,7 +118,7 @@ $$T_{r+1}=\binom{n}{r}y^r \qquad (r=0,\,1,\,2,\,\ldots,\,n)$$
 <text x="358.0" y="151" class="num b tD s3" text-anchor="middle">3</text><rect x="386.0" y="123" width="68" height="46" rx="6" class="fillC sC s3"/>
 <path d="M398.0 129 Q390.0 146 398.0 163" class="thin s3"/><path d="M416.0 129 Q424.0 146 416.0 163" class="thin s3"/>
 <text x="407.0" y="143" class="num  s3" text-anchor="middle">3</text><text x="407.0" y="160" class="num  s3" text-anchor="middle">3</text>
-<text x="438.0" y="151" class="num b tD s3" text-anchor="middle">1</text><text x="14" y="209" class="lbl s4" text-anchor="start">n = 4</text>
+<text x="438.0" y="151" class="num b tD s3" text-anchor="middle">1</text><text x="14" y="209" class="lbl s4" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 4</tspan></text>
 <rect x="106.0" y="181" width="68" height="46" rx="6" class="fillC sC s4"/><path d="M118.0 187 Q110.0 204 118.0 221" class="thin s4"/>
 <path d="M136.0 187 Q144.0 204 136.0 221" class="thin s4"/><text x="127.0" y="201" class="num  s4" text-anchor="middle">4</text>
 <text x="127.0" y="218" class="num  s4" text-anchor="middle">0</text><text x="158.0" y="209" class="num b tD s4" text-anchor="middle">1</text>
@@ -129,7 +134,7 @@ $$T_{r+1}=\binom{n}{r}y^r \qquad (r=0,\,1,\,2,\,\ldots,\,n)$$
 <rect x="426.0" y="181" width="68" height="46" rx="6" class="fillC sC s4"/><path d="M438.0 187 Q430.0 204 438.0 221" class="thin s4"/>
 <path d="M456.0 187 Q464.0 204 456.0 221" class="thin s4"/><text x="447.0" y="201" class="num  s4" text-anchor="middle">4</text>
 <text x="447.0" y="218" class="num  s4" text-anchor="middle">4</text><text x="478.0" y="209" class="num b tD s4" text-anchor="middle">1</text>
-<text x="14" y="267" class="lbl s5" text-anchor="start">n = 5</text><rect x="66.0" y="239" width="68" height="46" rx="6" class="fillC sC s5"/>
+<text x="14" y="267" class="lbl s5" text-anchor="start">n <tspan font-family="KaTeX_Main" font-style="normal">= 5</tspan></text><rect x="66.0" y="239" width="68" height="46" rx="6" class="fillC sC s5"/>
 <path d="M78.0 245 Q70.0 262 78.0 279" class="thin s5"/><path d="M96.0 245 Q104.0 262 96.0 279" class="thin s5"/>
 <text x="87.0" y="259" class="num  s5" text-anchor="middle">5</text><text x="87.0" y="276" class="num  s5" text-anchor="middle">0</text>
 <text x="118.0" y="267" class="num b tD s5" text-anchor="middle">1</text><rect x="146.0" y="239" width="68" height="46" rx="6" class="fillB sB s5"/>
@@ -150,11 +155,6 @@ $$T_{r+1}=\binom{n}{r}y^r \qquad (r=0,\,1,\,2,\,\ldots,\,n)$$
 <text x="518.0" y="267" class="num b tD s5" text-anchor="middle">1</text>
 </svg>
 :::
-
-ত্রিভুজের বাম দিকের হেলানো ধার ধরে নামলে দুটি সহজ নিয়ম চোখে পড়ে।
-
-- **একেবারে ধারের ঘর:** $\dbinom{1}{0}=1,\ \dbinom{2}{0}=1,\ \dbinom{3}{0}=1,\ \ldots$ তাই $\dbinom{n}{0}=1$
-- **তার ঠিক পরের হেলানো সারি:** $\dbinom{1}{1}=1,\ \dbinom{2}{1}=2,\ \dbinom{3}{1}=3,\ \ldots$ তাই $\dbinom{n}{1}=n$
 
 ### $\dbinom{n}{r}$ এর মান বের করার নিয়ম
 
@@ -268,7 +268,7 @@ $(1+y)^4=(1+y)(1+y)(1+y)(1+y)$। গুণ করার সময় প্র�
 4. **কাটাকাটি করো:** মান সব সময় পূর্ণসংখ্যা হবে। ভগ্নাংশ থেকে গেলে কোথাও ভুল হয়েছে।
 :::
 
-::: example নিজে দেখো: সহগের মান
+::: example বাড়তি উদাহরণ: সহগের মান
 মান নির্ণয় করো: (ক) $\dbinom{7}{3}$  (খ) $\dbinom{8}{5}$  (গ) $(1+y)^9$ এর বিস্তৃতির পঞ্চম পদের সহগ।
 
 ::: sol
