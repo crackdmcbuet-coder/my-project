@@ -4,6 +4,7 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
+import androidx.room.Update
 import com.alquranicruqyahhealing.poralekha.core.data.db.ExamAttemptEntity
 import kotlinx.coroutines.flow.Flow
 
@@ -27,6 +28,10 @@ interface ExamAttemptDao {
 
     @Insert
     suspend fun insert(attempt: ExamAttemptEntity): Long
+
+    /** Rewrites an attempt (the edit action of the results screen). @return rows changed. */
+    @Update
+    suspend fun update(attempt: ExamAttemptEntity): Int
 
     @Query("DELETE FROM exam_attempts WHERE id = :id")
     suspend fun delete(id: Long): Int
