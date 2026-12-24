@@ -71,7 +71,7 @@ function chapterHtml({ ch, html, sections }, pages) {
 
 function frontHtml(pages) {
   const fill = (t) => t.replace(/\{\{title\}\}/g, book.title).replace(/\{\{tagline\}\}/g, book.tagline)
-    .replace(/\{\{subject\}\}/g, book.subject).replace(/\{\{chips\}\}/g, book.chips.map((c) => `<span>${c}</span>`).join(''));
+    .replace(/\{\{subject\}\}/g, book.subject).replace(/\{\{band\}\}/g, book.band || 'নবম-দশম শ্রেণি · এসএসসি').replace(/\{\{classLabel\}\}/g, book.classLabel || 'নবম-দশম শ্রেণি').replace(/\{\{chips\}\}/g, book.chips.map((c) => `<span>${c}</span>`).join(''));
   const cover = fill(fs.readFileSync(path.join(here, 'front-cover.html'), 'utf8'));
   const intro = fill(fs.readFileSync(path.join(here, 'front-intro.html'), 'utf8'));
   let toc = '<div class="front"><h1>সূচিপত্র</h1><div class="toc">';

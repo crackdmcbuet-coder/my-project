@@ -96,7 +96,7 @@ ${fs.readFileSync(path.join(here, 'figdefs.html'), 'utf8')}
 <main>
   <div id="home">
     <header class="home-head">
-      <span class="eyebrow">নবম-দশম শ্রেণি · এসএসসি</span>
+      <span class="eyebrow">${esc(book.band || 'নবম-দশম শ্রেণি · এসএসসি')}</span>
       <h1>${esc(book.title)} অল-ইন-ওয়ান</h1>
       <p>${esc(book.webIntro)}</p>
     </header>

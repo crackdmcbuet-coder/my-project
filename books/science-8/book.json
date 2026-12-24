@@ -1,0 +1,164 @@
+{
+ "slug": "class-8-science-all-in-one",
+ "title": "বিজ্ঞান",
+ "webTitle": "অষ্টম শ্রেণির বিজ্ঞান অল-ইন-ওয়ান",
+ "docTitle": "বিজ্ঞান অল-ইন-ওয়ান — অষ্টম শ্রেণি",
+ "subject": "বিজ্ঞান",
+ "band": "অষ্টম শ্রেণি",
+ "classLabel": "অষ্টম শ্রেণি",
+ "source": "বিজ্ঞান, অষ্টম শ্রেণি (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড, ২০২৬ শিক্ষাবর্ষ)",
+ "tagline": "প্রতিটি পাঠের সহজ ব্যাখ্যা, লেবেলসহ রঙিন চিত্র ও ইনফোগ্রাফিক, মনে রাখার কৌশল, আর অনুশীলনীর সব প্রশ্নের উত্তর — এক মলাটে।",
+ "chips": [
+  "১৪টি অধ্যায়",
+  "সহজ ভাষায় ব্যাখ্যা",
+  "লেবেলসহ চিত্র",
+  "ইনফোগ্রাফিক ও তুলনা",
+  "অনুশীলনীর উত্তর",
+  "বাড়তি অনুশীলন"
+ ],
+ "webIntro": "প্রতিটি পাঠের সহজ ব্যাখ্যা, লেবেলসহ রঙিন চিত্র, ধাপে ধাপে চলা অ্যানিমেশন, মনে রাখার কৌশল, আর অনুশীলনীর সব প্রশ্নের উত্তর। এনসিটিবির ২০২৬ শিক্ষাবর্ষের অষ্টম শ্রেণির “বিজ্ঞান” বই অনুসরণে তৈরি একটি স্বতন্ত্র সহায়ক বই।",
+ "search": "অষ্টম শ্রেণির বিজ্ঞান পাঠ্যবইয়ের বাংলা সহায়ক বই: প্রতিটি অধ্যায়ের সহজ ব্যাখ্যা, লেবেলসহ রঙিন চিত্র, ইনফোগ্রাফিক, ধাপে ধাপে অ্যানিমেশন এবং অনুশীলনীর প্রশ্নের উত্তর। A Bengali study guide for the Bangladesh Class 8 science textbook, with chapter explanations, labelled diagrams, animated processes, comparison charts and model answers; a practice mode hides the answers.",
+ "pageOffset": 5,
+ "chapters": [
+  {
+   "n": 1,
+   "bn": "১",
+   "title": "প্রাণিজগতের শ্রেণিবিন্যাস",
+   "en": "Classification of the Animal Kingdom",
+   "pdf": [
+    6,
+    17
+   ]
+  },
+  {
+   "n": 2,
+   "bn": "২",
+   "title": "জীবের বৃদ্ধি ও বংশগতি",
+   "en": "Growth and Heredity",
+   "pdf": [
+    18,
+    28
+   ]
+  },
+  {
+   "n": 3,
+   "bn": "৩",
+   "title": "ব্যাপন, অভিস্রবণ ও প্রস্বেদন",
+   "en": "Diffusion, Osmosis and Transpiration",
+   "pdf": [
+    29,
+    38
+   ]
+  },
+  {
+   "n": 4,
+   "bn": "৪",
+   "title": "উদ্ভিদের বংশ বৃদ্ধি",
+   "en": "Reproduction in Plants",
+   "pdf": [
+    39,
+    49
+   ]
+  },
+  {
+   "n": 5,
+   "bn": "৫",
+   "title": "সমন্বয় ও নিঃসরণ",
+   "en": "Coordination and Secretion",
+   "pdf": [
+    50,
+    59
+   ]
+  },
+  {
+   "n": 6,
+   "bn": "৬",
+   "title": "পরমাণুর গঠন",
+   "en": "Structure of the Atom",
+   "pdf": [
+    60,
+    69
+   ]
+  },
+  {
+   "n": 7,
+   "bn": "৭",
+   "title": "পৃথিবী ও মহাকর্ষ",
+   "en": "The Earth and Gravitation",
+   "pdf": [
+    70,
+    79
+   ]
+  },
+  {
+   "n": 8,
+   "bn": "৮",
+   "title": "রাসায়নিক বিক্রিয়া",
+   "en": "Chemical Reactions",
+   "pdf": [
+    80,
+    93
+   ]
+  },
+  {
+   "n": 9,
+   "bn": "৯",
+   "title": "বর্তনী ও চলবিদ্যুৎ",
+   "en": "Circuits and Current Electricity",
+   "pdf": [
+    94,
+    102
+   ]
+  },
+  {
+   "n": 10,
+   "bn": "১০",
+   "title": "অম্ল, ক্ষারক ও লবণ",
+   "en": "Acids, Bases and Salts",
+   "pdf": [
+    103,
+    112
+   ]
+  },
+  {
+   "n": 11,
+   "bn": "১১",
+   "title": "আলো",
+   "en": "Light",
+   "pdf": [
+    113,
+    123
+   ]
+  },
+  {
+   "n": 12,
+   "bn": "১২",
+   "title": "মহাকাশ ও উপগ্রহ",
+   "en": "Space and Satellites",
+   "pdf": [
+    124,
+    133
+   ]
+  },
+  {
+   "n": 13,
+   "bn": "১৩",
+   "title": "খাদ্য ও পুষ্টি",
+   "en": "Food and Nutrition",
+   "pdf": [
+    134,
+    151
+   ]
+  },
+  {
+   "n": 14,
+   "bn": "১৪",
+   "title": "পরিবেশ এবং বাস্তুতন্ত্র",
+   "en": "Environment and Ecosystem",
+   "pdf": [
+    152,
+    161
+   ]
+  }
+ ]
+}

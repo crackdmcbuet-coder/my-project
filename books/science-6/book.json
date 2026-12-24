@@ -1,0 +1,164 @@
+{
+ "slug": "class-6-science-all-in-one",
+ "title": "বিজ্ঞান",
+ "webTitle": "ষষ্ঠ শ্রেণির বিজ্ঞান অল-ইন-ওয়ান",
+ "docTitle": "বিজ্ঞান অল-ইন-ওয়ান — ষষ্ঠ শ্রেণি",
+ "subject": "বিজ্ঞান",
+ "band": "ষষ্ঠ শ্রেণি",
+ "classLabel": "ষষ্ঠ শ্রেণি",
+ "source": "বিজ্ঞান, ষষ্ঠ শ্রেণি (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড, ২০২৬ শিক্ষাবর্ষ)",
+ "tagline": "প্রতিটি পাঠের সহজ ব্যাখ্যা, লেবেলসহ রঙিন চিত্র ও ইনফোগ্রাফিক, মনে রাখার কৌশল, আর অনুশীলনীর সব প্রশ্নের উত্তর — এক মলাটে।",
+ "chips": [
+  "১৪টি অধ্যায়",
+  "সহজ ভাষায় ব্যাখ্যা",
+  "লেবেলসহ চিত্র",
+  "ইনফোগ্রাফিক ও তুলনা",
+  "অনুশীলনীর উত্তর",
+  "বাড়তি অনুশীলন"
+ ],
+ "webIntro": "প্রতিটি পাঠের সহজ ব্যাখ্যা, লেবেলসহ রঙিন চিত্র, ধাপে ধাপে চলা অ্যানিমেশন, মনে রাখার কৌশল, আর অনুশীলনীর সব প্রশ্নের উত্তর। এনসিটিবির ২০২৬ শিক্ষাবর্ষের ষষ্ঠ শ্রেণির “বিজ্ঞান” বই অনুসরণে তৈরি একটি স্বতন্ত্র সহায়ক বই।",
+ "search": "ষষ্ঠ শ্রেণির বিজ্ঞান পাঠ্যবইয়ের বাংলা সহায়ক বই: প্রতিটি অধ্যায়ের সহজ ব্যাখ্যা, লেবেলসহ রঙিন চিত্র, ইনফোগ্রাফিক, ধাপে ধাপে অ্যানিমেশন এবং অনুশীলনীর প্রশ্নের উত্তর। A Bengali study guide for the Bangladesh Class 6 science textbook, with chapter explanations, labelled diagrams, animated processes, comparison charts and model answers; a practice mode hides the answers.",
+ "pageOffset": 5,
+ "chapters": [
+  {
+   "n": 1,
+   "bn": "১",
+   "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+   "en": "Scientific Process and Measurement",
+   "pdf": [
+    6,
+    15
+   ]
+  },
+  {
+   "n": 2,
+   "bn": "২",
+   "title": "জীবজগৎ",
+   "en": "The Living World",
+   "pdf": [
+    16,
+    25
+   ]
+  },
+  {
+   "n": 3,
+   "bn": "৩",
+   "title": "উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন",
+   "en": "Cellular Organisation of Plants and Animals",
+   "pdf": [
+    26,
+    32
+   ]
+  },
+  {
+   "n": 4,
+   "bn": "৪",
+   "title": "উদ্ভিদের বাহ্যিক বৈশিষ্ট্য",
+   "en": "External Features of Plants",
+   "pdf": [
+    33,
+    42
+   ]
+  },
+  {
+   "n": 5,
+   "bn": "৫",
+   "title": "সালোকসংশ্লেষণ",
+   "en": "Photosynthesis",
+   "pdf": [
+    43,
+    46
+   ]
+  },
+  {
+   "n": 6,
+   "bn": "৬",
+   "title": "সংবেদী অঙ্গ",
+   "en": "Sense Organs",
+   "pdf": [
+    47,
+    54
+   ]
+  },
+  {
+   "n": 7,
+   "bn": "৭",
+   "title": "পদার্থের বৈশিষ্ট্য এবং বাহ্যিক প্রভাব",
+   "en": "Properties of Matter and External Effects",
+   "pdf": [
+    55,
+    64
+   ]
+  },
+  {
+   "n": 8,
+   "bn": "৮",
+   "title": "মিশ্রণ",
+   "en": "Mixtures",
+   "pdf": [
+    65,
+    77
+   ]
+  },
+  {
+   "n": 9,
+   "bn": "৯",
+   "title": "আলোর ঘটনা",
+   "en": "Phenomena of Light",
+   "pdf": [
+    78,
+    86
+   ]
+  },
+  {
+   "n": 10,
+   "bn": "১০",
+   "title": "গতি",
+   "en": "Motion",
+   "pdf": [
+    87,
+    97
+   ]
+  },
+  {
+   "n": 11,
+   "bn": "১১",
+   "title": "বল এবং সরল যন্ত্র",
+   "en": "Force and Simple Machines",
+   "pdf": [
+    98,
+    107
+   ]
+  },
+  {
+   "n": 12,
+   "bn": "১২",
+   "title": "পৃথিবীর উৎপত্তি ও গঠন",
+   "en": "Origin and Structure of the Earth",
+   "pdf": [
+    108,
+    117
+   ]
+  },
+  {
+   "n": 13,
+   "bn": "১৩",
+   "title": "খাদ্য ও পুষ্টি",
+   "en": "Food and Nutrition",
+   "pdf": [
+    118,
+    128
+   ]
+  },
+  {
+   "n": 14,
+   "bn": "১৪",
+   "title": "পরিবেশের ভারসাম্য এবং আমাদের জীবন",
+   "en": "Balance of the Environment and Our Life",
+   "pdf": [
+    129,
+    138
+   ]
+  }
+ ]
+}
